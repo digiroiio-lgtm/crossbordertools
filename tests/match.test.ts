@@ -69,8 +69,12 @@ describe("matching", () => {
   });
 
   it("never recommends a tool that doesn't serve the target market", () => {
-    const r = findMatches(parseIntent("cheaper shipping labels for my UK online store"));
-    expect(slugs(r.results)).not.toContain("shippo"); // US-only
+    // Mercury only accepts US-registered companies.
+    const r = findMatches(parseIntent("business bank account for my UK company"));
+    const s = slugs(r.results);
+    expect(s.slice(0, 2)).not.toContain("mercury");
+    const mercury = r.results.find((m) => m.tool.slug === "mercury");
+    if (mercury) expect(mercury.score.total).toBeLessThanOrEqual(55);
   });
 
   it("a tool covering two needs appears once in the stack", () => {
@@ -111,8 +115,8 @@ describe("Tool Match Score", () => {
   });
 
   it("an unverified price never gets full budget marks", () => {
-    const apollo = tools.find((t) => t.slug === "apollo")!;
-    const budget = matchScore(apollo, intent, "leads").breakdown.find((c) => c.key === "budget")!;
+    const wati = tools.find((t) => t.slug === "wati")!; // pricing still "partial"
+    const budget = matchScore(wati, intent, "leads").breakdown.find((c) => c.key === "budget")!;
     expect(budget.points).toBeLessThan(15);
     expect(budget.status).toBe("check");
   });

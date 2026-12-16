@@ -68,8 +68,13 @@ export function matchScore(tool: Tool, intent: Intent, need: NeedId): ScoreResul
   else if (intent.budgetUsd === null) { budget = 15; bNote = "Flexible budget"; bStatus = "good"; }
   else if (verifiedPrice) {
     const price = p.pricing.fromMonthlyUsd!;
-    budget = price <= intent.budgetUsd ? 15 : Math.max(0, 15 * (intent.budgetUsd / price));
-    bNote = price <= intent.budgetUsd ? "Starting price fits your budget" : "Starting price is above your budget"; bStatus = status(budget / 15);
+    if (price > intent.budgetUsd && p.pricing.model === "free-plan") {
+      // fromMonthlyUsd is the cheapest *paid* plan; the verified free plan still fits any budget.
+      budget = 12; bNote = `Free plan fits your budget; paid plans from $${price}/month`; bStatus = status(budget / 15);
+    } else {
+      budget = price <= intent.budgetUsd ? 15 : Math.max(0, 15 * (intent.budgetUsd / price));
+      bNote = price <= intent.budgetUsd ? "Starting price fits your budget" : "Starting price is above your budget"; bStatus = status(budget / 15);
+    }
   } else {
     conditional = true;
     const m = p.pricing.model;

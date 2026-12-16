@@ -53,8 +53,11 @@ export function toolFaqs(tool: Tool): Faq[] {
   });
   faqs.push({ q: `Who is ${tool.name} best for?`, a: `${tool.bestFor.join(", ")}.` });
   if (p.notForCompaniesIn?.length && p.verification.countries === "verified") {
-    const where = p.notForCompaniesIn.map((r) => REGION_LABELS[r]).join(" or ");
-    faqs.push({ q: `Can companies registered in ${where} use ${tool.name}?`, a: `No. As of ${month(p.verification.checkedAt!)}, ${tool.name} doesn't accept companies registered in ${where}. One option is to set up a company in a supported country, such as a UK Ltd.` });
+    const regs = p.notForCompaniesIn.filter((r) => !(r === "DE" && p.notForCompaniesIn!.includes("EU")));
+    const names = regs.map((r) => REGION_LABELS[r]);
+    const where = names.length > 1 ? `${names.slice(0, -1).join(", ")} or ${names[names.length - 1]}` : names[0];
+    const alt = p.notForCompaniesIn.includes("UK") ? (tool.regions.includes("US") ? "a US LLC" : "a company in a supported country") : "a UK Ltd";
+    faqs.push({ q: `Can companies registered in ${where} use ${tool.name}?`, a: `No. As of ${month(p.verification.checkedAt!)}, ${tool.name} doesn't accept companies registered in ${where}. One option is to set up a company in a supported country, such as ${alt}.` });
   }
   if (p.integrations.length && p.verification.integrations === "verified") {
     faqs.push({ q: `What does ${tool.name} integrate with?`, a: `${tool.name} connects with ${listNames(p.integrations)}, among others.` });

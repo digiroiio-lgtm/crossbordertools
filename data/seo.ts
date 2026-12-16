@@ -21,11 +21,11 @@ export const categorySeo: Record<string, CategorySeo> = {
     title: "Best LLC Formation Services for Non-US Residents",
     h1: "Best LLC formation services for non-US residents",
     description: "Form a US LLC from abroad. Compare doola, Firstbase and Stripe Atlas: what's included, verified starting prices and which suits non-US founders.",
-    intro: "A non-US resident can form a US LLC online without travelling. A formation service files with the state, acts as your registered agent and gets your EIN. doola's Starter plan costs $297 a year plus state fees (checked December 2026); Firstbase and Stripe Atlas are the main alternatives.",
+    intro: "A non-US resident can form a US LLC online without travelling. A formation service files with the state, acts as your registered agent and gets your EIN. doola's Starter plan costs $297 a year plus state fees; Firstbase starts at $99 one-time and Stripe Atlas at $500 one-time, with registered-agent fees from year two (all checked December 2026).",
     faqs: [
       { q: "Can a non-US resident open a US LLC?", a: "Yes. You don't need US citizenship or residency. A formation service files the paperwork with the state, acts as your registered agent and applies for your EIN, all online." },
       { q: "How much does it cost to form a US LLC as a non-resident?", a: "doola's Starter plan is $297 a year plus state filing fees (checked on doola.com, December 2026). Annual state reports and tax filings are extra; doola covers them in its $1,999-a-year Tax & Compliance plan." },
-      { q: "Which LLC formation service should I choose?", a: "Choose doola if you want formation plus optional bookkeeping and tax plans. Compare Firstbase and Stripe Atlas if you mainly need the company set up. Our free matcher scores each one against your situation." },
+      { q: "Which LLC formation service should I choose?", a: "Choose doola if you want formation plus optional bookkeeping and tax plans. Firstbase ($99 one-time) is the cheapest way to just get the company set up; Stripe Atlas ($500 one-time) suits founders who want to take payments with Stripe from day one. Our free matcher scores each one against your situation." },
     ],
     keyword: { primary: "llc for non us residents", volume: 70, kd: 26, supporting: ["us llc for non residents"] },
   },
@@ -33,7 +33,7 @@ export const categorySeo: Record<string, CategorySeo> = {
     title: "Best Multi-Currency Business Accounts (2026)",
     h1: "Best multi-currency business accounts",
     description: "Compare Airwallex, Wise Business and Mercury: currencies, fees and which countries can open an account. Every fact checked on the official sites.",
-    intro: "A multi-currency business account lets you hold, receive and convert several currencies with local account details. Airwallex (free Explore plan, 20+ collection currencies) and Wise Business (no monthly fee, 40+ currencies) are the main options. Neither accepts companies registered in Türkiye or the UAE (checked December 2026).",
+    intro: "A multi-currency business account lets you hold, receive and convert several currencies with local account details. Airwallex (free Explore plan, 20+ collection currencies) and Wise Business (no monthly fee, 40+ currencies) are the main options. Neither accepts companies registered in Türkiye or the UAE. Mercury is US banking only: it needs a US-registered company (checked December 2026).",
     faqs: [
       { q: "What is a multi-currency business account?", a: "An account that holds several currencies at once and gives you local account details, such as a UK sort code or a US routing number, so customers abroad can pay you like a local business." },
       { q: "Can a Turkish company open an Airwallex or Wise Business account?", a: "No. As of December 2026 neither lists Türkiye as an eligible country for company sign-ups. Payoneer accepts Türkiye-registered companies. The other route is to set up a UK Ltd and apply with that company." },
@@ -100,7 +100,7 @@ export const categorySeo: Record<string, CategorySeo> = {
     title: "Best CRM for Small Business: Simple Sales Pipelines",
     h1: "Best CRM software for small businesses",
     description: "Compare Pipedrive, Close and monday.com for small B2B sales teams: visual pipelines, follow-up automation and verified starting prices.",
-    intro: "A CRM keeps every lead, deal and follow-up in one place. Pipedrive is built for small sales teams: it costs from $14 per user per month (billed annually) and has a 14-day free trial (checked December 2026). Close adds built-in calling, and monday.com combines sales with project work.",
+    intro: "A CRM keeps every lead, deal and follow-up in one place. Pipedrive is built for small sales teams: it costs from $14 per user per month (billed annually) and has a 14-day free trial (checked December 2026). Close starts at $9 a month for one user and adds built-in calling; monday CRM starts at $12 per seat with a 3-seat minimum.",
     faqs: [
       { q: "What is the best CRM for a small business?", a: "One your team will actually use. For small B2B teams, a visual pipeline with automatic follow-up reminders, like Pipedrive, is the usual starting point. Choose Close if you sell mostly by phone." },
       { q: "Which CRM is best for exporters?", a: "One that tracks distributor deals and quotations through stages and syncs your email. A CRM doesn't find new buyers by itself, so pair it with Apollo.io or Volza." },
