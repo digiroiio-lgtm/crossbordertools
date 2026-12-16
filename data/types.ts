@@ -81,7 +81,7 @@ export type VerifyLevel = "verified" | "partial" | "pending" | "outdated";
 export interface ToolProfile {
   useCases: UseCase[];
   companySizes: CompanySize[];
-  pricing: { model: "free-plan" | "subscription" | "quote" | "usage" | "no-monthly-fee"; fromMonthlyUsd?: number };
+  pricing: { model: "free-plan" | "subscription" | "quote" | "usage" | "no-monthly-fee"; fromMonthlyUsd?: number; /** Human summary, shown only when pricing is verified. */ note?: string };
   ease: number;
   scalability: number;
   support: number;
@@ -90,5 +90,5 @@ export interface ToolProfile {
   limitations: string[];
   ctaLabel: string;
   complements: string[];
-  verification: { features: VerifyLevel; countries: VerifyLevel; pricing: VerifyLevel; integrations: VerifyLevel; checkedAt?: string };
+  verification: { features: VerifyLevel; countries: VerifyLevel; pricing: VerifyLevel; integrations: VerifyLevel; checkedAt?: string; /** Official pages the facts were checked against. */ sources?: string[] };
 }

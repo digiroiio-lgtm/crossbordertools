@@ -5,6 +5,7 @@ import { getTool, tools, toolsInCategory } from "@/data/tools";
 import { getCategory } from "@/data/categories";
 import { AffiliateButton } from "@/components/AffiliateButton";
 import { ToolCard } from "@/components/ToolCard";
+import { profileOf } from "@/lib/match/score";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -44,7 +45,7 @@ export default async function ToolPage({ params }: Props) {
             {tool.bestFor.map((b) => <li key={b}>{b}</li>)}
           </ul>
           <h2 className="mt-8 text-xl font-bold">Pricing</h2>
-          <p className="mt-3 text-slate-700">{tool.pricingNote}</p>
+          <p className="mt-3 text-slate-700">{verifiedPricing(tool) ?? tool.pricingNote}</p>
         </article>
         <aside className="h-fit rounded-2xl border border-slate-200 p-6 lg:sticky lg:top-24">
           <p className="text-sm text-slate-500">Category</p>
@@ -64,4 +65,10 @@ export default async function ToolPage({ params }: Props) {
       )}
     </div>
   );
+}
+
+function verifiedPricing(tool: Parameters<typeof profileOf>[0]): string | null {
+  const p = profileOf(tool);
+  if (p.verification.pricing !== "verified" || !p.pricing.note || !p.verification.checkedAt) return null;
+  return `${p.pricing.note} (checked on the official website, ${p.verification.checkedAt}). Prices can change — confirm before you buy.`;
 }

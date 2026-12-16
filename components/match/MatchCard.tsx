@@ -12,6 +12,7 @@ const STATUS = {
   check: { icon: "🟡", text: "Needs checking" },
   poor: { icon: "🔴", text: "Weak" },
 } as const;
+const fmtDate = (d: string) => new Date(d + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 const CONF = { High: "🟢 High data confidence", Medium: "🟡 Medium data confidence", Low: "⚪ Low data confidence" } as const;
 
 export function MatchCard({ m, rank, source, compared, onCompare, saved, onSave }: {
@@ -65,7 +66,7 @@ export function MatchCard({ m, rank, source, compared, onCompare, saved, onSave 
       </div>
 
       <p className="mt-4 text-sm"><span className="font-semibold">Best for:</span> <span className="text-slate-600">{m.bestFor.join(" · ")}</span></p>
-      <p className="mt-1 text-sm"><span className="font-semibold">Pricing:</span> <span className="text-slate-600">{m.pricingModel} — confirm on their site</span></p>
+      <p className="mt-1 text-sm"><span className="font-semibold">Pricing:</span> <span className="text-slate-600">{m.pricingModel}{m.pricingVerified && m.checkedAt ? ` (checked ${fmtDate(m.checkedAt)})` : " — confirm on their site"}</span></p>
 
       {m.considerations.length > 0 && (
         <div className="mt-4 rounded-2xl bg-amber-50 p-4">
@@ -77,6 +78,7 @@ export function MatchCard({ m, rank, source, compared, onCompare, saved, onSave 
       <details className="mt-4 text-sm">
         <summary className="cursor-pointer font-semibold text-slate-600">{CONF[m.confidence.level]}</summary>
         <ul className="mt-2 space-y-1 text-slate-600">{m.confidence.checks.map((c) => <li key={c.text}>{c.ok ? "✓" : "⚠"} {c.text}</li>)}</ul>
+        {m.checkedAt && <p className="mt-2 break-all text-xs text-slate-500">Checked against {m.sources.length ? m.sources.map((u, i) => <span key={u}>{i ? ", " : ""}<a href={u} target="_blank" rel="nofollow noopener" className="underline">{new URL(u).hostname.replace(/^www\./, "")}{new URL(u).pathname.length > 1 ? new URL(u).pathname : ""}</a></span>) : "the official website"} on {fmtDate(m.checkedAt)}. Prices and features can change.</p>}
       </details>
 
       <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">

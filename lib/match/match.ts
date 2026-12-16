@@ -17,6 +17,9 @@ export interface Match {
   bestFor: string[];
   ctaLabel: string;
   pricingModel: string;
+  pricingVerified: boolean;
+  checkedAt?: string;
+  sources: string[];
 }
 
 export interface StackItem { needs: NeedId[]; purpose: string; match: Match }
@@ -42,7 +45,10 @@ function build(tool: Tool, intent: Intent, need: NeedId): Match {
     considerations: considerationsFor(tool, intent, score),
     bestFor: tool.bestFor,
     ctaLabel: p.ctaLabel,
-    pricingModel: PRICING_TEXT[p.pricing.model],
+    pricingModel: p.verification.pricing === "verified" && p.pricing.note ? p.pricing.note : PRICING_TEXT[p.pricing.model],
+    pricingVerified: p.verification.pricing === "verified",
+    checkedAt: p.verification.checkedAt,
+    sources: p.verification.sources ?? [],
   };
 }
 
