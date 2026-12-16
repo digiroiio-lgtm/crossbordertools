@@ -1,0 +1,55 @@
+import type { NeedId } from "@/data/types";
+import type { Answers, Intent } from "./intent";
+import { BROAD_NEEDS, MARKET_DEPENDENT, NEED_LABELS, NEED_USECASES, USECASE_LABELS } from "./vocab";
+
+export interface Question {
+  id: keyof Answers;
+  title: string;
+  options: { label: string; value: string | number | null }[];
+}
+
+const CRM_JOBS = [
+  { label: "Finding new customers", value: "find-buyers" },
+  { label: "Managing existing customers", value: "sales-crm" },
+  { label: "Automating sales follow-ups", value: "pipeline-automation" },
+  { label: "Managing WhatsApp enquiries", value: "whatsapp" },
+  { label: "Running a calling sales team", value: "calling" },
+];
+
+const NEED_CHOICES: NeedId[] = ["formation", "banking", "payments", "hiring", "logistics", "leads", "crm", "marketing", "accounting", "ai"];
+
+/**
+ * Ask only what changes the result, max 3 questions.
+ * Returns [] when the query already says enough to recommend.
+ */
+export function questionsFor(intent: Intent): Question[] {
+  const primary = intent.needs[0];
+  const qs: Question[] = [];
+
+  if (!primary) {
+    qs.push({ id: "need", title: "What are you trying to achieve?", options: NEED_CHOICES.map((n) => ({ label: NEED_LABELS[n], value: n })) });
+  } else if (BROAD_NEEDS.includes(primary) && !intent.specificNeeds.includes(primary)) {
+    const opts = primary === "crm" ? CRM_JOBS : NEED_USECASES[primary].all.map((u) => ({ label: USECASE_LABELS[u], value: u }));
+    qs.push({ id: "useCase", title: `What will you mainly use it for?`, options: opts });
+  }
+
+  const marketMissing = !intent.targets.length && (!primary || intent.needs.some((n) => MARKET_DEPENDENT.includes(n)));
+  if (qs.length === 0 && !marketMissing) return [];
+
+  if (marketMissing) {
+    qs.push({ id: "target", title: "Which market are you selling into?", options: [
+      { label: "🇺🇸 USA", value: "US" }, { label: "🇬🇧 UK", value: "UK" }, { label: "🇪🇺 Europe", value: "EU" }, { label: "🇦🇪 UAE", value: "AE" }, { label: "🇹🇷 Türkiye", value: "TR" }, { label: "🌍 Global", value: "GLOBAL" },
+    ] });
+  }
+  if (intent.teamSize === undefined && primary && ["crm", "hiring", "marketing", "support"].includes(primary)) {
+    qs.push({ id: "teamSize", title: "How many people will use it?", options: [
+      { label: "Just me", value: 1 }, { label: "2–5", value: 4 }, { label: "6–20", value: 15 }, { label: "21–100", value: 60 }, { label: "100+", value: 150 },
+    ] });
+  }
+  if (intent.budgetUsd === undefined) {
+    qs.push({ id: "budgetUsd", title: "What's your monthly budget?", options: [
+      { label: "Free", value: 0 }, { label: "Under $50", value: 50 }, { label: "$50–150", value: 150 }, { label: "$150–500", value: 500 }, { label: "Flexible", value: null },
+    ] });
+  }
+  return qs.slice(0, 3);
+}

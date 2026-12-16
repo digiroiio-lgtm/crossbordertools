@@ -1,0 +1,140 @@
+import type { BusinessType, NeedId, Region, UseCase } from "@/data/types";
+
+export const NEED_LABELS: Record<NeedId, string> = {
+  formation: "Company formation",
+  banking: "Business banking",
+  payments: "International payments",
+  hiring: "Global hiring & payroll",
+  accounting: "Accounting & tax",
+  logistics: "Warehouse, fulfilment & shipping",
+  leads: "Finding new customers",
+  crm: "CRM & sales pipeline",
+  marketing: "Marketing automation",
+  ai: "AI tools",
+  support: "Customer support",
+  ecommerce: "E-commerce operations",
+  website: "Website",
+};
+
+/** Which use-cases count towards a need, and the default when the user was vague. */
+export const NEED_USECASES: Record<NeedId, { all: UseCase[]; default: UseCase }> = {
+  formation: { all: ["us-llc", "uk-ltd", "registered-agent", "compliance"], default: "us-llc" },
+  banking: { all: ["business-account", "multi-currency", "corporate-cards"], default: "business-account" },
+  payments: { all: ["receive-payments", "payouts", "marketplace-payouts", "multi-currency"], default: "receive-payments" },
+  hiring: { all: ["eor", "payroll", "contractors"], default: "eor" },
+  accounting: { all: ["bookkeeping", "invoicing", "receipts", "ecommerce-sync", "vat-tax"], default: "bookkeeping" },
+  logistics: { all: ["warehousing", "fulfilment", "b2b-pallets", "shipping-labels", "returns"], default: "warehousing" },
+  leads: { all: ["find-buyers", "trade-data", "contact-data", "email-outreach", "market-research", "competitor-intel"], default: "find-buyers" },
+  crm: { all: ["sales-crm", "pipeline-automation", "calling", "whatsapp"], default: "sales-crm" },
+  marketing: { all: ["email-marketing", "sms", "whatsapp", "social-dm", "chatbot"], default: "email-marketing" },
+  ai: { all: ["ai-voice", "ai-dubbing", "ai-presentations", "ai-ads", "ai-general"], default: "ai-general" },
+  support: { all: ["live-chat", "helpdesk", "chatbot"], default: "live-chat" },
+  ecommerce: { all: ["print-on-demand", "dropshipping-suppliers", "multichannel-inventory"], default: "multichannel-inventory" },
+  website: { all: ["website"], default: "website" },
+};
+
+export const USECASE_LABELS: Record<UseCase, string> = {
+  "us-llc": "Set up a US company", "uk-ltd": "Set up a UK company", "registered-agent": "Registered agent & address", compliance: "Ongoing compliance",
+  "business-account": "Business bank account", "multi-currency": "Multi-currency accounts", "corporate-cards": "Corporate cards",
+  "receive-payments": "Receive international payments", payouts: "Pay suppliers & contractors abroad", "marketplace-payouts": "Marketplace payouts",
+  eor: "Hire employees abroad (EOR)", payroll: "International payroll", contractors: "Pay contractors",
+  bookkeeping: "Bookkeeping", invoicing: "Invoicing", receipts: "Receipt & bill capture", "ecommerce-sync": "Sync store sales to accounting", "vat-tax": "VAT & sales tax",
+  warehousing: "Warehousing", fulfilment: "Order fulfilment", "b2b-pallets": "B2B pallet handling", "shipping-labels": "Cheaper shipping labels", returns: "Returns handling",
+  "find-buyers": "Find new buyers", "trade-data": "Import/export trade data", "contact-data": "Decision-maker contacts", "email-outreach": "Email outreach",
+  "market-research": "Market research", "competitor-intel": "Competitor intelligence",
+  "sales-crm": "Manage deals in a CRM", "pipeline-automation": "Automate follow-ups", calling: "Sales calling",
+  "email-marketing": "Email marketing", sms: "SMS marketing", whatsapp: "WhatsApp messaging", "social-dm": "Instagram/Facebook DMs", chatbot: "Chatbot",
+  "ai-voice": "AI voiceovers", "ai-dubbing": "AI video dubbing", "ai-presentations": "AI presentations", "ai-ads": "AI ad creatives", "ai-general": "AI productivity",
+  "live-chat": "Website live chat", helpdesk: "Support helpdesk",
+  "print-on-demand": "Print-on-demand", "dropshipping-suppliers": "Dropshipping suppliers", "multichannel-inventory": "Multi-channel inventory",
+  website: "Build a website", "project-management": "Project management", "password-manager": "Password management", travel: "Business travel",
+};
+
+/** Keyword rules (EN + TR). Order inside a need matters only for readability. */
+export const USECASE_PATTERNS: [RegExp, UseCase][] = [
+  [/\b(us|usa|american|delaware|wyoming|abd)\b[^.]{0,30}\b(company|llc|corp|şirket)|\bllc\b|stripe atlas|incorporat/, "us-llc"],
+  [/\b(uk|british|ingiltere|i̇ngiltere)\b[^.]{0,30}\b(company|ltd|limited|şirket)|\bltd\b|companies house/, "uk-ltd"],
+  [/start (a |my )?(company|business)|company formation|form (a |an )?(company|business)|şirket kur|registered agent/, "registered-agent"],
+  [/bank account|business account|banka|hesap aç|open an account/, "business-account"],
+  [/multi[- ]?currency|currencies|çoklu döviz|döviz hesab|fx\b|exchange rate/, "multi-currency"],
+  [/corporate cards?|company cards?|kurumsal kart/, "corporate-cards"],
+  [/(accept|receive|collect|take)[^.]{0,25}payments?|get paid|payment solution|payment gateway|tahsilat|ödeme al|international payments?/, "receive-payments"],
+  [/pay (my )?(suppliers|vendors|freelancers|contractors)|send money|supplier payments?|tedarikçi ödeme/, "payouts"],
+  [/(amazon|etsy|marketplace)[^.]{0,20}(payout|payment)/, "marketplace-payouts"],
+  [/\beor\b|employer of record|hire (an? |my )?(first )?(employee|staff|team|people|developers?)|hiring|hire internationally|işe al|personel|remote team/, "eor"],
+  [/payroll|bordro|maaş/, "payroll"],
+  [/contractors?|freelancers to pay|serbest çalışan/, "contractors"],
+  [/accounting|bookkeeping|muhasebe|books\b|ön muhasebe/, "bookkeeping"],
+  [/invoic|fatura/, "invoicing"],
+  [/receipts?|bills? capture|makbuz|fiş/, "receipts"],
+  [/(shopify|amazon|stripe|paypal|store) (sales )?(to|into) (my )?(accounting|books|xero|quickbooks)|ecommerce accounting|e-commerce accounting/, "ecommerce-sync"],
+  [/\bvat\b|sales tax|\bkdv\b|tax returns?/, "vat-tax"],
+  [/warehouse|warehousing|depo|storage|stock in the|3pl|fulfil+ment centre|fulfil+ment center/, "warehousing"],
+  [/fulfil|pick and pack|pick & pack|ship (my )?orders/, "fulfilment"],
+  [/pallets?|palet|b2b (shipments|distribution)/, "b2b-pallets"],
+  [/shipping (cost|label|rate)s?|reduce shipping|cheaper shipping|kargo|carrier|courier|shipping software/, "shipping-labels"],
+  [/returns?\b|iade/, "returns"],
+  [/find[^.]{0,20}(customers|buyers|clients|distributors|importers|wholesalers|leads|partners)|new customers|b2b customers|lead gen|prospect|müşteri bul|alıcı bul|distribütör bul|ithalatçı bul|yeni müşteri/, "find-buyers"],
+  [/trade data|import data|export data|import\/export data|shipment data|customs data|ihracat verisi|ithalat verisi|who (is )?import/, "trade-data"],
+  [/decision[- ]makers?|contact details|emails? of|purchasing managers?|satın alma müdür/, "contact-data"],
+  [/cold email|outreach|email sequences?|soğuk e-?posta/, "email-outreach"],
+  [/market research|research (the |my )?market|market size|pazar araştırma|export markets?|new markets?/, "market-research"],
+  [/competitor|rakip/, "competitor-intel"],
+  [/\bcrm\b|sales pipeline|manage (my )?(deals|sales|leads|customers)|satış takibi|müşteri yönetimi|quotations?|teklif takibi/, "sales-crm"],
+  [/follow[- ]?ups?|automate (my )?sales|sales automation|satış otomasyonu/, "pipeline-automation"],
+  [/cold call|calling|dialer|phone sales/, "calling"],
+  [/email marketing|newsletter|e-?posta pazarlama|email campaign|automate (my )?marketing|marketing automation|pazarlama otomasyonu/, "email-marketing"],
+  [/\bsms\b/, "sms"],
+  [/whatsapp/, "whatsapp"],
+  [/instagram|facebook messenger|\bdms?\b/, "social-dm"],
+  [/chat ?bot/, "chatbot"],
+  [/voice ?over|ai voice|text to speech|seslendirme/, "ai-voice"],
+  [/dubb|translate (my )?videos?/, "ai-dubbing"],
+  [/presentation|pitch deck|sunum|\bdecks?\b/, "ai-presentations"],
+  [/ad creatives?|ad banners?|ads? design|reklam görsel/, "ai-ads"],
+  [/\bai\b|yapay zeka|artificial intelligence/, "ai-general"],
+  [/live chat|canlı destek|website chat/, "live-chat"],
+  [/helpdesk|help desk|support tickets?|customer support|customer service|müşteri hizmet/, "helpdesk"],
+  [/print[- ]on[- ]demand|\bpod\b|custom t-?shirts?/, "print-on-demand"],
+  [/dropship/, "dropshipping-suppliers"],
+  [/inventory|stok|multi[- ]channel|multiple marketplaces/, "multichannel-inventory"],
+  [/website|web site|landing page|web sitesi/, "website"],
+  [/project management|proje yönetimi|tasks? management/, "project-management"],
+  [/password/, "password-manager"],
+  [/business travel|corporate travel|iş seyahati/, "travel"],
+];
+
+export const COUNTRY_PATTERNS: [RegExp, Region][] = [
+  [/\b(uk|u\.k\.|united kingdom|britain|great britain|england|london|i̇ngiltere|ingiltere|londra|birleşik krallık)\b/, "UK"],
+  [/\b(usa|u\.s\.a?\.?|united states|america|american|abd|amerika)\b|\bthe us\b|\bus (market|company|llc|customers|entity)\b/, "US"],
+  [/\b(germany|german|deutschland|almanya)\b/, "DE"],
+  [/\b(europe|european|eu|avrupa|france|netherlands|holland|spain|italy|poland|belgium|fransa|hollanda|ispanya|italya|polonya)\b/, "EU"],
+  [/\b(uae|u\.a\.e|dubai|abu dhabi|emirates|bae|birleşik arap)\b/, "AE"],
+  [/\b(turkey|türkiye|turkiye|turkish|istanbul|türk)\b/, "TR"],
+  [/\b(global|worldwide|international(ly)?|globally|anywhere|dünya)\b/, "GLOBAL"],
+];
+
+export const BUSINESS_TYPE_PATTERNS: [RegExp, BusinessType][] = [
+  [/manufactur|factory|producer|üretici|fabrika|imalat/, "manufacturing"],
+  [/dropship/, "dropshipping"],
+  [/e-?commerce|online store|online shop|shopify|amazon seller|etsy|e-?ticaret|web shop|my store/, "ecommerce"],
+  [/\bsaas\b|software company|app startup|yazılım şirketi/, "saas"],
+  [/agency|ajans/, "agency"],
+  [/consult|danışman/, "consulting"],
+  [/freelanc|serbest/, "freelancing"],
+  [/digital products?|online course|e-?books?|templates/, "digital-products"],
+  [/export|import|ihracat|ithalat|trading company|dış ticaret/, "import-export"],
+  [/wholesale company|wholesaler|toptan|distributor company/, "wholesale"],
+];
+
+export const INTEGRATIONS = ["shopify", "amazon", "woocommerce", "etsy", "xero", "quickbooks", "stripe", "paypal", "hubspot", "salesforce", "gmail", "whatsapp", "netsuite", "slack"];
+
+/** Use-cases treated as explicit feature requirements (scored in "Required features"). */
+export const FEATURE_USECASES: UseCase[] = ["whatsapp", "multi-currency", "corporate-cards", "email-outreach", "contact-data", "returns", "ecommerce-sync", "b2b-pallets", "calling", "sms", "vat-tax"];
+
+/** Needs where the answer depends on the market you sell into. */
+export const MARKET_DEPENDENT: NeedId[] = ["formation", "banking", "logistics", "leads", "payments"];
+/** Needs too broad to recommend without knowing the job to be done. */
+export const BROAD_NEEDS: NeedId[] = ["crm", "marketing", "ai", "hiring", "logistics", "accounting"];
+
+export const REGION_LABELS: Record<Region, string> = { TR: "Türkiye", UK: "the UK", US: "the US", DE: "Germany", EU: "Europe", AE: "the UAE", GLOBAL: "global markets" };

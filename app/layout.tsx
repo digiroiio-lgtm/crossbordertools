@@ -22,7 +22,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <div className="flex items-center gap-5 text-sm font-medium text-slate-600">
               <Link href="/tools" className="hidden hover:text-ink sm:inline">Tools</Link>
               <Link href="/calculators" className="hidden hover:text-ink sm:inline">Calculators</Link>
-              <Link href="/stack" className="btn-primary !px-4 !py-2"><span className="sm:hidden">My Stack</span><span className="hidden sm:inline">Build My Growth Stack</span></Link>
+              <Link href="/find" className="btn-primary !px-4 !py-2"><span className="sm:hidden">Find Tools</span><span className="hidden sm:inline">Find My Tools</span></Link>
             </div>
           </nav>
         </header>

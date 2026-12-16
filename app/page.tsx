@@ -3,11 +3,12 @@ import { categories } from "@/data/categories";
 import { featuredTools, toolsInCategory } from "@/data/tools";
 import { ToolCard } from "@/components/ToolCard";
 import { site } from "@/lib/site";
+import { SearchBox } from "@/components/match/SearchBox";
 
 const journeys = [
-  { title: "Türkiye → UK exporter", text: "Banking, UK warehousing, B2B leads and a CRM to sell into Britain.", href: "/stack?origin=TR&target=UK&type=import-export&needs=banking,logistics,leads,crm" },
-  { title: "Launch a US LLC", text: "Form your company, open a US account and set up accounting.", href: "/stack?origin=TR&target=US&type=ecommerce&needs=formation,banking,accounting" },
-  { title: "Hire your first remote team", text: "Employer of Record, payroll and payments in 150+ countries.", href: "/stack?origin=UK&target=GLOBAL&type=saas&needs=hiring,payments,accounting" },
+  { title: "Türkiye → UK exporter", text: "Banking, UK warehousing, B2B leads and a CRM to sell into Britain.", href: "/find?origin=TR&target=UK&type=import-export&needs=logistics,payments,leads,crm" },
+  { title: "Launch a US LLC", text: "Form your company, open a US account and set up accounting.", href: "/find?origin=TR&target=US&type=ecommerce&needs=formation,banking,accounting" },
+  { title: "Hire your first remote team", text: "Employer of Record, payroll and payments in 150+ countries.", href: "/find?origin=UK&target=GLOBAL&type=saas&needs=hiring,payments,accounting" },
 ];
 
 export default function Home() {
@@ -15,14 +16,12 @@ export default function Home() {
   return (
     <>
       <section className="bg-gradient-to-b from-brand-50 to-white">
-        <div className="container-page py-20 text-center sm:py-28">
-          <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-brand-700">{site.name}</p>
-          <h1 className="mx-auto max-w-3xl text-4xl font-extrabold tracking-tight sm:text-6xl">{site.tagline}</h1>
-          <p className="mx-auto mt-6 max-w-2xl text-lg text-slate-600">{site.description}</p>
-          <div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row">
-            <Link href="/stack" className="btn-primary text-base">Build My Growth Stack</Link>
-            <Link href="/tools" className="btn-secondary text-base">Explore All Tools</Link>
-          </div>
+        <div className="container-page py-16 text-center sm:py-24">
+          <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-brand-700">{site.name} · {site.tagline}</p>
+          <h1 className="mx-auto max-w-3xl text-4xl font-extrabold tracking-tight sm:text-6xl">Find the right tools for your business.</h1>
+          <p className="mx-auto mt-5 max-w-2xl text-lg text-slate-600">Describe your challenge. Get personalised recommendations in seconds.</p>
+          <div className="mx-auto mt-10 max-w-3xl"><SearchBox /></div>
+          <p className="mt-8 text-sm text-slate-500">Prefer to click? <Link href="/stack" className="font-semibold text-brand-700 underline">Build My Growth Stack</Link> in 4 steps · <Link href="/tools" className="font-semibold text-brand-700 underline">Explore All Tools</Link></p>
         </div>
       </section>
 

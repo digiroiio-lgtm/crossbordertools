@@ -1,0 +1,122 @@
+import { describe, expect, it } from "vitest";
+import { tools } from "@/data/tools";
+import { profiles } from "@/data/profiles";
+import { categories } from "@/data/categories";
+import { applyAnswers, applyPreset, parseIntent } from "@/lib/match/intent";
+import { findMatches, rankForNeed } from "@/lib/match/match";
+import { questionsFor } from "@/lib/match/questions";
+import { matchScore, WEIGHTS } from "@/lib/match/score";
+import type { Tool } from "@/data/types";
+
+const slugs = (xs: { tool: Tool }[]) => xs.map((m) => m.tool.slug);
+
+describe("intent parsing", () => {
+  it("reads market, origin, business type and budget from natural language", () => {
+    const i = parseIntent("I run a manufacturing company in Turkey. I want to find wholesale buyers in Germany and the UK. My monthly budget is $200.");
+    expect(i.origin).toBe("TR");
+    expect(i.targets.sort()).toEqual(["DE", "UK"]);
+    expect(i.businessType).toBe("manufacturing");
+    expect(i.budgetUsd).toBe(200);
+    expect(i.needs[0]).toBe("leads");
+  });
+
+  it("understands Turkish", () => {
+    const i = parseIntent("Türkiye'den Almanya'ya ihracat yapıyorum, yeni müşteri bulmak ve depo lazım");
+    expect(i.origin).toBe("TR");
+    expect(i.targets).toEqual(["DE"]);
+    expect(i.needs).toEqual(expect.arrayContaining(["leads", "logistics"]));
+  });
+
+  it("does not mistake '150+ countries' for a budget", () => {
+    expect(parseIntent("hire people in 150 countries").budgetUsd).toBeUndefined();
+  });
+});
+
+describe("matching", () => {
+  it("manufacturer looking for buyers → Apollo and Volza, with Pipedrive as the complement", () => {
+    const r = findMatches(parseIntent("I run a manufacturing company in Turkey. I want to find wholesale buyers in Germany and the UK. My monthly budget is $200."));
+    expect(slugs(r.results)).toEqual(expect.arrayContaining(["apollo", "volza"]));
+    expect(r.results.length).toBeLessThanOrEqual(3);
+    expect(slugs(r.complements)).toContain("pipedrive");
+  });
+
+  it("Turkey → UK seller gets UK warehouse, payments and lead tools in one stack", () => {
+    const r = findMatches(parseIntent("I want to start selling my products in the UK from Turkey. I need a warehouse, a payment solution and a way to find new customers."));
+    expect(r.results[0].tool.slug).toBe("londradepo");
+    const stack = r.stack.map((s) => s.match.tool.slug);
+    expect(stack).toContain("airwallex");
+    expect(stack.some((s) => ["apollo", "volza"].includes(s))).toBe(true);
+  });
+
+  it("never recommends a tool that doesn't serve the target market", () => {
+    const r = findMatches(parseIntent("cheaper shipping labels for my UK online store"));
+    expect(slugs(r.results)).not.toContain("shippo"); // US-only
+  });
+
+  it("a tool covering two needs appears once in the stack", () => {
+    const r = findMatches(applyPreset(parseIntent(""), { needs: ["banking", "payments"], target: "UK" }));
+    const all = r.stack.map((s) => s.match.tool.slug);
+    expect(new Set(all).size).toBe(all.length);
+  });
+});
+
+describe("smart questions", () => {
+  it("asks up to 3 questions for a vague request", () => {
+    const qs = questionsFor(parseIntent("I need a CRM for my business."));
+    expect(qs.map((q) => q.id)).toEqual(["useCase", "teamSize", "budgetUsd"]);
+  });
+
+  it("asks nothing when the request is specific", () => {
+    expect(questionsFor(parseIntent("I run a manufacturing company in Turkey. I want to find wholesale buyers in Germany and the UK. My monthly budget is $200."))).toEqual([]);
+  });
+
+  it("answers change the result", () => {
+    const base = parseIntent("I need a CRM for my business.");
+    const r = findMatches(applyAnswers(base, { useCase: "find-buyers", teamSize: 1, budgetUsd: 0 }));
+    expect(r.results[0].tool.slug).toBe("apollo");
+  });
+});
+
+describe("Tool Match Score", () => {
+  const intent = parseIntent("find B2B buyers in the UK, budget $100");
+
+  it("weights add up to 100 and breakdown adds up to the total", () => {
+    expect(Object.values(WEIGHTS).reduce((a, b) => a + b, 0)).toBe(100);
+    for (const t of tools.filter((x) => profiles[x.slug].useCases.includes("find-buyers"))) {
+      const s = matchScore(t, intent, "leads");
+      expect(s.total).toBeGreaterThanOrEqual(0);
+      expect(s.total).toBeLessThanOrEqual(100);
+      expect(Math.abs(s.breakdown.reduce((a, c) => a + c.points, 0) - s.total)).toBeLessThanOrEqual(1);
+    }
+  });
+
+  it("an unverified price never gets full budget marks", () => {
+    const apollo = tools.find((t) => t.slug === "apollo")!;
+    const budget = matchScore(apollo, intent, "leads").breakdown.find((c) => c.key === "budget")!;
+    expect(budget.points).toBeLessThan(15);
+    expect(budget.status).toBe("check");
+  });
+
+  it("affiliate commission never changes the ranking", () => {
+    const before = slugs(rankForNeed(intent, "leads"));
+    const rigged = tools.map((t) => ({ ...t, commission: { type: "CPA" as const, offer: t.slug === before[before.length - 1] ? "$100,000" : "$0" } }));
+    expect(slugs(rankForNeed(intent, "leads", rigged))).toEqual(before);
+  });
+});
+
+describe("data integrity", () => {
+  it("every tool has a unique slug, a valid category and a matching profile", () => {
+    expect(new Set(tools.map((t) => t.slug)).size).toBe(tools.length);
+    const cats = new Set(categories.map((c) => c.slug));
+    for (const t of tools) {
+      expect(cats.has(t.category), t.slug).toBe(true);
+      expect(profiles[t.slug], `profile for ${t.slug}`).toBeDefined();
+      expect(profiles[t.slug].benefits.length, t.slug).toBeGreaterThan(0);
+    }
+  });
+
+  it("complements point to real tools", () => {
+    const known = new Set(tools.map((t) => t.slug));
+    for (const [slug, p] of Object.entries(profiles)) for (const c of p.complements) expect(known.has(c), `${slug} → ${c}`).toBe(true);
+  });
+});

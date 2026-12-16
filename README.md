@@ -15,6 +15,18 @@ Discover, compare and connect the tools to launch, operate and scale a business 
 | Lead capture endpoint | `POST /api/lead` |
 | Affiliate disclosure, sitemap, robots | `/disclosure`, `/sitemap.xml`, `/robots.txt` |
 
+## AI Tool Matchmaking (`/find`)
+
+Visitors describe their need in plain English or Turkish. The engine:
+1. **Understands the request** (`lib/match/intent.ts`) — needs, target market, home country, business type, budget, team size. Works with no AI key. If `ANTHROPIC_API_KEY` is set on Vercel, Claude refines this step (`lib/match/llm.ts`, model via `MATCH_AI_MODEL`).
+2. **Asks max 3 questions** only when the answer would change the result (`lib/match/questions.ts`).
+3. **Scores every tool out of 100** (`lib/match/score.ts`): core need 30, budget 15, market 15, features 10, company size 10, integrations 5, ease 5, scalability 5, support 5. **Commission is never used** (a test enforces this).
+4. Shows **top 3 cards**, **Complete My Stack**, **Compare**, and a separate **Data Confidence** level.
+
+Searches are logged as `search` and unmet demand as `no_match` in Vercel logs (emails/phone numbers removed).
+
+Matching data per tool lives in `data/profiles.ts`. After checking a provider's site, change its `verification` fields to `"verified"` — confidence and budget scoring improve automatically.
+
 ## Everyday edits (no coding knowledge needed)
 
 - **Add or edit a tool:** `data/tools.ts` — copy an existing block and change the text.

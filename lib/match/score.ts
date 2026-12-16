@@ -1,0 +1,147 @@
+import { profiles } from "@/data/profiles";
+import type { CompanySize, NeedId, Region, Tool, ToolProfile, UseCase, VerifyLevel } from "@/data/types";
+import type { Intent } from "./intent";
+import { NEED_USECASES } from "./vocab";
+
+/**
+ * Tool Match Score™ — 100 points, rule-based and auditable.
+ * Inputs are the user's intent and the tool's matching profile ONLY.
+ * Affiliate commission is never read here (enforced by a unit test).
+ */
+export const WEIGHTS = { core: 30, budget: 15, market: 15, features: 10, size: 10, integrations: 5, ease: 5, scalability: 5, reliability: 5 } as const;
+
+export type Status = "good" | "ok" | "check" | "poor";
+export interface Criterion { key: keyof typeof WEIGHTS; label: string; weight: number; points: number; status: Status; note: string }
+export interface ScoreResult { total: number; label: MatchLabel; breakdown: Criterion[]; covered: UseCase[]; missing: UseCase[]; conditional: boolean }
+export type MatchLabel = "Exceptional Match" | "Excellent Match" | "Strong Match" | "Good Match" | "Partial Match" | "Low Match";
+
+export const labelFor = (s: number): MatchLabel =>
+  s >= 95 ? "Exceptional Match" : s >= 90 ? "Excellent Match" : s >= 80 ? "Strong Match" : s >= 70 ? "Good Match" : s >= 60 ? "Partial Match" : "Low Match";
+
+export const profileOf = (tool: Tool): ToolProfile => {
+  const p = profiles[tool.slug];
+  if (!p) throw new Error(`Missing matching profile for ${tool.slug}`);
+  return p;
+};
+
+/** The use-cases the user needs for this need (explicit, or the sensible default). */
+export function requestedFor(need: NeedId, intent: Intent): UseCase[] {
+  const own = intent.useCases.filter((u) => NEED_USECASES[need].all.includes(u));
+  return own.length ? own : [NEED_USECASES[need].default];
+}
+
+const status = (ratio: number): Status => (ratio >= 0.9 ? "good" : ratio >= 0.6 ? "ok" : ratio > 0 ? "check" : "poor");
+const sizeOf = (n: number): CompanySize => (n <= 1 ? "solo" : n <= 10 ? "small" : n <= 250 ? "mid" : "large");
+const SIZES: CompanySize[] = ["solo", "small", "mid", "large"];
+
+function marketFit(tool: Tool, t: Region): number {
+  const r = tool.regions;
+  if (r.includes(t)) return 1;
+  if (t === "DE" && r.includes("EU")) return 1;
+  if (t === "EU" && r.includes("DE")) return 0.85;
+  if (t === "GLOBAL") return r.length >= 3 ? 0.7 : 0.4;
+  if (r.includes("GLOBAL")) return 0.8;
+  return 0;
+}
+
+export function matchScore(tool: Tool, intent: Intent, need: NeedId): ScoreResult {
+  const p = profileOf(tool);
+  const req = requestedFor(need, intent);
+  const covered = req.filter((u) => p.useCases.includes(u));
+  const missing = req.filter((u) => !p.useCases.includes(u));
+  const coverage = covered.length / req.length;
+  const bt = intent.businessType;
+  const btFits = !bt || tool.businessTypes === "all" || tool.businessTypes.includes(bt);
+  const out: Criterion[] = [];
+  let conditional = false;
+
+  // 1. Core need (30)
+  const core = WEIGHTS.core * coverage * (btFits ? 1 : 0.75);
+  out.push({ key: "core", label: "Core need", weight: 30, points: core, status: status(core / 30),
+    note: coverage === 1 ? (btFits ? "Does exactly what you asked for" : "Does what you asked, but isn't built for your business type") : `Covers ${covered.length} of ${req.length} things you need` });
+
+  // 2. Budget (15) — never assume an unverified price fits.
+  let budget: number, bNote: string, bStatus: Status;
+  const verifiedPrice = p.verification.pricing === "verified" && p.pricing.fromMonthlyUsd !== undefined;
+  if (intent.budgetUsd === undefined) { budget = 12; bNote = "No budget given"; bStatus = "ok"; }
+  else if (intent.budgetUsd === null) { budget = 15; bNote = "Flexible budget"; bStatus = "good"; }
+  else if (verifiedPrice) {
+    const price = p.pricing.fromMonthlyUsd!;
+    budget = price <= intent.budgetUsd ? 15 : Math.max(0, 15 * (intent.budgetUsd / price));
+    bNote = price <= intent.budgetUsd ? "Starting price fits your budget" : "Starting price is above your budget"; bStatus = status(budget / 15);
+  } else {
+    conditional = true;
+    const m = p.pricing.model;
+    [budget, bNote] = m === "free-plan" ? [12, "Free plan available — paid tiers need checking"]
+      : m === "no-monthly-fee" ? [12, "No monthly fee — transaction fees apply"]
+      : m === "usage" ? [9, "Pay-as-you-go — check fees for your volume"]
+      : m === "quote" ? [intent.budgetUsd < 100 ? 5 : 8, "Priced by quote — confirm it fits"]
+      : [7, "Plan price not verified yet — check before buying"];
+    bStatus = "check";
+  }
+  out.push({ key: "budget", label: "Budget fit", weight: 15, points: budget, status: bStatus, note: bNote });
+
+  // 3. Country & market (15)
+  const markets = intent.targets.length ? intent.targets : intent.origin ? [intent.origin] : [];
+  const mFit = markets.length ? markets.reduce((a, t) => a + marketFit(tool, t), 0) / markets.length : 0.8;
+  const market = WEIGHTS.market * mFit;
+  out.push({ key: "market", label: "Country & market", weight: 15, points: market, status: markets.length ? status(mFit) : "ok",
+    note: !markets.length ? "No target market given" : mFit >= 1 ? "Serves your target market" : mFit >= 0.8 ? "Works internationally — confirm local coverage" : mFit > 0 ? "Limited coverage in your target market" : "Doesn't serve your target market" });
+  if (markets.length && p.verification.countries !== "verified") conditional = conditional || mFit < 1;
+
+  // 4. Required features (10)
+  const must = intent.mustHaves;
+  const fRatio = must.length ? must.filter((u) => p.useCases.includes(u)).length / must.length : coverage;
+  out.push({ key: "features", label: "Required features", weight: 10, points: 10 * fRatio, status: status(fRatio),
+    note: must.length ? `${must.filter((u) => p.useCases.includes(u)).length} of ${must.length} must-have features` : "Matches the features you described" });
+
+  // 5. Company size (10)
+  const size = intent.teamSize !== undefined ? sizeOf(intent.teamSize) : intent.businessType === "freelancing" ? "solo" : undefined;
+  let sz: number;
+  if (!size) sz = 8;
+  else if (p.companySizes.includes(size)) sz = 10;
+  else sz = p.companySizes.some((s) => Math.abs(SIZES.indexOf(s) - SIZES.indexOf(size)) === 1) ? 5 : 0;
+  out.push({ key: "size", label: "Company size fit", weight: 10, points: sz, status: size ? status(sz / 10) : "ok",
+    note: !size ? "Team size not given" : sz === 10 ? "Built for companies your size" : sz === 5 ? "Usually used by slightly different-sized teams" : "Aimed at a different company size" });
+
+  // 6. Integrations (5)
+  const wanted = intent.integrations.filter((i) => i !== "whatsapp" || !p.useCases.includes("whatsapp"));
+  const iRatio = wanted.length ? wanted.filter((i) => p.integrations.includes(i)).length / wanted.length : 1;
+  out.push({ key: "integrations", label: "Integrations", weight: 5, points: 5 * iRatio, status: wanted.length ? status(iRatio) : "good",
+    note: wanted.length ? `Connects with ${wanted.filter((i) => p.integrations.includes(i)).length} of ${wanted.length} tools you use` : "No specific integrations requested" });
+
+  // 7–9. Editorial ratings
+  out.push({ key: "ease", label: "Ease of setup", weight: 5, points: p.ease, status: status(p.ease / 5), note: `${p.ease}/5 editorial rating` });
+  out.push({ key: "scalability", label: "Scalability", weight: 5, points: p.scalability, status: status(p.scalability / 5), note: `${p.scalability}/5 editorial rating` });
+  out.push({ key: "reliability", label: "Reliability & support", weight: 5, points: p.support, status: status(p.support / 5), note: `${p.support}/5 editorial rating` });
+
+  const rounded = out.map((c) => ({ ...c, points: Math.round(c.points * 10) / 10 }));
+  const total = Math.max(0, Math.min(100, Math.round(rounded.reduce((a, c) => a + c.points, 0))));
+  return { total, label: labelFor(total), breakdown: rounded, covered, missing, conditional };
+}
+
+/** True when a tool should not be shown at all for this need. */
+export function isExcluded(tool: Tool, intent: Intent, need: NeedId): boolean {
+  const p = profileOf(tool);
+  if (!requestedFor(need, intent).some((u) => p.useCases.includes(u))) return true;
+  const markets = intent.targets.length ? intent.targets : [];
+  return markets.length > 0 && markets.every((t) => marketFit(tool, t) === 0);
+}
+
+export type Confidence = "High" | "Medium" | "Low";
+const VPTS: Record<VerifyLevel, number> = { verified: 2, partial: 1, pending: 0, outdated: 0 };
+const VTXT: Record<VerifyLevel, string> = { verified: "verified", partial: "partly verified", pending: "not yet verified", outdated: "needs re-checking" };
+
+export function dataConfidence(tool: Tool): { level: Confidence; checks: { ok: boolean; text: string }[] } {
+  const v = profileOf(tool).verification;
+  const pts = VPTS[v.features] + VPTS[v.countries] + VPTS[v.pricing] + VPTS[v.integrations];
+  return {
+    level: pts >= 6 ? "High" : pts >= 2 ? "Medium" : "Low",
+    checks: [
+      { ok: v.features === "verified", text: `Core features ${VTXT[v.features]}` },
+      { ok: v.countries === "verified", text: `Country availability ${VTXT[v.countries]}` },
+      { ok: v.pricing === "verified", text: profileOf(tool).pricing.model === "quote" ? "Final pricing requires a quote" : `Pricing ${VTXT[v.pricing]}` },
+      { ok: v.integrations === "verified", text: `Integrations ${VTXT[v.integrations]}` },
+    ],
+  };
+}

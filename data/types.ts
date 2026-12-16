@@ -10,7 +10,10 @@ export type NeedId =
   | "leads"
   | "crm"
   | "marketing"
-  | "ai";
+  | "ai"
+  | "support"
+  | "ecommerce"
+  | "website";
 
 export type BusinessType =
   | "ecommerce"
@@ -54,4 +57,38 @@ export interface Tool {
   businessTypes: BusinessType[] | "all";
   featured?: boolean;
   lastVerified?: string;
+}
+
+export type UseCase =
+  | "us-llc" | "uk-ltd" | "registered-agent" | "compliance"
+  | "business-account" | "multi-currency" | "corporate-cards"
+  | "receive-payments" | "payouts" | "marketplace-payouts"
+  | "eor" | "payroll" | "contractors"
+  | "bookkeeping" | "invoicing" | "receipts" | "ecommerce-sync" | "vat-tax"
+  | "warehousing" | "fulfilment" | "b2b-pallets" | "shipping-labels" | "returns"
+  | "find-buyers" | "trade-data" | "contact-data" | "email-outreach" | "market-research" | "competitor-intel"
+  | "sales-crm" | "pipeline-automation" | "calling"
+  | "email-marketing" | "sms" | "whatsapp" | "social-dm" | "chatbot"
+  | "ai-voice" | "ai-dubbing" | "ai-presentations" | "ai-ads" | "ai-general"
+  | "live-chat" | "helpdesk"
+  | "print-on-demand" | "dropshipping-suppliers" | "multichannel-inventory"
+  | "website" | "project-management" | "password-manager" | "travel";
+
+export type CompanySize = "solo" | "small" | "mid" | "large";
+export type VerifyLevel = "verified" | "partial" | "pending" | "outdated";
+
+/** Matching data per tool. Ratings are editorial (1–5) until verified. */
+export interface ToolProfile {
+  useCases: UseCase[];
+  companySizes: CompanySize[];
+  pricing: { model: "free-plan" | "subscription" | "quote" | "usage" | "no-monthly-fee"; fromMonthlyUsd?: number };
+  ease: number;
+  scalability: number;
+  support: number;
+  integrations: string[];
+  benefits: string[];
+  limitations: string[];
+  ctaLabel: string;
+  complements: string[];
+  verification: { features: VerifyLevel; countries: VerifyLevel; pricing: VerifyLevel; integrations: VerifyLevel; checkedAt?: string };
 }

@@ -1,0 +1,94 @@
+import { tools as allTools, getTool } from "@/data/tools";
+import type { NeedId, Tool } from "@/data/types";
+import type { Intent } from "./intent";
+import { dataConfidence, isExcluded, matchScore, profileOf, type Confidence, type ScoreResult } from "./score";
+import { considerationsFor, whyFor } from "./explain";
+import { NEED_LABELS, NEED_USECASES } from "./vocab";
+
+export interface Match {
+  tool: Tool;
+  need: NeedId;
+  needLabel: string;
+  score: ScoreResult;
+  confidence: { level: Confidence; checks: { ok: boolean; text: string }[] };
+  why: string[];
+  benefits: string[];
+  considerations: string[];
+  bestFor: string[];
+  ctaLabel: string;
+  pricingModel: string;
+}
+
+export interface StackItem { needs: NeedId[]; purpose: string; match: Match }
+export interface MatchResult {
+  primary?: NeedId;
+  results: Match[];
+  stack: StackItem[];
+  complements: Match[];
+  noMatch: NeedId[];
+}
+
+const CONF_RANK: Record<Confidence, number> = { High: 2, Medium: 1, Low: 0 };
+const PRICING_TEXT = { "free-plan": "Free plan available, paid plans for more", subscription: "Monthly subscription", quote: "Priced by quote", usage: "Pay as you go", "no-monthly-fee": "No monthly fee, pay per transaction" } as const;
+
+function build(tool: Tool, intent: Intent, need: NeedId): Match {
+  const score = matchScore(tool, intent, need);
+  const p = profileOf(tool);
+  return {
+    tool, need, needLabel: NEED_LABELS[need], score,
+    confidence: dataConfidence(tool),
+    why: whyFor(tool, intent, score),
+    benefits: p.benefits,
+    considerations: considerationsFor(tool, intent, score),
+    bestFor: tool.bestFor,
+    ctaLabel: p.ctaLabel,
+    pricingModel: PRICING_TEXT[p.pricing.model],
+  };
+}
+
+/** Ranked candidates for one need. Ranking uses match score, then data confidence — never commission. */
+export function rankForNeed(intent: Intent, need: NeedId, tools: Tool[] = allTools): Match[] {
+  return tools
+    .filter((t) => !isExcluded(t, intent, need))
+    .map((t) => build(t, intent, need))
+    .sort((a, b) => b.score.total - a.score.total || CONF_RANK[b.confidence.level] - CONF_RANK[a.confidence.level] || a.tool.name.localeCompare(b.tool.name));
+}
+
+const needOfTool = (t: Tool): NeedId | undefined =>
+  (Object.keys(NEED_USECASES) as NeedId[]).find((n) => profileOf(t).useCases.includes(NEED_USECASES[n].default))
+  ?? (Object.keys(NEED_USECASES) as NeedId[]).find((n) => NEED_USECASES[n].all.some((u) => profileOf(t).useCases.includes(u)));
+
+export function findMatches(intent: Intent, opts: { top?: number; tools?: Tool[] } = {}): MatchResult {
+  const top = opts.top ?? 3;
+  const pool = opts.tools ?? allTools;
+  const primary = intent.needs[0];
+  const noMatch: NeedId[] = [];
+  const stack: StackItem[] = [];
+  let results: Match[] = [];
+
+  intent.needs.forEach((need, i) => {
+    const ranked = rankForNeed(intent, need, pool);
+    if (!ranked.length) { noMatch.push(need); return; }
+    if (i === 0) results = ranked.slice(0, top);
+    const best = ranked[0];
+    // One tool that covers two needs (e.g. banking + payments) appears once, not as a duplicate subscription.
+    const existing = stack.find((s) => s.match.tool.slug === best.tool.slug);
+    if (existing) existing.needs.push(need);
+    else stack.push({ needs: [need], purpose: NEED_LABELS[need], match: best });
+  });
+
+  // Complementary tools recommended alongside the best match (e.g. Apollo → Pipedrive).
+  const seen = new Set([...results, ...stack.map((s) => s.match)].map((m) => m.tool.slug));
+  const complements: Match[] = [];
+  for (const slug of results[0] ? profileOf(results[0].tool).complements : []) {
+    const t = getTool(slug);
+    if (!t || seen.has(slug) || !pool.includes(t)) continue;
+    const need = needOfTool(t);
+    if (!need || isExcluded(t, intent, need)) continue;
+    complements.push(build(t, intent, need));
+    seen.add(slug);
+    if (complements.length === 2) break;
+  }
+
+  return { primary, results, stack, complements, noMatch };
+}
