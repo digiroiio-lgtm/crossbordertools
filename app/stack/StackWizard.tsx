@@ -25,7 +25,7 @@ export function StackWizard() {
     <div className="mx-auto max-w-2xl">
       <p className="text-sm font-semibold text-brand-700">Step {step + 1} of 4</p>
       <div className="mt-2 h-1.5 rounded-full bg-slate-100"><div className="h-1.5 rounded-full bg-brand-600 transition-all" style={{ width: `${((step + 1) / 4) * 100}%` }} /></div>
-      <h1 className="mt-8 text-3xl font-extrabold">{STEPS[step]}</h1>
+      <h2 className="mt-8 text-3xl font-extrabold">{STEPS[step]}</h2>
       <div className="mt-8 flex flex-wrap gap-3">
         {step === 0 && origins.map((o) => <button key={o.id} className={chip(origin === o.id)} onClick={() => pick(setOrigin, o.id)}>{o.flag} {o.label}</button>)}
         {step === 1 && targets.map((o) => <button key={o.id} className={chip(target === o.id)} onClick={() => pick(setTarget, o.id)}>{o.flag} {o.label}</button>)}

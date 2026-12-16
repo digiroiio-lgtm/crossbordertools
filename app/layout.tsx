@@ -5,7 +5,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: `${site.name} — ${site.tagline}`, template: `%s | ${site.name}` },
+  title: { default: `Business Tools Compared & Matched to You | ${site.name}`, template: `%s | ${site.name}` },
   description: site.description,
   openGraph: { siteName: site.name, type: "website" },
 };

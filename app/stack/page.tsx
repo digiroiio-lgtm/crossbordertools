@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { StackWizard } from "./StackWizard";
 
-export const metadata: Metadata = { title: "Build My Growth Stack", description: "Answer 4 questions and get a personalised list of tools to launch and grow your business." };
+export const metadata: Metadata = { title: "Build Your Business Tool Stack in 4 Steps", description: "Answer 4 quick questions about your business and markets and get a scored, personalised stack of tools to launch and grow. Free.", alternates: { canonical: "/stack" } };
 
 export default function StackPage() {
   return (
     <div className="container-page py-12">
+      <h1 className="mx-auto mb-8 max-w-2xl text-sm font-semibold uppercase tracking-widest text-slate-500">Build your business tool stack</h1>
       <Suspense><StackWizard /></Suspense>
     </div>
   );

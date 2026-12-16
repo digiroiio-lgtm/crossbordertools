@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = { title: "Affiliate disclosure" };
+export const metadata: Metadata = { title: "Affiliate Disclosure", description: "How YourGrowthTools earns money from affiliate links, and why commissions never affect our Tool Match Score or the order of recommendations.", alternates: { canonical: "/disclosure" } };
 
 export default function Disclosure() {
   return (

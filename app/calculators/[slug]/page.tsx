@@ -12,7 +12,7 @@ export const generateStaticParams = () => calculators.map((c) => ({ slug: c.slug
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const c = getCalculator((await params).slug);
-  return c ? { title: c.title, description: c.intro } : {};
+  return c ? { title: c.seoTitle ?? c.title, description: c.seoDescription ?? c.intro, alternates: { canonical: `/calculators/${c.slug}` } } : {};
 }
 
 export default async function CalculatorPage({ params }: Props) {

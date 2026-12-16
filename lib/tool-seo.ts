@@ -1,0 +1,73 @@
+import type { Tool } from "@/data/types";
+import type { Faq } from "@/data/seo";
+import { toolsInCategory } from "@/data/tools";
+import { profileOf } from "@/lib/match/score";
+import { REGION_LABELS } from "@/lib/match/vocab";
+
+/**
+ * Tool-page SEO, built only from verified profile data.
+ * Semrush (US, 2026-12-16): "<tool> pricing" (e.g. deel pricing 480/mo) and
+ * "<tool> alternatives" (deel alternatives 210/mo, CPC $209) out-demand "review".
+ */
+const month = (d: string) => new Date(d + "T00:00:00Z").toLocaleDateString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" });
+const PRICING_TEXT = { "free-plan": "has a free plan, with paid plans for more features", subscription: "is sold as a monthly subscription", quote: "is priced by quote", usage: "charges per transaction", "no-monthly-fee": "has no monthly fee; you pay per transaction" } as const;
+
+export function verifiedPrice(tool: Tool): { text: string; checked: string } | null {
+  const p = profileOf(tool);
+  if (p.verification.pricing !== "verified" || !p.pricing.note || !p.verification.checkedAt) return null;
+  return { text: p.pricing.note, checked: p.verification.checkedAt };
+}
+
+export const alternativesOf = (tool: Tool) => toolsInCategory(tool.category).filter((t) => t.slug !== tool.slug);
+
+export function toolTitle(tool: Tool): string {
+  return `${tool.name} Pricing, Features & Alternatives`;
+}
+
+export function toolDescription(tool: Tool): string {
+  const alts = alternativesOf(tool).slice(0, 2).map((t) => t.name);
+  const vp = verifiedPrice(tool);
+  if (vp) {
+    const options = [
+      `${tool.name} pricing (checked ${month(vp.checked)}): ${vp.text}. Pros, cons and alternatives like ${alts.join(" and ")}.`,
+      `${tool.name} pricing: ${vp.text}. Pros, cons and alternatives like ${alts.join(" and ")}.`,
+      `${tool.name} pricing: ${vp.text}. See pros, cons and alternatives.`,
+    ].filter((o) => alts.length || !o.includes("like ."));
+    const fit = options.find((o) => o.length <= 160);
+    if (fit) return fit;
+  }
+  const plain = `${tool.name} pricing, features, pros and cons, and who it's for${alts.length ? `, plus alternatives like ${alts.join(" and ")}` : ""}.`;
+  const withTagline = `${plain} ${tool.tagline}`;
+  return withTagline.length <= 160 ? withTagline : plain;
+}
+
+export function toolFaqs(tool: Tool): Faq[] {
+  const p = profileOf(tool);
+  const vp = verifiedPrice(tool);
+  const alts = alternativesOf(tool);
+  const faqs: Faq[] = [];
+  faqs.push({
+    q: `How much does ${tool.name} cost?`,
+    a: vp ? `${vp.text}, according to ${tool.name}'s official website (checked ${month(vp.checked)}). Prices can change, so confirm before you buy.`
+      : `${tool.name} ${PRICING_TEXT[p.pricing.model]}. We haven't verified current prices yet, so check the official website.`,
+  });
+  faqs.push({ q: `Who is ${tool.name} best for?`, a: `${tool.bestFor.join(", ")}.` });
+  if (p.notForCompaniesIn?.length && p.verification.countries === "verified") {
+    const where = p.notForCompaniesIn.map((r) => REGION_LABELS[r]).join(" or ");
+    faqs.push({ q: `Can companies registered in ${where} use ${tool.name}?`, a: `No. As of ${month(p.verification.checkedAt!)}, ${tool.name} doesn't accept companies registered in ${where}. One option is to set up a company in a supported country, such as a UK Ltd.` });
+  }
+  if (p.integrations.length && p.verification.integrations === "verified") {
+    faqs.push({ q: `What does ${tool.name} integrate with?`, a: `${tool.name} connects with ${listNames(p.integrations)}, among others.` });
+  }
+  if (alts.length) {
+    faqs.push({ q: `What are the best ${tool.name} alternatives?`, a: alts.slice(0, 3).map((t) => `${t.name}: ${lowerFirst(t.tagline.replace(/\.$/, ""))}`).join("; ") + "." });
+  }
+  return faqs;
+}
+
+const NAMES: Record<string, string> = { quickbooks: "QuickBooks", xero: "Xero", netsuite: "NetSuite", woocommerce: "WooCommerce", bigcommerce: "BigCommerce", hubspot: "HubSpot", "zoho-books": "Zoho Books", freeagent: "FreeAgent", gocardless: "GoCardless", paypal: "PayPal", whatsapp: "WhatsApp", ebay: "eBay", "apollo": "Apollo.io", wordpress: "WordPress" };
+const listNames = (ids: string[]) => {
+  const n = ids.slice(0, 6).map((i) => NAMES[i] ?? i.charAt(0).toUpperCase() + i.slice(1));
+  return n.length > 1 ? `${n.slice(0, -1).join(", ")} and ${n.at(-1)}` : n[0];
+};
+const lowerFirst = (s: string) => (/^[A-Z][a-z]/.test(s) ? s.charAt(0).toLowerCase() + s.slice(1) : s);

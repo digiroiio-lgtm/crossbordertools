@@ -7,6 +7,9 @@ export interface Line { label: string; value: number }
 export interface CalculatorDef {
   slug: string;
   title: string;
+  /** Search-facing title/description (Semrush-informed); falls back to title/intro. */
+  seoTitle?: string;
+  seoDescription?: string;
   intro: string;
   currency: "$" | "£";
   fields: Field[];
@@ -18,7 +21,9 @@ export interface CalculatorDef {
 export const calculators: CalculatorDef[] = [
   {
     slug: "eor-cost",
-    title: "EOR Cost Calculator",
+    title: "Employer of Record (EOR) Cost Calculator",
+    seoTitle: "Employer of Record Cost Calculator (EOR) — Free",
+    seoDescription: "Estimate the yearly cost of hiring an employee abroad through an Employer of Record: salary, employer costs and EOR fees. Free, no sign-up.",
     intro: "Estimate the yearly cost of hiring one employee abroad through an Employer of Record (EOR).",
     currency: "$",
     fields: [
@@ -36,7 +41,9 @@ export const calculators: CalculatorDef[] = [
   },
   {
     slug: "uk-ltd-cost",
-    title: "UK LTD Company Cost Calculator",
+    title: "UK Limited Company Setup Cost Calculator",
+    seoTitle: "UK Limited Company Setup Cost Calculator",
+    seoDescription: "How much does it cost to set up and run a UK limited company from abroad? Estimate first-year incorporation, registered address, filing and accounting costs.",
     intro: "Estimate the first-year cost of setting up and running a UK limited company from abroad.",
     currency: "£",
     fields: [
@@ -61,7 +68,9 @@ export const calculators: CalculatorDef[] = [
   },
   {
     slug: "3pl-cost",
-    title: "3PL & Fulfilment Cost Calculator",
+    title: "3PL Cost Calculator: Estimate Fulfilment Fees",
+    seoTitle: "3PL Cost Calculator: Estimate Fulfillment Fees",
+    seoDescription: "Estimate your monthly 3PL bill — storage, pick-and-pack and shipping — before you request quotes from fulfilment warehouses.",
     intro: "Estimate your monthly warehouse and fulfilment bill before choosing a 3PL.",
     currency: "£",
     fields: [
