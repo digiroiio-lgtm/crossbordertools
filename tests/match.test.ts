@@ -164,3 +164,15 @@ describe("comparison pages", async () => {
     expect(v.faqs.some((f) => /Türkiye/.test(f.q) && /Payoneer does/.test(f.a))).toBe(true);
   });
 });
+
+describe("hand-written comparison reasons", async () => {
+  const { comparisons } = await import("@/data/comparisons");
+  it("only quote prices that appear in the tools' verified pricing notes", () => {
+    for (const c of comparisons) {
+      const notes = [c.a, c.b].map((s) => profiles[s].pricing.note ?? "").join(" ");
+      for (const r of [...(c.reasons?.a ?? []), ...(c.reasons?.b ?? [])]) {
+        for (const price of r.match(/\$\d[\d,]*/g) ?? []) expect(notes, `${c.slug}: ${r}`).toContain(price);
+      }
+    }
+  });
+});

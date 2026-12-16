@@ -62,6 +62,8 @@ export function buildComparison(c: Comparison): CompareView | null {
   if (!ta || !tb) return null;
   const pa = profileOf(ta), pb = profileOf(tb);
   const a = side(ta, tb), b = side(tb, ta);
+  a.reasons = [...(c.reasons?.a ?? []), ...a.reasons].slice(0, 4);
+  b.reasons = [...(c.reasons?.b ?? []), ...b.reasons].slice(0, 4);
   const shared = pa.useCases.filter((u) => pb.useCases.includes(u)).map((u) => lc(USECASE_LABELS[u]));
   const checked = [a.checked, b.checked].filter(Boolean).sort()[0];
 
