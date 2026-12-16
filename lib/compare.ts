@@ -29,7 +29,7 @@ export interface CompareView {
 /** Lower-case ordinary words but keep acronyms and brand casing (CRM, UK, WhatsApp, D2C). */
 const lc = (t: string) => t.split(" ").map((w) => (/^[A-Z][a-z/-]+[,.]?$/.test(w) ? w.toLowerCase() : w)).join(" ");
 const VERB = /^(Pay|Manage|Find|Set|Hire|Send|Sell|Track|Build|Create|Collect|Receive|Get|Run|Automate|Ship|Print|Store)\b/;
-const SINGULAR = /(account|warehouse|agent|address|chatbot|website|manager|CRM|helpdesk)$/;
+const SINGULAR = /(account|warehouse|agent|address|chatbot|website|manager|CRM|helpdesk)$/i;
 /** "you want to pay contractors" / "you need a business bank account" / "you need SMS marketing". */
 const wants = (label: string) => VERB.test(label) ? `you want to ${lc(label)}` : `you need ${SINGULAR.test(label) ? "a " : ""}${lc(label)}`;
 const monthlyUsd = (note?: string) => (note && /\$\d+\/month/.test(note) && !/user|each|year|seat/i.test(note) ? Number(note.match(/\$(\d+)\/month/)![1]) : undefined);
@@ -43,7 +43,7 @@ function side(tool: Tool, other: Tool): Side {
   const blocked = p.verification.countries === "verified" ? p.notForCompaniesIn ?? [] : [];
   const otherBlocked = o.verification.countries === "verified" ? o.notForCompaniesIn ?? [] : [];
   const reasons: string[] = [];
-  const opens = otherBlocked.filter((r) => !blocked.includes(r));
+  const opens = otherBlocked.filter((r) => !blocked.includes(r) && !(r === "DE" && otherBlocked.includes("EU") && !blocked.includes("EU")));
   if (opens.length) reasons.push(`your company is registered in ${list(opens.map((r) => REGION_LABELS[r])).replace(/ and ([^,]+)$/, " or $1")} (${other.name} doesn't accept companies from there)`);
   const mine = monthlyUsd(vp?.text), theirs = monthlyUsd(verifiedPrice(other)?.text);
   if (mine !== undefined && theirs !== undefined && mine < theirs) reasons.push(`you want the lower starting price ($${mine} vs $${theirs} a month)`);

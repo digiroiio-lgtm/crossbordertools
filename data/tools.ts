@@ -30,7 +30,7 @@ export const tools: Tool[] = [
   t({ slug: "stripe-atlas", name: "Stripe Atlas", category: "company-formation", network: "Direct",
     tagline: "Incorporate a Delaware company with Stripe.",
     description: "Stripe Atlas forms a Delaware C-Corp or LLC, issues founder equity and sets you up to accept payments with Stripe.",
-    bestFor: ["Venture-backed startups", "SaaS founders"],
+    bestFor: ["Founders who want to take payments with Stripe from day one", "Startups that want founder shares and 83(b) filings handled"],
     officialUrl: "https://stripe.com/atlas", regions: ["US"], businessTypes: ["saas", "digital-products", "ecommerce"] }),
 
   // ── Business Banking ─────────────────────────────────────────────
@@ -154,7 +154,7 @@ export const tools: Tool[] = [
   t({ slug: "monday", name: "monday.com", category: "crm-sales", network: "PartnerStack",
     tagline: "Work OS with a customisable CRM.",
     description: "monday CRM is a customisable board-based CRM for leads, deals and post-sale accounts, part of the monday.com platform alongside its project management product.",
-    bestFor: ["Teams wanting CRM + project management together"],
+    bestFor: ["Teams already working in monday.com", "Sales teams that want a CRM shaped around their own process"],
     officialUrl: "https://monday.com", regions: ["GLOBAL"], businessTypes: "all" }),
 
   // ── E-commerce ───────────────────────────────────────────────────

@@ -41,6 +41,74 @@ export const comparisons: Comparison[] = [
       b: ["you're a startup or small team", "you want to try contractors free for 30 days, then $29 a month each"],
     },
   },
+  {
+    slug: "doola-vs-firstbase", a: "doola", b: "firstbase",
+    reasons: {
+      a: ["you want formation, EIN, registered agent and a US address in one yearly price ($297/year)", "you want bookkeeping and tax filing from the same provider"],
+      b: ["you want the lowest upfront cost ($99 one-time to form the company)", "you want annual reports and franchise tax filed for you (Agent plan)"],
+    },
+  },
+  {
+    slug: "doola-vs-stripe-atlas", a: "doola", b: "stripe-atlas",
+    reasons: {
+      a: ["you want formation, EIN, registered agent and a US address in one yearly price ($297/year)", "you want bookkeeping and tax filing from the same provider"],
+      b: ["you want a Stripe account ready to take payments, plus Stripe credits and partner perks", "you want founder shares with vesting and 83(b) elections handled for you"],
+    },
+  },
+  {
+    slug: "firstbase-vs-stripe-atlas", a: "firstbase", b: "stripe-atlas",
+    reasons: {
+      a: ["you want the lower upfront cost ($99 vs $500 one-time)", "you want a Wyoming company, not only Delaware", "you want annual reports and franchise tax filed for you (Agent plan)"],
+      b: ["you want a Stripe account ready to take payments, plus Stripe credits and partner perks", "you want founder shares with vesting and 83(b) elections handled for you"],
+    },
+  },
+  {
+    slug: "mercury-vs-wise", a: "mercury", b: "wise-business",
+    reasons: {
+      a: ["you have a US company and want free US business checking with free ACH and domestic wires", "you need debit and credit cards with spend controls"],
+    },
+  },
+  {
+    slug: "airwallex-vs-mercury", a: "airwallex", b: "mercury",
+    reasons: {
+      b: ["you have a US company and want free US business checking with free ACH and domestic wires", "you need debit and credit cards with spend controls"],
+    },
+  },
+  {
+    slug: "pipedrive-vs-close", a: "pipedrive", b: "close",
+    reasons: {
+      a: ["you want a visual pipeline for every deal and quotation", "your team sells mostly by email and meetings, not by phone"],
+      b: ["you're a one-person sales team (Solo plan from $9 a month, vs $14 per user for Pipedrive)"],
+    },
+  },
+  {
+    slug: "pipedrive-vs-monday", a: "pipedrive", b: "monday",
+    reasons: {
+      a: ["you're a solo seller or a team of one or two (monday CRM needs at least 3 seats)", "you want a visual pipeline for every deal and quotation"],
+      b: ["your team already works in monday.com", "you want to shape the CRM boards around your own process"],
+    },
+  },
+  {
+    slug: "close-vs-monday", a: "close", b: "monday",
+    reasons: {
+      a: ["you're a one-person sales team (Solo plan from $9 a month; monday CRM needs at least 3 seats)"],
+      b: ["your team already works in monday.com", "you want to shape the CRM boards around your own process"],
+    },
+  },
+  {
+    slug: "shippo-vs-sendcloud", a: "shippo", b: "sendcloud",
+    reasons: {
+      a: ["you ship mostly inside the US and want discounted USPS, UPS and FedEx rates", "you want a free plan for up to 30 labels a month"],
+      b: ["you ship from the UK or Europe (170+ carriers)", "you need customs documents filled in automatically"],
+    },
+  },
+  {
+    slug: "gorgias-vs-tidio", a: "gorgias", b: "tidio",
+    reasons: {
+      a: ["you run a Shopify, BigCommerce, Magento or WooCommerce store and want order data in every ticket", "you'd rather pay by ticket than by agent seat"],
+      b: ["you run a service business, not only an online store"],
+    },
+  },
 ];
 
 export const getComparison = (slug: string) => comparisons.find((c) => c.slug === slug);
