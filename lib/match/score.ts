@@ -1,13 +1,14 @@
 import { profiles } from "@/data/profiles";
 import type { CompanySize, NeedId, Region, Tool, ToolProfile, UseCase, VerifyLevel } from "@/data/types";
 import type { Intent } from "./intent";
-import { NEED_USECASES } from "./vocab";
+import { NEED_USECASES, REGION_LABELS } from "./vocab";
 
 /**
  * Tool Match Score™ — 100 points, rule-based and auditable.
  * Inputs are the user's intent and the tool's matching profile ONLY.
  * Affiliate commission is never read here (enforced by a unit test).
  */
+export const BLOCKED_CAP = 55;
 export const WEIGHTS = { core: 30, budget: 15, market: 15, features: 10, size: 10, integrations: 5, ease: 5, scalability: 5, reliability: 5 } as const;
 
 export type Status = "good" | "ok" | "check" | "poor";
@@ -84,9 +85,10 @@ export function matchScore(tool: Tool, intent: Intent, need: NeedId): ScoreResul
   // 3. Country & market (15)
   const markets = intent.targets.length ? intent.targets : intent.origin ? [intent.origin] : [];
   const mFit = markets.length ? markets.reduce((a, t) => a + marketFit(tool, t), 0) / markets.length : 0.8;
-  const market = WEIGHTS.market * mFit;
-  out.push({ key: "market", label: "Country & market", weight: 15, points: market, status: markets.length ? status(mFit) : "ok",
-    note: !markets.length ? "No target market given" : mFit >= 1 ? "Serves your target market" : mFit >= 0.8 ? "Works internationally — confirm local coverage" : mFit > 0 ? "Limited coverage in your target market" : "Doesn't serve your target market" });
+  const blocked = isBlockedFor(tool, intent);
+  const market = WEIGHTS.market * mFit * (blocked ? 0.3 : 1);
+  out.push({ key: "market", label: "Country & market", weight: 15, points: market, status: blocked ? "poor" : markets.length ? status(mFit) : "ok",
+    note: blocked ? `Not available to companies registered in ${REGION_LABELS[intent.origin!]} — total capped at ${BLOCKED_CAP}` : !markets.length ? "No target market given" : mFit >= 1 ? "Serves your target market" : mFit >= 0.8 ? "Works internationally — confirm local coverage" : mFit > 0 ? "Limited coverage in your target market" : "Doesn't serve your target market" });
   if (markets.length && p.verification.countries !== "verified") conditional = conditional || mFit < 1;
 
   // 4. Required features (10)
@@ -116,8 +118,14 @@ export function matchScore(tool: Tool, intent: Intent, need: NeedId): ScoreResul
   out.push({ key: "reliability", label: "Reliability & support", weight: 5, points: p.support, status: status(p.support / 5), note: `${p.support}/5 editorial rating` });
 
   const rounded = out.map((c) => ({ ...c, points: Math.round(c.points * 10) / 10 }));
-  const total = Math.max(0, Math.min(100, Math.round(rounded.reduce((a, c) => a + c.points, 0))));
+  // A company that can't sign up can't use the tool: cap at "Low Match".
+  const total = Math.max(0, Math.min(blocked ? BLOCKED_CAP : 100, Math.round(rounded.reduce((a, c) => a + c.points, 0))));
   return { total, label: labelFor(total), breakdown: rounded, covered, missing, conditional };
+}
+
+/** The user's company is registered somewhere this tool does not accept. */
+export function isBlockedFor(tool: Tool, intent: Intent): boolean {
+  return !!intent.origin && !!profileOf(tool).notForCompaniesIn?.includes(intent.origin);
 }
 
 /** True when a tool should not be shown at all for this need. */

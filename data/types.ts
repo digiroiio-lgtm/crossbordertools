@@ -90,5 +90,7 @@ export interface ToolProfile {
   limitations: string[];
   ctaLabel: string;
   complements: string[];
+  /** Where a company must NOT be registered to sign up (verified on the official site). */
+  notForCompaniesIn?: Region[];
   verification: { features: VerifyLevel; countries: VerifyLevel; pricing: VerifyLevel; integrations: VerifyLevel; checkedAt?: string; /** Official pages the facts were checked against. */ sources?: string[] };
 }

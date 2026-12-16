@@ -37,6 +37,10 @@ const GENERIC: [RegExp, NeedId][] = [
 
 const SHARED_HOME: Partial<Record<UseCase, NeedId>> = { whatsapp: "marketing", chatbot: "support", "multi-currency": "banking", "email-outreach": "leads" };
 
+const OWN_COMPANY = /\b(uk|british|us|usa|american|german|turkish|uae|emirati|dubai)\s+(company|business|firm|ltd|llc|startup)\b(?!\s+formation)/;
+const FORM_VERB = /(set ?up|setting up|start|form|open|register|incorporat|launch|create|kur|açmak|aç)\w*\s+(a\s+|an\s+|my\s+|our\s+)?(new\s+)?(uk|us|usa|american|british|delaware|wyoming)?\s*(company|llc|ltd|corp|business|şirket)|company formation/;
+const OWN_REGION: Record<string, Region> = { uk: "UK", british: "UK", us: "US", usa: "US", american: "US", german: "DE", turkish: "TR", uae: "AE", emirati: "AE", dubai: "AE" };
+
 export function parseIntent(raw: string): Intent {
   const query = raw.trim().slice(0, 600);
   const t = query.toLowerCase();
@@ -51,6 +55,14 @@ export function parseIntent(raw: string): Intent {
   if (hits.some((h) => ["ai-voice", "ai-dubbing", "ai-presentations", "ai-ads"].includes(h.uc))) {
     const i = hits.findIndex((h) => h.uc === "ai-general");
     if (i >= 0) hits.splice(i, 1);
+  }
+  // "UK company needs X" describes the user's own company, not a request to form one.
+  const own = t.match(OWN_COMPANY);
+  if (own && !FORM_VERB.test(t)) {
+    for (const uc of ["us-llc", "uk-ltd"] as UseCase[]) {
+      const i = hits.findIndex((h) => h.uc === uc && h.at <= (own.index ?? 0) + own[0].length);
+      if (i >= 0) hits.splice(i, 1);
+    }
   }
   hits.sort((a, b) => a.at - b.at);
 
@@ -86,6 +98,11 @@ export function parseIntent(raw: string): Intent {
     const isOrigin = /(from|based in|located in|company in|business in|i'?m in|we are in|here in|registered in)\s*(the\s*)?$/.test(before) || (region === "TR" && /turkish|türk/.test(m[0]));
     if (region === "GLOBAL") { if (!targets.includes("GLOBAL")) targets.push("GLOBAL"); continue; }
     if (isOrigin && !origin) origin = region; else targets.push(region);
+  }
+  // "UK company …", "Turkish business …" → where the user's company is registered.
+  if (own && !FORM_VERB.test(t)) {
+    const r = OWN_REGION[own[1]];
+    if (r && !origin) { origin = r; const i = targets.indexOf(r); if (i >= 0) targets.splice(i, 1); }
   }
   // Türkiye alone, without "to/into", is almost always the home market.
   if (!origin && targets.includes("TR") && !/\b(to|into|in)\s+(turkey|türkiye|turkiye)/.test(t)) {

@@ -44,8 +44,28 @@ describe("matching", () => {
     const r = findMatches(parseIntent("I want to start selling my products in the UK from Turkey. I need a warehouse, a payment solution and a way to find new customers."));
     expect(r.results[0].tool.slug).toBe("londradepo");
     const stack = r.stack.map((s) => s.match.tool.slug);
-    expect(stack).toContain("airwallex");
+    // Airwallex and Wise don't accept Türkiye-registered companies (verified), Payoneer does.
+    expect(stack).toContain("payoneer");
+    expect(stack).not.toContain("airwallex");
     expect(stack.some((s) => ["apollo", "volza"].includes(s))).toBe(true);
+  });
+
+  it("warns and down-scores tools that don't accept the user's company country", () => {
+    const tr = findMatches(parseIntent("Turkish company needs a multi-currency business account to get paid in GBP"));
+    const aw = [...tr.results, ...tr.stack.map((s) => s.match)].find((m) => m.tool.slug === "airwallex");
+    if (aw) expect(aw.considerations[0]).toMatch(/Not available to companies registered in Türkiye/);
+    const uk = findMatches(parseIntent("UK company needs a multi-currency business account to get paid in EUR"));
+    const ukAw = uk.results.find((m) => m.tool.slug === "airwallex");
+    expect(ukAw?.considerations.join(" ") ?? "").not.toMatch(/Not available to companies/);
+    expect(uk.results.map((m) => m.tool.slug)).toContain("airwallex");
+  });
+
+  it("verified profiles carry a check date and official sources", () => {
+    for (const [slug, p] of Object.entries(profiles)) {
+      if (p.verification.pricing !== "verified") continue;
+      expect(p.verification.checkedAt, slug).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+      expect(p.verification.sources?.length, slug).toBeGreaterThan(0);
+    }
   });
 
   it("never recommends a tool that doesn't serve the target market", () => {

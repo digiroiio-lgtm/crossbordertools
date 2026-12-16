@@ -1,7 +1,7 @@
 import { getTool } from "@/data/tools";
 import type { Region, Tool } from "@/data/types";
 import type { Intent } from "./intent";
-import { profileOf, type ScoreResult } from "./score";
+import { isBlockedFor, profileOf, type ScoreResult } from "./score";
 import { REGION_LABELS, USECASE_LABELS } from "./vocab";
 
 const BT_TEXT: Record<string, string> = {
@@ -28,6 +28,7 @@ export function whyFor(tool: Tool, intent: Intent, score: ScoreResult): string[]
 export function considerationsFor(tool: Tool, intent: Intent, score: ScoreResult): string[] {
   const p = profileOf(tool);
   const out: string[] = [];
+  if (isBlockedFor(tool, intent)) out.push(`Not available to companies registered in ${REGION_LABELS[intent.origin!]} — you'd need a company in a supported country (e.g. a UK Ltd).`);
   if (score.missing.length) {
     const partner = p.complements.map(getTool).find((t) => t && profileOf(t).useCases.some((u) => score.missing.includes(u)));
     out.push(`Doesn't cover ${list(score.missing.map((u) => USECASE_LABELS[u].toLowerCase()))}${partner ? ` — pair it with ${partner.name}` : ""}.`);

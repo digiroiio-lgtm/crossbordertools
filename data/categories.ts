@@ -4,7 +4,7 @@ export const categories: Category[] = [
   { slug: "company-formation", name: "Company Formation", priority: "P0", need: "formation", description: "Register a US LLC, UK LTD or other entity online — from anywhere." },
   { slug: "business-banking", name: "Business Banking", priority: "P0", need: "banking", description: "Multi-currency business accounts you can open remotely." },
   { slug: "international-payments", name: "International Payments", priority: "P0", need: "payments", description: "Collect and send money across borders with lower FX fees." },
-  { slug: "global-hiring", name: "Global Hiring & EOR", priority: "P0", need: "hiring", description: "Hire and pay employees and contractors in 150+ countries." },
+  { slug: "global-hiring", name: "Global Hiring & EOR", priority: "P0", need: "hiring", description: "Hire and pay employees and contractors abroad without a local entity." },
   { slug: "accounting-tax", name: "Accounting & Tax", priority: "P0", need: "accounting", description: "Bookkeeping, invoicing, receipts and sales-tax automation." },
   { slug: "logistics-fulfilment", name: "Logistics & Fulfilment", priority: "P0", need: "logistics", description: "Warehousing, 3PL, shipping labels and cross-border delivery." },
   { slug: "trade-intelligence", name: "Export & Trade Intelligence", priority: "P0", need: "leads", description: "Find buyers, importers and B2B leads with trade and contact data." },

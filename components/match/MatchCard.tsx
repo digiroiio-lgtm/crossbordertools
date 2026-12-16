@@ -78,7 +78,7 @@ export function MatchCard({ m, rank, source, compared, onCompare, saved, onSave 
       <details className="mt-4 text-sm">
         <summary className="cursor-pointer font-semibold text-slate-600">{CONF[m.confidence.level]}</summary>
         <ul className="mt-2 space-y-1 text-slate-600">{m.confidence.checks.map((c) => <li key={c.text}>{c.ok ? "✓" : "⚠"} {c.text}</li>)}</ul>
-        {m.checkedAt && <p className="mt-2 break-all text-xs text-slate-500">Checked against {m.sources.length ? m.sources.map((u, i) => <span key={u}>{i ? ", " : ""}<a href={u} target="_blank" rel="nofollow noopener" className="underline">{new URL(u).hostname.replace(/^www\./, "")}{new URL(u).pathname.length > 1 ? new URL(u).pathname : ""}</a></span>) : "the official website"} on {fmtDate(m.checkedAt)}. Prices and features can change.</p>}
+        {m.checkedAt && <p className="mt-2 break-all text-xs text-slate-500">Checked against official pages: {m.sources.length ? m.sources.map((u, i) => <span key={u}>{i ? ", " : ""}<a href={u} target="_blank" rel="nofollow noopener" title={u} className="underline">{new URL(u).hostname.replace(/^www\./, "")} ({i + 1})</a></span>) : "the official website"} on {fmtDate(m.checkedAt)}. Prices and features can change.</p>}
       </details>
 
       <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
