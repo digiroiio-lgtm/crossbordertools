@@ -1,0 +1,103 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { comparisons, getComparison } from "@/data/comparisons";
+import { getCategory } from "@/data/categories";
+import { buildComparison, type Side } from "@/lib/compare";
+import { AffiliateButton } from "@/components/AffiliateButton";
+import { breadcrumbLd, FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd";
+
+type Props = { params: Promise<{ slug: string }> };
+export const dynamicParams = false;
+export const generateStaticParams = () => comparisons.map((c) => ({ slug: c.slug }));
+
+const view = (slug: string) => { const c = getComparison(slug); return c ? buildComparison(c) : null; };
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { slug } = await params;
+  const v = view(slug);
+  if (!v) return {};
+  return { title: v.title, description: v.description, alternates: { canonical: `/compare/${slug}` }, openGraph: { title: v.title, description: v.description, url: `/compare/${slug}` } };
+}
+
+const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+
+function ChooseCard({ s, slug }: { s: Side; slug: string }) {
+  return (
+    <div className="card">
+      <h3 className="text-lg font-bold">Choose {s.tool.name} if…</h3>
+      <ul className="mt-3 space-y-2 text-slate-700">
+        {s.reasons.map((r) => <li key={r}>✓ {cap(r)}</li>)}
+        <li className="text-slate-500">Best for: {s.tool.bestFor.join(" · ")}</li>
+      </ul>
+      <AffiliateButton tool={s.tool} source={`compare-${slug}`} className="btn-primary mt-5 w-full" />
+      <Link href={`/tools/${s.tool.slug}`} className="mt-3 block text-center text-sm font-semibold text-brand-700">{s.tool.name} pricing &amp; details →</Link>
+    </div>
+  );
+}
+
+export default async function ComparePage({ params }: Props) {
+  const { slug } = await params;
+  const v = view(slug);
+  if (!v) notFound();
+  const { a, b } = v;
+  const category = getCategory(a.tool.category);
+  const need = category?.need;
+
+  return (
+    <div className="container-page py-12">
+      <JsonLd data={[
+        breadcrumbLd([{ name: "Compare", path: "/compare" }, { name: `${a.tool.name} vs ${b.tool.name}`, path: `/compare/${slug}` }]),
+        faqLd(v.faqs),
+      ]} />
+      <nav className="text-sm text-slate-500"><Link href="/compare" className="hover:text-ink">Compare</Link> / {a.tool.name} vs {b.tool.name}</nav>
+      <h1 className="mt-4 text-3xl font-extrabold sm:text-4xl">{v.h1}</h1>
+      <p className="mt-4 max-w-3xl text-lg leading-relaxed text-slate-700">{v.verdict}</p>
+
+      <h2 className="mt-12 text-2xl font-bold">{a.tool.name} vs {b.tool.name} at a glance</h2>
+      <div className="mt-4 overflow-x-auto rounded-2xl border border-slate-200">
+        <table className="w-full min-w-[640px] text-left text-sm">
+          <thead className="bg-slate-50"><tr><th className="w-1/4 p-4 text-slate-500"></th><th className="p-4">{a.tool.name}</th><th className="p-4">{b.tool.name}</th></tr></thead>
+          <tbody>
+            {v.rows.map((r) => (
+              <tr key={r.label} className="border-t border-slate-100 align-top">
+                <th className="p-4 font-medium text-slate-500">{r.label}</th><td className="p-4 text-slate-700">{r.a}</td><td className="p-4 text-slate-700">{r.b}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <h2 className="mt-12 text-2xl font-bold">What each one covers</h2>
+      <div className="mt-4 overflow-x-auto rounded-2xl border border-slate-200">
+        <table className="w-full text-left text-sm">
+          <thead className="bg-slate-50"><tr><th className="p-4 text-slate-500">Job to be done</th><th className="p-4 text-center">{a.tool.name}</th><th className="p-4 text-center">{b.tool.name}</th></tr></thead>
+          <tbody>
+            {v.coverage.map((r) => (
+              <tr key={r.label} className="border-t border-slate-100"><td className="p-4">{r.label}</td><td className="p-4 text-center">{r.a ? "✓" : "—"}</td><td className="p-4 text-center">{r.b ? "✓" : "—"}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <h2 className="mt-12 text-2xl font-bold">{a.tool.name} or {b.tool.name}: which should you choose?</h2>
+      <div className="mt-4 grid gap-4 md:grid-cols-2">
+        <ChooseCard s={a} slug={slug} />
+        <ChooseCard s={b} slug={slug} />
+      </div>
+
+      <div className="mt-8 rounded-2xl bg-brand-50 p-6">
+        <p className="font-semibold">Still not sure?</p>
+        <p className="mt-1 text-slate-700">Describe your business and get a 100-point match score for both, based on your market, budget and company size. Commissions never affect the score.</p>
+        <Link href={need ? `/find?needs=${need}` : "/find"} className="btn-primary mt-4">Get my match score</Link>
+      </div>
+
+      <FaqSection title={`${a.tool.name} vs ${b.tool.name} FAQs`} faqs={v.faqs} />
+
+      <p className="mt-10 text-xs text-slate-500">
+        Sources: {[...a.sources, ...b.sources].map((u, i) => <span key={u}>{i ? ", " : ""}<a href={u} target="_blank" rel="nofollow noopener" title={u} className="underline">{new URL(u).hostname.replace(/^www\./, "")} ({i + 1})</a></span>)}.
+        We may earn a commission if you sign up through our links; it never changes our comparisons. <Link href="/disclosure" className="underline">Disclosure</Link>.
+      </p>
+    </div>
+  );
+}

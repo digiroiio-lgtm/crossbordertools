@@ -33,6 +33,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <div className="flex gap-5">
               <Link href="/tools" className="hover:text-ink">All tools</Link>
               <Link href="/calculators" className="hover:text-ink">Calculators</Link>
+              <Link href="/compare" className="hover:text-ink">Comparisons</Link>
               <Link href="/disclosure" className="hover:text-ink">Affiliate disclosure</Link>
             </div>
           </div>

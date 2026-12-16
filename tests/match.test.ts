@@ -140,3 +140,27 @@ describe("data integrity", () => {
     for (const [slug, p] of Object.entries(profiles)) for (const c of p.complements) expect(known.has(c), `${slug} → ${c}`).toBe(true);
   });
 });
+
+describe("comparison pages", async () => {
+  const { comparisons } = await import("@/data/comparisons");
+  const { buildComparison } = await import("@/lib/compare");
+  it("only compare tools whose pricing and countries were verified, with unique slugs", () => {
+    expect(new Set(comparisons.map((c) => c.slug)).size).toBe(comparisons.length);
+    for (const c of comparisons) {
+      for (const s of [c.a, c.b]) {
+        const p = profiles[s];
+        expect(p, s).toBeDefined();
+        expect(p.verification.countries, `${c.slug}/${s}`).toBe("verified");
+        expect(p.verification.sources?.length, `${c.slug}/${s}`).toBeGreaterThan(0);
+      }
+      const v = buildComparison(c)!;
+      expect(v.title.length + " | YourGrowthTools".length, c.slug).toBeLessThanOrEqual(70);
+      expect(v.description.length, c.slug).toBeLessThanOrEqual(160);
+    }
+  });
+  it("tells a Türkiye-registered company which tool it can actually use", () => {
+    const v = buildComparison(comparisons.find((c) => c.slug === "wise-vs-payoneer")!)!;
+    expect(v.b.reasons[0]).toMatch(/registered in Türkiye/);
+    expect(v.faqs.some((f) => /Türkiye/.test(f.q) && /Payoneer does/.test(f.a))).toBe(true);
+  });
+});

@@ -4,6 +4,8 @@ import { MIN_TOOLS_TO_INDEX, seoForCategory } from "@/data/seo";
 import { calculators } from "@/lib/calculators";
 import { site } from "@/lib/site";
 import { verifiedPrice } from "@/lib/tool-seo";
+import { comparisons, getComparison } from "@/data/comparisons";
+import { buildComparison } from "@/lib/compare";
 
 export const dynamic = "force-static";
 
@@ -20,6 +22,9 @@ export function GET() {
     "",
     "## Comparisons",
     ...cats.map((c) => { const s = seoForCategory(c.slug, c.name, c.description, []); return `- [${s.h1}](${u}/categories/${c.slug}): ${s.intro}`; }),
+    "",
+    "## Head-to-head comparisons",
+    ...comparisons.map((c) => { const v = buildComparison(getComparison(c.slug)!)!; return `- [${v.a.tool.name} vs ${v.b.tool.name}](${u}/compare/${c.slug}): ${v.verdict}`; }),
     "",
     "## Tools",
     ...tools.map((t) => { const vp = verifiedPrice(t); return `- [${t.name}](${u}/tools/${t.slug}): ${t.tagline}${vp ? ` Pricing: ${vp.text} (checked ${vp.checked}).` : ""}`; }),

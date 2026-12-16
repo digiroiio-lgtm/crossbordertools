@@ -46,7 +46,7 @@ export const profiles: Record<string, ToolProfile> = {
     benefits: ["US business banking for startups", "Open online, including many non-US founders", "Virtual and physical cards"],
     limitations: ["Requires a US company", "USD-focused"] }),
 
-  payoneer: p({ useCases: ["receive-payments", "marketplace-payouts", "payouts", "multi-currency", "contractors"], companySizes: ["solo", "small", "mid"], pricing: { model: "usage", note: "No monthly subscription; transaction fees, plus a $29.95 annual account fee if you receive under $6,000 in 12 months" }, ease: 4, scalability: 4, support: 3,
+  payoneer: p({ useCases: ["receive-payments", "marketplace-payouts", "payouts", "multi-currency"], companySizes: ["solo", "small", "mid"], pricing: { model: "usage", note: "No monthly subscription; transaction fees, plus a $29.95 annual account fee if you receive under $6,000 in 12 months" }, ease: 4, scalability: 4, support: 3,
     integrations: ["amazon", "walmart", "ebay", "upwork", "fiverr", "quickbooks", "xero", "netsuite"], ctaLabel: "Get Paid Globally with Payoneer", complements: ["xero"],
     benefits: ["Receive payouts from Amazon, Walmart, eBay, Upwork and more", "Open to companies in Türkiye, the UK, EU, US and UAE", "Pay suppliers and freelancers abroad"],
     limitations: ["$29.95 annual fee if you receive less than $6,000 a year", "Fees vary by transaction type and currency", "Etsy payouts only in selected markets"],

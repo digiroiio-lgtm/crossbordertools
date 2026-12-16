@@ -8,6 +8,8 @@ import { AffiliateButton } from "@/components/AffiliateButton";
 import { breadcrumbLd, FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd";
 import { profileOf } from "@/lib/match/score";
 import { site } from "@/lib/site";
+import { comparisons } from "@/data/comparisons";
+import { getTool } from "@/data/tools";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -79,6 +81,18 @@ export default async function CategoryPage({ params }: Props) {
           </tbody>
         </table>
       </div>
+
+      {(() => {
+        const inCat = comparisons.filter((c) => list.some((t) => t.slug === c.a) || list.some((t) => t.slug === c.b));
+        return inCat.length > 0 && (
+          <section className="mt-12">
+            <h2 className="text-2xl font-bold">Head-to-head comparisons</h2>
+            <div className="mt-4 flex flex-wrap gap-3">
+              {inCat.map((c) => <Link key={c.slug} href={`/compare/${c.slug}`} className="chip border-slate-200 hover:border-brand-500">{getTool(c.a)!.name} vs {getTool(c.b)!.name} →</Link>)}
+            </div>
+          </section>
+        );
+      })()}
 
       <section className="mt-12 max-w-3xl">
         <h2 className="text-2xl font-bold">How we compare these tools</h2>

@@ -66,8 +66,9 @@ export function toolFaqs(tool: Tool): Faq[] {
 }
 
 const NAMES: Record<string, string> = { quickbooks: "QuickBooks", xero: "Xero", netsuite: "NetSuite", woocommerce: "WooCommerce", bigcommerce: "BigCommerce", hubspot: "HubSpot", "zoho-books": "Zoho Books", freeagent: "FreeAgent", gocardless: "GoCardless", paypal: "PayPal", whatsapp: "WhatsApp", ebay: "eBay", "apollo": "Apollo.io", wordpress: "WordPress" };
+export const prettyIntegration = (i: string) => NAMES[i] ?? i.split("-").map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(" ");
 const listNames = (ids: string[]) => {
-  const n = ids.slice(0, 6).map((i) => NAMES[i] ?? i.charAt(0).toUpperCase() + i.slice(1));
+  const n = ids.slice(0, 6).map(prettyIntegration);
   return n.length > 1 ? `${n.slice(0, -1).join(", ")} and ${n.at(-1)}` : n[0];
 };
 const lowerFirst = (s: string) => (/^[A-Z][a-z]/.test(s) ? s.charAt(0).toLowerCase() + s.slice(1) : s);

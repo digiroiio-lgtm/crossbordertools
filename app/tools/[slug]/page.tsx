@@ -9,6 +9,7 @@ import { profileOf } from "@/lib/match/score";
 import { breadcrumbLd, FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd";
 import { toolDescription, toolFaqs, toolTitle, verifiedPrice } from "@/lib/tool-seo";
 import { site } from "@/lib/site";
+import { comparisonsFor } from "@/data/comparisons";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -86,6 +87,17 @@ export default async function ToolPage({ params }: Props) {
           <h2 className="text-xl font-bold">Best {tool.name} alternatives</h2>
           <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {alternatives.map((t) => <ToolCard key={t.slug} tool={t} showCategory={false} />)}
+          </div>
+        </section>
+      )}
+      {comparisonsFor(tool.slug).length > 0 && (
+        <section className="mt-16">
+          <h2 className="text-xl font-bold">Compare {tool.name}</h2>
+          <div className="mt-4 flex flex-wrap gap-3">
+            {comparisonsFor(tool.slug).map((c) => {
+              const other = getTool(c.a === tool.slug ? c.b : c.a)!;
+              return <Link key={c.slug} href={`/compare/${c.slug}`} className="chip border-slate-200 hover:border-brand-500">{tool.name} vs {other.name} →</Link>;
+            })}
           </div>
         </section>
       )}
