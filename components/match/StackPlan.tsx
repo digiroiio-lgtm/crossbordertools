@@ -12,12 +12,15 @@ export interface StackRow { needs: NeedId[]; purpose: string; match: SlimMatch }
 export function StackPlan({ rows, complements, title, source, summary }: { rows: StackRow[]; complements: SlimMatch[]; title: string; source: string; summary: string[] }) {
   const [email, setEmail] = useState("");
   const [state, setState] = useState<"idle" | "sending" | "done" | "error">("idle");
+  const [sent, setSent] = useState(false);
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();
     setState("sending");
     const res = await fetch("/api/lead", { method: "POST", headers: { "content-type": "application/json" },
       body: JSON.stringify({ email, stack: { summary, tools: rows.map((r) => r.match.slug), extras: complements.map((c) => c.slug) } }) });
+    const data = await res.json().catch(() => ({}));
+    setSent(!!data?.sent);
     setState(res.ok ? "done" : "error");
   }
 
@@ -43,7 +46,7 @@ export function StackPlan({ rows, complements, title, source, summary }: { rows:
       {rows.some((r) => r.needs.length > 1) && <p className="mt-3 text-xs text-slate-400">One tool covers more than one need here, so you avoid paying for overlapping subscriptions.</p>}
       <div className="mt-6 rounded-2xl bg-white/5 p-5">
         <p className="font-semibold">Email me my personalised plan</p>
-        {state === "done" ? <p className="mt-2 text-sm text-brand-500">Thanks! Check your inbox.</p> : (
+        {state === "done" ? <p className="mt-2 text-sm text-brand-500">{sent ? "Thanks! Your plan is on its way. Check your inbox." : "Thanks! We've received your request."}</p> : (
           <form onSubmit={submit} className="mt-3 flex flex-col gap-3 sm:flex-row">
             <input type="email" required placeholder="you@company.com" value={email} onChange={(e) => setEmail(e.target.value)} className="input bg-white text-ink sm:max-w-xs" />
             <button className="btn-primary" disabled={state === "sending"}>{state === "sending" ? "Sending…" : "Email me my plan"}</button>
