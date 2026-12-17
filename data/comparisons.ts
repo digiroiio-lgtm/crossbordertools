@@ -15,6 +15,41 @@ export interface Comparison {
 export const comparisons: Comparison[] = [
   // ── Impact / Reditus / Dub tools (checked 2026-12-17) ──
   {
+    slug: "leadpages-vs-framer", a: "leadpages", b: "framer",
+    reasons: {
+      a: ["you build landing pages to collect leads, with unlimited traffic", "you want leads sent to HubSpot, Salesforce, Mailchimp and 200+ tools"],
+      b: ["you want a design-led website with a free plan", "you need built-in localization to translate your site"],
+    },
+  },
+  {
+    slug: "oneflow-vs-signnow", a: "oneflow", b: "signnow",
+    reasons: {
+      a: ["you manage contracts end to end: editing, approvals, signing and renewals", "you need EU eIDs such as BankID, MitID or Yes.com"],
+      b: ["you just need simple e-signatures at a low price (from $8/month billed annually)", "you want unlimited users"],
+    },
+  },
+  {
+    slug: "hunter-vs-apollo", a: "hunter", b: "apollo",
+    reasons: {
+      a: ["you mainly need to find and verify emails at companies you already know", "you want a cheaper start (from $34/month billed annually) with unlimited team members"],
+      b: ["you need a big B2B database to search by industry, country and job title", "you want prospecting and email sequences on one free plan"],
+    },
+  },
+  {
+    slug: "snov-io-vs-hunter", a: "snov-io", b: "hunter",
+    reasons: {
+      a: ["you want email finding plus multichannel email and LinkedIn sequences", "you want unlimited seats, senders and email warm-up on every plan"],
+      b: ["you want the simplest email finder and verifier with a free plan (50 credits/month)", "you want an AI Assistant that builds lead lists from a plain-English description"],
+    },
+  },
+  {
+    slug: "snov-io-vs-apollo", a: "snov-io", b: "apollo",
+    reasons: {
+      a: ["you want built-in email warm-up and a simple sales CRM", "you want LinkedIn steps alongside email in the same sequence"],
+      b: ["you want to search a large database by industry, country and job title", "you want a free plan with no time limit"],
+    },
+  },
+  {
     slug: "mailerlite-vs-brevo", a: "mailerlite", b: "brevo",
     reasons: {
       a: ["you want a free plan by subscribers (250 subscribers, 2,500 emails a month)", "you also want a simple website and landing pages in the same tool"],

@@ -2815,7 +2815,11 @@ export const partnerProfiles: Record<string, ToolProfile> = {
     "https://woodpecker.co/pricing/",
     "https://woodpecker.co/pricing.md",
     "https://woodpecker.co/help-center/en/articles/8592253-billing-metrics",
-    "https://woodpecker.co/terms-of-service/"
+    "https://woodpecker.co/terms-of-service/",
+    "https://woodpecker.co/help-center/en/articles/5233859-how-to-edit-billing-data-or-update-payment-method",
+    "https://woodpecker.co/pricing.txt",
+    "https://woodpecker.co/about/",
+    "https://woodpecker.co/terms-of-woodpecker-refer-and-earn-program/"
    ]
   }
  },
@@ -3144,7 +3148,7 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
+   "countries": "verified",
    "pricing": "verified",
    "integrations": "verified",
    "checkedAt": "2026-12-17",
@@ -3153,7 +3157,8 @@ export const partnerProfiles: Record<string, ToolProfile> = {
     "https://hunter.io/integrations",
     "https://hunter.io/terms-of-service",
     "https://help.hunter.io/en/articles/6732175-how-payment-works-on-hunter",
-    "https://help.hunter.io/en/articles/11131690-pricing-plans-and-feature-faqs"
+    "https://help.hunter.io/en/articles/11131690-pricing-plans-and-feature-faqs",
+    "https://help.hunter.io/en/articles/7991179-using-hunter-in-kenya"
    ]
   }
  },
@@ -3206,14 +3211,17 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
+   "countries": "verified",
    "pricing": "verified",
    "integrations": "verified",
    "checkedAt": "2026-12-17",
    "sources": [
     "https://snov.io/pricing",
     "https://snov.io/terms-and-conditions",
-    "https://snov.io/integrations"
+    "https://snov.io/integrations",
+    "https://snov.io/blog/snovio-is-a-ukrainian-company/",
+    "https://snov.io/knowledgebase/how-to-manage-your-customer-information-in-fastspring/",
+    "https://snov.io/t_and_c"
    ]
   }
  },
@@ -3326,7 +3334,9 @@ export const partnerProfiles: Record<string, ToolProfile> = {
     "https://www.rapidmail.com/terms-and-conditions",
     "https://www.rapidmail.com/de/funktionen/integrationen",
     "https://help.rapidmail.de/de/articles/24-ki-funktionen-und-datenschutz-was-passiert-mit-ihren-daten",
-    "https://help.rapidmail.de/de/articles/213-tipps-zur-nutzung-des-rapidmail-ki-versandplaners"
+    "https://help.rapidmail.de/de/articles/213-tipps-zur-nutzung-des-rapidmail-ki-versandplaners",
+    "https://www.rapidmail.com/it/condizioni-generali",
+    "https://www.rapidmail.com/en/pricing"
    ]
   }
  },
@@ -3495,7 +3505,9 @@ export const partnerProfiles: Record<string, ToolProfile> = {
    "sources": [
     "https://www.beehiiv.com/pricing",
     "https://www.beehiiv.com/tou",
-    "https://www.beehiiv.com/integrations"
+    "https://www.beehiiv.com/integrations",
+    "https://www.beehiiv.com/aup",
+    "https://www.beehiiv.com/support/article/45518442051607-sales-tax-vat-and-gst-on-your-beehiiv-plan"
    ]
   }
  },
@@ -3675,7 +3687,9 @@ export const partnerProfiles: Record<string, ToolProfile> = {
     "https://www.hootsuite.com/plans",
     "https://www.hootsuite.com/legal/terms",
     "https://www.hootsuite.com/platform/integrations",
-    "https://www.hootsuite.com/faq"
+    "https://www.hootsuite.com/faq",
+    "https://www.hootsuite.com/legal/payment-terms",
+    "https://www.hootsuite.com/pages/location-error"
    ]
   }
  },
@@ -3736,7 +3750,10 @@ export const partnerProfiles: Record<string, ToolProfile> = {
     "https://searchatlas.com/terms-of-service/",
     "https://searchatlas.com/otto-seo/",
     "https://help.searchatlas.com/hc/searchatlas-help/articles/1786755570-how-to-set-up-ai-seo",
-    "https://help.searchatlas.com/hc/searchatlas-help/articles/1786755596-frequently-asked-questions-integrations-installation"
+    "https://help.searchatlas.com/hc/searchatlas-help/articles/1786755596-frequently-asked-questions-integrations-installation",
+    "https://help.searchatlas.com/hc/searchatlas-help/articles/1786755169-fix-a-wrong-card-or-currency-billing-mismatch.md",
+    "https://help.searchatlas.com/hc/searchatlas-help/articles/1786755115-update-company-legal-details-for-invoice-compliance.md",
+    "https://help.searchatlas.com/hc/searchatlas-help/articles/1790778875-certificate-of-tax-residency-and-billing-entity-guide"
    ]
   }
  },
@@ -3793,7 +3810,9 @@ export const partnerProfiles: Record<string, ToolProfile> = {
     "https://buffer.com/pricing",
     "https://buffer.com/pricing.md",
     "https://buffer.com/terms",
-    "https://buffer.com/integrations"
+    "https://buffer.com/integrations",
+    "https://buffer.com/legal",
+    "https://support.buffer.com/articles/why-was-i-charged-that-your-bill-taxes-and-vat-explained-YMilE1mo8m"
    ]
   }
  },
@@ -4017,13 +4036,16 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
+   "countries": "verified",
    "pricing": "verified",
    "integrations": "verified",
    "checkedAt": "2026-12-17",
    "sources": [
     "https://www.leadpages.com/pricing",
-    "https://www.leadpages.com/legal"
+    "https://www.leadpages.com/legal",
+    "https://support.leadpages.com/hc/en-us/articles/39170608548109-Tax-Exemption-Status",
+    "https://support.leadpages.com/hc/en-us/articles/44792825646349--Leadpages-Billing-Managing-Your-Subscription",
+    "https://leadpages.com/legal/terms"
    ]
   }
  },
@@ -4462,8 +4484,8 @@ export const partnerProfiles: Record<string, ToolProfile> = {
     "https://www.edesk.com/terms-and-conditions/",
     "https://support.edesk.com/ai-helpers",
     "https://www.edesk.com/ai-translation/",
-    "https://support.edesk.com/subscription-page",
-    "https://www.edesk.com/contact/"
+    "https://support.edesk.com/setting-up-company-settings",
+    "https://support.edesk.com/subscription-page"
    ]
   }
  },
@@ -4655,7 +4677,6 @@ export const partnerProfiles: Record<string, ToolProfile> = {
     "https://www.chatbase.co/pricing",
     "https://www.chatbase.com/integrations",
     "https://www.chatbase.com/legal/terms",
-    "https://www.chatbase.co/legal/terms",
     "https://www.chatbase.com/docs/user-guides/workspace/settings"
    ]
   }
@@ -5142,7 +5163,9 @@ export const partnerProfiles: Record<string, ToolProfile> = {
     "https://www.fyxer.com/pricing",
     "https://www.fyxer.com",
     "https://www.fyxer.com/security",
-    "https://support.fyxer.com/article/fyxer-terms-of-use"
+    "https://support.fyxer.com/article/fyxer-terms-of-use",
+    "https://support.fyxer.com/article/how-to-add-your-vat-or-tax-registration-number",
+    "https://support.fyxer.com/article/understanding-your-fyxer-invoice"
    ]
   }
  },
@@ -5552,7 +5575,10 @@ export const partnerProfiles: Record<string, ToolProfile> = {
    "sources": [
     "https://signeasy.com/pricing",
     "https://signeasy.com/terms",
-    "https://signeasy.com/faq"
+    "https://signeasy.com/faq",
+    "https://signeasy.com/electronic-signature-legality",
+    "https://signeasy.com/electronic-signature-legality/germany",
+    "https://signeasy.com/blog/business/electronically-sign-pdf-document"
    ]
   }
  },
@@ -5602,7 +5628,7 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
+   "countries": "verified",
    "pricing": "verified",
    "integrations": "verified",
    "checkedAt": "2026-12-17",
@@ -5611,7 +5637,8 @@ export const partnerProfiles: Record<string, ToolProfile> = {
     "https://oneflow.com/integrations/",
     "https://oneflow.com/legal/",
     "https://oneflow.com/legal/terms-of-use-global-2026/",
-    "https://oneflow.com/security/eid-signing-solutions/"
+    "https://oneflow.com/security/eid-signing-solutions/",
+    "https://oneflow.com/legal/terms-of-use-north-america/"
    ]
   }
  }
