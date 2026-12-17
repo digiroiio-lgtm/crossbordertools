@@ -115,8 +115,12 @@ describe("Tool Match Score", () => {
   });
 
   it("an unverified price never gets full budget marks", () => {
-    const wati = tools.find((t) => t.slug === "wati")!; // pricing still "partial"
-    const budget = matchScore(wati, intent, "leads").breakdown.find((c) => c.key === "budget")!;
+    // Every real tool is verified now, so test with an Apollo copy whose price is unverified.
+    const apollo = tools.find((t) => t.slug === "apollo")!;
+    const fake: Tool = { ...apollo, slug: "test-unverified-price" };
+    profiles[fake.slug] = { ...profiles.apollo, pricing: { model: "subscription", fromMonthlyUsd: 10 }, verification: { ...profiles.apollo.verification, pricing: "partial" } };
+    const budget = matchScore(fake, intent, "leads").breakdown.find((c) => c.key === "budget")!;
+    delete profiles[fake.slug];
     expect(budget.points).toBeLessThan(15);
     expect(budget.status).toBe("check");
   });
