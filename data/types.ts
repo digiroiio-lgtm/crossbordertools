@@ -13,7 +13,8 @@ export type NeedId =
   | "ai"
   | "support"
   | "ecommerce"
-  | "website";
+  | "website"
+  | "productivity";
 
 export type BusinessType =
   | "ecommerce"
@@ -48,7 +49,7 @@ export interface Tool {
   officialUrl: string;
   /** Approved personal affiliate link. Empty until the program approves us. */
   affiliateUrl: string;
-  network: "PartnerStack" | "Impact" | "Direct" | "Own" | "Other";
+  network: "PartnerStack" | "Impact" | "Reditus" | "Dub" | "Direct" | "Own" | "Other";
   /** Internal only — never rendered to visitors. */
   commission?: { type: "CPA" | "CPL" | "RevShare" | "Custom"; offer: string };
   status: "approved" | "pending" | "not-applied";
@@ -63,16 +64,16 @@ export type UseCase =
   | "us-llc" | "uk-ltd" | "registered-agent" | "compliance"
   | "business-account" | "multi-currency" | "corporate-cards"
   | "receive-payments" | "payouts" | "marketplace-payouts"
-  | "eor" | "payroll" | "contractors"
-  | "bookkeeping" | "invoicing" | "receipts" | "ecommerce-sync" | "vat-tax"
+  | "eor" | "payroll" | "contractors" | "freelancers"
+  | "bookkeeping" | "invoicing" | "receipts" | "ecommerce-sync" | "vat-tax" | "consolidation"
   | "warehousing" | "fulfilment" | "b2b-pallets" | "shipping-labels" | "returns"
-  | "find-buyers" | "trade-data" | "contact-data" | "email-outreach" | "market-research" | "competitor-intel"
+  | "find-buyers" | "trade-data" | "contact-data" | "email-outreach" | "market-research" | "competitor-intel" | "visitor-id"
   | "sales-crm" | "pipeline-automation" | "calling"
-  | "email-marketing" | "sms" | "whatsapp" | "social-dm" | "chatbot"
-  | "ai-voice" | "ai-dubbing" | "ai-presentations" | "ai-ads" | "ai-general"
+  | "email-marketing" | "sms" | "whatsapp" | "social-dm" | "chatbot" | "seo" | "social-media"
+  | "ai-voice" | "ai-dubbing" | "ai-presentations" | "ai-ads" | "ai-general" | "ai-agents" | "meeting-notes"
   | "live-chat" | "helpdesk"
-  | "print-on-demand" | "dropshipping-suppliers" | "multichannel-inventory"
-  | "website" | "project-management" | "password-manager" | "travel";
+  | "print-on-demand" | "dropshipping-suppliers" | "multichannel-inventory" | "price-monitoring"
+  | "website" | "landing-pages" | "localization" | "project-management" | "scheduling" | "e-signature" | "password-manager" | "travel";
 
 export type CompanySize = "solo" | "small" | "mid" | "large";
 export type VerifyLevel = "verified" | "partial" | "pending" | "outdated";

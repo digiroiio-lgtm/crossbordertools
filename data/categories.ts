@@ -11,6 +11,7 @@ export const categories: Category[] = [
   { slug: "crm-sales", name: "CRM & Sales", priority: "P0", need: "crm", description: "Track deals and close more B2B sales." },
   { slug: "ecommerce", name: "E-commerce", priority: "P1", description: "Storefronts, print-on-demand, dropshipping and helpdesk for online sellers." },
   { slug: "marketing-automation", name: "Marketing Automation", priority: "P1", need: "marketing", description: "Email, SMS, WhatsApp and chat automation." },
+  { slug: "seo-social", name: "SEO & Social Media", priority: "P1", description: "Rank on Google and AI search, and schedule social posts." },
   { slug: "ai-tools", name: "AI Business Tools", priority: "P1", need: "ai", description: "AI for voice, presentations, ad creatives and content." },
   { slug: "website-no-code", name: "Website & No-Code", priority: "P1", description: "Build sites and internal apps without developers." },
   { slug: "customer-support", name: "Customer Support", priority: "P1", description: "Live chat, helpdesk and support inboxes." },

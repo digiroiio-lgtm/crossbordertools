@@ -56,6 +56,11 @@ export function parseIntent(raw: string): Intent {
     const i = hits.findIndex((h) => h.uc === "ai-general");
     if (i >= 0) hits.splice(i, 1);
   }
+  // "AI website builder", "AI SEO tool": AI only qualifies the job that was named.
+  if (hits.some((h) => ["website", "landing-pages", "localization", "seo", "social-media"].includes(h.uc))) {
+    const i = hits.findIndex((h) => h.uc === "ai-general");
+    if (i >= 0) hits.splice(i, 1);
+  }
   // "UK company needs X" describes the user's own company, not a request to form one.
   const own = t.match(OWN_COMPANY);
   if (own && !FORM_VERB.test(t)) {
@@ -84,7 +89,11 @@ export function parseIntent(raw: string): Intent {
   }
   for (const [re, n] of GENERIC) {
     const m = t.match(re);
-    if (m?.index !== undefined && !needAt.has(n)) needAt.set(n, m.index);
+    if (m?.index !== undefined && !needAt.has(n)) {
+      // "AI website builder": the AI is how, the website is what.
+      if (n === "ai" && /\bai\b[\s-]+(website|site|landing|seo|social)/.test(t)) continue;
+      needAt.set(n, m.index);
+    }
   }
   const needs = [...needAt.entries()].sort((a, b) => a[1] - b[1]).map(([n]) => n);
 

@@ -1,4 +1,5 @@
 import type { Tool } from "./types";
+import { partnerTools } from "./partner-tools";
 
 /**
  * P0/P1 launch inventory (hand-curated). The full 413-program PartnerStack list
@@ -252,6 +253,8 @@ export const tools: Tool[] = [
     description: "Navan books business travel and manages expenses and corporate cards in one app; free for companies up to 300 employees.",
     bestFor: ["Teams travelling to trade fairs and clients"],
     officialUrl: "https://navan.com", regions: ["GLOBAL"], businessTypes: "all" }),
+  // ── Impact.com, Reditus and Dub Partners programs (data/partner-tools.ts) ──
+  ...partnerTools,
 ];
 
 export const getTool = (slug: string) => tools.find((x) => x.slug === slug);

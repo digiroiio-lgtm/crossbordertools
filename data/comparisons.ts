@@ -13,6 +13,161 @@ export interface Comparison {
 }
 
 export const comparisons: Comparison[] = [
+  // ── Impact / Reditus / Dub tools (checked 2026-12-17) ──
+  {
+    slug: "mailerlite-vs-brevo", a: "mailerlite", b: "brevo",
+    reasons: {
+      a: ["you want a free plan by subscribers (250 subscribers, 2,500 emails a month)", "you also want a simple website and landing pages in the same tool"],
+      b: ["you want a free plan by daily sends (300 emails a day) and room for a big contact list", "you also want SMS and WhatsApp campaigns"],
+    },
+  },
+  {
+    slug: "omnisend-vs-mailerlite", a: "omnisend", b: "mailerlite",
+    reasons: {
+      a: ["you run an online store and want abandoned-cart, product and SMS flows built in", "you sell on Shopify, WooCommerce or BigCommerce"],
+      b: ["you want the cheapest paid plan (from $10.80/month billed annually)", "you send newsletters and need landing pages and a simple website too"],
+    },
+  },
+  {
+    slug: "omnisend-vs-brevo", a: "omnisend", b: "brevo",
+    reasons: {
+      a: ["your business is an online store and you want e-commerce automations out of the box", "you want email and SMS in one store-focused flow builder"],
+      b: ["you want a lower starting price (from $9/month)", "you want WhatsApp campaigns as well as email and SMS"],
+    },
+  },
+  {
+    slug: "hubspot-vs-pipedrive", a: "hubspot", b: "pipedrive",
+    reasons: {
+      a: ["you want a free CRM for up to 2 users to start", "you want live chat, chatbots and marketing tools on the same platform"],
+      b: ["you want a simple, visual sales pipeline (from $14 per user/month billed annually)", "your team only needs deal tracking, not marketing or service tools"],
+    },
+  },
+  {
+    slug: "hubspot-vs-close", a: "hubspot", b: "close",
+    reasons: {
+      a: ["you want to start free and add marketing and service hubs later", "you want website live chat and AI agents connected to the CRM"],
+      b: ["your sales team lives on the phone and needs calling and SMS built in", "you're a solo seller (Solo plan from $9/month billed annually)"],
+    },
+  },
+  {
+    slug: "copper-vs-pipedrive", a: "copper", b: "pipedrive",
+    reasons: {
+      a: ["your team works in Gmail and Google Workspace all day", "you want project tracking after the deal is won"],
+      b: ["you want a lower starting price (from $14 per user/month billed annually)", "you want a visual pipeline with automated follow-up reminders"],
+    },
+  },
+  {
+    slug: "wix-vs-squarespace", a: "wix", b: "squarespace",
+    reasons: {
+      a: ["you want to start on a free plan and upgrade later", "you want flexible drag-and-drop design and bookings on the same site"],
+      b: ["you want polished design templates and a simple editor", "you want a 14-day free trial of the full product before paying (from $19/month billed annually)"],
+    },
+  },
+  {
+    slug: "framer-vs-webflow", a: "framer", b: "webflow",
+    reasons: {
+      a: ["you want a fast, design-led site with a low paid plan (from $10/month)", "you need built-in localization to translate your site"],
+      b: ["you need a powerful CMS for a content-heavy site (CMS from $25/month billed annually)", "you want fine control over layout, interactions and code"],
+    },
+  },
+  {
+    slug: "shopify-vs-wix", a: "shopify", b: "wix",
+    reasons: {
+      a: ["selling online is the main goal and you want to list on Amazon, eBay, TikTok and Google from one catalog", "you expect to grow the store and need many sales apps"],
+      b: ["you mainly need a business website and sell a few products or bookings", "you want to start on a free plan"],
+    },
+  },
+  {
+    slug: "sage-vs-xero", a: "sage", b: "xero",
+    reasons: {
+      a: ["you're a UK business and want accounting with payroll from the same vendor", "you want Making Tax Digital VAT returns from a UK-focused product"],
+      b: ["your company is outside the UK (Sage's UK edition only accepts UK businesses)", "you want 1,000+ app integrations and a tool many accountants already use"],
+    },
+  },
+  {
+    slug: "kick-vs-quickbooks", a: "kick", b: "quickbooks",
+    reasons: {
+      a: ["you're a US company and want AI to categorise transactions for you", "you run several entities and need consolidated books"],
+      b: ["your accountant already works in QuickBooks", "you want a 30-day free trial of the full product"],
+    },
+  },
+  {
+    slug: "remote-vs-deel", a: "remote", b: "deel",
+    reasons: {
+      a: ["you want no setup, onboarding or platform fees and a locked FX rate each billing cycle", "you need contractor payments in 190+ countries and pay only for contractors active that month"],
+      b: ["you want month-to-month terms (Remote's $599 EOR price is on an annual contract)", "you want everything, including contractors from $49 a month, in one HR platform"],
+    },
+  },
+  {
+    slug: "remote-vs-oyster", a: "remote", b: "oyster",
+    reasons: {
+      a: ["you also need global payroll for your own entities (from $19 per employee a month)", "you want misclassification protection for contractors (Contractor Management Plus)"],
+      b: ["you want to try contractors free for 30 days, then $29 a month each", "you're a startup or small team hiring your first people abroad"],
+    },
+  },
+  {
+    slug: "gusto-vs-deel", a: "gusto", b: "deel",
+    reasons: {
+      a: ["your company is registered in the US and runs US payroll (from $49 a month + $6 per person)", "you want US federal and state payroll taxes filed for you"],
+      b: ["your company is outside the US, or you hire employees in other countries through an EOR", "you want EOR and contractors on one platform"],
+    },
+  },
+  {
+    slug: "revolut-business-vs-wise", a: "revolut-business", b: "wise-business",
+    reasons: {
+      a: ["you want corporate cards for an unlimited team and to accept card payments online and in person", "you want accounting sync with Xero, QuickBooks and Sage plus a Business API"],
+      b: ["you don't want a monthly fee (Wise has a one-time set-up fee instead)", "you mainly send and receive international transfers in 40+ currencies"],
+    },
+  },
+  {
+    slug: "revolut-business-vs-airwallex", a: "revolut-business", b: "airwallex",
+    reasons: {
+      a: ["you want to take in-person payments as well as online ones", "your company is registered in the UK, EEA, Switzerland, US, Australia or Singapore"],
+      b: ["you want to start free (Explore plan) and collect in 20+ currencies with local account details", "you sell on several marketplaces and want local collection accounts"],
+    },
+  },
+  {
+    slug: "soldo-vs-revolut-business", a: "soldo", b: "revolut-business",
+    reasons: {
+      a: ["you only need prepaid company cards with per-card rules, alongside your existing bank account", "you want dedicated cards for subscriptions and online ads"],
+      b: ["you want a full multi-currency business account as well as cards", "your company is in the US, where Soldo isn't available"],
+    },
+  },
+  {
+    slug: "zoho-books-vs-xero", a: "zoho-books", b: "xero",
+    reasons: {
+      a: ["you want a free plan to start (1 user plus your accountant)", "you're in the UAE or Germany and want a local edition for FTA tax or e-invoicing"],
+      b: ["your accountant already works in Xero (popular in the UK)", "you want Xero's large app marketplace"],
+    },
+  },
+  {
+    slug: "zoho-books-vs-quickbooks", a: "zoho-books", b: "quickbooks",
+    reasons: {
+      a: ["you want a free plan with invoices, expenses and bank reconciliation", "your company is outside the US and needs a local edition"],
+      b: ["you're a US business and your accountant uses QuickBooks", "you want a 30-day free trial of the full product"],
+    },
+  },
+  {
+    slug: "shopify-vs-square", a: "shopify", b: "square",
+    reasons: {
+      a: ["you mainly sell online and want to list on Amazon, eBay, TikTok and Google from one catalog", "your business isn't in one of Square's 8 card-processing countries"],
+      b: ["you mainly sell in person and want to start free, paying only processing fees", "you want POS, invoices and bookings in one app"],
+    },
+  },
+  {
+    slug: "lovable-vs-webflow", a: "lovable", b: "webflow",
+    reasons: {
+      a: ["you want to build a web app or tool by chatting, with no code", "you want unlimited collaborators on a credit-based plan"],
+      b: ["you want a marketing website with a visual designer and CMS (site plans from $15/month billed annually)", "you want to start free on a webflow.io subdomain"],
+    },
+  },
+  {
+    slug: "miro-vs-clickup", a: "miro", b: "clickup",
+    reasons: {
+      a: ["you plan visually: whiteboards, diagrams and workshops", "you want AI that creates diagrams and prototypes on a shared canvas"],
+      b: ["you want tasks, docs and project tracking in one tool (from $9 per user a month billed annually)", "you run projects day to day rather than plan them"],
+    },
+  },
   { slug: "xero-vs-quickbooks", a: "xero", b: "quickbooks", keyword: { phrase: "xero vs quickbooks", volume: 2400, kd: 56 } },
   { slug: "airwallex-vs-wise", a: "airwallex", b: "wise-business", keyword: { phrase: "airwallex vs wise", volume: 90, kd: 21 } },
   { slug: "wise-vs-payoneer", a: "wise-business", b: "payoneer" },

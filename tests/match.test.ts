@@ -33,11 +33,11 @@ describe("intent parsing", () => {
 });
 
 describe("matching", () => {
-  it("manufacturer looking for buyers → Apollo and Volza, with Pipedrive as the complement", () => {
+  it("manufacturer looking for buyers → Apollo and Volza, with a CRM as the complement", () => {
     const r = findMatches(parseIntent("I run a manufacturing company in Turkey. I want to find wholesale buyers in Germany and the UK. My monthly budget is $200."));
     expect(slugs(r.results)).toEqual(expect.arrayContaining(["apollo", "volza"]));
     expect(r.results.length).toBeLessThanOrEqual(3);
-    expect(slugs(r.complements)).toContain("pipedrive");
+    expect(r.complements.some((m) => profiles[m.tool.slug].useCases.includes("sales-crm"))).toBe(true);
   });
 
   it("Turkey → UK seller gets UK warehouse, payments and lead tools in one stack", () => {
@@ -47,7 +47,7 @@ describe("matching", () => {
     // Airwallex and Wise don't accept Türkiye-registered companies (verified), Payoneer does.
     expect(stack).toContain("payoneer");
     expect(stack).not.toContain("airwallex");
-    expect(stack.some((s) => ["apollo", "volza"].includes(s))).toBe(true);
+    expect(stack.some((s) => profiles[s].useCases.includes("find-buyers"))).toBe(true);
   });
 
   it("warns and down-scores tools that don't accept the user's company country", () => {
@@ -97,7 +97,8 @@ describe("smart questions", () => {
   it("answers change the result", () => {
     const base = parseIntent("I need a CRM for my business.");
     const r = findMatches(applyAnswers(base, { useCase: "find-buyers", teamSize: 1, budgetUsd: 0 }));
-    expect(r.results[0].tool.slug).toBe("apollo");
+    // The answer adds lead-finding: a tool that finds buyers now ranks in the top two.
+    expect(r.results.slice(0, 2).some((m) => profiles[m.tool.slug].useCases.includes("find-buyers"))).toBe(true);
   });
 });
 

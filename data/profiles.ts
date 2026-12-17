@@ -1,4 +1,5 @@
 import type { ToolProfile } from "./types";
+import { partnerProfiles } from "./partner-tools";
 
 /**
  * Matching profiles. Every profile was checked against the provider's own
@@ -231,4 +232,5 @@ export const profiles: Record<string, ToolProfile> = {
     integrations: ["netsuite", "quickbooks", "xero", "sage-intacct", "slack", "bamboohr", "rippling", "workday"], ctaLabel: "Simplify Business Travel", complements: [],
     benefits: ["Book flights, hotels, cars and rail with company policy built in and 24/7 support", "Expense management with receipt capture, per diem, mileage and reimbursements in 45+ countries", "Navan corporate cards issued in USD, GBP and EUR, or link existing Visa, Mastercard or Amex cards", "Syncs expenses to NetSuite, QuickBooks Online, Xero and Sage"], limitations: ["Free Business plan is limited to companies with up to 300 employees; larger firms need an Enterprise quote", "Expense is free only for the first 5 users", "Local-currency cards are limited to supported markets; Navan does not publish a full country list"],
     verification: { features: "verified", countries: "verified", pricing: "verified", integrations: "verified", checkedAt: "2026-12-16", sources: ["https://navan.com/pricing", "https://navan.com/integrations", "https://navan.com/quickbooks-integration", "https://navan.com/product/expense-management", "https://navan.com/product/payments", "https://navan.com/global", "https://navan.com/uk/product/expense-management", "https://navan.com/terms/navan-services-agreement"] } }),
+  ...partnerProfiles,
 };

@@ -1,0 +1,5618 @@
+import type { Tool, ToolProfile } from "./types";
+
+/**
+ * Tools from the Impact.com, Reditus and Dub Partners marketplaces (added 2026-12-17).
+ * Facts come from each vendor's official pages (see verification.sources). `commission`
+ * is internal reference only and never rendered or used in scoring.
+ */
+export const partnerTools: Tool[] = [
+ {
+  "slug": "remote",
+  "name": "Remote",
+  "category": "global-hiring",
+  "network": "Impact",
+  "tagline": "EOR, global payroll and contractor payments in one platform.",
+  "description": "Remote employs staff for you in 90+ countries (EOR), runs payroll where you own entities and pays contractors in 190+ countries, with built-in workflows, AI and Remote Agent.",
+  "bestFor": [
+   "Hiring a first employee abroad without an entity",
+   "Paying contractors worldwide",
+   "Remote-first teams"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://remote.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "10–15% of fees for 12 months"
+  }
+ },
+ {
+  "slug": "upwork",
+  "name": "Upwork",
+  "category": "global-hiring",
+  "network": "Impact",
+  "tagline": "Freelancer marketplace to hire and pay talent worldwide.",
+  "description": "Upwork connects businesses with 18M+ freelancers in 180 countries, with escrow-protected payments and Uma, an AI hiring agent that drafts job posts, invites and shortlists candidates.",
+  "bestFor": [
+   "Hiring freelancers for one-off projects",
+   "Small teams needing on-demand specialists",
+   "Founders outsourcing dev, design or marketing"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.upwork.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "CPA",
+   "offer": "70% of first contract spend, capped"
+  }
+ },
+ {
+  "slug": "gusto",
+  "name": "Gusto",
+  "category": "global-hiring",
+  "network": "Impact",
+  "tagline": "US payroll, benefits and HR for small businesses.",
+  "description": "Gusto runs US payroll with automatic tax filings, benefits and HR, and can pay contractors in 120+ countries. For US-registered businesses with a US bank account.",
+  "bestFor": [
+   "US LLCs and C-corps with US staff",
+   "Founders paying themselves via S corp",
+   "Small US teams with global contractors"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://gusto.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "US"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "CPA",
+   "offer": "$200+ per customer"
+  }
+ },
+ {
+  "slug": "revolut-business",
+  "name": "Revolut Business",
+  "category": "business-banking",
+  "network": "Impact",
+  "tagline": "Multi-currency business account with cards and payments.",
+  "description": "Revolut Business gives UK, EEA, US and other eligible companies multi-currency accounts, corporate cards, transfers and online/in-person payment acceptance in one app.",
+  "bestFor": [
+   "UK and EU companies trading in several currencies",
+   "Ecommerce stores taking card payments",
+   "Teams needing expense cards"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.revolut.com/business",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "UK",
+   "EU",
+   "DE",
+   "US"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "Custom",
+   "offer": "Not published"
+  }
+ },
+ {
+  "slug": "soldo",
+  "name": "Soldo",
+  "category": "business-banking",
+  "network": "Impact",
+  "tagline": "Prepaid company cards and spend management for teams.",
+  "description": "Soldo issues prepaid Mastercard company cards with spending rules, receipt capture (OCR on Plus), approvals and accounting sync for UK and EU/EEA incorporated companies.",
+  "bestFor": [
+   "UK and EU companies controlling team spend",
+   "Paying for ads and subscriptions with dedicated cards",
+   "Finance teams cutting expense admin"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.soldo.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "UK",
+   "EU",
+   "DE"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "CPA",
+   "offer": "£100–£500 per client"
+  }
+ },
+ {
+  "slug": "square",
+  "name": "Square",
+  "category": "international-payments",
+  "network": "Impact",
+  "tagline": "Point of sale and online payments for small businesses.",
+  "description": "Square combines POS, online store, invoicing and bookings with card processing for sellers based in the US, UK, Ireland, France, Spain, Canada, Australia or Japan.",
+  "bestFor": [
+   "Retail and food businesses selling in person and online",
+   "Service businesses taking bookings and invoices",
+   "US and UK small shops"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://squareup.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "US",
+   "UK",
+   "EU"
+  ],
+  "businessTypes": [
+   "ecommerce",
+   "wholesale",
+   "consulting"
+  ],
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "Custom",
+   "offer": "Not published"
+  }
+ },
+ {
+  "slug": "sage",
+  "name": "Sage Accounting",
+  "category": "accounting-tax",
+  "network": "Impact",
+  "tagline": "UK cloud accounting and payroll with Sage Copilot AI.",
+  "description": "Sage Accounting handles invoicing, bank reconciliation, MTD VAT returns and UK payroll for small businesses, with the Sage Copilot AI assistant in every plan.",
+  "bestFor": [
+   "UK limited companies and VAT-registered sole traders",
+   "Small UK teams running payroll",
+   "UK businesses trading in multiple currencies (Plus)"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.sage.com/en-gb/",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "UK"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "Custom",
+   "offer": "Not published"
+  }
+ },
+ {
+  "slug": "bill",
+  "name": "BILL",
+  "category": "accounting-tax",
+  "network": "Impact",
+  "tagline": "AP and AR automation for US businesses.",
+  "description": "BILL automates bills, approvals, vendor payments (incl. international in 100+ currencies) and invoicing for US businesses, with AI agents for W-9 collection and invoice coding.",
+  "bestFor": [
+   "US companies paying many vendors",
+   "Accountants managing client payables",
+   "US firms paying overseas suppliers"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.bill.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "US"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "Custom",
+   "offer": "Not published"
+  }
+ },
+ {
+  "slug": "joiin",
+  "name": "Joiin",
+  "category": "accounting-tax",
+  "network": "Reditus",
+  "tagline": "Multi-entity consolidation and reporting for Xero, QBO and Sage.",
+  "description": "Joiin consolidates several companies' books from Xero, QuickBooks, Sage, Zoho Books and more into group P&L, balance sheet and cash flow, with AI chat, AI agents and MCP.",
+  "bestFor": [
+   "Founders with companies in several countries",
+   "Accountants reporting on group clients",
+   "Groups needing multi-currency consolidation"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.joiin.co",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "40–50% for 12 months"
+  }
+ },
+ {
+  "slug": "zoho-books",
+  "name": "Zoho Books",
+  "category": "accounting-tax",
+  "network": "Other",
+  "tagline": "Online accounting with local editions and Zia AI.",
+  "description": "Zoho Books handles invoicing, bank reconciliation, tax, inventory and multi-currency in country editions (US, UK, DE, UAE and more) plus a global edition, with Zia AI and MCP.",
+  "bestFor": [
+   "Small businesses wanting a free start",
+   "Companies in the UAE, UK, Germany or US needing local tax",
+   "Ecommerce sellers syncing Amazon, Etsy, Shopify"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.zoho.com/books/",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL",
+   "US",
+   "UK",
+   "DE",
+   "AE"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "15–20% for 12 months"
+  }
+ },
+ {
+  "slug": "kick",
+  "name": "Kick",
+  "category": "accounting-tax",
+  "network": "Dub",
+  "tagline": "AI bookkeeping that categorises and reconciles for you.",
+  "description": "Kick is an agentic ledger for US businesses: it auto-categorises transactions, matches receipts and produces P&L and balance sheet, with MCP/CLI access for Claude, ChatGPT and Cursor.",
+  "bestFor": [
+   "US LLC owners doing their own books",
+   "Founders with several US entities",
+   "Accountants managing many clients"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://kick.co",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "US"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "10% for 12 months"
+  }
+ },
+ {
+  "slug": "shopify",
+  "name": "Shopify",
+  "category": "ecommerce",
+  "network": "Impact",
+  "tagline": "All-in-one platform to build and run an online store",
+  "description": "Hosted ecommerce platform for building a store, taking payments and selling on marketplaces and social channels. Every plan includes Sidekick, Shopify's built-in commerce AI assistant.",
+  "bestFor": [
+   "Brands launching a direct-to-consumer store",
+   "Sellers expanding to marketplaces and social channels",
+   "Solo founders who want one hosted platform"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.shopify.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "ecommerce",
+   "dropshipping",
+   "wholesale",
+   "digital-products",
+   "manufacturing"
+  ],
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "CPA",
+   "offer": "Up to $150 per referral"
+  }
+ },
+ {
+  "slug": "pricefy",
+  "name": "Pricefy",
+  "category": "ecommerce",
+  "network": "Reditus",
+  "tagline": "Competitor price monitoring and repricing for online stores",
+  "description": "Tracks competitor prices on websites, Amazon, eBay and Google Shopping, with AI product matching and rule-based or autopilot repricing for ecommerce stores and brands.",
+  "bestFor": [
+   "Online retailers watching competitor prices",
+   "Brands policing MAP/MSRP",
+   "Shopify and WooCommerce stores"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.pricefy.io",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "ecommerce",
+   "wholesale",
+   "dropshipping",
+   "manufacturing"
+  ],
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "30% for 12 months"
+  }
+ },
+ {
+  "slug": "replo",
+  "name": "Replo",
+  "category": "ecommerce",
+  "network": "Dub",
+  "tagline": "AI platform to build store pages, ads and funnels",
+  "description": "AI platform for ecommerce brands to build landing pages and sites, research competitor ads, generate ad variants with matching pages, run A/B tests and ask an AI Analyst about store data.",
+  "bestFor": [
+   "DTC brands running paid ads",
+   "Shopify stores testing landing pages",
+   "Founders launching without a dev team"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.replo.app",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "ecommerce",
+   "dropshipping",
+   "digital-products",
+   "agency"
+  ],
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "Up to 50% for 12 months"
+  }
+ },
+ {
+  "slug": "hubspot",
+  "name": "HubSpot",
+  "category": "crm-sales",
+  "network": "Impact",
+  "tagline": "Free CRM with sales tools and AI agents",
+  "description": "CRM platform with a free CRM and paid Sales Hub for pipelines, calling, sequences and forecasting. AI includes Breeze Assistant plus Prospecting, Customer and Data agents.",
+  "bestFor": [
+   "Small teams starting with a free CRM",
+   "Growing sales teams needing automation",
+   "Companies wanting marketing and sales in one place"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.hubspot.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "30% for up to 12 months"
+  }
+ },
+ {
+  "slug": "woodpecker",
+  "name": "Woodpecker",
+  "category": "crm-sales",
+  "network": "Reditus",
+  "tagline": "Cold email and LinkedIn outreach with built-in deliverability",
+  "description": "Cold email platform with free warm-up, inbox rotation, email verification and Lead Finder, plus LinkedIn steps. AI features include an AI email writer and AI interest-level detection on replies.",
+  "bestFor": [
+   "B2B teams sending cold email",
+   "Lead-gen agencies managing clients",
+   "Founders doing their own outbound"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://woodpecker.co",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "saas",
+   "agency",
+   "consulting",
+   "import-export",
+   "wholesale",
+   "manufacturing"
+  ],
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "20% lifetime"
+  }
+ },
+ {
+  "slug": "salesflow",
+  "name": "Salesflow",
+  "category": "crm-sales",
+  "network": "Reditus",
+  "tagline": "LinkedIn and email outreach automation for sales teams",
+  "description": "Cloud-based LinkedIn and email outreach tool with condition-based sequences, a unified inbox and HubSpot sync, for sales teams, startups, agencies and recruiters.",
+  "bestFor": [
+   "B2B sales teams prospecting on LinkedIn",
+   "Lead-gen agencies (white-label)",
+   "Recruiters sourcing candidates"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://salesflow.io",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "saas",
+   "agency",
+   "consulting",
+   "freelancing"
+  ],
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "30% for 12 months"
+  }
+ },
+ {
+  "slug": "nocrm",
+  "name": "noCRM.io",
+  "category": "crm-sales",
+  "network": "Reditus",
+  "tagline": "Simple lead management CRM for salespeople",
+  "description": "Lead-focused sales CRM with visual pipelines, follow-up reminders, quotes and invoices, WhatsApp and VoIP integrations, and an MCP connection so ChatGPT, Claude or Gemini can work with your leads.",
+  "bestFor": [
+   "Small sales teams that dislike heavy CRMs",
+   "Solo salespeople managing one pipeline",
+   "European companies wanting EU hosting"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.nocrm.io",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "EU",
+   "UK",
+   "US"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "30% for 12 months"
+  }
+ },
+ {
+  "slug": "copper",
+  "name": "Copper",
+  "category": "crm-sales",
+  "network": "Dub",
+  "tagline": "CRM built to work inside Google Workspace",
+  "description": "Relationship CRM that runs inside Gmail and Google Calendar for service businesses such as agencies and consultancies, with an AI email template generator and AI email rewriter.",
+  "bestFor": [
+   "Teams that live in Google Workspace",
+   "Agencies and consulting firms",
+   "Small service businesses"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.copper.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "agency",
+   "consulting",
+   "saas",
+   "freelancing"
+  ],
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "15% for 12 months"
+  }
+ },
+ {
+  "slug": "scaledmail",
+  "name": "ScaledMail",
+  "category": "crm-sales",
+  "network": "Dub",
+  "tagline": "Managed mailboxes and domains for cold email",
+  "description": "Managed cold email infrastructure: sets up Google Workspace, Microsoft Outlook and SMTP mailboxes with domains, SPF/DKIM/DMARC and IP rotation within 48 hours, ready for your sequencer.",
+  "bestFor": [
+   "Agencies sending cold email at volume",
+   "Outbound teams scaling sending",
+   "Teams using Instantly or Smartlead"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.scaledmail.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "agency",
+   "saas",
+   "consulting"
+  ],
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "10% for 12 months"
+  }
+ },
+ {
+  "slug": "snitcher",
+  "name": "Snitcher",
+  "category": "trade-intelligence",
+  "network": "Reditus",
+  "tagline": "See which companies visit your website",
+  "description": "B2B website visitor identification that names visiting companies, reveals contacts, runs AI account research and pushes leads to your CRM or outreach tool.",
+  "bestFor": [
+   "B2B sites with inbound traffic",
+   "Sales teams prioritising warm accounts",
+   "Marketers running ABM"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://snitcher.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "saas",
+   "agency",
+   "consulting",
+   "manufacturing",
+   "wholesale",
+   "import-export"
+  ],
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "15–20% up to 18 months"
+  }
+ },
+ {
+  "slug": "hunter",
+  "name": "Hunter",
+  "category": "trade-intelligence",
+  "network": "Other",
+  "tagline": "Find and verify professional email addresses",
+  "description": "Email finder and verifier with a B2B lead database, AI Assistant for building lead lists, AI Writing Assistant and cold email sequences, for teams doing outreach.",
+  "bestFor": [
+   "Founders finding B2B contacts",
+   "Sales and marketing teams doing outreach",
+   "Exporters looking for buyer emails"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://hunter.io",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "30% for 12 months"
+  }
+ },
+ {
+  "slug": "snov-io",
+  "name": "Snov.io",
+  "category": "trade-intelligence",
+  "network": "Other",
+  "tagline": "B2B email finder, verifier and cold outreach in one platform",
+  "description": "Snov.io finds and verifies B2B emails, then runs multichannel email and LinkedIn sequences with warm-up, a sales CRM, an AI Assistant, AI email writer and AI reply analysis.",
+  "bestFor": [
+   "Exporters finding B2B buyers abroad",
+   "Small sales teams running cold email",
+   "Agencies doing lead generation"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://snov.io",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "import-export",
+   "wholesale",
+   "saas",
+   "agency",
+   "consulting",
+   "manufacturing"
+  ],
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "40% lifetime"
+  }
+ },
+ {
+  "slug": "omnisend",
+  "name": "Omnisend",
+  "category": "marketing-automation",
+  "network": "Impact",
+  "tagline": "Email and SMS marketing built for ecommerce stores",
+  "description": "Omnisend runs ecommerce email, SMS and web push with pre-built automations, pop-ups and segmentation; Omnisend Agent adds AI forms, chat, product recommendations and send-time optimisation.",
+  "bestFor": [
+   "Shopify and WooCommerce stores",
+   "DTC brands selling internationally",
+   "Store owners moving off Klaviyo"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.omnisend.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "ecommerce",
+   "dropshipping",
+   "digital-products"
+  ],
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "20% for 24 months"
+  }
+ },
+ {
+  "slug": "rapidmail",
+  "name": "rapidmail",
+  "category": "marketing-automation",
+  "network": "Reditus",
+  "tagline": "GDPR-compliant newsletter software hosted in Germany",
+  "description": "rapidmail is a simple German newsletter tool with servers in Germany, double opt-in and shop plugins; AI features suggest subject lines and plan a year of mailing ideas.",
+  "bestFor": [
+   "German and EU businesses needing GDPR compliance",
+   "Small teams sending simple newsletters",
+   "Shopware and WooCommerce shops"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.rapidmail.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "DE",
+   "EU"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "30% for 12 months"
+  }
+ },
+ {
+  "slug": "mailerlite",
+  "name": "MailerLite",
+  "category": "marketing-automation",
+  "network": "Other",
+  "tagline": "Affordable email marketing, landing pages and websites",
+  "description": "MailerLite combines email campaigns, automations, landing pages, websites and digital product sales; HeyLite Intelligence adds an AI writing assistant, AI landing page builder and smart sending.",
+  "bestFor": [
+   "Small businesses starting email marketing",
+   "Creators selling digital products",
+   "EU/UK companies wanting an Irish contracting entity"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.mailerlite.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "30% lifetime"
+  }
+ },
+ {
+  "slug": "privy",
+  "name": "Privy",
+  "category": "marketing-automation",
+  "network": "Dub",
+  "tagline": "Pop-ups, email and SMS for small online stores",
+  "description": "Privy combines website pop-ups and sign-up displays with email and SMS campaigns and automations for Shopify, BigCommerce and Wix stores, with unlimited email sends.",
+  "bestFor": [
+   "Shopify stores growing their list",
+   "Small DTC brands",
+   "Stores needing pop-ups plus email in one tool"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.privy.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "US",
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "ecommerce",
+   "dropshipping"
+  ],
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "15–20% for 12 months"
+  }
+ },
+ {
+  "slug": "beehiiv",
+  "name": "beehiiv",
+  "category": "marketing-automation",
+  "network": "Dub",
+  "tagline": "Newsletter platform with website, ads and paid subscriptions",
+  "description": "beehiiv runs newsletters, a website and podcasts with an ad network, paid subscriptions (0% take rate) and a recommendation network; AI includes an in-editor writer, AI website builder and beehiiv Agent.",
+  "bestFor": [
+   "Founders building an audience newsletter",
+   "Creators monetising content",
+   "B2B brands publishing industry news"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.beehiiv.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "digital-products",
+   "saas",
+   "agency",
+   "consulting",
+   "freelancing"
+  ],
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "50% for 12 months"
+  }
+ },
+ {
+  "slug": "heyy",
+  "name": "Heyy",
+  "category": "marketing-automation",
+  "network": "Dub",
+  "tagline": "AI employees for WhatsApp, Instagram and web chat",
+  "description": "Heyy deploys AI employees that answer, sell and support across WhatsApp, Instagram, Messenger, web chat and email (plus SMS and voice), with a shared inbox, campaigns and mini-CRM.",
+  "bestFor": [
+   "Businesses selling over WhatsApp and Instagram",
+   "E-commerce support teams",
+   "Clinics and real-estate lead handling"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://heyy.io",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "50% lifetime"
+  }
+ },
+ {
+  "slug": "semrush",
+  "name": "Semrush",
+  "category": "seo-social",
+  "network": "Impact",
+  "tagline": "All-in-one SEO, competitor research and AI search visibility",
+  "description": "Semrush covers keyword research, site audits, backlinks, rank tracking and competitor traffic, plus AI Visibility tracking of how your brand appears in ChatGPT, Perplexity, Gemini and Google AI.",
+  "bestFor": [
+   "Teams entering new markets via search",
+   "Agencies running SEO for clients",
+   "Founders checking competitors' traffic"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.semrush.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "CPA",
+   "offer": "$100–$300 per sale + $10 per trial"
+  }
+ },
+ {
+  "slug": "hootsuite",
+  "name": "Hootsuite",
+  "category": "seo-social",
+  "network": "Impact",
+  "tagline": "Social media scheduling, inbox, listening and analytics",
+  "description": "Hootsuite schedules and analyses posts across social networks, with a unified inbox, social listening and Wisdom AI for captions, hashtags, listening summaries and smart replies.",
+  "bestFor": [
+   "Marketing teams managing many brands",
+   "Agencies needing approvals and reporting",
+   "Brands that need social listening"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.hootsuite.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "20% of first month"
+  }
+ },
+ {
+  "slug": "search-atlas",
+  "name": "Search Atlas",
+  "category": "seo-social",
+  "network": "Reditus",
+  "tagline": "AI SEO platform that deploys fixes for you with OTTO",
+  "description": "Search Atlas is an SEO suite whose OTTO SEO agent deploys on-page and technical fixes, schema and internal links to your live site, plus rank tracking, local SEO/GBP tools and LLM visibility tracking.",
+  "bestFor": [
+   "SEO agencies managing client sites",
+   "Small teams without developers",
+   "Local businesses managing Google Business Profiles"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://searchatlas.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "30% lifetime"
+  }
+ },
+ {
+  "slug": "buffer",
+  "name": "Buffer",
+  "category": "seo-social",
+  "network": "Dub",
+  "tagline": "Simple social media scheduling with a free plan",
+  "description": "Buffer schedules posts to 11 networks including Instagram, LinkedIn, TikTok and Google Business Profile, with analytics, a comment inbox and an unlimited AI Assistant to write and repurpose posts.",
+  "bestFor": [
+   "Solo founders and small teams",
+   "Brands posting in several markets",
+   "Budget-conscious social schedulers"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://buffer.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "25% for 12 months"
+  }
+ },
+ {
+  "slug": "wix",
+  "name": "Wix",
+  "category": "website-no-code",
+  "network": "Impact",
+  "tagline": "AI and drag-and-drop website builder with hosting and ecommerce",
+  "description": "Wix builds a website from a single AI prompt or a template, with hosting, domains, online store, bookings and marketing tools. AI agents and tools are built in.",
+  "bestFor": [
+   "Small businesses needing a full site fast",
+   "Service businesses taking bookings",
+   "First online store"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.wix.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "CPA",
+   "offer": "Not published"
+  }
+ },
+ {
+  "slug": "squarespace",
+  "name": "Squarespace",
+  "category": "website-no-code",
+  "network": "Impact",
+  "tagline": "Designer website builder with built-in selling and AI tools",
+  "description": "Squarespace offers designer templates, hosting, an online store, payments and built-in AI tools, plus AI Visibility tracking of your brand in AI search. For brands and service businesses.",
+  "bestFor": [
+   "Design-led brands",
+   "Service businesses selling online",
+   "Creators selling memberships"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.squarespace.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "CPA",
+   "offer": "$100–$200 per subscription"
+  }
+ },
+ {
+  "slug": "lovable",
+  "name": "Lovable",
+  "category": "website-no-code",
+  "network": "Impact",
+  "tagline": "AI app and website builder: describe it in chat, it writes the code",
+  "description": "Lovable is an AI software engineer: chat to build websites and web apps, with hosting (Cloud), AI features in your app and connectors to Slack, HubSpot, Notion and more. You own the code.",
+  "bestFor": [
+   "Founders prototyping a SaaS or internal tool",
+   "Non-technical teams building web apps",
+   "Agencies shipping MVPs"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://lovable.dev",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "saas",
+   "agency",
+   "digital-products",
+   "consulting",
+   "freelancing"
+  ],
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "CPA",
+   "offer": "Up to $450 per subscriber"
+  }
+ },
+ {
+  "slug": "leadpages",
+  "name": "Leadpages",
+  "category": "website-no-code",
+  "network": "Reditus",
+  "tagline": "AI landing page builder with A/B testing and lead enrichment",
+  "description": "Leadpages builds landing pages, sites and blogs with an AI editor, then adds A/B testing, Smart Traffic AI routing, heatmaps and visitor lead enrichment on higher plans. Unlimited traffic.",
+  "bestFor": [
+   "Marketers running paid ad campaigns",
+   "Small teams doing conversion optimisation",
+   "Agencies with many landing pages"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.leadpages.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "20% for 12 months"
+  }
+ },
+ {
+  "slug": "clonable",
+  "name": "Clonable",
+  "category": "website-no-code",
+  "network": "Reditus",
+  "tagline": "AI website translation and multi-country site cloning",
+  "description": "Clonable translates your website into 142+ languages with AI and keeps language clones synced, with hreflang, translated URLs and XML product feeds. Works with WordPress, Shopify, WooCommerce, Magento.",
+  "bestFor": [
+   "Online stores entering new countries",
+   "B2B sites going multilingual",
+   "Agencies localising client sites"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.clonable.net",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "EU",
+   "DE",
+   "UK",
+   "TR",
+   "US",
+   "AE",
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "ecommerce",
+   "wholesale",
+   "import-export",
+   "manufacturing",
+   "saas",
+   "agency"
+  ],
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "20–25% lifetime"
+  }
+ },
+ {
+  "slug": "geo-targetly",
+  "name": "Geo Targetly",
+  "category": "website-no-code",
+  "network": "Reditus",
+  "tagline": "Geo redirects, geo content and geo blocking for any website",
+  "description": "Geo Targetly redirects visitors, swaps content and prices, blocks traffic (incl. VPN/proxy) and shows region-specific cookie banners by visitor country, state or city. One script, any CMS.",
+  "bestFor": [
+   "Brands with country-specific stores or domains",
+   "Ecommerce showing local prices",
+   "Agencies managing many client sites"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://geotargetly.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "20% lifetime"
+  }
+ },
+ {
+  "slug": "framer",
+  "name": "Framer",
+  "category": "website-no-code",
+  "network": "Dub",
+  "tagline": "Design-first website builder with CMS, AI agents and localization",
+  "description": "Framer is a visual website builder with CMS, hosting, AI agents, built-in localization (translation locales) and A/B testing add-ons. Popular with startups, designers and agencies.",
+  "bestFor": [
+   "Startup marketing sites",
+   "Designers and agencies",
+   "Teams needing multilingual sites"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.framer.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "saas",
+   "agency",
+   "freelancing",
+   "digital-products",
+   "consulting"
+  ],
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "50% for 12 months"
+  }
+ },
+ {
+  "slug": "durable",
+  "name": "Durable",
+  "category": "website-no-code",
+  "network": "Dub",
+  "tagline": "AI business builder: website, CRM, bookings and SEO agents",
+  "description": "Durable generates a website in about 30 seconds and adds a CRM, online bookings, reviews and AI agents that write blogs, reply to leads and handle SEO and GEO for AI search.",
+  "bestFor": [
+   "Local service businesses",
+   "Solo consultants and coaches",
+   "Freelancers needing a site fast"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://durable.co",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "consulting",
+   "freelancing",
+   "agency"
+  ],
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "30% for 12 months"
+  }
+ },
+ {
+  "slug": "fillout",
+  "name": "Fillout",
+  "category": "website-no-code",
+  "network": "Dub",
+  "tagline": "Form builder with payments, scheduling and workflows",
+  "description": "Fillout builds forms, surveys and quizzes with payments, scheduling, PDF generation, e-signatures and workflows, plus an AI form agent. Unlimited forms and seats, even on the free plan.",
+  "bestFor": [
+   "Lead capture and onboarding forms",
+   "Teams using Airtable or Notion",
+   "Order and quote request forms"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.fillout.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "30% for 12 months"
+  }
+ },
+ {
+  "slug": "termly",
+  "name": "Termly",
+  "category": "security-compliance",
+  "network": "Impact",
+  "tagline": "Privacy policy generator and cookie consent banner",
+  "description": "Termly generates privacy, cookie and other legal policies and runs a cookie consent banner with cookie scans, script auto-blocking, Google Consent Mode v2 and IAB TCF for GDPR and US laws.",
+  "bestFor": [
+   "Small sites needing GDPR cookie consent",
+   "Online stores selling to EU, UK and US",
+   "Agencies managing client compliance"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://termly.io",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "35%"
+  }
+ },
+ {
+  "slug": "papermark",
+  "name": "Papermark",
+  "category": "security-compliance",
+  "network": "Dub",
+  "tagline": "Secure document sharing and virtual data rooms with analytics",
+  "description": "Papermark is an open-source DocSend alternative for sharing pitch decks and running data rooms, with page-by-page analytics, NDAs, watermarks and custom domains. For founders and deal teams.",
+  "bestFor": [
+   "Startups fundraising",
+   "M&A and due diligence teams",
+   "Sending sales proposals"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.papermark.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "saas",
+   "consulting",
+   "agency",
+   "import-export",
+   "manufacturing"
+  ],
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "20% for 12 months"
+  }
+ },
+ {
+  "slug": "edesk",
+  "name": "eDesk",
+  "category": "customer-support",
+  "network": "Reditus",
+  "tagline": "AI helpdesk built for marketplace and online-store sellers",
+  "description": "eDesk pulls Amazon, eBay, TikTok Shop, web-store and social messages into one inbox with order data, plus an AI Agent billed at $0.99 per resolved ticket and AI translation.",
+  "bestFor": [
+   "Multi-marketplace sellers",
+   "Ecommerce support teams",
+   "Brands selling across EU marketplaces"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.edesk.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "ecommerce",
+   "dropshipping",
+   "wholesale"
+  ],
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "20% for 12 months"
+  }
+ },
+ {
+  "slug": "algomo",
+  "name": "Algomo",
+  "category": "customer-support",
+  "network": "Reditus",
+  "tagline": "AI support and sales agents that answer from your live website",
+  "description": "Algomo runs multilingual AI agents for support, sales and in-app help that read your live site, act on stock, orders and bookings, and work on web chat, WhatsApp, Instagram and email.",
+  "bestFor": [
+   "Online stores and SaaS wanting an AI agent",
+   "Small teams with no developers",
+   "UK/EU firms needing GDPR and EU hosting"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.algomo.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "25–40% for 36 months"
+  }
+ },
+ {
+  "slug": "omnimind",
+  "name": "Omnimind",
+  "category": "customer-support",
+  "network": "Reditus",
+  "tagline": "No-code AI chatbot agents plus AI tables for lead research",
+  "description": "Omnimind builds no-code AI chatbots trained on your docs for websites and WhatsApp, plus Omnitables, where each AI column researches, enriches leads and drafts outreach.",
+  "bestFor": [
+   "Small teams building a support bot",
+   "Agencies wanting white-label chatbots",
+   "Sales teams enriching lead lists"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://omnimind.ai",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "30% lifetime"
+  }
+ },
+ {
+  "slug": "chatbase",
+  "name": "Chatbase",
+  "category": "customer-support",
+  "network": "Dub",
+  "tagline": "AI support agents trained on your data, with helpdesk and voice",
+  "description": "Chatbase builds AI agents trained on your docs that answer on your site, WhatsApp, Instagram and Messenger, take actions, handle voice calls and include a ticketing inbox.",
+  "bestFor": [
+   "SaaS and online stores",
+   "Teams replacing seat-priced helpdesks",
+   "Businesses adding AI voice support"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.chatbase.co",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "Up to 30% for 12 months"
+  }
+ },
+ {
+  "slug": "weav",
+  "name": "Weav",
+  "category": "customer-support",
+  "network": "Dub",
+  "tagline": "AI agents and unified inbox that learn from your site",
+  "description": "Weav trains AI agents on your website and docs to resolve customer questions on chat, email and WhatsApp, with a shared inbox, chatbots, knowledge base and Shopify order tools.",
+  "bestFor": [
+   "Founder-led online stores",
+   "Small support teams",
+   "Shopify merchants"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://weav.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "ecommerce",
+   "saas",
+   "digital-products",
+   "dropshipping"
+  ],
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "30% for 24 months"
+  }
+ },
+ {
+  "slug": "watermelon",
+  "name": "Watermelon",
+  "category": "customer-support",
+  "network": "Dub",
+  "tagline": "Dutch AI customer service platform with chat, WhatsApp and calls",
+  "description": "Watermelon automates support with multilingual AI agents on web chat, email, WhatsApp, Instagram, Messenger and phone, with a shared inbox, actions and expert setup.",
+  "bestFor": [
+   "EU ecommerce brands",
+   "Teams wanting done-for-you AI setup",
+   "Businesses adding an AI phone agent"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://watermelon.ai",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "EU",
+   "UK",
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "ecommerce",
+   "saas",
+   "wholesale"
+  ],
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "25% for 12 months"
+  }
+ },
+ {
+  "slug": "sintra",
+  "name": "Sintra",
+  "category": "ai-tools",
+  "network": "Impact",
+  "tagline": "A team of 12 AI helpers for social, email, SEO and support",
+  "description": "Sintra gives small businesses 12+ AI employees (social media, email, SEO, support, sales, ecommerce, data) that use your Brain AI knowledge and connected apps in 100+ languages.",
+  "bestFor": [
+   "Solo founders",
+   "Small online businesses",
+   "Marketers on a tight budget"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://sintra.ai",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "30–50% first sale + 15% renewals"
+  }
+ },
+ {
+  "slug": "lindy",
+  "name": "Lindy",
+  "category": "ai-tools",
+  "network": "Dub",
+  "tagline": "AI teammate for inbox, meetings and workflows in Slack",
+  "description": "Lindy is an AI teammate that manages inboxes, drafts replies in your voice, records meeting notes, schedules meetings and runs routines across 3,000+ apps, with approvals.",
+  "bestFor": [
+   "Busy founders",
+   "Slack-based teams",
+   "Sales and ops teams automating admin"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.lindy.ai",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "20% for 12 months"
+  }
+ },
+ {
+  "slug": "viktor",
+  "name": "Viktor",
+  "category": "ai-tools",
+  "network": "Dub",
+  "tagline": "AI employee in Slack or Teams that does work across your tools",
+  "description": "Viktor is an AI employee in Slack, Microsoft Teams and email that logs into 9,800+ tools to run outreach, update CRMs, build reports, ship internal apps and run automations.",
+  "bestFor": [
+   "Startups living in Slack",
+   "Ops and revenue teams",
+   "Founders wanting no per-seat AI"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.viktor.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "15–20% for 12 months"
+  }
+ },
+ {
+  "slug": "marblism",
+  "name": "Marblism",
+  "category": "ai-tools",
+  "network": "Dub",
+  "tagline": "AI employees for inbox, social, leads, SEO, calls and website",
+  "description": "Marblism gives small businesses AI employees: Eva (inbox and meetings), Sonny (social), Stan (lead gen), Penny (SEO), Rachel (AI receptionist), Walter (website) and Linda (legal).",
+  "bestFor": [
+   "Solo founders and local businesses",
+   "Small service firms",
+   "Teams wanting an AI receptionist"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.marblism.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "US",
+   "UK",
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "30% lifetime"
+  }
+ },
+ {
+  "slug": "julius",
+  "name": "Julius",
+  "category": "ai-tools",
+  "network": "Dub",
+  "tagline": "AI workspace for data analysis, charts and reports",
+  "description": "Julius is an AI workspace that analyses spreadsheets and databases, builds charts, reports and presentations, and runs research agents. It connects to Google Drive, Snowflake, BigQuery and Postgres.",
+  "bestFor": [
+   "Founders analysing sales data",
+   "Teams without a data analyst",
+   "Consultants building client reports"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://julius.ai",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "50% for 12 months"
+  }
+ },
+ {
+  "slug": "fyxer",
+  "name": "Fyxer",
+  "category": "ai-tools",
+  "network": "Dub",
+  "tagline": "AI assistant that sorts your inbox and takes meeting notes",
+  "description": "Fyxer works inside Gmail and Outlook to label email, draft replies in your tone and record meetings with notes and follow-ups. Built for client-facing teams.",
+  "bestFor": [
+   "Busy founders with full inboxes",
+   "Client-facing agencies and consultancies",
+   "Sales and client services teams"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.fyxer.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "agency",
+   "consulting",
+   "saas",
+   "freelancing"
+  ],
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "20–30% for 12 months"
+  }
+ },
+ {
+  "slug": "superscale",
+  "name": "Superscale",
+  "category": "ai-tools",
+  "network": "Dub",
+  "tagline": "AI ad creative and media buying inside Claude and ChatGPT",
+  "description": "Superscale adds an AI marketing team to Claude, ChatGPT and Grok: it researches competitors' ads, makes static and video ads from your product photos and drafts Meta and Google Ads changes.",
+  "bestFor": [
+   "Ecommerce brands running Meta ads",
+   "Small marketing teams",
+   "Agencies managing several brands"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://superscale.ai",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "ecommerce",
+   "dropshipping",
+   "agency",
+   "digital-products"
+  ],
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "Up to 25% for 12 months"
+  }
+ },
+ {
+  "slug": "miro",
+  "name": "Miro",
+  "category": "productivity",
+  "network": "Reditus",
+  "tagline": "AI-powered online whiteboard for team collaboration",
+  "description": "Miro is a visual workspace for brainstorming, diagrams, roadmaps and workshops, with AI that generates diagrams, summaries, prototypes and slides, plus AI workflows and agents.",
+  "bestFor": [
+   "Remote and cross-border teams",
+   "Product and strategy planning",
+   "Agencies running client workshops"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://miro.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "30% for 12 months"
+  }
+ },
+ {
+  "slug": "superhuman",
+  "name": "Superhuman",
+  "category": "productivity",
+  "network": "Dub",
+  "tagline": "AI email, writing and docs suite (Superhuman Mail, Grammarly)",
+  "description": "Superhuman is a suite of Superhuman Mail, Grammarly, Docs and the Go AI agent. AI triages your inbox, drafts replies in your voice, fixes writing and translates across apps.",
+  "bestFor": [
+   "Founders handling heavy email",
+   "Sales teams using HubSpot or Salesforce",
+   "Teams writing in English as a second language"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://superhuman.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "35% for 12 months"
+  }
+ },
+ {
+  "slug": "granola",
+  "name": "Granola",
+  "category": "productivity",
+  "network": "Dub",
+  "tagline": "Bot-free AI meeting notes for any call",
+  "description": "Granola captures meeting audio from your device (no bot joins), turns your rough notes into full AI notes, and lets you chat across all past meetings. Works with Zoom, Meet, Teams and in-person.",
+  "bestFor": [
+   "Founders on back-to-back calls",
+   "Sales and investor meetings",
+   "Consultants and agencies"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.granola.ai",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "CPL",
+   "offer": "$20 per activated user"
+  }
+ },
+ {
+  "slug": "cal-com",
+  "name": "Cal.com",
+  "category": "productivity",
+  "network": "Dub",
+  "tagline": "Open-source scheduling, free for individuals",
+  "description": "Cal.com gives you booking links that sync with your calendars, take Stripe or PayPal payments and send reminders. Teams add round-robin, routing forms and booking analytics.",
+  "bestFor": [
+   "Freelancers and consultants",
+   "Sales teams booking demos",
+   "Teams across time zones"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://cal.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "20% for 12 months"
+  }
+ },
+ {
+  "slug": "signnow",
+  "name": "signNow",
+  "category": "productivity",
+  "network": "Impact",
+  "tagline": "Low-cost e-signatures with unlimited users",
+  "description": "signNow (by airSlate) lets teams send documents for legally binding e-signature, reuse templates, bulk send and collect payments, with unlimited users on every plan.",
+  "bestFor": [
+   "Small teams sending contracts",
+   "Businesses on a tight budget",
+   "Salesforce and NetSuite users"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.signnow.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "CPA",
+   "offer": "$40–$1,000 per sale"
+  }
+ },
+ {
+  "slug": "signeasy",
+  "name": "Signeasy",
+  "category": "productivity",
+  "network": "Reditus",
+  "tagline": "Simple e-signatures with AI contract summaries",
+  "description": "Signeasy lets you sign and send documents from web, mobile, Google Workspace and Microsoft apps, with templates, reminders, AI contract summaries and an MCP for Claude and ChatGPT.",
+  "bestFor": [
+   "Sole proprietors and freelancers",
+   "Small teams on Google Workspace or Microsoft 365",
+   "HR and sales teams"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://signeasy.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "25% for 12 months"
+  }
+ },
+ {
+  "slug": "oneflow",
+  "name": "Oneflow",
+  "category": "productivity",
+  "network": "Reditus",
+  "tagline": "Contract management with e-signing and AI review",
+  "description": "Oneflow is a Swedish contract platform: create interactive contracts, approve, e-sign (incl. EU eIDs) and track renewals, with AI writing, summary, extraction and risk review.",
+  "bestFor": [
+   "European sales and HR teams",
+   "Companies with many recurring contracts",
+   "HubSpot and Salesforce users"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://oneflow.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "EU",
+   "DE",
+   "UK",
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-17",
+  "commission": {
+   "type": "RevShare",
+   "offer": "20% for 12 months"
+  }
+ }
+];
+
+export const partnerProfiles: Record<string, ToolProfile> = {
+ "remote": {
+  "useCases": [
+   "eor",
+   "contractors",
+   "payroll",
+   "freelancers",
+   "compliance"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 19,
+   "note": "Global payroll from $19/employee/month; contractors from $29/month each; EOR from $599 per employee/month (annual contract); no platform or setup fee"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "quickbooks",
+   "xero",
+   "netsuite",
+   "bamboohr",
+   "greenhouse",
+   "slack",
+   "zapier",
+   "workday"
+  ],
+  "benefits": [
+   "EOR lets you hire in 90+ countries without opening a local company.",
+   "Contractor Management onboards and pays contractors in 190+ countries and you only pay for contractors active that month.",
+   "No setup, onboarding or platform fees on any plan, and the FX rate is locked for each monthly billing cycle.",
+   "Contractor Management Plus adds up to $100,000 misclassification indemnity per contractor."
+  ],
+  "limitations": [
+   "EOR starts at $599 per employee/month on annual contracts, which is expensive for very small teams.",
+   "Remote may ask for a refundable reserve payment for some employment obligations.",
+   "Companies in comprehensively sanctioned territories (e.g. Cuba, Iran, North Korea, Russia, Belarus, Syria) cannot use it."
+  ],
+  "ctaLabel": "See Remote Pricing",
+  "complements": [
+   "revolut-business",
+   "xero",
+   "quickbooks"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://remote.com/pricing",
+    "https://remote.com/global-hr/integrations-for-customers",
+    "https://support.remote.com/pricing/client-pricing-and-billing/does-my-companys-location-matter",
+    "https://remote.com/policy/terms-of-use",
+    "https://remote.com/country-explorer"
+   ]
+  }
+ },
+ "upwork": {
+  "useCases": [
+   "freelancers",
+   "contractors",
+   "payouts",
+   "ai-agents"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "no-monthly-fee",
+   "note": "Free to join; Basic charges a 5% client fee per payment plus a $0.99–$14.99 contract initiation fee; Business Plus 10% fee"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 3,
+  "integrations": [],
+  "benefits": [
+   "No upfront cost: you pay a 5% fee only when you pay a freelancer on the Basic plan.",
+   "Escrow-protected payments and dispute support mean you only pay for approved work.",
+   "Uma, Upwork's AI hiring agent, writes job posts, invites top candidates and builds shortlists in under 6 hours.",
+   "Every freelancer's identity and location is verified before you connect."
+  ],
+  "limitations": [
+   "Fees add up: 5% (Basic) or 10% (Business Plus) on every payment plus per-contract initiation fees.",
+   "30-day payment terms are only for US companies on Business Plus.",
+   "Not available to businesses in Russia, Belarus, Iran, North Korea, Cuba, Syria or occupied regions of Ukraine."
+  ],
+  "ctaLabel": "Post a Job Free",
+  "complements": [
+   "remote",
+   "revolut-business",
+   "zoho-books"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.upwork.com/pricing",
+    "https://support.upwork.com/hc/en-us/articles/211067778-Who-s-eligible-to-join-and-use-Upwork"
+   ]
+  }
+ },
+ "gusto": {
+  "useCases": [
+   "payroll",
+   "contractors",
+   "compliance",
+   "us-llc"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 49,
+   "note": "From $49/month + $6 per person (Simple, one state); Plus $80/month + $12/person; global contractor payments as add-on"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "quickbooks",
+   "xero",
+   "asana",
+   "box",
+   "ashby"
+  ],
+  "benefits": [
+   "Unlimited payroll runs with federal and state tax filings and payments handled for you.",
+   "Pay contractors in 120+ countries with no monthly per-contractor fee.",
+   "Add-ons cover health benefits, 401(k), workers' comp and state tax registration in one place.",
+   "Optional LLC formation ($179) and Delaware C-corp incorporation ($399) bundles."
+  ],
+  "limitations": [
+   "Only for businesses registered in the US with a US checking account; non-US companies cannot sign up.",
+   "Per-person fees and paid add-ons (next-day pay, priority support) raise the real monthly cost.",
+   "Multi-state payroll needs the Plus plan or higher."
+  ],
+  "ctaLabel": "See Gusto Plans",
+  "complements": [
+   "quickbooks",
+   "kick",
+   "bill"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://gusto.com/product/pricing",
+    "https://gusto.com/legal/terms/payroll",
+    "https://gusto.com/legal/terms",
+    "https://support.gusto.com/article/106622315100000/manage-company-bank-account-details-for-admins",
+    "https://gusto.com/integrations",
+    "https://gusto.com/product/integrations/qbo",
+    "https://gusto.com/product/integrations/xero"
+   ]
+  },
+  "notForCompaniesIn": [
+   "TR",
+   "UK",
+   "EU",
+   "DE",
+   "AE"
+  ]
+ },
+ "revolut-business": {
+  "useCases": [
+   "business-account",
+   "multi-currency",
+   "corporate-cards",
+   "receive-payments",
+   "invoicing",
+   "payouts"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "note": "UK: from £10/month (Basic); Grow £30/month, Scale £90/month; Enterprise custom; processing fees extra"
+  },
+  "ease": 5,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "xero",
+   "quickbooks",
+   "sage",
+   "shopify",
+   "woocommerce",
+   "slack",
+   "zapier",
+   "gmail"
+  ],
+  "benefits": [
+   "Hold and exchange multiple currencies, with an interbank-rate allowance each month on every plan.",
+   "Unlimited team members and corporate cards that spend in 150+ currencies.",
+   "Accept online and in-person payments with Revolut Pay, payment links, invoices and ecommerce plugins.",
+   "Syncs with Xero, QuickBooks and Sage, and offers a Business API on Grow plans and above."
+  ],
+  "limitations": [
+   "Only for companies registered with a physical presence in supported countries (UK, EEA, Switzerland, US, Australia, Singapore); Turkey and UAE companies cannot open an account.",
+   "FX over the plan allowance costs 0.6%, and 1% outside market hours.",
+   "Prices differ by country; the UK plan prices shown are in GBP."
+  ],
+  "ctaLabel": "Open a Revolut Business Account",
+  "complements": [
+   "xero",
+   "remote",
+   "joiin"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.revolut.com/en-GB/business/business-account-plans/",
+    "https://help.revolut.com/en-US/business/help/setting-up-an-account/is-my-business-eligible/where-is-revolut-business-available/",
+    "https://www.revolut.com/business/integrations/"
+   ]
+  },
+  "notForCompaniesIn": [
+   "TR",
+   "AE"
+  ]
+ },
+ "soldo": {
+  "useCases": [
+   "corporate-cards",
+   "receipts",
+   "multi-currency",
+   "bookkeeping"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "note": "From £27/month + VAT (Standard: 1 wallet, 3 users, 3 cards); Plus £39/month + VAT; Unlimited on request; 30-day free trial"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 3,
+  "integrations": [
+   "xero",
+   "quickbooks",
+   "sage",
+   "netsuite",
+   "datev"
+  ],
+  "benefits": [
+   "Give staff physical or virtual prepaid cards with per-card rules and limits.",
+   "Dedicated cards for subscriptions and online ads keep recurring spend separate.",
+   "Capture receipts in the mobile app, with OCR matching on the Plus plan.",
+   "Exports automatically to Xero, QuickBooks, Sage Intacct, DATEV and more."
+  ],
+  "limitations": [
+   "Only incorporated companies in the UK or EU/EEA can sign up; sole traders and US, Turkey or UAE companies cannot.",
+   "Not a bank account: it works alongside your main business account, and card issuance and cash withdrawals cost extra.",
+   "Wallets hold only EUR, GBP and USD."
+  ],
+  "ctaLabel": "Start Free Trial",
+  "complements": [
+   "xero",
+   "revolut-business",
+   "sage"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.soldo.com/en-gb/pricing/",
+    "https://support.soldo.com/hc/en-gb/articles/115004245733-In-which-countries-is-Soldo-available",
+    "https://www.soldo.com/wp-content/uploads/2025/08/SoldoBusinessAccountTC-ROE-v.1.12.pdf",
+    "https://www.soldo.com/en-gb/questions/"
+   ]
+  },
+  "notForCompaniesIn": [
+   "US",
+   "TR",
+   "AE"
+  ]
+ },
+ "square": {
+  "useCases": [
+   "receive-payments",
+   "invoicing",
+   "ecommerce-sync",
+   "website",
+   "scheduling",
+   "multichannel-inventory"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 49,
+   "note": "US: Square Free $0/month + 2.6% + 15¢ in person or 3.3% + 30¢ online; Plus from $49/month per location"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 3,
+  "integrations": [
+   "woocommerce",
+   "wix",
+   "shippo",
+   "quickbooks",
+   "xero"
+  ],
+  "benefits": [
+   "Start free and pay only processing fees on each payment.",
+   "One app covers POS, online store, invoices, bookings and inventory.",
+   "Customers from anywhere can pay a supported seller online or by invoice.",
+   "App Marketplace connects WooCommerce, Wix, Shippo and accounting tools."
+  ],
+  "limitations": [
+   "Card processing only for sellers based in the US, Canada, UK, Ireland, France, Spain, Australia and Japan; companies in Turkey, Germany or the UAE cannot use it.",
+   "Cross-border card-present payments are not supported: you take cards only in the country of your account.",
+   "Loyalty, marketing and lower fees need paid plans per location."
+  ],
+  "ctaLabel": "Get Started Free",
+  "complements": [
+   "zoho-books",
+   "sage",
+   "shopify"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://squareup.com/us/en/pricing",
+    "https://developer.squareup.com/docs/international-development",
+    "https://squareup.com/us/en/app-marketplace"
+   ]
+  },
+  "notForCompaniesIn": [
+   "TR",
+   "DE",
+   "AE"
+  ]
+ },
+ "sage": {
+  "useCases": [
+   "bookkeeping",
+   "vat-tax",
+   "invoicing",
+   "payroll",
+   "receipts"
+  ],
+  "companySizes": [
+   "solo",
+   "small"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "note": "From £20/month excl. VAT (Start, 1 user, after 1 month free); Standard £43, Plus £59; payroll £1.85 per extra employee"
+  },
+  "ease": 4,
+  "scalability": 3,
+  "support": 4,
+  "integrations": [
+   "stripe",
+   "square",
+   "zapier",
+   "shopify",
+   "woocommerce",
+   "amazon"
+  ],
+  "benefits": [
+   "Sage Copilot AI drafts payment reminders, flags VAT mistakes and unusual pay in every plan.",
+   "Making Tax Digital-ready VAT returns and PAYE submissions to HMRC.",
+   "Payroll is included, with self-serve payslips and an employee app.",
+   "Plus plan adds multi-currency banking and inventory management."
+  ],
+  "limitations": [
+   "Built for UK tax (HMRC, MTD, CIS); not a fit for companies registered in Turkey, the UAE or the US.",
+   "Receipt capture is not in Start and is capped per plan (30 or 100, then £0.20 each).",
+   "Marketplace links like Shopify and Amazon run through Zapier or A2X, not native sync."
+  ],
+  "ctaLabel": "Try Sage Free for 1 Month",
+  "complements": [
+   "joiin",
+   "soldo",
+   "revolut-business"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.sage.com/en-gb/sage-business-cloud/accounting/pricing/",
+    "https://www.sage.com/en-gb/sage-business-cloud/sage-accounting/",
+    "https://www.sage.com/en-gb/industry/e-commerce/",
+    "https://uk-marketplace.sage.com/en-gb/listing",
+    "https://help.sbc.sage.com/Region-select.html",
+    "https://www.sage.com/en-gb/legal/terms-and-conditions/terms-and-conditions-of-supply/",
+    "https://www.sage.com/en-gb/-/media/files/sagedotcom/uk/documents/pdf/sage-business-cloud-accounting-terms-and-conditions.pdf"
+   ]
+  },
+  "notForCompaniesIn": [
+   "TR",
+   "US",
+   "EU",
+   "DE",
+   "AE"
+  ]
+ },
+ "bill": {
+  "useCases": [
+   "invoicing",
+   "payouts",
+   "bookkeeping",
+   "receive-payments",
+   "ai-agents"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 49,
+   "note": "From $49 per user/month (Essentials); Team $65, Corporate $89; Enterprise custom"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 3,
+  "integrations": [
+   "quickbooks",
+   "xero",
+   "netsuite"
+  ],
+  "benefits": [
+   "Pay vendors by ACH, virtual card, card or international wire in 100+ currencies to 130+ countries.",
+   "W-9 Agent collects and checks vendor tax forms; Invoice Coding Agent codes multi-line bills (Team and up).",
+   "Automatic two-way sync with QuickBooks and Xero from the Team plan.",
+   "Approval workflows, recurring invoices and payment reminders in one place."
+  ],
+  "limitations": [
+   "Only for organisations that reside in the US (separate Canadian accounts exist); companies in the UK, EU, Turkey or UAE cannot sign up.",
+   "Per-user pricing gets expensive for larger teams.",
+   "Essentials has no automatic accounting sync, only CSV import/export."
+  ],
+  "ctaLabel": "See BILL Pricing",
+  "complements": [
+   "quickbooks",
+   "gusto",
+   "zoho-books"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.bill.com/product/pricing",
+    "https://www.bill.com/legal/terms-of-service",
+    "https://billcom.my.site.com/direct/s/article/360036537851"
+   ]
+  },
+  "notForCompaniesIn": [
+   "TR",
+   "UK",
+   "EU",
+   "DE",
+   "AE"
+  ]
+ },
+ "joiin": {
+  "useCases": [
+   "consolidation",
+   "bookkeeping",
+   "multi-currency"
+  ],
+  "companySizes": [
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 28,
+   "note": "From $28/month for 1 company (Core, billed annually at $336) or $35 monthly; £25 / €33 monthly; 14-day free trial, no card"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "xero",
+   "quickbooks",
+   "sage",
+   "zoho-books",
+   "stripe",
+   "zapier"
+  ],
+  "benefits": [
+   "Combines entities in different currencies with chart-of-accounts mapping and intercompany eliminations.",
+   "Unlimited users, reports and clients on every plan.",
+   "Joiin Intelligence adds AI chat and summaries; Pro and Max add AI agents and forecasting.",
+   "MCP lets you connect Joiin data to Claude, ChatGPT and other AI tools."
+  ],
+  "limitations": [
+   "Reporting layer only: you still need accounting software for each company.",
+   "Core supports a single reporting currency; multi-currency reporting needs Pro.",
+   "Stripe, Excel add-in and API/Zapier need Pro or Max."
+  ],
+  "ctaLabel": "Start Free Trial",
+  "complements": [
+   "xero",
+   "zoho-books",
+   "sage"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.joiin.co/pricing",
+    "https://www.joiin.co/",
+    "https://www.joiin.co/terms-of-use/",
+    "https://www.joiin.co/pricing/"
+   ]
+  }
+ },
+ "zoho-books": {
+  "useCases": [
+   "bookkeeping",
+   "invoicing",
+   "vat-tax",
+   "receipts",
+   "multi-currency",
+   "ecommerce-sync"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 15,
+   "note": "Free plan (1 user + accountant); paid from $15/org/month (Standard, billed annually) or $20 monthly; 14-day free trial"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "stripe",
+   "paypal",
+   "square",
+   "shopify",
+   "amazon",
+   "slack",
+   "zapier",
+   "whatsapp"
+  ],
+  "benefits": [
+   "Free plan covers invoices, expenses, bank reconciliation and 50+ reports.",
+   "Ask Zia answers questions in plain English, flags anomalies and categorises bank statements; MCP connects AI agents.",
+   "Local editions handle UK MTD, UAE FTA corporate tax and German e-invoicing; a global edition covers other countries.",
+   "Elite plan syncs inventory with Amazon, Etsy, eBay and Shopify."
+  ],
+  "limitations": [
+   "Country, base currency and time zone cannot be changed once an edition is chosen.",
+   "Multi-currency and inventory need the Professional plan or higher.",
+   "Some features vary by country edition."
+  ],
+  "ctaLabel": "Try Zoho Books Free",
+  "complements": [
+   "joiin",
+   "square",
+   "revolut-business"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.zoho.com/us/books/pricing/",
+    "https://www.zoho.com/us/books/pricing/pricing-comparison.html",
+    "https://www.zoho.com/us/books/accounting-software/ai-in-accounting/",
+    "https://www.zoho.com/us/books/accounting-software-features/",
+    "https://www.zoho.com/us/books/help/settings/integrations.html",
+    "https://www.zoho.com/blog/books/expanding-financial-horizons-zoho-books-new-features.html",
+    "https://www.zoho.com/us/books/kb/general/different-country-edition.html"
+   ]
+  }
+ },
+ "kick": {
+  "useCases": [
+   "bookkeeping",
+   "receipts",
+   "consolidation",
+   "ai-agents",
+   "invoicing"
+  ],
+  "companySizes": [
+   "solo",
+   "small"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 40,
+   "note": "Free plan (250 transactions/year); paid from $40/month (Basic, $480 billed annually); Plus $100/month"
+  },
+  "ease": 5,
+  "scalability": 3,
+  "support": 3,
+  "integrations": [
+   "stripe",
+   "paypal",
+   "mercury",
+   "plaid",
+   "ramp",
+   "gusto"
+  ],
+  "benefits": [
+   "Auto-categorises transactions and matches receipts on every plan, including free.",
+   "MCP and CLI give Claude, ChatGPT or Cursor read/write access, with approvals before changes are written.",
+   "Plus and Advanced add multi-entity books, AR/AP automation and consolidation.",
+   "SOC 2 Type II audited, with undo history and period locks."
+  ],
+  "limitations": [
+   "Built for US-tax-paying businesses; data is hosted in the US and non-US companies are not a fit.",
+   "Free plan is capped at 250 categorised transactions per year.",
+   "Consolidation and revenue recognition need the $300/month Advanced plan."
+  ],
+  "ctaLabel": "Start Free",
+  "complements": [
+   "gusto",
+   "bill",
+   "joiin"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://kick.co/pricing",
+    "https://www.kick.co/",
+    "https://www.kick.co/kick-intro",
+    "https://www.kick.co/terms"
+   ]
+  },
+  "notForCompaniesIn": [
+   "TR",
+   "UK",
+   "EU",
+   "DE",
+   "AE"
+  ]
+ },
+ "shopify": {
+  "useCases": [
+   "website",
+   "receive-payments",
+   "multichannel-inventory"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 29,
+   "note": "From $29/month (Basic, billed annually; $39 billed monthly); 3-day free trial, then $1/month for 3 months; card fees from 2.9% + 30¢"
+  },
+  "ease": 5,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "amazon",
+   "ebay",
+   "walmart",
+   "etsy",
+   "tiktok",
+   "instagram",
+   "facebook",
+   "google"
+  ],
+  "benefits": [
+   "Sidekick commerce AI is included with every plan and can write product copy, edit photos and take actions in your admin",
+   "Sell through Amazon, Walmart, eBay, TikTok, Instagram, YouTube and Google from one product catalog",
+   "Plans scale from Basic for solo founders to Plus for complex businesses",
+   "Built-in checkout with Shopify Payments in 40+ countries, including the UK, US, Germany, EU states and the UAE"
+  ],
+  "limitations": [
+   "Shopify Payments is not available to Turkey-registered businesses, so they need a third-party gateway, which adds a 2% transaction fee on Basic",
+   "Online card rates start at 2.9% + 30¢, plus 1% on international cards",
+   "Shopify does not support business involving Cuba, Iran, North Korea, Syria or occupied regions of Ukraine"
+  ],
+  "ctaLabel": "Start Free Trial",
+  "complements": [
+   "pricefy",
+   "replo",
+   "omnisend"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.shopify.com/pricing",
+    "https://www.shopify.com/sidekick",
+    "https://www.shopify.com/channels",
+    "https://help.shopify.com/en/manual/compliance/legal/unsupported-countries-and-regions",
+    "https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries",
+    "https://www.shopify.com/legal/terms"
+   ]
+  }
+ },
+ "pricefy": {
+  "useCases": [
+   "price-monitoring",
+   "competitor-intel"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 37,
+   "note": "Free plan (50 SKUs, 5 competitors); paid from $37/month (Starter, billed annually; $49 billed monthly)"
+  },
+  "ease": 4,
+  "scalability": 3,
+  "support": 3,
+  "integrations": [
+   "shopify",
+   "woocommerce",
+   "magento",
+   "bigcommerce",
+   "prestashop",
+   "wix",
+   "amazon",
+   "slack"
+  ],
+  "benefits": [
+   "AI product matching links your catalog to competitor listings even when barcodes are missing",
+   "Free-forever plan for up to 50 products, no credit card needed",
+   "Dynamic repricing from the Pro plan and autopilot repricing on Business",
+   "MAP/MSRP monitoring flags retailers selling below your set price"
+  ],
+  "limitations": [
+   "Starter covers only 100 SKUs; 2,000 SKUs needs the Pro plan ($99/month)",
+   "Repricing and MAP monitoring are not on the Free or Starter plans",
+   "Prices update daily, not in real time"
+  ],
+  "ctaLabel": "Try Pricefy Free",
+  "complements": [
+   "shopify",
+   "replo"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.pricefy.io/pricing",
+    "https://www.pricefy.io"
+   ]
+  }
+ },
+ "replo": {
+  "useCases": [
+   "landing-pages",
+   "website",
+   "ai-ads",
+   "competitor-intel",
+   "ai-agents"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 99,
+   "note": "Free plan (one-time usage); paid from $99/month (Starter, billed annually); 14-day money-back guarantee"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 3,
+  "integrations": [
+   "shopify",
+   "woocommerce",
+   "bigcommerce",
+   "wix",
+   "stripe",
+   "klaviyo",
+   "meta",
+   "slack"
+  ],
+  "benefits": [
+   "Builds pages from a Figma file, PDF, ad, screenshot or live URL",
+   "Ad Research lets you browse live ads by brand and create your own version",
+   "Works with 30+ store platforms, from Shopify to WooCommerce, or sells through its own checkout",
+   "AI Analyst answers questions about your store numbers"
+  ],
+  "limitations": [
+   "The free plan is one-time usage to try the product",
+   "Paid plans start at $99/month billed annually; monthly prices are not published",
+   "Usage is capped per plan; extra credits cost more"
+  ],
+  "ctaLabel": "Try Replo Free",
+  "complements": [
+   "shopify",
+   "pricefy",
+   "omnisend"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.replo.app/pricing",
+    "https://www.replo.app"
+   ]
+  }
+ },
+ "hubspot": {
+  "useCases": [
+   "sales-crm",
+   "pipeline-automation",
+   "calling",
+   "live-chat",
+   "chatbot",
+   "ai-agents"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 20,
+   "note": "Free CRM (up to 2 users); Sales Hub Starter $20/seat/month billed monthly, or from $7/seat/month billed annually (new-customer discount)"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "gmail",
+   "shopify",
+   "slack",
+   "zapier",
+   "mailchimp",
+   "asana",
+   "intercom",
+   "google-ads"
+  ],
+  "benefits": [
+   "Free CRM for up to 2 users with 1,000 contacts, no credit card needed",
+   "Breeze Assistant in the free CRM researches companies, preps calls and summarises records",
+   "Starter adds calling (500 minutes), task queues, Agent Builder and the Prospecting agent",
+   "2,000+ apps in the HubSpot Marketplace"
+  ],
+  "limitations": [
+   "Professional starts at $90/seat/month and needs a $1,500 one-time onboarding fee",
+   "Sequences and lead scoring need Professional or higher",
+   "AI agents use HubSpot Credits; extra credits cost $0.01 each"
+  ],
+  "ctaLabel": "Try HubSpot Free",
+  "complements": [
+   "hunter",
+   "snitcher",
+   "woodpecker"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.hubspot.com/pricing/sales",
+    "https://www.hubspot.com/pricing/sales/starter",
+    "https://www.hubspot.com/products/crm",
+    "https://legal.hubspot.com/acceptable-use",
+    "https://legal.hubspot.com/terms-of-service",
+    "https://legal.hubspot.com/jst-europe"
+   ]
+  }
+ },
+ "woodpecker": {
+  "useCases": [
+   "email-outreach",
+   "contact-data"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 26,
+   "note": "From $39/month for 5,000 emails sent (billed monthly) or $312/year; 14-day free trial; LinkedIn $29/month per account; integrations/API add-on $20/month"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "hubspot",
+   "pipedrive",
+   "zoho",
+   "zapier",
+   "calendly",
+   "google-sheets",
+   "clay",
+   "hunter"
+  ],
+  "benefits": [
+   "Unlimited email accounts, team members and email verification on every plan",
+   "Free warm-up, inbox rotation and deliverability monitoring built in",
+   "AI email writer and AI sorting of replies by interest level",
+   "EU company (Poland) stating GDPR compliance"
+  ],
+  "limitations": [
+   "Integrations, API and webhooks are a paid add-on ($20/month)",
+   "LinkedIn outreach costs extra per connected LinkedIn account",
+   "Unused email-sending allowance does not roll over"
+  ],
+  "ctaLabel": "Start Free Trial",
+  "complements": [
+   "hunter",
+   "scaledmail",
+   "pipedrive"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://woodpecker.co/pricing/",
+    "https://woodpecker.co/pricing.md",
+    "https://woodpecker.co/help-center/en/articles/8592253-billing-metrics",
+    "https://woodpecker.co/terms-of-service/"
+   ]
+  }
+ },
+ "salesflow": {
+  "useCases": [
+   "social-dm",
+   "email-outreach"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 99,
+   "note": "From $99/seat/month (Basic, 1+ seat); lower per-seat rates from 5+ seats; 15% off for 6 months or 30% off for 12 months; 7-day free trial, no card needed"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "hubspot",
+   "linkedin-sales-navigator",
+   "zapier"
+  ],
+  "benefits": [
+   "Sequences adapt to connection status, email availability and engagement",
+   "One inbox for LinkedIn and Sales Navigator conversations",
+   "Native HubSpot sync and Zapier for other CRMs",
+   "White-label and API access for agencies"
+  ],
+  "limitations": [
+   "Single-seat Basic plan costs $99/seat/month; the cheapest per-seat rates need 50–100+ seats and an annual commitment",
+   "No built-in AI writing features are described on official pages",
+   "Salesflow is not affiliated with LinkedIn, so LinkedIn's own rules still apply to your account"
+  ],
+  "ctaLabel": "Start Free Trial",
+  "complements": [
+   "hubspot",
+   "hunter"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://salesflow.io/pricing",
+    "https://salesflow.io"
+   ]
+  }
+ },
+ "nocrm": {
+  "useCases": [
+   "sales-crm",
+   "pipeline-automation",
+   "whatsapp",
+   "invoicing"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription"
+  },
+  "ease": 5,
+  "scalability": 3,
+  "support": 4,
+  "integrations": [
+   "zapier",
+   "aircall",
+   "justcall",
+   "cloudtalk",
+   "whatsapp"
+  ],
+  "benefits": [
+   "15-day free trial, no card needed; 30 days if you add payment details",
+   "Developed and hosted in the EU and GDPR-compliant",
+   "MCP included in every plan to connect ChatGPT, Claude or Gemini",
+   "Quotes and invoices from the Expert plan"
+  ],
+  "limitations": [
+   "Starter is limited to 500 leads in one pipeline",
+   "WhatsApp, VoIP, two-way email sync and automations need the top Dream plan",
+   "20% VAT applies to French companies and EU businesses without a VAT number"
+  ],
+  "ctaLabel": "Start Free Trial",
+  "complements": [
+   "hunter",
+   "woodpecker"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "partial",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.nocrm.io/pricing",
+    "https://help.nocrm.io/en/articles/85-choose-an-edition-and-a-payment-method"
+   ]
+  }
+ },
+ "copper": {
+  "useCases": [
+   "sales-crm",
+   "pipeline-automation",
+   "project-management"
+  ],
+  "companySizes": [
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 23,
+   "note": "From $23/seat/month (Basic, billed annually; $29 billed monthly); 14-day free trial, no card needed"
+  },
+  "ease": 5,
+  "scalability": 3,
+  "support": 4,
+  "integrations": [
+   "gmail",
+   "google-calendar",
+   "google-sheets",
+   "zapier",
+   "mailchimp",
+   "quickbooks",
+   "slack",
+   "docusign"
+  ],
+  "benefits": [
+   "Chrome extension puts the CRM inside Gmail and Google Calendar",
+   "Tracks sales pipelines and client projects in one place",
+   "AI email template generator and AI email rewriter",
+   "Multi-currency reporting on the Business plan"
+  ],
+  "limitations": [
+   "Basic is capped at 2,500 contacts",
+   "Workflow automation, bulk email and integrations start on Professional ($59/seat/month annually)",
+   "Best suited to Google Workspace users"
+  ],
+  "ctaLabel": "Start Free Trial",
+  "complements": [
+   "hunter",
+   "woodpecker"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.copper.com/pricing",
+    "https://www.copper.com",
+    "https://www.copper.com/terms",
+    "https://support.copper.com/en/articles/8823471-managing-your-billing-and-invoices",
+    "https://www.copper.com/resources/copper-releases-international-features"
+   ]
+  }
+ },
+ "scaledmail": {
+  "useCases": [
+   "email-outreach"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "usage",
+   "fromMonthlyUsd": 3.5,
+   "note": "Usage-based: Google Workspace from $3.50/mailbox/month; Outlook $50/domain/month (25 mailboxes); SMTP $3.75/domain/month"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "instantly",
+   "smartlead",
+   "lemlist",
+   "apollo",
+   "clay",
+   "saleshandy",
+   "emailbison",
+   "plusvibe"
+  ],
+  "benefits": [
+   "Domains, DNS authentication and mailboxes set up for you within 48 hours",
+   "Mix Google, Outlook and SMTP mailboxes in one package",
+   "Dedicated Slack support channel for every customer",
+   "Works with major sequencers such as Instantly, Smartlead and lemlist"
+  ],
+  "limitations": [
+   "It is infrastructure only: you still need a separate sequencer to send and warm up",
+   "Reporting is a paid add-on per mailbox or domain",
+   "Costs grow with volume; about $400–$500/month for 2,000 emails a day"
+  ],
+  "ctaLabel": "Build Your Mail Setup",
+  "complements": [
+   "woodpecker",
+   "hunter"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.scaledmail.com/pricing",
+    "https://www.scaledmail.com"
+   ]
+  }
+ },
+ "snitcher": {
+  "useCases": [
+   "visitor-id",
+   "contact-data"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 49,
+   "note": "From $49/month (Starter, 600 companies/year, billed annually; monthly billing costs more); 14-day free trial, no card needed"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "hubspot",
+   "salesforce",
+   "pipedrive",
+   "zoho",
+   "close",
+   "apollo",
+   "slack",
+   "zapier"
+  ],
+  "benefits": [
+   "Identifies companies worldwide, with customers in 50+ countries",
+   "Email and phone reveal plus AI research fields on accounts",
+   "Syncs to HubSpot, Salesforce, Pipedrive and other CRMs",
+   "Data processed and stored in the EU (Frankfurt), ISO 27001 certified"
+  ],
+  "limitations": [
+   "No free plan, only a 14-day trial",
+   "Automatic CRM sync, contact reveal and Zapier need Scale ($199/month)",
+   "Price rises with the number of companies identified"
+  ],
+  "ctaLabel": "Start Free Trial",
+  "complements": [
+   "hubspot",
+   "pipedrive",
+   "apollo"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://snitcher.com/pricing",
+    "https://www.snitcher.com/faq",
+    "https://help.snitcher.com/en/articles/1421738-where-can-i-find-snitcher-s-plans-pricing"
+   ]
+  }
+ },
+ "hunter": {
+  "useCases": [
+   "contact-data",
+   "email-outreach"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 34,
+   "note": "Free plan (50 credits/month); paid from $34/month (Starter, billed annually; $49 billed monthly)"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "hubspot",
+   "salesforce",
+   "pipedrive",
+   "zoho",
+   "gmail",
+   "outlook",
+   "google-sheets",
+   "zapier"
+  ],
+  "benefits": [
+   "Free plan with 50 credits a month and unlimited team members",
+   "AI Assistant builds lead lists from a plain-English description",
+   "Auto-verified emails, lead enrichment and signals like funding and hiring",
+   "Connects to major CRMs plus an MCP for Claude and ChatGPT"
+  ],
+  "limitations": [
+   "Monthly credits do not roll over",
+   "Free plan connects only one email account for sequences",
+   "Paid plans in India are only for businesses"
+  ],
+  "ctaLabel": "Try Hunter Free",
+  "complements": [
+   "woodpecker",
+   "hubspot",
+   "copper"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://hunter.io/pricing",
+    "https://hunter.io/integrations",
+    "https://hunter.io/terms-of-service",
+    "https://help.hunter.io/en/articles/6732175-how-payment-works-on-hunter",
+    "https://help.hunter.io/en/articles/11131690-pricing-plans-and-feature-faqs"
+   ]
+  }
+ },
+ "snov-io": {
+  "useCases": [
+   "contact-data",
+   "email-outreach",
+   "sales-crm",
+   "pipeline-automation"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 36.75,
+   "note": "Free trial plan (50 credits, 100 recipients); paid from $36.75/month (Starter, billed annually; $49 monthly)"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "hubspot",
+   "pipedrive",
+   "salesforce",
+   "zoho-crm",
+   "zapier",
+   "make",
+   "slack",
+   "gmail"
+  ],
+  "benefits": [
+   "Every plan includes unlimited team seats, senders, follow-ups and email warm-ups.",
+   "One credit pool covers prospect search, email finding and 7-tier email verification.",
+   "Built-in AI writes personalised emails and LinkedIn messages and scores reply sentiment.",
+   "Two-way HubSpot and Pipedrive sync plus Zapier, Make and n8n connections."
+  ],
+  "limitations": [
+   "LinkedIn automation needs a separate slot at $69/month per account.",
+   "The free trial plan is small: 50 credits and 100 recipients a month.",
+   "Data from trial accounts is deleted after 90 days if you do not upgrade."
+  ],
+  "ctaLabel": "Try Snov.io Free",
+  "complements": [
+   "pipedrive",
+   "hubspot",
+   "apollo"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://snov.io/pricing",
+    "https://snov.io/terms-and-conditions",
+    "https://snov.io/integrations"
+   ]
+  }
+ },
+ "omnisend": {
+  "useCases": [
+   "email-marketing",
+   "sms",
+   "ecommerce-sync",
+   "landing-pages"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 16,
+   "note": "Free plan (250 contacts, 500 emails/month); paid from $16/month (Standard, billed monthly; intro offer $11.20/month for first 3 months paid upfront)"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "shopify",
+   "woocommerce",
+   "bigcommerce",
+   "wix",
+   "wordpress",
+   "prestashop",
+   "ecwid",
+   "zapier"
+  ],
+  "benefits": [
+   "One-click store connections for Shopify, WooCommerce, BigCommerce, Wix and more.",
+   "Pre-built ecommerce automations, segmentation, A/B tests, pop-ups and landing pages even on the free plan.",
+   "SMS is priced per message by country, from $0.007 on the Pro plan.",
+   "Terms grant access worldwide and 24/7 support is listed on every plan, including free."
+  ],
+  "limitations": [
+   "The free plan has no SMS and caps you at 250 contacts and 500 emails a month.",
+   "The advertised $11.20 Standard price is an intro offer that needs 3 months paid upfront.",
+   "Full AI tools (Agent Pro) are only on the Pro plan, from $59/month."
+  ],
+  "ctaLabel": "Try Omnisend Free",
+  "complements": [
+   "shopify",
+   "privy",
+   "gorgias"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.omnisend.com/pricing/",
+    "https://www.omnisend.com/terms-of-use/",
+    "https://support.omnisend.com/en/articles/2888766-supported-ecommerce-integrations-in-omnisend",
+    "https://app.omnisend.com/apps/collections"
+   ]
+  }
+ },
+ "rapidmail": {
+  "useCases": [
+   "email-marketing",
+   "ecommerce-sync"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "note": "From €15/month (Essential, 500 contacts, monthly, excl. VAT); pay-as-you-go €20 per send; first campaign to 2,000 recipients free"
+  },
+  "ease": 5,
+  "scalability": 3,
+  "support": 4,
+  "integrations": [
+   "woocommerce",
+   "shopware"
+  ],
+  "benefits": [
+   "Servers run only in Germany, with double opt-in and an EU-GDPR-compliant setup.",
+   "Monthly plans cancel monthly, and a pay-per-send option suits occasional senders.",
+   "Your first campaign can go to up to 2,000 recipients free.",
+   "AI subject-line suggestions and an AI mailing planner help with copy and ideas."
+  ],
+  "limitations": [
+   "Only for businesses: the terms exclude consumers.",
+   "Few native integrations (Shopware and WooCommerce); other systems need the API.",
+   "The Essential plan has no A/B tests, scheduled sends or shop integration, and only 1 automation."
+  ],
+  "ctaLabel": "Start Free on rapidmail",
+  "complements": [
+   "termly",
+   "fillout"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.rapidmail.com/pricing",
+    "https://www.rapidmail.com/terms-and-conditions",
+    "https://www.rapidmail.com/de/funktionen/integrationen",
+    "https://help.rapidmail.de/de/articles/24-ki-funktionen-und-datenschutz-was-passiert-mit-ihren-daten",
+    "https://help.rapidmail.de/de/articles/213-tipps-zur-nutzung-des-rapidmail-ki-versandplaners"
+   ]
+  }
+ },
+ "mailerlite": {
+  "useCases": [
+   "email-marketing",
+   "landing-pages",
+   "ecommerce-sync"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 10.8,
+   "note": "Free plan (250 subscribers, 2,500 emails/month); paid from $10.80/month (Comfort, billed annually; $12 monthly)"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "shopify",
+   "woocommerce",
+   "wordpress",
+   "stripe",
+   "zapier",
+   "canva"
+  ],
+  "benefits": [
+   "Every paid plan gets the full feature set; you pay more only for list size and sending.",
+   "Free plan includes automations, a website, a landing page and signup forms.",
+   "AI writing assistant, subject line generator and smart sending are on paid plans.",
+   "EEA, UK and Swiss customers contract with MailerLite Limited in Ireland."
+  ],
+  "limitations": [
+   "Sending pauses on the free plan once you pass 250 subscribers or 2,500 emails a month.",
+   "Not available to companies registered in countries sanctioned by the US, UK, EU or UN.",
+   "The free plan has knowledge-base support only, and only Power gets live chat."
+  ],
+  "ctaLabel": "Try MailerLite Free",
+  "complements": [
+   "shopify",
+   "fillout",
+   "cal-com"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.mailerlite.com/pricing",
+    "https://www.mailerlite.com/pricing.md",
+    "https://www.mailerlite.com/llms.txt",
+    "https://www.mailerlite.com/help/plan-and-billing",
+    "https://www.mailerlite.com/legal/terms-of-service"
+   ]
+  }
+ },
+ "privy": {
+  "useCases": [
+   "email-marketing",
+   "sms",
+   "ecommerce-sync"
+  ],
+  "companySizes": [
+   "solo",
+   "small"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 30,
+   "note": "From $30/month (Email, up to 1,500 contacts, billed monthly); 15-day free trial; pop-ups-only plan from $24/month"
+  },
+  "ease": 5,
+  "scalability": 3,
+  "support": 3,
+  "integrations": [
+   "shopify",
+   "bigcommerce",
+   "wix",
+   "klaviyo"
+  ],
+  "benefits": [
+   "Pop-ups, email and SMS in one tool, with unlimited email sends on every plan.",
+   "Monthly billing with no annual contract; you pay only for mailable contacts.",
+   "250 SMS credits are included each month and unused credits roll over.",
+   "15-day free trial with no credit card."
+  ],
+  "limitations": [
+   "SMS sending is US and Canada only for now; UK and Australia are listed as coming soon.",
+   "No AI features are mentioned on the pricing page.",
+   "Native platform sync is limited to Shopify, BigCommerce and Wix."
+  ],
+  "ctaLabel": "Start Free Trial",
+  "complements": [
+   "shopify",
+   "omnisend",
+   "gorgias"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.privy.com/pricing",
+    "https://www.privy.com/terms-of-service"
+   ]
+  }
+ },
+ "beehiiv": {
+  "useCases": [
+   "email-marketing",
+   "landing-pages"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 49,
+   "note": "Free plan (up to 2,500 subscribers); paid from $49/month (Lite, billed annually; $59 monthly)"
+  },
+  "ease": 5,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "stripe",
+   "zapier",
+   "make",
+   "wordpress",
+   "woocommerce",
+   "webflow",
+   "salesforce",
+   "slack"
+  ],
+  "benefits": [
+   "Free plan covers up to 2,500 subscribers with unlimited sends, a website and podcast.",
+   "beehiiv takes 0% of paid subscription revenue (Stripe fees still apply).",
+   "Built-in ad network and recommendation network help monetise and grow the list.",
+   "AI website builder on all plans; in-editor AI and beehiiv Agent write access from Lite."
+  ],
+  "limitations": [
+   "Free plan has no paid subscriptions, ad network or digital products, and 1 team seat.",
+   "Price rises with list size, e.g. Lite is $169/month annual at 25,000 subscribers.",
+   "Built for publishing, not ecommerce automation flows."
+  ],
+  "ctaLabel": "Start Free on beehiiv",
+  "complements": [
+   "framer",
+   "buffer"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.beehiiv.com/pricing",
+    "https://www.beehiiv.com/tou",
+    "https://www.beehiiv.com/integrations"
+   ]
+  }
+ },
+ "heyy": {
+  "useCases": [
+   "ai-agents",
+   "whatsapp",
+   "social-dm",
+   "chatbot",
+   "live-chat",
+   "ai-voice",
+   "sms"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 41,
+   "note": "From $41/month (Hobby, billed yearly; $49 monthly); 7-day free trial; WhatsApp messages and extra credits charged separately"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 3,
+  "integrations": [
+   "shopify",
+   "whatsapp",
+   "instagram"
+  ],
+  "benefits": [
+   "AI employees answer FAQs, qualify leads, track orders and hand off to humans with context.",
+   "One builder deploys to WhatsApp, Instagram, Messenger, web chat and email.",
+   "Even the Hobby plan includes unlimited contacts and campaigns, a shared inbox and full API access.",
+   "7-day free trial with no credit card."
+  ],
+  "limitations": [
+   "WhatsApp message fees and extra credits cost more on top of the plan.",
+   "Hobby allows only 1 user, 1 AI employee and 3 channels.",
+   "Public integrations list is thin; many connections rely on API or webhooks."
+  ],
+  "ctaLabel": "Start Free Trial",
+  "complements": [
+   "shopify",
+   "hubspot",
+   "cal-com"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://heyy.io/pricing",
+    "https://heyy.io",
+    "https://www.heyy.io/solutions",
+    "https://www.heyy.io/lp/ai-employee",
+    "https://www.heyy.io/terms-and-conditions"
+   ]
+  }
+ },
+ "semrush": {
+  "useCases": [
+   "seo",
+   "competitor-intel",
+   "market-research",
+   "social-media"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 117.33,
+   "note": "Free plan (10 reports/day); paid from $117.33/month (SEO, billed annually; $139 monthly)"
+  },
+  "ease": 3,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "google-analytics",
+   "google-search-console",
+   "looker-studio",
+   "wordpress",
+   "wix",
+   "hubspot",
+   "zapier",
+   "trello"
+  ],
+  "benefits": [
+   "Free plan with 1 project and 10 reports a day, no credit card needed.",
+   "AI Visibility tracks prompts and brand sentiment across ChatGPT, Perplexity, Gemini and Google AI.",
+   "Connects Google Analytics, Search Console, Looker Studio and HubSpot for reporting.",
+   "Restricted countries are listed in the terms, and none of TR, UK, US, EU, DE or AE is on it."
+  ],
+  "limitations": [
+   "Expensive for small teams; extra users cost from $45/month each.",
+   "Daily prompt tracking for AI Visibility starts on the Starter plan ($165.17/month annual).",
+   "Not available in Russia, Belarus, Iran, Cuba, North Korea, Syria or occupied regions of Ukraine."
+  ],
+  "ctaLabel": "Try Semrush Free",
+  "complements": [
+   "buffer",
+   "search-atlas",
+   "hubspot"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.semrush.com/prices/",
+    "https://www.semrush.com/company/legal/terms-of-service/",
+    "https://ja.semrush.com/kb/931-integrations",
+    "https://www.semrush.com/knowledge-base/en/articles/18684384-integrations-in-my-reports"
+   ]
+  }
+ },
+ "hootsuite": {
+  "useCases": [
+   "social-media",
+   "social-dm",
+   "competitor-intel"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 69,
+   "note": "From $69/month per user (Essentials, 5 social accounts, billed annually; $99 monthly); 14-day free trial"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "canva",
+   "slack",
+   "salesforce",
+   "shopify",
+   "google-drive",
+   "dropbox",
+   "monday",
+   "google-analytics"
+  ],
+  "benefits": [
+   "Wisdom AI writes captions and hashtags on every plan.",
+   "Standard and above add a unified inbox and social listening with sentiment analysis.",
+   "100+ apps including Canva in the composer, Slack, Shopify and Google Drive.",
+   "14-day free trial on all self-serve plans."
+  ],
+  "limitations": [
+   "Essentials has no inbox and no social listening, and only 1 seat.",
+   "Salesforce integration is for Enterprise customers only.",
+   "Terms bar companies registered in prohibited jurisdictions but do not list them."
+  ],
+  "ctaLabel": "Start Free Trial",
+  "complements": [
+   "semrush",
+   "hubspot"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.hootsuite.com/plans",
+    "https://www.hootsuite.com/legal/terms",
+    "https://www.hootsuite.com/platform/integrations",
+    "https://www.hootsuite.com/faq"
+   ]
+  }
+ },
+ "search-atlas": {
+  "useCases": [
+   "seo",
+   "ai-agents",
+   "competitor-intel"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 99,
+   "note": "From $99/month (Starter, billed monthly; 20% off annually); 7-day free trial"
+  },
+  "ease": 3,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "google-search-console",
+   "google-analytics",
+   "wordpress",
+   "shopify",
+   "webflow",
+   "wix",
+   "hubspot",
+   "cloudflare"
+  ],
+  "benefits": [
+   "OTTO SEO pushes title tags, schema, canonicals and internal links live without dev tickets.",
+   "Works with WordPress, Shopify, Webflow, Wix, Squarespace or a Cloudflare Worker.",
+   "Tracks brand visibility in ChatGPT, Gemini, Google AI Mode and other LLMs.",
+   "Local SEO tools manage Google Business Profile posts and review replies."
+  ],
+  "limitations": [
+   "Payments are largely final; annual refunds are 50% at most and only within 72 hours.",
+   "Starter covers 1 project, 1 seat and 2 AI providers for LLM visibility.",
+   "Terms do not name a legal entity or address."
+  ],
+  "ctaLabel": "Start Free Trial",
+  "complements": [
+   "semrush",
+   "wix",
+   "framer"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://searchatlas.com/pricing/",
+    "https://searchatlas.com/terms-of-service/",
+    "https://searchatlas.com/otto-seo/",
+    "https://help.searchatlas.com/hc/searchatlas-help/articles/1786755570-how-to-set-up-ai-seo",
+    "https://help.searchatlas.com/hc/searchatlas-help/articles/1786755596-frequently-asked-questions-integrations-installation"
+   ]
+  }
+ },
+ "buffer": {
+  "useCases": [
+   "social-media"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 5,
+   "note": "Free plan (3 channels); paid from $5/channel/month (Essentials, billed annually; $6 monthly)"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "canva",
+   "zapier",
+   "make",
+   "google-drive",
+   "dropbox",
+   "wordpress",
+   "notion",
+   "n8n"
+  ],
+  "benefits": [
+   "Free plan for 3 channels with 10 scheduled posts each and the AI Assistant.",
+   "Per-channel pricing gets cheaper above 10 channels; annual billing saves 20%.",
+   "Canva built into the composer, plus Zapier, Make, Google Drive and Dropbox.",
+   "Connects to Claude, ChatGPT and other AI tools to draft and schedule posts."
+  ],
+  "limitations": [
+   "Pays by card only; no PayPal or bank transfer.",
+   "Essentials has 1 user; team approvals need the Team plan from $12/channel/month.",
+   "No social listening, unlike Hootsuite."
+  ],
+  "ctaLabel": "Try Buffer Free",
+  "complements": [
+   "semrush",
+   "beehiiv"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://buffer.com/pricing",
+    "https://buffer.com/pricing.md",
+    "https://buffer.com/terms",
+    "https://buffer.com/integrations"
+   ]
+  }
+ },
+ "wix": {
+  "useCases": [
+   "website",
+   "ecommerce-sync",
+   "landing-pages",
+   "scheduling",
+   "receive-payments"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 17,
+   "note": "Free plan; paid from about $17/month (Light, billed yearly; prices vary by location)"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "google-workspace"
+  ],
+  "benefits": [
+   "You can create a site from an AI prompt, then fine-tune it in the drag-and-drop editor.",
+   "Every plan includes hosting, AI creation tools and 24/7 customer care.",
+   "Core and higher plans add payments, ecommerce and scheduling for services.",
+   "Paid plans come with a 14-day money-back guarantee and a free domain for the first year on yearly plans."
+  ],
+  "limitations": [
+   "The free plan uses a Wix URL; a custom domain and removing Wix branding need a Premium plan.",
+   "The cheapest Light plan cannot accept payments or sell online; that starts on Core.",
+   "Prices and currency vary by location and exclude local taxes."
+  ],
+  "ctaLabel": "Start Wix Free",
+  "complements": [
+   "termly",
+   "geo-targetly",
+   "fillout"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "partial",
+   "integrations": "partial",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.wix.com/plans",
+    "https://www.wix.com/about/terms-of-use",
+    "https://support.wix.com/en/article/wix-account-country-limitations",
+    "https://support.wix.com/en/article/about-wixcom-services-operations-in-russia"
+   ]
+  }
+ },
+ "squarespace": {
+  "useCases": [
+   "website",
+   "ecommerce-sync",
+   "receive-payments",
+   "landing-pages",
+   "scheduling"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 19,
+   "note": "14-day free trial; paid from $19/month (Basic, billed annually; $25 monthly)"
+  },
+  "ease": 5,
+  "scalability": 3,
+  "support": 4,
+  "integrations": [
+   "stripe",
+   "paypal",
+   "google-workspace",
+   "instagram"
+  ],
+  "benefits": [
+   "Templates and the drag-and-drop editor give a polished site without code.",
+   "All plans include SSL, unlimited bandwidth, SEO tools and 24/7 support.",
+   "Core and higher plans have no fees on online store transactions and add automated taxes and shipping.",
+   "AI credits and AI Visibility tracking are included on every plan."
+  ],
+  "limitations": [
+   "There is no free plan, only a 14-day trial.",
+   "The Basic plan charges a 2% online store transaction fee and has only 2 contributors.",
+   "Some features are region-limited, e.g. ACH payments are US-only and POS is US and UK only."
+  ],
+  "ctaLabel": "Start Free Trial",
+  "complements": [
+   "termly",
+   "fillout",
+   "geo-targetly"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.squarespace.com/pricing",
+    "https://www.squarespace.com/terms-of-service",
+    "https://support.squarespace.com/hc/en-us/articles/206756327-Build-your-first-Squarespace-website",
+    "https://support.squarespace.com/hc/en-us/articles/33482360045069-Countries-currencies-and-payment-methods-available-on-Squarespace-Payments"
+   ]
+  }
+ },
+ "lovable": {
+  "useCases": [
+   "website",
+   "ai-agents",
+   "landing-pages"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 25,
+   "note": "Free plan (5 daily credits); paid from $25/month (Pro, 100 credits, unlimited users)"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 3,
+  "integrations": [
+   "slack",
+   "notion",
+   "hubspot",
+   "google-workspace",
+   "whatsapp",
+   "linear"
+  ],
+  "benefits": [
+   "You build web apps and sites by chatting, with no coding needed.",
+   "Plans are priced by credits, not seats, so you can invite unlimited collaborators.",
+   "Connectors let your app use tools like Slack, HubSpot and Google Workspace, and any REST API.",
+   "You own the code and the data of what you build."
+  ],
+  "limitations": [
+   "Usage is credit-based; complex prompts and busy apps use more credits, and unused credits expire.",
+   "Custom domains and removing the Lovable badge need a paid plan.",
+   "Use is barred for people in comprehensively sanctioned countries (none of TR, UK, US, EU, DE, AE)."
+  ],
+  "ctaLabel": "Try Lovable Free",
+  "complements": [
+   "termly",
+   "fillout",
+   "cal-com"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://lovable.dev/pricing",
+    "https://docs.lovable.dev/integrations/introduction",
+    "https://lovable.dev/terms"
+   ]
+  }
+ },
+ "leadpages": {
+  "useCases": [
+   "landing-pages",
+   "website",
+   "visitor-id",
+   "email-marketing"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 29,
+   "note": "Free trial on monthly plans; paid from $29/month (Pro, publishing only; annual saves 20%, first-year discounts often apply)"
+  },
+  "ease": 5,
+  "scalability": 3,
+  "support": 3,
+  "integrations": [
+   "hubspot",
+   "salesforce",
+   "mailchimp",
+   "google-ads",
+   "stripe",
+   "shopify",
+   "slack",
+   "zapier"
+  ],
+  "benefits": [
+   "Traffic is unlimited on every plan with no overage fees.",
+   "AI page creation and an MCP connector let you publish pages from Claude or ChatGPT.",
+   "Grow and higher plans add A/B testing, dynamic text replacement and personalization.",
+   "Leads flow to HubSpot, Salesforce, Mailchimp and 200+ other tools."
+  ],
+  "limitations": [
+   "Pro and Business are publishing-only plans without A/B testing.",
+   "Heatmaps and Smart Traffic start on the Optimize plan ($199/month list).",
+   "Holiday discounts cover the first year only; plans renew at standard price."
+  ],
+  "ctaLabel": "Start Free Trial",
+  "complements": [
+   "hubspot",
+   "omnisend",
+   "geo-targetly"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.leadpages.com/pricing",
+    "https://www.leadpages.com/legal"
+   ]
+  }
+ },
+ "clonable": {
+  "useCases": [
+   "localization",
+   "ecommerce-sync"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "note": "Free plan (20 translated pages); paid from €49/month (Business, 3 clones, 400 pages)"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "wordpress",
+   "woocommerce",
+   "shopify",
+   "shopware",
+   "magento"
+  ],
+  "benefits": [
+   "Translates your site into 142+ languages and keeps every version in sync with the original automatically.",
+   "Supports international SEO with hreflang, translated URLs and per-market changes.",
+   "Ecommerce plans translate product XML feeds for marketplaces and shopping ads.",
+   "Optional setup assistance is offered on paid plans."
+  ],
+  "limitations": [
+   "Pricing is in EUR and scales with translated pages and clones; ecommerce plans start at €99/month.",
+   "Cancellation needs one calendar month's notice and there is a minimum subscription term.",
+   "Ecommerce installs on WooCommerce, Magento or Shopware can take 2-8 weeks."
+  ],
+  "ctaLabel": "Try Clonable Free",
+  "complements": [
+   "shopify",
+   "geo-targetly",
+   "semrush"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.clonable.net/",
+    "https://www.clonable.net/pricing",
+    "https://www.clonable.net/terms-and-conditions"
+   ]
+  }
+ },
+ "geo-targetly": {
+  "useCases": [
+   "localization",
+   "landing-pages",
+   "compliance"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 9,
+   "note": "14-day free trial; paid from $9/month (Dev, billed yearly; $12 monthly)"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "shopify",
+   "wordpress",
+   "webflow"
+  ],
+  "benefits": [
+   "Sends each visitor to the right country site or page automatically.",
+   "Personalises text, images, language and prices on the same URL by location.",
+   "Every plan includes all products, unlimited domains and unlimited location targets.",
+   "Geo links give one short URL that routes by location for email, social and QR codes."
+  ],
+  "limitations": [
+   "Plans are capped by pageviews; service stops 2 days after the quota runs out unless you upgrade.",
+   "No refunds, and unused quota does not roll over.",
+   "City-level accuracy is about 70-80%, so it cannot target inside a city."
+  ],
+  "ctaLabel": "Start Free Trial",
+  "complements": [
+   "clonable",
+   "shopify",
+   "termly"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://geotargetly.com/",
+    "https://geotargetly.com/pricing"
+   ]
+  }
+ },
+ "framer": {
+  "useCases": [
+   "website",
+   "landing-pages",
+   "localization"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 10,
+   "note": "Free plan; paid from $10/month (Basic); Pro $30/month; extra editors $20/month"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 3,
+  "integrations": [],
+  "benefits": [
+   "Design and publish sites visually, with hosting in 300+ locations.",
+   "AI agents and an MCP server help build and edit pages, powered by monthly credits.",
+   "Localization add-on translates your site into up to 20 locales ($20 per locale).",
+   "Pro adds staging, branching previews, redirects and optional A/B testing."
+  ],
+  "limitations": [
+   "The free plan is for non-commercial use and cannot connect a custom domain.",
+   "Bandwidth over the plan limit is charged ($6 per 10 GB).",
+   "Localization, A/B testing and extra editors are paid add-ons."
+  ],
+  "ctaLabel": "Try Framer Free",
+  "complements": [
+   "fillout",
+   "termly",
+   "cal-com"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "partial",
+   "integrations": "partial",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.framer.com/pricing",
+    "https://www.framer.com/help/articles/restricted-countries/",
+    "https://www.framer.com/legal/terms-of-service"
+   ]
+  }
+ },
+ "durable": {
+  "useCases": [
+   "website",
+   "ai-agents",
+   "sales-crm",
+   "scheduling"
+  ],
+  "companySizes": [
+   "solo",
+   "small"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 22,
+   "note": "Free plan (preview, 300 AI credits); paid from $22/month (Launch, billed yearly; $25 monthly)"
+  },
+  "ease": 5,
+  "scalability": 2,
+  "support": 3,
+  "integrations": [
+   "google-business-profile"
+  ],
+  "benefits": [
+   "Creates an SEO-ready website with structured data and sitemap in seconds.",
+   "Built-in CRM, bookings with calendar sync and review requests.",
+   "AI agents publish blog posts, reply to leads and reviews and research competitors.",
+   "Grow plan translates the whole site and SEO metadata into other languages."
+  ],
+  "limitations": [
+   "Not designed for ecommerce stores.",
+   "Limited HTML customisation as a no-code tool.",
+   "On the free plan the site is a private preview only."
+  ],
+  "ctaLabel": "Start Durable Free",
+  "complements": [
+   "termly",
+   "fillout",
+   "cal-com"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://durable.co/pricing",
+    "https://durable.co/",
+    "https://durable.com/terms-of-service",
+    "https://help.durable.com/en/articles/13704840-where-durable-payments-are-available",
+    "https://help.durable.com/en/articles/17666515-durable-money-faq"
+   ]
+  }
+ },
+ "fillout": {
+  "useCases": [
+   "landing-pages",
+   "receive-payments",
+   "scheduling"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 15,
+   "note": "Free plan (1,000 responses/month); paid from $15/month (Starter, billed annually; $19 monthly)"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 3,
+  "integrations": [
+   "airtable",
+   "google-sheets",
+   "notion",
+   "hubspot",
+   "mailchimp",
+   "salesforce",
+   "calendly"
+  ],
+  "benefits": [
+   "Unlimited forms and seats on every plan, priced per account not per user.",
+   "The free plan already includes payments, conditional logic, scheduling and PDF generation.",
+   "Connects to Airtable, Google Sheets, Notion, HubSpot, Mailchimp and 50+ tools, plus a REST API.",
+   "Business adds form analytics, drop-off rates and custom domains."
+  ],
+  "limitations": [
+   "Fillout branding stays until the Pro plan.",
+   "Custom domains and form analytics need the $75/month Business plan.",
+   "Salesforce integration is for Team and Enterprise plans only."
+  ],
+  "ctaLabel": "Try Fillout Free",
+  "complements": [
+   "hubspot",
+   "cal-com",
+   "framer"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.fillout.com/pricing",
+    "https://www.fillout.com/terms"
+   ]
+  }
+ },
+ "termly": {
+  "useCases": [
+   "compliance",
+   "website"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 10,
+   "note": "Free plan; paid from $10/website/month (Starter, billed annually; $14 monthly)"
+  },
+  "ease": 5,
+  "scalability": 3,
+  "support": 3,
+  "integrations": [
+   "wordpress",
+   "google-tag-manager"
+  ],
+  "benefits": [
+   "Creates legal policies that its legal team updates as privacy laws change.",
+   "Cookie scans and a script auto-blocker set up a GDPR-ready consent banner.",
+   "Pro+ adds Google Consent Mode v2, IAB TCF 2.3, regional consent rules and multi-language banners.",
+   "Consent logs and an embeddable DSAR form help answer data requests."
+  ],
+  "limitations": [
+   "Pricing is per website, so several sites need several licences.",
+   "The free plan has 1 basic policy and 10,000 banner views a month.",
+   "Not available to users in US-embargoed countries (Cuba, Iran, North Korea, Sudan, Syria); none of ours."
+  ],
+  "ctaLabel": "Start Termly Free",
+  "complements": [
+   "wix",
+   "squarespace",
+   "shopify"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://termly.io/pricing/",
+    "https://termly.io/our-terms-of-use/"
+   ]
+  }
+ },
+ "papermark": {
+  "useCases": [
+   "compliance"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "note": "Free plan; paid from €24/month (Pro); data rooms from €99/month"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 3,
+  "integrations": [
+   "notion"
+  ],
+  "benefits": [
+   "See who viewed each document and how long they spent on every page.",
+   "Data Rooms plan includes unlimited rooms, NDA gating, dynamic watermarks and file-level permissions.",
+   "Custom domains and branding for documents and data rooms.",
+   "ISO 27001 and SOC 2 Type II certified, with a self-host option on Enterprise."
+  ],
+  "limitations": [
+   "Free plan is limited to 50 documents and 30-day analytics.",
+   "Data rooms need the €99/month plan; extra team members cost €20-€33/month each.",
+   "SSO and full white-labeling are Enterprise only."
+  ],
+  "ctaLabel": "Try Papermark Free",
+  "complements": [
+   "signnow",
+   "oneflow",
+   "hubspot"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.papermark.com/pricing",
+    "https://www.papermark.com/",
+    "https://www.papermark.com/terms"
+   ]
+  }
+ },
+ "edesk": {
+  "useCases": [
+   "helpdesk",
+   "ai-agents",
+   "live-chat",
+   "chatbot",
+   "whatsapp",
+   "social-dm",
+   "ecommerce-sync",
+   "localization"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 45,
+   "note": "From $45 per seat/month (Essential; $55 on the other billing option) plus $0.99 per AI Agent outcome; 14-day free trial"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 5,
+  "integrations": [
+   "amazon",
+   "tiktok",
+   "whatsapp",
+   "klaviyo",
+   "trustpilot",
+   "kaufland",
+   "bol",
+   "best-buy"
+  ],
+  "benefits": [
+   "Connects 300+ marketplaces, web stores and social channels, including Amazon across 21 marketplaces, Kaufland, Bol and Otto.",
+   "Order and tracking data sit next to every ticket, so agents answer without switching tabs.",
+   "AI Agent is on every plan and you only pay $0.99 when it sends a reply or takes an action such as a return.",
+   "AI Translate detects the buyer's language and translates replies back, useful for selling in many EU countries."
+  ],
+  "limitations": [
+   "Priced per seat, and Essential covers only one store or marketplace; reporting and CSAT start on Growth ($99+/seat).",
+   "AI Assist reply drafting ($30-$39/seat) and Translate ($19-$21/seat) are paid add-ons.",
+   "Built for ecommerce; service or SaaS businesses get less from the order-data features."
+  ],
+  "ctaLabel": "Start Free Trial",
+  "complements": [
+   "shopify",
+   "shipbob",
+   "omnisend"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.edesk.com/pricing/",
+    "https://www.edesk.com/integrations/",
+    "https://www.edesk.com/terms-and-conditions/",
+    "https://support.edesk.com/ai-helpers",
+    "https://www.edesk.com/ai-translation/",
+    "https://support.edesk.com/subscription-page",
+    "https://www.edesk.com/contact/"
+   ]
+  }
+ },
+ "algomo": {
+  "useCases": [
+   "ai-agents",
+   "chatbot",
+   "live-chat",
+   "whatsapp",
+   "social-dm",
+   "sms",
+   "scheduling"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 50,
+   "note": "Free plan (100 credits/month); paid from $50/month (Business, 2,000 credits)"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "hubspot",
+   "salesforce",
+   "pipedrive",
+   "shopify",
+   "woocommerce",
+   "stripe",
+   "slack",
+   "gmail"
+  ],
+  "benefits": [
+   "Answers come from the live page, and if the agent contradicts your website the next month is free.",
+   "Self-integrates with the endpoints your site already calls, and can be built by talking to Claude or ChatGPT.",
+   "Credit pricing with no per-seat fees: a helpful conversation costs 5 credits and dead-end chats cost nothing.",
+   "UK company with UK/EU GDPR, EU hosting and Cyber Essentials certification."
+  ],
+  "limitations": [
+   "WhatsApp, Instagram, Messenger, Telegram, SMS and email channels are not on the Free plan.",
+   "Business includes one agent and one workspace; several agents need Enterprise.",
+   "When credits run out the agent pauses unless auto top-up is on, and extra credit packs are not sold."
+  ],
+  "ctaLabel": "Start Free",
+  "complements": [
+   "hubspot",
+   "shopify",
+   "cal-com"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.algomo.com/pricing",
+    "https://www.algomo.com/",
+    "https://www.algomo.com/integrations",
+    "https://www.algomo.com/terms"
+   ]
+  }
+ },
+ "omnimind": {
+  "useCases": [
+   "chatbot",
+   "ai-agents",
+   "whatsapp",
+   "contact-data",
+   "email-outreach",
+   "pipeline-automation"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 79,
+   "note": "From $79/month (Essentials, 1,000 credits); 7-day free trial, 2 months free on annual"
+  },
+  "ease": 4,
+  "scalability": 3,
+  "support": 3,
+  "integrations": [
+   "whatsapp",
+   "slack",
+   "hubspot",
+   "airtable",
+   "notion",
+   "calendly",
+   "gmail",
+   "apollo"
+  ],
+  "benefits": [
+   "No-code chatbot builder trained on websites, PDFs, Google Docs, Sheets and Notion, in around 90 languages.",
+   "Embeddable chat, popup and knowledge-base search widgets, with white-label options on higher plans.",
+   "Omnitables turn a spreadsheet into AI agents that enrich leads, find decision-makers and draft personal messages.",
+   "Bring your own OpenAI key to avoid credit charges for OpenAI calls."
+  ],
+  "limitations": [
+   "No forever-free plan on the pricing page, only a 7-day trial.",
+   "Essentials caps you at 5 chatbot agents, 3 users and 2 GB of knowledge; API and webhooks start on Growth ($149).",
+   "Credits are used quickly by web scraping and GPT-4o calls (10 credits each)."
+  ],
+  "ctaLabel": "Start Free Trial",
+  "complements": [
+   "hubspot",
+   "apollo",
+   "woodpecker"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://omnimind.ai/pricing",
+    "https://omnimind.ai/",
+    "https://omnimind.ai/faq/",
+    "https://omnimind.ai/terms-of-service/",
+    "https://omnimind.ai/blog/build-your-ai-customer-support-assistant/"
+   ]
+  }
+ },
+ "chatbase": {
+  "useCases": [
+   "chatbot",
+   "ai-agents",
+   "helpdesk",
+   "whatsapp",
+   "social-dm",
+   "ai-voice"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 32,
+   "note": "From $32/month (Hobby, 700 message credits, billed annually; $40 monthly)"
+  },
+  "ease": 5,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "whatsapp",
+   "shopify",
+   "stripe",
+   "zapier",
+   "hubspot",
+   "salesforce",
+   "zendesk",
+   "slack"
+  ],
+  "benefits": [
+   "No seat fees on Basic and Business, and the helpdesk inbox is included.",
+   "Agents can take actions through Stripe, Shopify, Calendly and custom APIs, not just answer questions.",
+   "Deploys to WordPress, Webflow, Wix and Framer sites plus WhatsApp, Messenger, Instagram and Slack.",
+   "GDPR and SOC 2 Type II, and customer data is not used to train models."
+  ],
+  "limitations": [
+   "Hobby lacks integrations like Stripe, HubSpot and Zapier, plus helpdesk and voice; those start on Basic ($120/month annual).",
+   "Credits reset monthly and do not roll over; actions can use several credits per reply.",
+   "Each agent is limited to 40 MB of text on self-serve plans."
+  ],
+  "ctaLabel": "See Chatbase Pricing",
+  "complements": [
+   "shopify",
+   "hubspot",
+   "cal-com"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.chatbase.co/pricing",
+    "https://www.chatbase.com/integrations",
+    "https://www.chatbase.com/legal/terms",
+    "https://www.chatbase.co/legal/terms",
+    "https://www.chatbase.com/docs/user-guides/workspace/settings"
+   ]
+  }
+ },
+ "weav": {
+  "useCases": [
+   "chatbot",
+   "ai-agents",
+   "helpdesk",
+   "whatsapp",
+   "live-chat"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 29,
+   "note": "Free plan (Lite, 20 AI credits/month); paid from $29/month (Plus)"
+  },
+  "ease": 5,
+  "scalability": 3,
+  "support": 3,
+  "integrations": [
+   "shopify",
+   "stripe",
+   "whatsapp",
+   "google-drive",
+   "framer"
+  ],
+  "benefits": [
+   "Builds an agent from your website address in about a minute, no credit card needed.",
+   "Shopify tools let the agent check stock, look up orders, cancel orders and change shipping addresses after email verification.",
+   "WhatsApp is available on all plans and lands in the same inbox as chat and email.",
+   "Agents retrain automatically as your docs and resolved tickets change."
+  ],
+  "limitations": [
+   "The free Lite plan has only 20 AI credits a month.",
+   "Integrations are listed from Pro ($119/month) on the pricing page.",
+   "Fewer helpdesk and ecommerce integrations than larger rivals."
+  ],
+  "ctaLabel": "Start Free",
+  "complements": [
+   "shopify",
+   "framer"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "partial",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://weav.com/pricing",
+    "https://weav.com/",
+    "https://weav.com/terms",
+    "https://docs.weav.com/shopify",
+    "https://docs.weav.com/whatsapp",
+    "https://docs.weav.com/connect-channels"
+   ]
+  }
+ },
+ "watermelon": {
+  "useCases": [
+   "chatbot",
+   "ai-agents",
+   "helpdesk",
+   "whatsapp",
+   "social-dm",
+   "ai-voice"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "note": "Free plan (100 credits/month); Pro €299/month billed yearly (2,500 credits)"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 5,
+  "integrations": [
+   "shopify",
+   "woocommerce",
+   "zapier",
+   "salesforce",
+   "zendesk",
+   "gorgias",
+   "sendcloud",
+   "whatsapp"
+  ],
+  "benefits": [
+   "One credit balance covers AI chat, AI calling and human conversations across every channel.",
+   "Pro includes unlimited agents, unlimited users and all channels.",
+   "A dedicated AI Deployment Specialist configures, tests and launches the agent with you.",
+   "EU company under Dutch law with GDPR safeguards for data transfers."
+  ],
+  "limitations": [
+   "Big jump from free to Pro at €299/month, and implementation is quoted separately.",
+   "Pro's 2,500 credits cover roughly 250 AI conversations a month; more needs credit bundles.",
+   "Prices are in euros only."
+  ],
+  "ctaLabel": "Start Free",
+  "complements": [
+   "shopify",
+   "sendcloud",
+   "hubspot"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://watermelon.ai/pricing",
+    "https://watermelon.ai/integrations",
+    "https://watermelon.ai/terms",
+    "https://watermelon.ai/channels/whatsapp",
+    "https://watermelon.ai/ai-agent"
+   ]
+  }
+ },
+ "sintra": {
+  "useCases": [
+   "ai-agents",
+   "ai-general",
+   "social-media",
+   "email-marketing",
+   "seo"
+  ],
+  "companySizes": [
+   "solo",
+   "small"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 15.6,
+   "note": "From $15.60/month (Sintra X, 12-month plan, promotional); $48.50 on the 1-month plan; 14-day money-back guarantee"
+  },
+  "ease": 5,
+  "scalability": 2,
+  "support": 4,
+  "integrations": [
+   "gmail",
+   "shopify",
+   "quickbooks",
+   "xero",
+   "hubspot",
+   "salesforce",
+   "slack",
+   "stripe"
+  ],
+  "benefits": [
+   "One subscription includes all 12 helpers, such as Soshie for social, Seomi for SEO and Cassie for support.",
+   "Brain AI stores your business knowledge so outputs match your brand.",
+   "Connects to Gmail, Outlook, Shopify, QuickBooks, Xero, HubSpot, Meta and more, with approval cards before anything is sent.",
+   "Works in 100+ languages with 24/7 support."
+  ],
+  "limitations": [
+   "250 monthly credits on every plan, so heavy use runs out quickly.",
+   "No WhatsApp, Zapier, WooCommerce or Klaviyo integration and no public API.",
+   "Advertised prices are promotional discounts off higher list prices ($97/month list)."
+  ],
+  "ctaLabel": "Get Sintra",
+  "complements": [
+   "shopify",
+   "buffer",
+   "brevo"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://sintra.ai/pricing",
+    "https://sintra.ai/integrations",
+    "https://help.sintra.ai/en/articles/18680975-what-are-integrations-and-which-apps-can-i-connect-to-sintra-ai",
+    "https://sintra.ai/terms"
+   ]
+  }
+ },
+ "lindy": {
+  "useCases": [
+   "ai-agents",
+   "meeting-notes",
+   "scheduling",
+   "ai-general",
+   "pipeline-automation"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 49.99,
+   "note": "$50 free credits for 7 days; then $49.99 per active user/month (Team, 5,000 credits)"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "gmail",
+   "slack",
+   "hubspot",
+   "salesforce",
+   "notion",
+   "shopify",
+   "stripe",
+   "quickbooks"
+  ],
+  "benefits": [
+   "Works inside Slack threads and over iMessage, with daily briefs and scheduled routines.",
+   "Records meetings, takes notes and handles scheduling, prep and follow-up.",
+   "Connects to 3,000+ apps plus any MCP server, and you can choose the model per task.",
+   "Nothing with outside impact is sent without approval; SOC 2 and GDPR compliant."
+  ],
+  "limitations": [
+   "Every active user is billed, so costs grow with team size.",
+   "Monthly credits do not roll over; top-ups cost $10 per 1,000 credits.",
+   "The Lindy Phone feature only works with United States phone numbers."
+  ],
+  "ctaLabel": "Try Lindy Free",
+  "complements": [
+   "hubspot",
+   "granola",
+   "cal-com"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.lindy.ai/pricing",
+    "https://www.lindy.ai/integrations",
+    "https://www.lindy.ai/terms"
+   ]
+  }
+ },
+ "viktor": {
+  "useCases": [
+   "ai-agents",
+   "ai-general",
+   "pipeline-automation",
+   "sales-crm"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 100,
+   "note": "Up to $100 free credits; Team from $100/month (40,000 shared credits); prices exclude VAT"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 3,
+  "integrations": [
+   "slack",
+   "hubspot",
+   "salesforce",
+   "stripe",
+   "gmail",
+   "notion",
+   "square",
+   "webflow"
+  ],
+  "benefits": [
+   "Workspace pricing with no per-seat fees; the whole team shares one credit pool.",
+   "Every plan includes every feature and integration, and unused plan credits roll over for one month.",
+   "Native read/write integrations with Stripe, Salesforce, HubSpot, Google Ads and Meta.",
+   "Free credits never expire, and auto top-ups can be capped."
+  ],
+  "limitations": [
+   "Credit use varies: a deep research task can use 500-2,000 credits.",
+   "Some accounts must confirm a card with a $1 check before free use.",
+   "IP indemnity only covers use in the US or jurisdictions named in the documentation."
+  ],
+  "ctaLabel": "Start Viktor Free",
+  "complements": [
+   "hubspot",
+   "monday"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "partial",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.viktor.com/pricing",
+    "https://www.viktor.com/integrations",
+    "https://www.viktor.com/terms"
+   ]
+  }
+ },
+ "marblism": {
+  "useCases": [
+   "ai-agents",
+   "ai-voice",
+   "social-media",
+   "seo",
+   "email-outreach",
+   "meeting-notes"
+  ],
+  "companySizes": [
+   "solo",
+   "small"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 24,
+   "note": "From $24/month (billed yearly; $44 monthly); 7-day money-back guarantee"
+  },
+  "ease": 5,
+  "scalability": 3,
+  "support": 3,
+  "integrations": [
+   "gmail",
+   "outlook",
+   "zoom",
+   "whatsapp",
+   "shopify",
+   "wordpress",
+   "wix",
+   "webflow"
+  ],
+  "benefits": [
+   "One price includes all AI employees, unlimited businesses and unlimited team members.",
+   "Rachel answers calls 24/7 in 100+ languages and books appointments.",
+   "Stan finds leads from a 700M+ database and runs email and LinkedIn outreach.",
+   "Sonny posts on 7 platforms and Penny writes SEO articles and publishes to WordPress, Wix, Shopify or Webflow."
+  ],
+  "limitations": [
+   "Rachel's phone numbers are only available in the US, Canada, UK, Australia and Mexico.",
+   "Monthly work allowance (about 50 hours) does not roll over, and tasks pause when it runs out.",
+   "Eva only drafts emails; she never sends them for you."
+  ],
+  "ctaLabel": "See Marblism Pricing",
+  "complements": [
+   "hubspot",
+   "cal-com",
+   "shopify"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.marblism.com/pricing",
+    "https://www.marblism.com/integrations",
+    "https://help.marblism.com/en/articles/15278633-what-integrations-are-available",
+    "https://www.marblism.com/terms-of-service"
+   ]
+  }
+ },
+ "julius": {
+  "useCases": [
+   "ai-general",
+   "ai-agents",
+   "ai-presentations",
+   "market-research"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 16,
+   "note": "Free plan with daily credits; paid from $16/month (Plus, billed annually; $20 monthly); Pro $37/month; Business $375/month billed annually"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 3,
+  "integrations": [
+   "google-drive",
+   "onedrive",
+   "sharepoint",
+   "snowflake",
+   "bigquery",
+   "postgres",
+   "mysql",
+   "sql-server"
+  ],
+  "benefits": [
+   "Upload files or connect a database and ask questions in plain English to get analyses, charts and cited answers",
+   "Turns data into reports, dashboards and branded presentations you can export to PPTX, PDF or Google Slides",
+   "Paid plans use frontier models such as GPT-6.1 Sol and Claude Opus 5.5 plus browser and parallel agents",
+   "SOC 2 Type II compliant"
+  ],
+  "limitations": [
+   "Usage runs on credits; the free plan only gets a small daily allowance",
+   "Files are kept for 7 days on Free, Plus and Pro; permanent storage is Enterprise only",
+   "Team features, shared workspaces and warehouse connectors at no table limit need the $375+/month Business plan"
+  ],
+  "ctaLabel": "Try Julius Free",
+  "complements": [
+   "quickbooks",
+   "xero",
+   "gamma"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://julius.ai/pricing",
+    "https://julius.ai/tos"
+   ]
+  }
+ },
+ "fyxer": {
+  "useCases": [
+   "ai-general",
+   "meeting-notes",
+   "ai-agents"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 37,
+   "note": "Free plan (400 credits/month); paid from $37 per person/month (Pro, billed annually; $49 monthly); Team $64; 7-day free trial"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 3,
+  "integrations": [
+   "gmail",
+   "outlook",
+   "slack",
+   "microsoft-teams",
+   "zoom",
+   "google-calendar",
+   "hubspot"
+  ],
+  "benefits": [
+   "Sorts email into labels like To respond, FYI and Marketing and drafts replies in your own tone",
+   "Joins Zoom and Teams meetings, records them and sends notes with promised actions",
+   "Never sends email on its own; you review every draft",
+   "SOC 2 Type II, ISO 27001 and GDPR compliant, with data stored in the EU"
+  ],
+  "limitations": [
+   "Inbox sorting and reply drafts are not on the free plan",
+   "Usage is metered in credits after a 3-month unlimited launch offer",
+   "Choice of data region (EU, UK, US), SSO and the full API are Enterprise only"
+  ],
+  "ctaLabel": "Start Free Trial",
+  "complements": [
+   "superhuman",
+   "cal-com",
+   "hubspot"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.fyxer.com/pricing",
+    "https://www.fyxer.com",
+    "https://www.fyxer.com/security",
+    "https://support.fyxer.com/article/fyxer-terms-of-use"
+   ]
+  }
+ },
+ "superscale": {
+  "useCases": [
+   "ai-ads",
+   "competitor-intel",
+   "ai-agents"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "note": "Free plan (3 credits a day, first 5 ads free); Pro from €49/month plus VAT for 100 credits; extra brands €29/month"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 3,
+  "integrations": [
+   "meta-ads",
+   "google-ads",
+   "shopify",
+   "google-analytics",
+   "slack",
+   "klaviyo"
+  ],
+  "benefits": [
+   "Makes Feed, Stories and Reels ads from your own product photos, plus video ads from an editable storyboard",
+   "Reads competitors' live ads in the Meta Ad Library, your reviews and Reddit to suggest ad angles",
+   "Reads Meta and Google Ads accounts and drafts budget, bid and targeting changes that go live only when you approve",
+   "Works on every plan inside Claude, ChatGPT and Grok, so there is no new app to learn"
+  ],
+  "limitations": [
+   "Sold only to businesses for commercial use; consumers cannot sign up",
+   "Cannot change TikTok campaigns and only reads Shopify, never edits it",
+   "Prices are in euros plus VAT and work is billed in credits"
+  ],
+  "ctaLabel": "Try Superscale Free",
+  "complements": [
+   "shopify",
+   "omnisend",
+   "semrush"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://superscale.ai/pricing",
+    "https://superscale.ai",
+    "https://superscale.ai/legal/terms",
+    "https://superscale.ai/legal/imprint"
+   ]
+  }
+ },
+ "miro": {
+  "useCases": [
+   "project-management",
+   "ai-presentations"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 8,
+   "note": "Free plan (3 editable boards); paid from $8 per member/month (Starter, billed yearly); Business $20; Enterprise from 30 members by quote"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "slack",
+   "microsoft-teams",
+   "google-drive",
+   "jira",
+   "asana",
+   "linear",
+   "clickup",
+   "zoom"
+  ],
+  "benefits": [
+   "Unlimited canvas with 7,000+ templates, docs, tables, kanban and slides",
+   "Miro AI creates diagrams, tables, summaries and prototypes and connects to Claude, Cursor or Copilot via MCP",
+   "250+ integrations, with two-way Jira, Asana and Linear sync on Business",
+   "Officially supported in Türkiye, the UAE, the UK, the US and EU countries"
+  ],
+  "limitations": [
+   "Free plan keeps only 3 boards editable",
+   "AI is limited by monthly credits per member (25 on Starter)",
+   "SSO, two-way integrations and AI workflows need the Business plan or higher"
+  ],
+  "ctaLabel": "Try Miro Free",
+  "complements": [
+   "clickup",
+   "granola",
+   "monday"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://miro.com/pricing/",
+    "https://miro.com/legal/terms-of-service/",
+    "https://help.miro.com/hc/en-us/articles/39679436929810-Miro-Support-Policy-FAQs",
+    "https://miro.com/legal/documents/Miro-Support-Policy.pdf"
+   ]
+  }
+ },
+ "superhuman": {
+  "useCases": [
+   "ai-agents",
+   "scheduling"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 12,
+   "note": "Free plan (Grammarly, Docs, Go); Pro $12 per member/month (billed annually; $15 monthly); Superhuman Mail needs Business at $33 per member/month (billed annually; $40 monthly)"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "gmail",
+   "outlook",
+   "hubspot",
+   "salesforce",
+   "pipedrive",
+   "zoom",
+   "google-meet",
+   "microsoft-teams"
+  ],
+  "benefits": [
+   "Superhuman Mail adds Split Inbox, auto-labels, auto-drafts and reminders on top of Gmail or Outlook",
+   "Grammarly checks and rewrites text in 20+ languages and translates paragraphs in 17",
+   "Business plan shows HubSpot, Salesforce and Pipedrive records right in your inbox",
+   "SOC 2 Type 2, with SAML SSO and BYOK on Enterprise"
+  ],
+  "limitations": [
+   "The Superhuman Mail app itself is only on Business ($33+/member/month); Pro gets the Email Assistant inside Gmail/Outlook",
+   "Works with Gmail and Outlook only; other mail providers are not listed",
+   "AI chat and agents are limited or trial-only on lower plans"
+  ],
+  "ctaLabel": "Try Superhuman Free",
+  "complements": [
+   "cal-com",
+   "granola",
+   "hubspot"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://superhuman.com/plans",
+    "https://superhuman.com/mail",
+    "https://superhuman.com/legal/terms"
+   ]
+  }
+ },
+ "granola": {
+  "useCases": [
+   "meeting-notes"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 14,
+   "note": "Free Basic plan (30-day history); Business $14 per user/month (billed monthly); Enterprise from $35 per user/month; startups get 12 months of Business free"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 3,
+  "integrations": [
+   "slack",
+   "notion",
+   "hubspot",
+   "salesforce",
+   "attio",
+   "pipedrive",
+   "zapier",
+   "affinity"
+  ],
+  "benefits": [
+   "No meeting bot: it records device audio, so it works with any meeting app and in person",
+   "AI chat across all your meetings, custom note templates and multi-language support",
+   "Business plan pushes notes to HubSpot, Salesforce, Attio, Notion and Zapier, with MCP and API access",
+   "SOC 2 Type II; audio is deleted after transcription and you can opt out of model training"
+  ],
+  "limitations": [
+   "Free plan only keeps 30 days of meeting history",
+   "SSO is Enterprise only and needs 50+ seats",
+   "Annual billing is only on Enterprise contracts"
+  ],
+  "ctaLabel": "Try Granola Free",
+  "complements": [
+   "cal-com",
+   "hubspot",
+   "superhuman"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.granola.ai/pricing",
+    "https://www.granola.ai/static/Granola-Platform-Terms-2025-12-19.pdf"
+   ]
+  }
+ },
+ "cal-com": {
+  "useCases": [
+   "scheduling",
+   "receive-payments"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 12,
+   "note": "Free for individuals (unlimited links and calendars); Teams $12 per user/month (billed yearly); Organizations $28; 14-day free trial"
+  },
+  "ease": 5,
+  "scalability": 5,
+  "support": 3,
+  "integrations": [
+   "google-calendar",
+   "outlook",
+   "zoom",
+   "google-meet",
+   "stripe",
+   "paypal",
+   "hubspot",
+   "salesforce"
+  ],
+  "benefits": [
+   "Free forever for one user with unlimited links, calendars and meetings",
+   "Automatic time-zone detection, a good fit for cross-border clients",
+   "Accept Stripe and PayPal payments and sync bookings two-way with HubSpot and Salesforce",
+   "Connects to WhatsApp, Slack, Zapier, Make and AI voice agents such as Cal.ai"
+  ],
+  "limitations": [
+   "Round-robin, routing forms and removing Cal.com branding need the Teams plan",
+   "SAML SSO, SCIM and company subdomains are on Organizations ($28/user) or higher",
+   "Prices shown are for yearly billing"
+  ],
+  "ctaLabel": "Get Cal.com Free",
+  "complements": [
+   "granola",
+   "hubspot",
+   "stripe-atlas"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://cal.com/pricing",
+    "https://cal.com/apps",
+    "https://cal.com/terms",
+    "https://cal.com/faq"
+   ]
+  }
+ },
+ "signnow": {
+  "useCases": [
+   "e-signature"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 8,
+   "note": "From $8/month (Business, billed annually; $20 monthly), unlimited users, 100 invites per year; Site License from $1.50 per signature invite"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 3,
+  "integrations": [
+   "salesforce",
+   "hubspot",
+   "google-drive",
+   "dropbox",
+   "zapier",
+   "netsuite",
+   "microsoft-teams",
+   "xero"
+  ],
+  "benefits": [
+   "Unlimited users at no extra cost on every plan",
+   "Signatures comply with eIDAS, UETA and ESIGN, with audit trail and signing order",
+   "Business Premium adds bulk send, signing links and payment collection",
+   "Works with ChatGPT and Claude to prepare and send documents from prompts"
+  ],
+  "limitations": [
+   "Plans include only 100 signature invites per year; more cost extra",
+   "Custom branding, SMS sending and signer authentication start at Enterprise ($30/month)",
+   "API access, SSO and premium Salesforce/NetSuite integrations need the Site License"
+  ],
+  "ctaLabel": "See signNow Pricing",
+  "complements": [
+   "oneflow",
+   "hubspot",
+   "pipedrive"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://www.signnow.com/pricing",
+    "https://www.signnow.com/integrations",
+    "https://legal.signnow.com/terms",
+    "https://helpcenter.signnow.com/en/articles/13258253-overview",
+    "https://www.signnow.com/security"
+   ]
+  }
+ },
+ "signeasy": {
+  "useCases": [
+   "e-signature"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 7,
+   "note": "From $7/month (Personal, 1 seat, billed annually with limited-time 30% off; list $10); Business $14 per seat/month; 14-day free trial"
+  },
+  "ease": 5,
+  "scalability": 3,
+  "support": 4,
+  "integrations": [
+   "gmail",
+   "google-drive",
+   "outlook",
+   "microsoft-teams",
+   "onedrive",
+   "sharepoint",
+   "hubspot",
+   "teamtailor"
+  ],
+  "benefits": [
+   "Sign inside Gmail, Google Docs and Microsoft apps or on iOS and Android",
+   "Business plan adds AI contract summaries and a Signeasy MCP for Claude and ChatGPT",
+   "Compliant with ESIGN, UETA and eIDAS, plus GDPR and SOC",
+   "100-day money-back guarantee on yearly plans and free template migration from Docusign"
+  ],
+  "limitations": [
+   "Personal plan allows only 5 envelopes a month and one seat",
+   "Bulk send, SSO and SMS are add-ons or custom-plan features",
+   "Shown prices depend on a limited-time annual discount"
+  ],
+  "ctaLabel": "Start Free Trial",
+  "complements": [
+   "oneflow",
+   "hubspot",
+   "deel"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://signeasy.com/pricing",
+    "https://signeasy.com/terms",
+    "https://signeasy.com/faq"
+   ]
+  }
+ },
+ "oneflow": {
+  "useCases": [
+   "e-signature",
+   "compliance"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "note": "From €250/month (Business, 5 users, billed annually only); Enterprise (10 users) by quote; 14-day free trial"
+  },
+  "ease": 3,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "hubspot",
+   "salesforce",
+   "microsoft-dynamics",
+   "pipedrive",
+   "teamtailor",
+   "slack",
+   "zapier",
+   "google-workspace"
+  ],
+  "benefits": [
+   "Interactive web contracts with live editing, inline comments, approvals and signing order",
+   "Oneflow AI writes, summarises and extracts contract data; AI Review flags risks (paid add-on)",
+   "Supports EU eIDs such as BankID, MitID, itsme and German Yes.com",
+   "ISO 27001 certified and GDPR-focused, run by Oneflow AB in Sweden"
+  ],
+  "limitations": [
+   "Starts at €250/month and only on annual billing, so it is costly for solo users",
+   "eID signing, SMS signing, batch sending and premium Salesforce/Dynamics integrations cost extra",
+   "SSO, SCIM and shared templates are Enterprise only"
+  ],
+  "ctaLabel": "Try Oneflow Free",
+  "complements": [
+   "hubspot",
+   "pipedrive",
+   "deel"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-17",
+   "sources": [
+    "https://oneflow.com/pricing/",
+    "https://oneflow.com/integrations/",
+    "https://oneflow.com/legal/",
+    "https://oneflow.com/legal/terms-of-use-global-2026/",
+    "https://oneflow.com/security/eid-signing-solutions/"
+   ]
+  }
+ }
+};
