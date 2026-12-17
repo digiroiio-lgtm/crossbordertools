@@ -45,7 +45,7 @@ npm run build   # production build
 
 ## Deploy
 
-Built for Vercel: import the repo, set `NEXT_PUBLIC_SITE_URL=https://yourgrowthtools.com`, deploy. Affiliate clicks and leads appear as JSON lines in Vercel logs (`affiliate_click`, `lead`) until a database/CRM is connected.
+Built for Vercel: import the repo, set `NEXT_PUBLIC_SITE_URL=https://www.yourgrowthtools.com` (optional; that is the default), deploy. Affiliate clicks and leads appear as JSON lines in Vercel logs (`affiliate_click`, `lead`) until a database/CRM is connected.
 
 ## Next steps
 
