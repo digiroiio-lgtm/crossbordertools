@@ -8,7 +8,7 @@ import { comparisons } from "@/data/comparisons";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
-    "", "/tools", "/stack", "/calculators", "/disclosure",
+    "", "/tools", "/stack", "/calculators", "/disclosure", "/about", "/contact", "/terms", "/privacy", "/cookies",
     ...tools.map((t) => `/tools/${t.slug}`),
     ...categories.filter((c) => toolsInCategory(c.slug).length >= MIN_TOOLS_TO_INDEX).map((c) => `/categories/${c.slug}`),
     ...calculators.map((c) => `/calculators/${c.slug}`),

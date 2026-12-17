@@ -49,6 +49,7 @@ export function StackPlan({ rows, complements, title, source, summary }: { rows:
             <button className="btn-primary" disabled={state === "sending"}>{state === "sending" ? "Sending…" : "Email me my plan"}</button>
           </form>
         )}
+        {state !== "done" && <p className="mt-2 text-xs text-slate-400">We only use your email to send this plan. See our <a href="/privacy" className="underline">privacy policy</a>.</p>}
         {state === "error" && <p className="mt-2 text-sm text-red-300">Please check your email address and try again.</p>}
       </div>
     </section>

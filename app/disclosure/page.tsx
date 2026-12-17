@@ -1,17 +1,33 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { site } from "@/lib/site";
+import { H2, LegalPage, Mail } from "@/components/legal/LegalPage";
 
-export const metadata: Metadata = { title: "Affiliate Disclosure", description: "How YourGrowthTools earns money from affiliate links, and why commissions never affect our Tool Match Score or the order of recommendations.", alternates: { canonical: "/disclosure" } };
+export const metadata: Metadata = {
+  title: "Affiliate Disclosure",
+  description: "How YourGrowthTools earns money from affiliate links, and why commissions never affect our Tool Match Score or the order of recommendations.",
+  alternates: { canonical: "/disclosure" },
+};
 
 export default function Disclosure() {
   return (
-    <div className="container-page max-w-3xl py-12">
-      <h1 className="text-3xl font-extrabold">Affiliate disclosure</h1>
-      <div className="mt-6 space-y-4 leading-relaxed text-slate-700">
-        <p>{site.name} is free to use. Some links on this site are affiliate links: if you sign up or buy through them, we may earn a commission from the provider at no extra cost to you.</p>
-        <p>Commissions never decide which tools we list or how we rank them. Recommendations are based on fit for your market, business type and needs.</p>
-        <p>Product details and pricing change often. Always confirm current terms on the provider&apos;s own website before you buy.</p>
-      </div>
-    </div>
+    <LegalPage title="Affiliate disclosure" intro={<p>{site.name} is free to use. We earn money when some readers sign up for a tool through our links. Here is exactly how that works.</p>}>
+      <H2>How we earn money</H2>
+      <p>Some links on this site are affiliate or referral links. If you click one and then sign up or buy, the provider may pay us a commission or a fixed fee. You pay the same price as you would going to the provider directly. We take part in affiliate programmes run by providers themselves and through networks such as PartnerStack.</p>
+      <p>Links to providers go through a page on our own domain (addresses starting with /go/). That lets us count clicks per page; it doesn&apos;t change where you end up or what you pay.</p>
+
+      <H2>Commissions never change our rankings</H2>
+      <ul className="list-disc space-y-1 pl-6">
+        <li>The Tool Match Score is calculated only from fit: your need, budget, market, company size, features, integrations, ease of use, scalability and support. Commission isn&apos;t an input, and an automated test checks that changing a commission never changes a ranking.</li>
+        <li>We list tools that have no affiliate programme, and we recommend them when they fit best.</li>
+        <li>No provider can pay to be listed, to rank higher or to change what we write about it.</li>
+      </ul>
+
+      <H2>How we check information</H2>
+      <p>Prices, country eligibility, features and integrations are checked on each provider&apos;s official website. Every tool page shows the date of the check and links to the pages we used. When an official page doesn&apos;t settle something, we say it isn&apos;t verified rather than guess. Read more in <Link className="text-brand-500 underline" href="/about">how we work</Link>.</p>
+
+      <H2>Questions</H2>
+      <p>If you think something on the site is wrong or unclear, email <Mail />. This disclosure follows the US FTC Endorsement Guides and UK CMA and ASA guidance on clearly identifying affiliate relationships.</p>
+    </LegalPage>
   );
 }

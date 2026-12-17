@@ -34,8 +34,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <Link href="/tools" className="hover:text-ink">All tools</Link>
               <Link href="/calculators" className="hover:text-ink">Calculators</Link>
               <Link href="/compare" className="hover:text-ink">Comparisons</Link>
-              <Link href="/disclosure" className="hover:text-ink">Affiliate disclosure</Link>
+              <Link href="/about" className="hover:text-ink">About</Link>
+              <Link href="/contact" className="hover:text-ink">Contact</Link>
             </div>
+          </div>
+          <div className="container-page mt-4 flex flex-wrap gap-x-5 gap-y-2 text-xs">
+            <Link href="/terms" className="hover:text-ink">Terms of use</Link>
+            <Link href="/privacy" className="hover:text-ink">Privacy policy</Link>
+            <Link href="/cookies" className="hover:text-ink">Cookie policy</Link>
+            <Link href="/disclosure" className="hover:text-ink">Affiliate disclosure</Link>
+            {site.legal.entity && <span>Operated by {site.legal.entity}</span>}
           </div>
         </footer>
       </body>
