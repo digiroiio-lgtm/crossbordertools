@@ -5,7 +5,7 @@ export const site = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.yourgrowthtools.com",
   /** Who runs the site — shown on every legal page. Fill entity + address before publishing. */
   legal: {
-    entity: process.env.NEXT_PUBLIC_LEGAL_ENTITY ?? "",
+    entity: process.env.NEXT_PUBLIC_LEGAL_ENTITY ?? "WERRISE DIGITAL LTD",
     address: process.env.NEXT_PUBLIC_LEGAL_ADDRESS ?? "",
     email: "hello@yourgrowthtools.com",
     law: "England and Wales",
