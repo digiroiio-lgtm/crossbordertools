@@ -239,8 +239,8 @@ export const partnerTools: Tool[] = [
   ],
   "pricingNote": "See current plans and pricing on the official website.",
   "officialUrl": "https://www.joiin.co",
-  "affiliateUrl": "",
-  "status": "not-applied",
+  "affiliateUrl": "https://joiin.co/?red=werris&utm_source=werris&utm_medium=revshare&utm_affiliate_network=reditus",
+  "status": "approved",
   "regions": [
    "GLOBAL"
   ],
