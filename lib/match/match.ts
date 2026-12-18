@@ -1,7 +1,8 @@
 import { tools as allTools, getTool } from "@/data/tools";
+import { categories } from "@/data/categories";
 import type { NeedId, Tool } from "@/data/types";
 import type { Intent } from "./intent";
-import { dataConfidence, isExcluded, matchScore, profileOf, type Confidence, type ScoreResult } from "./score";
+import { dataConfidence, fitsNeed, isExcluded, isIneligible, matchScore, profileOf, type Confidence, type ScoreResult } from "./score";
 import { considerationsFor, whyFor } from "./explain";
 import { NEED_LABELS, NEED_USECASES } from "./vocab";
 
@@ -29,7 +30,12 @@ export interface MatchResult {
   stack: StackItem[];
   complements: Match[];
   noMatch: NeedId[];
+  /** Tools that fit the main need but verifiably don't accept companies from the user's country. */
+  unavailable: { slug: string; name: string }[];
 }
+
+/** Close substitutes when every exact fit is closed to the user's country. */
+const NEAR_NEEDS: Partial<Record<NeedId, NeedId[]>> = { banking: ["payments"], payments: ["banking"] };
 
 const CONF_RANK: Record<Confidence, number> = { High: 2, Medium: 1, Low: 0 };
 const PRICING_TEXT = { "free-plan": "Free plan available, paid plans for more", subscription: "Monthly subscription", quote: "Priced by quote", usage: "Pay as you go", "no-monthly-fee": "No monthly fee, pay per transaction" } as const;
@@ -73,7 +79,14 @@ export function findMatches(intent: Intent, opts: { top?: number; tools?: Tool[]
   let results: Match[] = [];
 
   intent.needs.forEach((need, i) => {
-    const ranked = rankForNeed(intent, need, pool);
+    let ranked = rankForNeed(intent, need, pool);
+    // Every exact fit is closed to the user's company country: fall back to the need's wider set of jobs
+    // (e.g. no business account accepts Türkiye companies → multi-currency accounts that do).
+    if (!ranked.length && intent.origin && pool.some((t) => isIneligible(t, intent) && fitsNeed(t, intent, need))) {
+      const near = [need, ...(NEAR_NEEDS[need] ?? [])];
+      ranked = rankForNeed({ ...intent, useCases: [...intent.useCases, ...NEED_USECASES[need].all] }, need, pool)
+        .filter((m) => near.includes(categories.find((c) => c.slug === m.tool.category)?.need as NeedId));
+    }
     if (!ranked.length) { noMatch.push(need); return; }
     if (i === 0) results = ranked.slice(0, top);
     const best = ranked[0];
@@ -96,5 +109,9 @@ export function findMatches(intent: Intent, opts: { top?: number; tools?: Tool[]
     if (complements.length === 2) break;
   }
 
-  return { primary, results, stack, complements, noMatch };
+  const unavailable = primary && intent.origin
+    ? pool.filter((t) => isIneligible(t, intent) && fitsNeed(t, intent, primary)).map((t) => ({ slug: t.slug, name: t.name }))
+    : [];
+
+  return { primary, results, stack, complements, noMatch, unavailable };
 }

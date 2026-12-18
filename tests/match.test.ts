@@ -60,6 +60,16 @@ describe("matching", () => {
     expect(uk.results.map((m) => m.tool.slug)).toContain("airwallex");
   });
 
+  it("removes tools that verifiably don't accept the user's company country, and lists them separately", () => {
+    const tr = findMatches(parseIntent("Turkish company needs a business bank account"));
+    const shown = [...tr.results, ...tr.stack.map((s) => s.match), ...tr.complements].map((m) => m.tool.slug);
+    for (const s of ["wise-business", "airwallex", "revolut-business", "mercury"]) expect(shown).not.toContain(s);
+    expect(tr.results.map((m) => m.tool.slug)).toContain("payoneer");
+    expect(tr.unavailable.map((u) => u.slug)).toEqual(expect.arrayContaining(["wise-business", "airwallex", "revolut-business"]));
+    const uk = findMatches(parseIntent("UK company needs a business bank account"));
+    expect(uk.unavailable.map((u) => u.slug)).not.toContain("wise-business");
+  });
+
   it("verified profiles carry a check date and official sources", () => {
     for (const [slug, p] of Object.entries(profiles)) {
       if (p.verification.pricing !== "verified") continue;

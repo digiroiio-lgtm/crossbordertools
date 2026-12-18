@@ -13,6 +13,7 @@ import { profileOf } from "@/lib/match/score";
 import { REGION_LABELS } from "@/lib/match/vocab";
 import { verifiedPrice } from "@/lib/tool-seo";
 
+const ELIGIBILITY_QS = ["business-account-for-turkish-company", "business-account-for-uae-company", "can-i-open-a-mercury-account-without-a-us-company", "is-wise-business-a-bank"];
 type Props = { params: Promise<{ slug: string }> };
 
 export const dynamicParams = false;
@@ -79,6 +80,10 @@ export default async function QuestionPage({ params }: Props) {
           })}
         </div>
       </section>
+
+      {ELIGIBILITY_QS.includes(q.slug) && (
+        <p className="mt-12 rounded-2xl border border-lime-300 bg-lime-50 p-4 text-sm"><b>Free tool:</b> <Link href="/calculators/business-account-eligibility" className="font-semibold text-brand-700 underline">check which business accounts accept your company&apos;s country →</Link></p>
+      )}
 
       <div className="mt-12 rounded-2xl border border-brand-100 bg-brand-50 p-5">
         <p className="font-semibold">Want a personal recommendation?</p>

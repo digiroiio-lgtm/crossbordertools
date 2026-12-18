@@ -37,6 +37,7 @@ export default function Privacy() {
       <H2>4. Who we share data with</H2>
       <ul className="list-disc space-y-1 pl-6">
         <li><strong>Vercel Inc.</strong> hosts the site and stores our server logs. It acts as our processor.</li>
+        <li><strong>Upstash Inc.</strong> stores anonymous daily counts (clicks per tool, page and country; searches per need; searches we couldn&apos;t match, with emails and phone numbers removed). No IP addresses or cookies. It acts as our processor.</li>
         <li><strong>Email service providers</strong> we may use to send the plan you request. They act as our processors.</li>
         <li><strong>Formspree Inc.</strong> (USA) receives the messages you send through our contact form and your plan requests, and forwards them to our inbox. It acts as our processor.</li>
         <li><strong>Software providers and affiliate networks.</strong> When you click a partner link you leave our site. The provider, or the affiliate network it uses (for example Impact, Reditus or Dub), may record that you came from us, usually with its own cookies. We don&apos;t pass them your email or what you typed into the matcher. Their own privacy policies apply.</li>
@@ -49,6 +50,7 @@ export default function Privacy() {
       <H2>6. How long we keep data</H2>
       <ul className="list-disc space-y-1 pl-6">
         <li>Server, search and click logs: no longer than 12 months, and usually much less because our host deletes logs automatically.</li>
+        <li>Anonymous daily counts: deleted automatically after 90 days.</li>
         <li>Email addresses from &quot;Email me my plan&quot;: until you ask us to delete them, and no longer than 24 months after your last contact.</li>
         <li>Emails you send us: as long as needed to deal with your message, and no longer than 24 months.</li>
       </ul>

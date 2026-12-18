@@ -63,3 +63,13 @@ describe("alternatives", () => {
     }
   });
 });
+
+import { eligibilityFor } from "@/lib/eligibility";
+describe("eligibility checker", () => {
+  it("uses verified country rules only", () => {
+    const tr = eligibilityFor("TR");
+    expect(tr.find((r) => r.slug === "payoneer")?.status).toBe("accepts");
+    for (const s of ["wise-business", "airwallex", "revolut-business", "mercury"]) expect(tr.find((r) => r.slug === s)?.status).toBe("not-accepted");
+    expect(eligibilityFor("US").find((r) => r.slug === "mercury")?.status).toBe("accepts");
+  });
+});

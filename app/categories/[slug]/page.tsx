@@ -61,6 +61,9 @@ export default async function CategoryPage({ params }: Props) {
       <div className="mt-4 flex items-center gap-4"><span className="icon-tile !h-12 !w-12"><CategoryIcon slug={category.slug} className="h-6 w-6" /></span><h1 className="text-3xl font-extrabold">{s.h1}</h1></div>
       <p className="mt-4 max-w-3xl text-lg leading-relaxed text-slate-700">{s.intro}</p>
       {checked && <p className="mt-2 text-sm text-slate-500">Prices and features checked on official websites · {month(checked)}</p>}
+      {["business-banking", "international-payments"].includes(category.slug) && (
+        <p className="mt-3 text-sm"><Link href="/calculators/business-account-eligibility" className="font-semibold text-brand-700 underline">Free tool: which accounts accept companies from your country? →</Link></p>
+      )}
 
       <h2 className="mt-10 text-2xl font-bold">{s.h1.replace(/^Best /, "Top ").replace(/^./, (c) => c.toUpperCase())} at a glance</h2>
       <GlanceCards source={`cat-${category.slug}`} items={list.map((t) => { const p = profileOf(t); return { tool: t, href: `/tools/${t.slug}`, bestFor: t.bestFor.join(" · "), price: p.verification.pricing === "verified" && p.pricing.note ? p.pricing.note : "See the official site" }; })} />

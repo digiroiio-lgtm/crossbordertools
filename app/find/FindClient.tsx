@@ -12,7 +12,7 @@ import { MatchCard } from "@/components/match/MatchCard";
 import { CompareTable } from "@/components/match/CompareTable";
 import { StackPlan, type StackRow } from "@/components/match/StackPlan";
 
-type Results = { summary: string[]; primaryLabel?: string; guide?: { slug: string; h1: string }; results: SlimMatch[]; stack: StackRow[]; complements: SlimMatch[]; noMatch: NeedId[] };
+type Results = { summary: string[]; primaryLabel?: string; guide?: { slug: string; h1: string }; results: SlimMatch[]; stack: StackRow[]; complements: SlimMatch[]; noMatch: NeedId[]; unavailable?: { country: string; tools: { slug: string; name: string }[] } };
 type State =
   | { kind: "loading" }
   | { kind: "error"; message: string }
@@ -142,6 +142,12 @@ export function FindClient() {
                   saved={saved.includes(m.slug)} onSave={() => toggleSave(m.slug)} />
               ))}
             </div>
+            {r.unavailable && (
+              <details className="mt-6 rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">
+                <summary className="cursor-pointer font-semibold">Not shown: {r.unavailable.tools.length} tool{r.unavailable.tools.length > 1 ? "s" : ""} that don&apos;t accept companies registered in {r.unavailable.country}</summary>
+                <p className="mt-2">{r.unavailable.tools.map((t, i) => (<span key={t.slug}>{i > 0 && ", "}<Link href={`/tools/${t.slug}`} className="underline">{t.name}</Link></span>))}. Their own sign-up rules exclude your company&apos;s country, so we don&apos;t recommend them.</p>
+              </details>
+            )}
             {unmet.length > 0 && <p className="mt-6 rounded-2xl bg-slate-50 p-4 text-sm text-slate-600">We don&apos;t have a good partner for <b>{unmet.join(", ")}</b> yet — we&apos;ve noted it.</p>}
           </section>
 

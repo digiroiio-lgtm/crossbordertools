@@ -125,7 +125,7 @@ export function matchScore(tool: Tool, intent: Intent, need: NeedId): ScoreResul
   out.push({ key: "reliability", label: "Reliability & support", weight: 5, points: p.support, status: status(p.support / 5), note: `${p.support}/5 editorial rating` });
 
   const rounded = out.map((c) => ({ ...c, points: Math.round(c.points * 10) / 10 }));
-  // A company that can't sign up can't use the tool: cap at "Low Match".
+  // Restriction reported but not fully verified: keep it visible, capped at "Low Match". Verified restrictions are excluded (isIneligible).
   const total = Math.max(0, Math.min(blocked ? BLOCKED_CAP : 100, Math.round(rounded.reduce((a, c) => a + c.points, 0))));
   return { total, label: labelFor(total), breakdown: rounded, covered, missing, conditional };
 }
@@ -135,8 +135,22 @@ export function isBlockedFor(tool: Tool, intent: Intent): boolean {
   return !!intent.origin && !!profileOf(tool).notForCompaniesIn?.includes(intent.origin);
 }
 
+/** Blocked AND the country restriction is verified: the company definitely can't sign up, so the tool is not recommended. */
+export function isIneligible(tool: Tool, intent: Intent): boolean {
+  return isBlockedFor(tool, intent) && profileOf(tool).verification.countries === "verified";
+}
+
+/** The tool fits the need, ignoring company-country eligibility. */
+export function fitsNeed(tool: Tool, intent: Intent, need: NeedId): boolean {
+  const p = profileOf(tool);
+  if (!requestedFor(need, intent).some((u) => p.useCases.includes(u))) return false;
+  const markets = intent.targets.length ? intent.targets : [];
+  return !(markets.length > 0 && markets.every((t) => marketFit(tool, t) === 0));
+}
+
 /** True when a tool should not be shown at all for this need. */
 export function isExcluded(tool: Tool, intent: Intent, need: NeedId): boolean {
+  if (isIneligible(tool, intent)) return true;
   const p = profileOf(tool);
   if (!requestedFor(need, intent).some((u) => p.useCases.includes(u))) return true;
   const markets = intent.targets.length ? intent.targets : [];
