@@ -15,3 +15,6 @@ export const site = {
   description:
     "Discover, compare and connect the tools you need to launch, operate and scale your business — at home and across borders.",
 };
+
+/** Formspree form that delivers contact messages and plan requests to the owner's inbox. */
+export const FORMSPREE_FORM_ID = "myejdjva";

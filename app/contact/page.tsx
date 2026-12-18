@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { site } from "@/lib/site";
 import { H2, LegalPage, Mail } from "@/components/legal/LegalPage";
+import { ContactForm } from "@/components/contact/ContactForm";
 
 export const metadata: Metadata = {
   title: "Contact",
@@ -12,7 +13,8 @@ export const metadata: Metadata = {
 export default function Contact() {
   const { entity, address } = site.legal;
   return (
-    <LegalPage title="Contact us" intro={<p>Email <Mail /> and we&apos;ll reply within two working days.</p>}>
+    <LegalPage title="Contact us" intro={<p>Send us a message below or email <Mail />. We&apos;ll reply within two working days.</p>}>
+      <ContactForm />
       <H2>What to contact us about</H2>
       <ul className="list-disc space-y-1 pl-6">
         <li><strong>Corrections:</strong> a price, country rule or feature that has changed. Please include the page link.</li>

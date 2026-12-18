@@ -25,7 +25,7 @@ export default function Privacy() {
             <tr className="border-b border-slate-100"><td className="py-2 pr-4">What you type into the tool matcher</td><td className="py-2 pr-4">To show matching tools, and to learn which tools people look for that we don&apos;t cover yet. Email addresses and phone numbers are removed automatically before anything is saved.</td><td className="py-2">Legitimate interests (running and improving the service)</td></tr>
             <tr className="border-b border-slate-100"><td className="py-2 pr-4">Clicks on outbound partner links: which tool, which of our pages, the referring page, your country (worked out from your IP address by our host) and the time</td><td className="py-2 pr-4">To measure which pages are useful and to reconcile affiliate commissions. We don&apos;t store your IP address with this record.</td><td className="py-2">Legitimate interests</td></tr>
             <tr className="border-b border-slate-100"><td className="py-2 pr-4">Technical data our hosting provider records: IP address, browser type, pages requested, time</td><td className="py-2 pr-4">To deliver the site, keep it secure and block abuse and bots.</td><td className="py-2">Legitimate interests (security)</td></tr>
-            <tr><td className="py-2 pr-4">Emails you send us</td><td className="py-2 pr-4">To reply to you.</td><td className="py-2">Legitimate interests</td></tr>
+            <tr><td className="py-2 pr-4">Emails and contact-form messages you send us</td><td className="py-2 pr-4">To reply to you.</td><td className="py-2">Legitimate interests</td></tr>
           </tbody>
         </table>
       </div>
@@ -38,12 +38,13 @@ export default function Privacy() {
       <ul className="list-disc space-y-1 pl-6">
         <li><strong>Vercel Inc.</strong> hosts the site and stores our server logs. It acts as our processor.</li>
         <li><strong>Email service providers</strong> we may use to send the plan you request. They act as our processors.</li>
-        <li><strong>Software providers and affiliate networks.</strong> When you click a partner link you leave our site. The provider, or the affiliate network it uses (for example PartnerStack), may record that you came from us, usually with its own cookies. We don&apos;t pass them your email or what you typed into the matcher. Their own privacy policies apply.</li>
+        <li><strong>Formspree Inc.</strong> (USA) receives the messages you send through our contact form and your plan requests, and forwards them to our inbox. It acts as our processor.</li>
+        <li><strong>Software providers and affiliate networks.</strong> When you click a partner link you leave our site. The provider, or the affiliate network it uses (for example Impact, Reditus or Dub), may record that you came from us, usually with its own cookies. We don&apos;t pass them your email or what you typed into the matcher. Their own privacy policies apply.</li>
         <li><strong>Authorities</strong>, if the law requires it.</li>
       </ul>
 
       <H2>5. International transfers</H2>
-      <p>Our host may process data in the United States and other countries. Where data leaves the UK or the EEA, we rely on safeguards the law recognises, such as the UK International Data Transfer Addendum, the EU Standard Contractual Clauses or the EU-US Data Privacy Framework and its UK extension.</p>
+      <p>Our host and Formspree may process data in the United States and other countries. Where data leaves the UK or the EEA, we rely on safeguards the law recognises, such as the UK International Data Transfer Addendum, the EU Standard Contractual Clauses or the EU-US Data Privacy Framework and its UK extension.</p>
 
       <H2>6. How long we keep data</H2>
       <ul className="list-disc space-y-1 pl-6">

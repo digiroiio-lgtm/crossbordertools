@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { getTool } from "@/data/tools";
-import { site } from "@/lib/site";
+import { FORMSPREE_FORM_ID, site } from "@/lib/site";
 
 const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 
@@ -29,8 +29,21 @@ export async function POST(req: Request) {
   const { html, count } = planEmail(body?.stack?.tools, body?.stack?.extras);
   if (!count) return NextResponse.json({ ok: false, error: "No plan to send." }, { status: 400 });
 
+  // Every request also reaches the owner's inbox through Formspree, so no lead is lost.
+  const tools = [body?.stack?.tools, body?.stack?.extras].flatMap((v) => (Array.isArray(v) ? v : []))
+    .map((s) => (typeof s === "string" ? getTool(s)?.name : undefined)).filter(Boolean).join(", ");
+  const notified = await fetch(`https://formspree.io/f/${FORMSPREE_FORM_ID}`, {
+    method: "POST",
+    headers: { accept: "application/json", "content-type": "application/json" },
+    body: JSON.stringify({ email, _subject: "New plan request on YourGrowthTools", source: "Email me my plan", tools }),
+  }).then((r) => r.ok).catch(() => false);
+  if (!notified) console.error(JSON.stringify({ event: "lead_notify_failed" }));
+
   const key = process.env.RESEND_API_KEY;
-  if (!key) return NextResponse.json({ ok: true, sent: false });
+  if (!key) {
+    if (!notified) return NextResponse.json({ ok: false, error: "We couldn't save your request. Please try again later." }, { status: 502 });
+    return NextResponse.json({ ok: true, sent: false });
+  }
 
   const res = await fetch("https://api.resend.com/emails", {
     method: "POST",
