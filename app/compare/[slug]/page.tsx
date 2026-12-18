@@ -55,13 +55,14 @@ export default async function ComparePage({ params }: Props) {
       <p className="mt-4 max-w-3xl text-lg leading-relaxed text-slate-700">{v.verdict}</p>
 
       <h2 className="mt-12 text-2xl font-bold">{a.tool.name} vs {b.tool.name} at a glance</h2>
+      <p className="mt-3 text-xs font-semibold text-slate-500 sm:hidden">Swipe to compare →</p>
       <div className="mt-4 overflow-x-auto rounded-2xl border border-slate-200">
-        <table className="w-full min-w-[640px] text-left text-sm">
-          <thead className="bg-slate-50"><tr><th className="w-1/4 p-4 text-slate-500"></th><th className="p-4">{a.tool.name}</th><th className="p-4">{b.tool.name}</th></tr></thead>
+        <table className="w-full text-left text-sm sm:min-w-[640px]">
+          <thead className="bg-slate-50"><tr><th className="sticky left-0 z-10 w-28 bg-slate-50 p-4 text-slate-500 sm:w-1/4"></th><th className="min-w-[11rem] p-4">{a.tool.name}</th><th className="min-w-[11rem] p-4">{b.tool.name}</th></tr></thead>
           <tbody>
             {v.rows.map((r) => (
               <tr key={r.label} className="border-t border-slate-100 align-top">
-                <th className="p-4 font-medium text-slate-500">{r.label}</th><td className="p-4 text-slate-700">{r.a}</td><td className="p-4 text-slate-700">{r.b}</td>
+                <th className="sticky left-0 z-10 bg-white p-4 font-medium text-slate-500">{r.label}</th><td className="p-4 text-slate-700">{r.a}</td><td className="p-4 text-slate-700">{r.b}</td>
               </tr>
             ))}
           </tbody>

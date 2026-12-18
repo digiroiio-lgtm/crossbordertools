@@ -72,6 +72,7 @@ export function FindClient() {
 
   const heading = (
     <div className="mx-auto max-w-3xl">
+      <h1 className="sr-only">Find the right tools for your business</h1>
       <SearchBox initial={q} compact />
       {"summary" in state && state.summary.length > 0 && (
         <div className="mt-4 flex flex-wrap items-center gap-2 text-sm">

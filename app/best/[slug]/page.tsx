@@ -8,6 +8,7 @@ import { getTool } from "@/data/tools";
 import { getCategory } from "@/data/categories";
 import { comparisons } from "@/data/comparisons";
 import { AffiliateButton } from "@/components/AffiliateButton";
+import { GlanceCards } from "@/components/GlanceCards";
 import { breadcrumbLd, FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd";
 import { profileOf } from "@/lib/match/score";
 import { REGION_LABELS } from "@/lib/match/vocab";
@@ -79,7 +80,8 @@ export default async function GuidePage({ params }: Props) {
       </div>
 
       <h2 className="mt-10 text-2xl font-bold">{g.h1.replace(/^Best /, "Top ").replace(/^./, (c) => c.toUpperCase())} at a glance</h2>
-      <div className="mt-4 overflow-x-auto rounded-2xl border border-slate-200">
+      <GlanceCards source={`best-${g.slug}`} numbered items={ranked.map((m) => ({ tool: m.tool, href: `#${m.tool.slug}`, score: m.score.total, bestFor: m.bestFor.slice(0, 2).join(" · "), price: m.pricingVerified ? m.pricingModel : "See the official site" }))} />
+      <div className="mt-4 hidden overflow-x-auto rounded-2xl border border-slate-200 sm:block">
         <table className="w-full text-left text-sm">
           <thead className="bg-slate-50 text-slate-500">
             <tr><th className="p-4">#</th><th className="p-4">Tool</th><th className="p-4">Score</th><th className="p-4">Best for</th><th className="p-4">Starting price</th><th className="p-4"></th></tr>

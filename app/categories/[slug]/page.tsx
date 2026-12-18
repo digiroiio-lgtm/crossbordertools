@@ -6,6 +6,7 @@ import { categories, getCategory } from "@/data/categories";
 import { toolsInCategory } from "@/data/tools";
 import { MIN_TOOLS_TO_INDEX, seoForCategory } from "@/data/seo";
 import { AffiliateButton } from "@/components/AffiliateButton";
+import { GlanceCards } from "@/components/GlanceCards";
 import { breadcrumbLd, FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd";
 import { profileOf } from "@/lib/match/score";
 import { site } from "@/lib/site";
@@ -62,7 +63,8 @@ export default async function CategoryPage({ params }: Props) {
       {checked && <p className="mt-2 text-sm text-slate-500">Prices and features checked on official websites · {month(checked)}</p>}
 
       <h2 className="mt-10 text-2xl font-bold">{s.h1.replace(/^Best /, "Top ").replace(/^./, (c) => c.toUpperCase())} at a glance</h2>
-      <div className="mt-4 overflow-x-auto rounded-2xl border border-slate-200">
+      <GlanceCards source={`cat-${category.slug}`} items={list.map((t) => { const p = profileOf(t); return { tool: t, href: `/tools/${t.slug}`, bestFor: t.bestFor.join(" · "), price: p.verification.pricing === "verified" && p.pricing.note ? p.pricing.note : "See the official site" }; })} />
+      <div className="mt-4 hidden overflow-x-auto rounded-2xl border border-slate-200 sm:block">
         <table className="w-full text-left text-sm">
           <thead className="bg-slate-50 text-slate-500">
             <tr><th className="p-4">Tool</th><th className="p-4">Best for</th><th className="p-4">Starting price</th><th className="p-4"></th></tr>
