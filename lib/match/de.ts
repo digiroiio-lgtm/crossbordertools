@@ -12,6 +12,9 @@ import type { Intent } from "./intent";
 import type { Match } from "./match";
 import type { Question } from "./questions";
 import { isBlockedFor, profileOf, type Criterion } from "./score";
+import { REGION_IN_DE } from "@/lib/de";
+import { buildVerdict, type VerdictText } from "./verdict";
+import type { MatchResult } from "./match";
 import { MATCH_LABEL_DE, NEED_LABELS_DE, REGION_AUS_DE, REGION_SHORT_DE, USECASE_LABELS_DE } from "./labels-de";
 
 const num = (n: number) => n.toLocaleString("de-DE");
@@ -175,3 +178,19 @@ export function questionsDe(qs: Question[]): Question[] {
     })),
   }));
 }
+
+const VERDICT_DE: VerdictText = {
+  who: (bt, origin, targets = []) => {
+    const parts = [bt ? BT_DE[bt] : "", origin ? `Sitz ${REGION_IN_DE[origin]}` : "", targets.length ? `Verkauf nach ${targets.map((r) => REGION_SHORT_DE[r]).join(" und ")}` : ""].filter(Boolean);
+    return parts.length ? `Ihre Situation: ${parts.join(", ")}.` : "";
+  },
+  job: (label) => `Was Sie wirklich brauchen: ${label}.`,
+  needLabel: (n) => NEED_LABELS_DE[n],
+  ucLabel: (u) => USECASE_LABELS_DE[u],
+  reason: (m) => { const d = toolDe(m.tool); return d.benefits[0] ?? (d.tagline || "Passt am besten zu Ihrem Bedarf."); },
+  nextStack: (label) => `Ergänzen Sie es danach für: ${label}.`,
+  nextComplement: (label) => `Passt gut dazu, für: ${label}.`,
+  avoid: (origin) => `Sie nehmen keine Unternehmen aus ${REGION_AUS_DE[origin]} an und würden Ihre Anmeldung ablehnen.`,
+};
+
+export const verdictDe = (intent: Intent, r: MatchResult) => buildVerdict(intent, r, VERDICT_DE);

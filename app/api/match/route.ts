@@ -8,7 +8,8 @@ import { summarize } from "@/lib/match/summary";
 import { slim } from "@/lib/match/slim";
 import { guideFor } from "@/data/guides";
 import { REGION_LABELS } from "@/lib/match/vocab";
-import { questionsDe, slimDe, summarizeDe } from "@/lib/match/de";
+import { questionsDe, slimDe, summarizeDe, verdictDe } from "@/lib/match/de";
+import { buildVerdict } from "@/lib/match/verdict";
 import { NEED_LABELS_DE, REGION_AUS_DE } from "@/lib/match/labels-de";
 import { deGuideForEn } from "@/data/de/guides";
 
@@ -57,6 +58,7 @@ export async function POST(req: Request) {
   const out = de ? (m: Parameters<typeof slim>[0]) => slimDe(m, intent) : slim;
   return NextResponse.json({
     summary,
+    verdict: de ? verdictDe(intent, r) : buildVerdict(intent, r),
     primaryLabel: r.results[0] ? (de ? NEED_LABELS_DE[r.results[0].need] : r.results[0].needLabel) : undefined,
     guide: de ? (gDe ? { href: `/de/beste/${gDe.slug}`, h1: gDe.h1 } : undefined) : g ? { href: `/best/${g.slug}`, h1: g.h1 } : undefined,
     results: r.results.map(out),

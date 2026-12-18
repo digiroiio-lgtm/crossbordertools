@@ -195,3 +195,22 @@ describe("hand-written comparison reasons", async () => {
     }
   });
 });
+
+describe("verdict (your plan in one look)", () => {
+  it("never recommends a tool that rejects the user's company country, and names the ones to skip", async () => {
+    const { buildVerdict } = await import("@/lib/match/verdict");
+    const { isIneligible } = await import("@/lib/match/score");
+    const { getTool } = await import("@/data/tools");
+    for (const q of ["Turkish company needs a business bank account", "I'm a UAE company and need to receive international payments", "online store from Türkiye selling into Europe needs email marketing and accounting"]) {
+      const intent = parseIntent(q);
+      const v = buildVerdict(intent, findMatches(intent));
+      expect(v, q).toBeTruthy();
+      for (const slug of [v!.pick.slug, v!.next?.slug].filter(Boolean) as string[]) expect(isIneligible(getTool(slug)!, intent), `${q}: ${slug}`).toBe(false);
+      expect(v!.diagnosis.length, q).toBeGreaterThan(10);
+    }
+    const tr = parseIntent("Turkish company needs a business bank account");
+    const v = buildVerdict(tr, findMatches(tr))!;
+    expect(v.pick.slug).toBe("payoneer");
+    expect(v.avoid?.names).toContain("Wise Business");
+  });
+});

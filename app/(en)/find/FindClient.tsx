@@ -12,7 +12,8 @@ import { MatchCard } from "@/components/match/MatchCard";
 import { CompareTable } from "@/components/match/CompareTable";
 import { StackPlan, type StackRow } from "@/components/match/StackPlan";
 
-type Results = { summary: string[]; primaryLabel?: string; guide?: { href: string; h1: string }; results: SlimMatch[]; stack: StackRow[]; complements: SlimMatch[]; noMatch: NeedId[]; unavailable?: { country: string; tools: { slug: string; name: string }[] } };
+type Verdict = { diagnosis: string; pick: { slug: string; name: string; reason: string }; next?: { slug: string; name: string; reason: string }; avoid?: { names: string[]; reason: string } };
+type Results = { summary: string[]; verdict?: Verdict; primaryLabel?: string; guide?: { href: string; h1: string }; results: SlimMatch[]; stack: StackRow[]; complements: SlimMatch[]; noMatch: NeedId[]; unavailable?: { country: string; tools: { slug: string; name: string }[] } };
 type State =
   | { kind: "loading" }
   | { kind: "error"; message: string }
@@ -134,15 +135,43 @@ export function FindClient({ locale = "en" }: { locale?: Locale }) {
         </div>
       ) : (
         <div className="mx-auto mt-10 max-w-5xl space-y-14">
+          {r.verdict && (
+            <section aria-label={t.verdictKicker} className="rounded-3xl bg-ink p-6 text-white sm:p-8">
+              <p className="text-sm font-semibold uppercase tracking-widest text-lime-400">{t.verdictKicker}</p>
+              <p className="mt-3 text-xl font-bold leading-snug sm:text-2xl">{r.verdict.diagnosis}</p>
+              <dl className="mt-6 space-y-4 text-sm sm:text-base">
+                <div className="rounded-2xl bg-white/5 p-4">
+                  <dt className="text-xs font-semibold uppercase tracking-wider text-lime-400">{t.ourPick}</dt>
+                  <dd className="mt-1"><b className="text-lg">{r.verdict.pick.name}</b> <span className="text-slate-300">— {r.verdict.pick.reason}</span></dd>
+                  <dd className="mt-3 flex flex-wrap items-center gap-4">
+                    <a href={`/go/${r.verdict.pick.slug}?src=${source}-verdict`} target="_blank" rel="sponsored nofollow noopener" className="btn-primary !py-2">{t.visit(r.verdict.pick.name)}</a>
+                    <a href="#match-1" className="text-sm font-semibold text-slate-200 underline underline-offset-4">{t.seeWhy}</a>
+                  </dd>
+                </div>
+                {r.verdict.next && (
+                  <div className="px-1">
+                    <dt className="text-xs font-semibold uppercase tracking-wider text-slate-400">{t.thenAdd}</dt>
+                    <dd className="mt-1"><Link href={`/tools/${r.verdict.next.slug}`} className="font-semibold underline underline-offset-4">{r.verdict.next.name}</Link> <span className="text-slate-300">— {r.verdict.next.reason}</span></dd>
+                  </div>
+                )}
+                {r.verdict.avoid && (
+                  <div className="px-1">
+                    <dt className="text-xs font-semibold uppercase tracking-wider text-amber-300">{t.skipThese}</dt>
+                    <dd className="mt-1"><b>{r.verdict.avoid.names.join(", ")}</b> <span className="text-slate-300">— {r.verdict.avoid.reason}</span></dd>
+                  </div>
+                )}
+              </dl>
+            </section>
+          )}
           <section>
             <h2 className="text-2xl font-extrabold">{t.topMatches(r.primaryLabel)}</h2>
             <p className="mt-1 text-sm text-slate-500">{t.rankedBy}</p>
             {r.guide && <p className="mt-2 text-sm">{t.guideLead} <Link href={r.guide.href} className="font-semibold text-brand-700 underline">{t.guideLink(r.guide.h1)}</Link></p>}
             <div className="mt-6 grid gap-6">
               {r.results.map((m, i) => (
-                <MatchCard key={m.slug} m={m} rank={i + 1} source={source} locale={locale}
+                <div key={m.slug} id={`match-${i + 1}`} className="scroll-mt-24"><MatchCard m={m} rank={i + 1} source={source} locale={locale}
                   compared={compare.includes(m.slug)} onCompare={() => setCompare((c) => c.includes(m.slug) ? c.filter((x) => x !== m.slug) : [...c, m.slug].slice(-3))}
-                  saved={saved.includes(m.slug)} onSave={() => toggleSave(m.slug)} />
+                  saved={saved.includes(m.slug)} onSave={() => toggleSave(m.slug)} /></div>
               ))}
             </div>
             {r.unavailable && (
