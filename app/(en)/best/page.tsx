@@ -6,7 +6,7 @@ import { breadcrumbLd, JsonLd } from "@/components/seo/JsonLd";
 export const metadata: Metadata = {
   title: "Buyer's Guides: Best Business Tools Compared",
   description: "Independent buyer's guides for small businesses: cold email, e-commerce email marketing, AI website builders, business accounts, contractor payments and more.",
-  alternates: { canonical: "/best" },
+  alternates: { canonical: "/best", languages: { en: "/best", de: "/de/beste", "x-default": "/best" } },
 };
 
 export default function GuidesPage() {

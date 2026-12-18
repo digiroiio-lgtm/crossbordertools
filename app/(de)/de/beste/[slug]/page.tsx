@@ -1,0 +1,104 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { guidesDe, getGuideDe } from "@/data/de/guides";
+import { toolsDe } from "@/data/de/tools";
+import { getGuide } from "@/data/guides";
+import { listYear, rankGuide } from "@/lib/guides";
+import { AffiliateButton } from "@/components/AffiliateButton";
+import { breadcrumbLd, FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd";
+import { profileOf } from "@/lib/match/score";
+import { monatLabel, REGION_DE, yearTitleDe } from "@/lib/de";
+import { site } from "@/lib/site";
+
+type Props = { params: Promise<{ slug: string }> };
+export const dynamicParams = false;
+export const generateStaticParams = () => guidesDe.map((g) => ({ slug: g.slug }));
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const d = getGuideDe((await params).slug);
+  const en = d && getGuide(d.en);
+  if (!d || !en) return {};
+  const title = yearTitleDe(d.title, listYear(en.reviewedAt));
+  return {
+    title, description: d.description,
+    alternates: { canonical: `/de/beste/${d.slug}`, languages: { en: `/best/${en.slug}`, de: `/de/beste/${d.slug}`, "x-default": `/best/${en.slug}` } },
+    openGraph: { title, description: d.description, url: `/de/beste/${d.slug}`, locale: "de_DE" },
+  };
+}
+
+export default async function GuideDePage({ params }: Props) {
+  const d = getGuideDe((await params).slug);
+  const en = d && getGuide(d.en);
+  if (!d || !en) notFound();
+  const ranked = rankGuide(en);
+  const year = listYear(en.reviewedAt);
+
+  return (
+    <div className="container-page py-12">
+      <JsonLd data={[
+        breadcrumbLd([{ name: "Die besten Tools", path: "/de/beste" }, { name: d.h1, path: `/de/beste/${d.slug}` }]),
+        { "@context": "https://schema.org", "@type": "ItemList", name: d.h1, inLanguage: "de",
+          itemListElement: ranked.map((m, i) => ({ "@type": "ListItem", position: i + 1, name: m.tool.name, url: `${site.url}/tools/${m.tool.slug}` })) },
+        faqLd(d.faqs),
+      ]} />
+      <nav className="text-sm text-slate-500"><Link href="/de/beste" className="hover:text-ink">Die besten Tools</Link> / {d.title.split(":")[0]}</nav>
+      <h1 className="mt-4 text-3xl font-extrabold">{d.h1}{year ? ` ${year}` : ""}</h1>
+      <p className="mt-4 max-w-3xl text-lg leading-relaxed text-slate-700">{d.intro}</p>
+      <p className="mt-2 text-sm text-slate-500">
+        Zuletzt geprüft: {monatLabel(en.reviewedAt)} · Preise, Funktionen und Länder auf den offiziellen Websites geprüft ·{" "}
+        <Link href="/methodology" className="underline hover:text-ink">So bewerten wir (EN)</Link>
+      </p>
+
+      {d.eligibilityCta && (
+        <p className="mt-6 rounded-2xl border border-lime-300 bg-lime-50 p-4 text-sm"><b>Kostenloser Check:</b> <Link href="/de/rechner/geschaeftskonto-pruefen" className="font-semibold text-brand-700 underline">Welche Konten nehmen Unternehmen aus Ihrem Land an? →</Link></p>
+      )}
+
+      <h2 className="mt-10 text-2xl font-bold">Unser Ranking</h2>
+      <p className="mt-1 text-sm text-slate-500">Sortiert nach Tool Match Score (0–100). Affiliate-Provisionen beeinflussen die Reihenfolge nie.</p>
+      <ol className="mt-6 grid gap-4">
+        {ranked.map((m, i) => {
+          const de = toolsDe[m.tool.slug];
+          const p = profileOf(m.tool);
+          const blocked = p.verification.countries === "verified" ? p.notForCompaniesIn ?? [] : [];
+          return (
+            <li key={m.tool.slug} id={m.tool.slug} className="card">
+              <div className="flex flex-wrap items-start justify-between gap-3">
+                <div>
+                  <p className="text-xs font-bold uppercase tracking-wide text-brand-700">Platz {i + 1}</p>
+                  <h3 className="text-xl font-bold">{m.tool.name}</h3>
+                </div>
+                <p className="rounded-xl bg-navy-800 px-3 py-1.5 text-sm font-bold text-white">{m.score.total}/100</p>
+              </div>
+              {de && <p className="mt-3 text-sm"><b>Ideal für:</b> {de.bestFor.join(" · ")}</p>}
+              <p className="mt-1 text-sm"><b>Preis:</b> {m.pricingVerified && de?.price ? de.price : "Noch nicht geprüft – siehe offizielle Website"}</p>
+              {blocked.length > 0 && <p className="mt-1 text-sm text-rose-700"><b>Nicht verfügbar für Unternehmen aus:</b> {blocked.map((r) => REGION_DE[r]).join(", ")}</p>}
+              <div className="mt-4 flex flex-wrap items-center gap-4">
+                <AffiliateButton tool={m.tool} source={`de-best-${d.slug}`} label={`${m.tool.name} besuchen →`} className="btn-primary !py-2" />
+                <Link href={`/tools/${m.tool.slug}`} className="text-sm text-slate-600 underline">Details (EN)</Link>
+              </div>
+            </li>
+          );
+        })}
+      </ol>
+
+      <section className="mt-16">
+        <h2 className="text-2xl font-bold">So wählen Sie das richtige Tool</h2>
+        <div className="mt-4 grid gap-4 md:grid-cols-2">
+          {d.howToChoose.map((h) => (
+            <div key={h.title} className="card"><h3 className="font-semibold">{h.title}</h3><p className="mt-2 text-sm text-slate-700">{h.text}</p></div>
+          ))}
+        </div>
+      </section>
+
+      <div className="mt-12 rounded-2xl border border-brand-100 bg-brand-50 p-5">
+        <p className="font-semibold">Persönliche Empfehlung gewünscht?</p>
+        <p className="mt-1 text-sm text-slate-600">Unser Tool-Finder bewertet die Optionen für Ihr Land, Budget und Team (derzeit auf Englisch).</p>
+        <Link href={`/find?q=${encodeURIComponent(en.query)}`} className="btn-primary mt-3 inline-block !py-2">Zum Tool-Finder →</Link>
+      </div>
+
+      <FaqSection title="Häufige Fragen" faqs={d.faqs} />
+      <p className="mt-10 text-xs text-slate-500">Einige Links sind Affiliate-Links: Wir erhalten eventuell eine Provision, ohne Mehrkosten für Sie. <Link href="/disclosure" className="underline">Hinweis (EN)</Link> · <Link href={`/best/${en.slug}`} hrefLang="en" className="underline">English version</Link></p>
+    </div>
+  );
+}

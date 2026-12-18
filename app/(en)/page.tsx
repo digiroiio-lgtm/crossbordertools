@@ -13,7 +13,7 @@ import { CategoryIcon } from "@/components/Icon";
 export const metadata: Metadata = {
   title: { absolute: `Business Tools Compared & Matched to You | ${site.name}` },
   description: "Find the best business tools for your company. Describe your goal and get scored matches for banking, hiring, accounting, logistics, CRM and more. Free.",
-  alternates: { canonical: "/" },
+  alternates: { canonical: "/", languages: { en: "/", de: "/de", "x-default": "/" } },
 };
 
 const homeFaqs: Faq[] = [

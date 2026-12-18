@@ -1,0 +1,73 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { ArrowRight, BadgeCheck, Landmark, Mail, PenLine, Receipt, ShieldCheck, Sparkles, UsersRound } from "lucide-react";
+import { guidesDe } from "@/data/de/guides";
+import { FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd";
+import type { Faq } from "@/data/seo";
+
+export const metadata: Metadata = {
+  title: { absolute: "Business-Software im Vergleich, passend für Sie | YourGrowthTools" },
+  description: "Unabhängige Vergleiche von Geschäftskonten, Zahlungsplattformen, Rechnungsprogrammen, E-Mail-Marketing und E-Signaturen, mit geprüften Preisen. Kostenlos.",
+  alternates: { canonical: "/de", languages: { en: "/", de: "/de", "x-default": "/" } },
+};
+
+const faqs: Faq[] = [
+  { q: "Wie wählt YourGrowthTools die empfohlenen Tools aus?", a: "Jedes Tool erhält einen Tool Match Score von 100 Punkten: Kernbedarf (30), Budget (15), Land und Markt (15), Funktionen (10), Unternehmensgröße (10), Integrationen (5), einfache Einrichtung (5), Skalierbarkeit (5) und Support (5). Tools, die Unternehmen aus Ihrem Land nachweislich nicht annehmen, empfehlen wir nicht." },
+  { q: "Beeinflussen Affiliate-Provisionen das Ranking?", a: "Nein. Wir erhalten eventuell eine Provision, wenn Sie sich über unsere Links anmelden, aber Provisionen fließen nie in den Tool Match Score oder die Reihenfolge ein. Ein automatischer Test prüft das bei jeder Veröffentlichung." },
+  { q: "Wie prüfen Sie Preise und Funktionen?", a: "Wir prüfen Preise, unterstützte Länder und Integrationen auf der offiziellen Website jedes Anbieters und zeigen das Prüfdatum. Wenn ein Preis nicht veröffentlicht ist, sagen wir das, statt zu raten." },
+];
+
+const trust = [
+  { icon: BadgeCheck, text: "Preise auf offiziellen Websites geprüft" },
+  { icon: ShieldCheck, text: "Provisionen beeinflussen das Ranking nie" },
+  { icon: Sparkles, text: "Kostenlos" },
+];
+
+const ICONS: Record<string, typeof Landmark> = {
+  "geschaeftskonto-ohne-wohnsitz": Landmark, "auftragnehmer-im-ausland-bezahlen": UsersRound, rechnungsprogramm: Receipt,
+  "e-mail-marketing-onlineshop": Mail, "e-signatur-software": PenLine,
+};
+
+export default function StartseiteDe() {
+  return (
+    <>
+      <JsonLd data={faqLd(faqs)} />
+      <section className="hero-dark text-white">
+        <div className="container-page py-16 text-center sm:py-24">
+          <p className="mb-4 text-sm font-bold uppercase tracking-widest text-lime-400">YourGrowthTools · Business-Software im Vergleich</p>
+          <h1 className="mx-auto max-w-3xl text-4xl font-extrabold sm:text-6xl">Die richtige Business-Software für Ihr Unternehmen.</h1>
+          <p className="mx-auto mt-5 max-w-2xl text-lg text-slate-200">Unabhängige Vergleiche mit geprüften Preisen und Länderregeln: Geschäftskonten, Zahlungen ins Ausland, Rechnungen, E-Mail-Marketing und E-Signaturen.</p>
+          <div className="mt-10 flex flex-wrap justify-center gap-3">
+            <Link href="/de/rechner/geschaeftskonto-pruefen" className="btn-primary">Geschäftskonto-Check starten →</Link>
+            <Link href="/de/beste" className="btn-secondary">Alle Ratgeber</Link>
+          </div>
+          <ul className="mx-auto mt-10 flex max-w-3xl flex-wrap justify-center gap-x-6 gap-y-3 text-sm text-slate-200">
+            {trust.map((t) => <li key={t.text} className="flex items-center gap-2"><t.icon aria-hidden className="h-4 w-4 text-lime-400" strokeWidth={2} />{t.text}</li>)}
+          </ul>
+        </div>
+      </section>
+
+      <section className="container-page py-16">
+        <h2 className="text-2xl font-bold">Ratgeber auf Deutsch</h2>
+        <div className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          {guidesDe.map((g) => {
+            const I = ICONS[g.slug] ?? Sparkles;
+            return (
+              <Link key={g.slug} href={`/de/beste/${g.slug}`} className="card group">
+                <div className="flex items-center gap-3"><span className="icon-tile"><I aria-hidden className="h-5 w-5" strokeWidth={2} /></span><h3 className="font-bold">{g.h1}</h3></div>
+                <p className="mt-3 text-sm text-slate-600">{g.description}</p>
+                <p className="mt-3 flex items-center gap-1 text-sm font-semibold text-brand-700">Zum Ratgeber <ArrowRight aria-hidden className="h-4 w-4 transition group-hover:translate-x-0.5" /></p>
+              </Link>
+            );
+          })}
+        </div>
+        <div className="mt-10 rounded-2xl border border-brand-100 bg-brand-50 p-5">
+          <p className="font-semibold">Persönliche Empfehlung</p>
+          <p className="mt-1 text-sm text-slate-600">Beschreiben Sie Ihr Vorhaben, und unser Tool-Finder bewertet passende Tools für Ihr Land, Budget und Team (derzeit auf Englisch).</p>
+          <Link href="/find" className="btn-primary mt-3 inline-block !py-2">Zum Tool-Finder →</Link>
+        </div>
+        <FaqSection title="Häufige Fragen" faqs={faqs} />
+      </section>
+    </>
+  );
+}

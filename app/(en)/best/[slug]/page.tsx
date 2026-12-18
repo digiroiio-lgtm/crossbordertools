@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Trophy, Rocket, BadgeDollarSign, Globe2 } from "lucide-react";
 import { notFound } from "next/navigation";
 import { guides, getGuide } from "@/data/guides";
+import { deGuideForEn } from "@/data/de/guides";
 import { awardsFor, listYear, monthLabel, rankGuide, yearTitle } from "@/lib/guides";
 import { getTool } from "@/data/tools";
 import { getCategory } from "@/data/categories";
@@ -26,7 +27,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title,
     description: g.description,
-    alternates: { canonical: `/best/${g.slug}` },
+    alternates: { canonical: `/best/${g.slug}`, ...(() => { const de = deGuideForEn(g.slug); return de ? { languages: { en: `/best/${g.slug}`, de: `/de/beste/${de.slug}`, "x-default": `/best/${g.slug}` } } : {}; })() },
     openGraph: { title, description: g.description, url: `/best/${g.slug}` },
   };
 }

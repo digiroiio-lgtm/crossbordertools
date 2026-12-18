@@ -1,0 +1,50 @@
+import { describe, expect, it } from "vitest";
+import { guidesDe } from "@/data/de/guides";
+import { toolsDe } from "@/data/de/tools";
+import { getGuide } from "@/data/guides";
+import { getTool } from "@/data/tools";
+import { profileOf } from "@/lib/match/score";
+import { rankGuide, listYear } from "@/lib/guides";
+import { yearTitleDe } from "@/lib/de";
+
+/** Money/percent amounts in German text ("29,95 $", "6.000 $", "0,23 %", "15 ¢", "50 £"), as plain numbers. */
+const deAmounts = (s: string) =>
+  [...s.matchAll(/(\d{1,3}(?:\.\d{3})*(?:,\d+)?|\d+(?:,\d+)?)\s?(?:\$|£|€|%|¢)/g)].map((m) => Number(m[1].replace(/\./g, "").replace(",", ".")));
+
+/** Every number in English text ("$29.95", "$6,000", "0.23%"), as plain numbers. */
+const enNumbers = (s: string) => new Set([...s.matchAll(/\d[\d,]*(?:\.\d+)?/g)].map((m) => Number(m[0].replace(/,/g, ""))));
+
+const toolText = (slug: string) => {
+  const t = getTool(slug);
+  return t ? JSON.stringify([t, profileOf(t)]) : "";
+};
+
+describe("German pages", () => {
+  it("every German price amount exists in the English tool data", () => {
+    for (const [slug, d] of Object.entries(toolsDe)) {
+      expect(getTool(slug), slug).toBeTruthy();
+      if (!d.price) continue;
+      const en = enNumbers(toolText(slug));
+      for (const n of deAmounts(d.price)) expect(en.has(n), `${slug}: ${n} in "${d.price}"`).toBe(true);
+    }
+  });
+
+  it("every amount in a German guide exists in the English guide or its tools", () => {
+    for (const g of guidesDe) {
+      const en = getGuide(g.en);
+      expect(en, g.en).toBeTruthy();
+      const corpus = enNumbers(JSON.stringify(en) + en!.tools.map(toolText).join(" "));
+      for (const n of deAmounts(JSON.stringify(g))) expect(corpus.has(n), `${g.slug}: ${n}`).toBe(true);
+    }
+  });
+
+  it("titles and descriptions fit search results; ranked tools have German text", () => {
+    for (const g of guidesDe) {
+      const en = getGuide(g.en)!;
+      expect(`${yearTitleDe(g.title, listYear(en.reviewedAt))} | YourGrowthTools`.length, g.slug).toBeLessThanOrEqual(70);
+      expect(g.description.length, g.slug).toBeLessThanOrEqual(160);
+      for (const m of rankGuide(en)) expect(toolsDe[m.tool.slug], `${g.slug}: ${m.tool.slug}`).toBeTruthy();
+    }
+    expect(new Set(guidesDe.map((g) => g.slug)).size).toBe(guidesDe.length);
+  });
+});

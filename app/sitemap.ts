@@ -9,6 +9,7 @@ import { guides } from "@/data/guides";
 import { questions } from "@/data/questions";
 import { alternativePages } from "@/lib/alternatives";
 import { profileOf } from "@/lib/match/score";
+import { guidesDe } from "@/data/de/guides";
 
 /** Last significant content change of the site's static pages (update when they change). */
 const SITE_UPDATED = "2026-12-18";
@@ -31,5 +32,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...alternativePages().map((a): [string, string] => [`/alternatives/${a.base.slug}`, latest([a.base.slug, ...a.alts.map((m) => m.tool.slug)])]),
     ...questions.map((q): [string, string] => [`/questions/${q.slug}`, q.reviewedAt]),
   ];
-  return entries.map(([p, d]) => ({ url: `${site.url}${p}`, lastModified: d }));
+  // English ↔ German page pairs, announced to search engines as language alternates.
+  const pairs: [string, string, string][] = [
+    ["", "/de", latest(all)],
+    ["/best", "/de/beste", SITE_UPDATED],
+    ["/calculators/business-account-eligibility", "/de/rechner/geschaeftskonto-pruefen", SITE_UPDATED],
+    ...guidesDe.map((g): [string, string, string] => [`/best/${g.en}`, `/de/beste/${g.slug}`, guides.find((x) => x.slug === g.en)?.reviewedAt ?? SITE_UPDATED]),
+  ];
+  const alt = new Map<string, Record<string, string>>();
+  for (const [en, de] of pairs) {
+    const languages = { en: `${site.url}${en}`, de: `${site.url}${de}`, "x-default": `${site.url}${en}` };
+    alt.set(en, languages);
+    alt.set(de, languages);
+  }
+  const all2: [string, string][] = [...entries, ...pairs.map(([, de, d]): [string, string] => [de, d])];
+  return all2.map(([p, d]) => ({ url: `${site.url}${p}`, lastModified: d, ...(alt.has(p) ? { alternates: { languages: alt.get(p)! } } : {}) }));
 }

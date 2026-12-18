@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ELIGIBILITY_COUNTRIES, countryLabel, eligibilityFor } from "@/lib/eligibility";
-import { EligibilityChecker } from "./EligibilityChecker";
+import { EligibilityChecker } from "@/components/EligibilityChecker";
 
 const title = "Business Bank Account Eligibility Checker";
 export const metadata: Metadata = {
   title,
   description: "Free checker: which business accounts and payment tools accept companies registered in Türkiye, the UK, the US, the EU or the UAE.",
-  alternates: { canonical: "/calculators/business-account-eligibility" },
+  alternates: { canonical: "/calculators/business-account-eligibility", languages: { en: "/calculators/business-account-eligibility", de: "/de/rechner/geschaeftskonto-pruefen", "x-default": "/calculators/business-account-eligibility" } },
 };
 
 export default function Page() {

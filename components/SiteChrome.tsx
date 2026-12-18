@@ -1,0 +1,76 @@
+import Link from "next/link";
+import { site } from "@/lib/site";
+
+export type Locale = "en" | "de";
+
+const T = {
+  en: {
+    home: "/", find: "/find", findShort: "Find Tools", findLong: "Find My Tools",
+    nav: [["/tools", "Tools"], ["/best", "Best tools"], ["/resources", "Resources"]],
+    cols: [
+      ["Explore", [["/tools", "All tools"], ["/best", "Best tools"], ["/compare", "Comparisons"], ["/alternatives", "Alternatives"]]],
+      ["Resources", [["/resources", "Resources"], ["/questions", "Questions"], ["/calculators", "Calculators"]]],
+      ["Company", [["/about", "About"], ["/contact", "Contact"]]],
+    ],
+    legal: [["/terms", "Terms of use"], ["/privacy", "Privacy policy"], ["/cookies", "Cookie policy"], ["/disclosure", "Affiliate disclosure"]],
+    tagline: site.tagline, operated: "Operated by", other: ["/de", "Deutsch"],
+  },
+  de: {
+    home: "/de", find: "/find", findShort: "Tool-Finder", findLong: "Tool-Finder (EN)",
+    nav: [["/de", "Startseite"], ["/de/beste", "Die besten Tools"], ["/de/rechner/geschaeftskonto-pruefen", "Konto-Check"]],
+    cols: [
+      ["Ratgeber", [["/de/beste", "Alle Ratgeber"], ["/de/rechner/geschaeftskonto-pruefen", "Geschäftskonto-Check"]]],
+      ["Auf Englisch", [["/tools", "Alle Tools"], ["/compare", "Vergleiche"], ["/calculators", "Rechner"]]],
+      ["Unternehmen", [["/about", "Über uns (EN)"], ["/contact", "Kontakt (EN)"]]],
+    ],
+    legal: [["/terms", "Nutzungsbedingungen (EN)"], ["/privacy", "Datenschutz (EN)"], ["/cookies", "Cookies (EN)"], ["/disclosure", "Affiliate-Hinweis (EN)"]],
+    tagline: "Business-Software verglichen und passend für Sie ausgewählt.", operated: "Betrieben von", other: ["/", "English"],
+  },
+} as const;
+
+export function SiteHeader({ locale }: { locale: Locale }) {
+  const t = T[locale];
+  return (
+    <header className="sticky top-0 z-20 border-b border-white/10 bg-navy-800/95 text-white backdrop-blur">
+      <nav className="container-page flex h-16 items-center justify-between">
+        <Link href={t.home} className="text-lg font-extrabold tracking-tight text-white">YourGrowth<span className="text-brand-400">Tools</span></Link>
+        <div className="flex items-center gap-6 text-sm font-semibold text-slate-200">
+          {t.nav.map(([href, label]) => <Link key={href} href={href} className="hidden transition hover:text-white sm:inline">{label}</Link>)}
+          <Link href={t.find} className="btn-primary !px-4 !py-2"><span className="sm:hidden">{t.findShort}</span><span className="hidden sm:inline">{t.findLong}</span></Link>
+        </div>
+      </nav>
+    </header>
+  );
+}
+
+export function SiteFooter({ locale }: { locale: Locale }) {
+  const t = T[locale];
+  return (
+    <footer className="mt-24 bg-navy-900 text-sm text-slate-300">
+      <div className="container-page grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
+        <div>
+          <Link href={t.home} className="text-lg font-extrabold tracking-tight text-white">YourGrowth<span className="text-brand-400">Tools</span></Link>
+          <p className="mt-3 max-w-xs leading-relaxed text-slate-400">{t.tagline}</p>
+          <Link href={t.find} className="btn-primary mt-5 !py-2">{t.findLong}</Link>
+        </div>
+        {t.cols.map(([title, links]) => (
+          <div key={title}>
+            <p className="text-xs font-bold uppercase tracking-widest text-slate-500">{title}</p>
+            <ul className="mt-4 space-y-3">
+              {links.map(([href, label]) => <li key={href}><Link href={href} className="transition hover:text-white">{label}</Link></li>)}
+            </ul>
+          </div>
+        ))}
+      </div>
+      <div className="border-t border-white/10">
+        <div className="container-page flex flex-col gap-3 py-6 text-xs text-slate-400 sm:flex-row sm:items-center sm:justify-between">
+          <p>© {new Date().getFullYear()} {site.name}{site.legal.entity ? ` · ${t.operated} ${site.legal.entity}` : ""}</p>
+          <div className="flex flex-wrap gap-x-5 gap-y-2">
+            {t.legal.map(([href, label]) => <Link key={href} href={href} className="transition hover:text-white">{label}</Link>)}
+            <Link href={t.other[0]} hrefLang={t.other[0] === "/de" ? "de" : "en"} className="font-semibold text-slate-200 transition hover:text-white">🌐 {t.other[1]}</Link>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}
