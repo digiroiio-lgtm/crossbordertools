@@ -6,6 +6,7 @@ import { calculators } from "@/lib/calculators";
 import { MIN_TOOLS_TO_INDEX } from "@/data/seo";
 import { comparisons } from "@/data/comparisons";
 import { guides } from "@/data/guides";
+import { playbooks } from "@/data/playbooks";
 import { questions } from "@/data/questions";
 import { alternativePages } from "@/lib/alternatives";
 import { profileOf } from "@/lib/match/score";
@@ -21,7 +22,7 @@ const latest = (slugs: string[]) =>
 export default function sitemap(): MetadataRoute.Sitemap {
   const all = tools.map((t) => t.slug);
   const entries: [string, string][] = [
-    ...["", "/tools", "/stack", "/calculators", "/compare", "/best", "/alternatives", "/questions", "/resources", "/methodology"].map((p): [string, string] => [p, latest(all)]),
+    ...["", "/tools", "/stack", "/calculators", "/compare", "/best", "/playbooks", "/alternatives", "/questions", "/resources", "/methodology"].map((p): [string, string] => [p, latest(all)]),
     ...["/disclosure", "/about", "/contact", "/terms", "/privacy", "/cookies"].map((p): [string, string] => [p, SITE_UPDATED]),
     ...tools.map((t): [string, string] => [`/tools/${t.slug}`, profileOf(t).verification.checkedAt ?? SITE_UPDATED]),
     ...categories.filter((c) => toolsInCategory(c.slug).length >= MIN_TOOLS_TO_INDEX).map((c): [string, string] => [`/categories/${c.slug}`, latest(toolsInCategory(c.slug).map((t) => t.slug))]),
@@ -29,6 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ["/calculators/business-account-eligibility", SITE_UPDATED],
     ...comparisons.map((c): [string, string] => [`/compare/${c.slug}`, latest([c.a, c.b])]),
     ...guides.map((g): [string, string] => [`/best/${g.slug}`, g.reviewedAt]),
+    ...playbooks.map((p): [string, string] => [`/playbooks/${p.slug}`, p.reviewedAt]),
     ...alternativePages().map((a): [string, string] => [`/alternatives/${a.base.slug}`, latest([a.base.slug, ...a.alts.map((m) => m.tool.slug)])]),
     ...questions.map((q): [string, string] => [`/questions/${q.slug}`, q.reviewedAt]),
   ];

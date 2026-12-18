@@ -6,6 +6,8 @@ import { site } from "@/lib/site";
 import { verifiedPrice } from "@/lib/tool-seo";
 import { comparisons, getComparison } from "@/data/comparisons";
 import { buildComparison } from "@/lib/compare";
+import { playbooks } from "@/data/playbooks";
+import { rankPlaybook } from "@/lib/playbooks";
 
 export const dynamic = "force-static";
 
@@ -19,6 +21,9 @@ export function GET() {
     `> ${site.tagline} ${site.description}`,
     "",
     "YourGrowthTools helps small businesses and cross-border sellers choose business software. Users describe their business in plain English or Turkish; each tool gets a 100-point Tool Match Score (core need 30, budget 15, country & market 15, features 10, company size 10, integrations 5, ease 5, scalability 5, support 5). Affiliate commissions are never used in the score or ranking. Prices, supported countries and integrations are checked on each provider's official website, and pages show the date checked.",
+    "",
+    "## Playbooks (step-by-step tool plans for one situation)",
+    ...playbooks.map((p) => `- [${p.h1}](${u}/playbooks/${p.slug}): ${p.who} Picks: ${rankPlaybook(p).filter((s) => s.ranked[0]).map((s) => `${s.step.title}: ${s.ranked[0].tool.name}`).join("; ")}.`),
     "",
     "## Comparisons",
     ...cats.map((c) => { const s = seoForCategory(c.slug, c.name, c.description, []); return `- [${s.h1}](${u}/categories/${c.slug}): ${s.intro}`; }),

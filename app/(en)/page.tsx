@@ -9,6 +9,7 @@ import type { Faq } from "@/data/seo";
 import type { Metadata } from "next";
 import { ArrowRight, BadgeCheck, Compass, Rocket, ShieldCheck, Sparkles, UsersRound } from "lucide-react";
 import { CategoryIcon } from "@/components/Icon";
+import { playbooks } from "@/data/playbooks";
 
 export const metadata: Metadata = {
   title: { absolute: `Business Tools Compared & Matched to You | ${site.name}` },
@@ -63,6 +64,21 @@ export default function Home() {
               </div>
               <p className="mt-2 text-sm text-slate-600">{j.text}</p>
               <p className="mt-4 inline-flex items-center gap-1 text-sm font-bold text-brand-600">See my stack <ArrowRight aria-hidden className="h-4 w-4 transition group-hover:translate-x-0.5" /></p>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section className="container-page pb-8">
+        <div className="flex flex-wrap items-end justify-between gap-3">
+          <h2 className="text-2xl font-bold">Start from your situation</h2>
+          <Link href="/playbooks" className="text-sm font-bold text-brand-600">All playbooks →</Link>
+        </div>
+        <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {playbooks.map((p) => (
+            <Link key={p.slug} href={`/playbooks/${p.slug}`} className="rounded-2xl border border-slate-200 p-4 hover:border-brand-500">
+              <p className="font-semibold leading-snug">{p.h1}</p>
+              <p className="mt-1 text-sm text-slate-500">{p.steps.length} steps, one pick each</p>
             </Link>
           ))}
         </div>

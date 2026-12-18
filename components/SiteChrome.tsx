@@ -6,9 +6,9 @@ export type Locale = "en" | "de";
 const T = {
   en: {
     home: "/", find: "/find", findShort: "Find Tools", findLong: "Find My Tools",
-    nav: [["/tools", "Tools"], ["/best", "Best tools"], ["/resources", "Resources"]],
+    nav: [["/playbooks", "Playbooks"], ["/best", "Best tools"], ["/tools", "Tools"], ["/resources", "Resources"]],
     cols: [
-      ["Explore", [["/tools", "All tools"], ["/best", "Best tools"], ["/compare", "Comparisons"], ["/alternatives", "Alternatives"]]],
+      ["Explore", [["/playbooks", "Playbooks"], ["/tools", "All tools"], ["/best", "Best tools"], ["/compare", "Comparisons"], ["/alternatives", "Alternatives"]]],
       ["Resources", [["/resources", "Resources"], ["/questions", "Questions"], ["/calculators", "Calculators"]]],
       ["Company", [["/about", "About"], ["/contact", "Contact"]]],
     ],
@@ -35,7 +35,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
       <nav className="container-page flex h-16 items-center justify-between">
         <Link href={t.home} className="text-lg font-extrabold tracking-tight text-white">YourGrowth<span className="text-brand-400">Tools</span></Link>
         <div className="flex items-center gap-6 text-sm font-semibold text-slate-200">
-          {t.nav.map(([href, label]) => <Link key={href} href={href} className="hidden transition hover:text-white sm:inline">{label}</Link>)}
+          {t.nav.map(([href, label]) => <Link key={href} href={href} className="hidden whitespace-nowrap transition hover:text-white md:inline">{label}</Link>)}
           <Link href={t.find} className="btn-primary !px-4 !py-2"><span className="sm:hidden">{t.findShort}</span><span className="hidden sm:inline">{t.findLong}</span></Link>
         </div>
       </nav>
