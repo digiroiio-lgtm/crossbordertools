@@ -37,7 +37,7 @@ Columns: commission · cookie · avg revenue per account (as shown by Reditus).
 | Snitcher | 15–20% for 12–18 mo | 90d | $240 | ✅ | applied |
 | Clonable | 20–25% lifetime | 90d | €175 | ✅ | applied |
 | Pricefy | 30% for 12 mo | 60d | $149 | ✅ | applied |
-| noCRM (Positive) | 30% for 12 mo | 60d | $130 | ✅ | to-apply — first attempt did not register, retry |
+| noCRM (Positive) | 30% for 12 mo | 60d | $130 | ✅ | applied |
 | rapidmail (Positive) | 30% for 12 mo | 90d | €115 | ✅ | applied |
 | Signeasy | 25% for 12 mo | 60d | $100 | ✅ | **approved** — link live |
 | Geo Targetly | 20% lifetime | 60d | $80 | ✅ | **approved** — link live |
@@ -48,16 +48,16 @@ Columns: commission · cookie · avg revenue per account (as shown by Reditus).
 
 | Program | Category | Commission | Cookie | Avg | Fit | Status |
 |---|---|---|---|---|---|---|
-| N.Rich | ABM / marketing | 15% for 12 mo | 60d | €2,900 | ✅ | on site (2026-12-18) · to-apply |
-| Guideflow | Interactive demos | 20% for 12 mo | 60d | $2,000 | ✅ | on site (2026-12-18) · to-apply |
-| Insightful | Workforce analytics | 30% for 12 mo | 60d | $1,000 | ✅ | on site (2026-12-18) · to-apply |
-| Convert Insights | A/B testing | 20% for 12 mo | 90d | $600 | ✅ | on site (2026-12-18) · to-apply |
-| Buzz.ai | AI sales outreach | 25% for 12 mo | 60d | $500 | ✅ | on site (2026-12-18) · to-apply |
-| RecruiterPM | Hiring / ATS | 8–10% for 12 mo | 90d | $449 | ✅ | on site (2026-12-18) · to-apply |
-| Alli AI | SEO automation | 20% for 12 mo | 60d | $420 | ✅ | on site (2026-12-18) · to-apply |
-| Pointerpro | Assessments / lead quizzes | 25% for 12 mo | 90d | $400 | 🟡 | on site (2026-12-18) · to-apply |
-| WarmupInbox | Email deliverability | 20% lifetime | 60d | $340 | ✅ | on site (2026-12-18) · to-apply |
-| EmailListVerify | Email verification | 15% lifetime | 60d | $300 | ✅ | on site (2026-12-18) · to-apply |
+| N.Rich | ABM / marketing | 15% for 12 mo | 60d | €2,900 | ✅ | on site · applied |
+| Guideflow | Interactive demos | 20% for 12 mo | 60d | $2,000 | ✅ | on site · **approved** — link live |
+| Insightful | Workforce analytics | 30% for 12 mo | 60d | $1,000 | ✅ | on site · applied |
+| Convert Insights | A/B testing | 20% for 12 mo | 90d | $600 | ✅ | on site · applied |
+| Buzz.ai | AI sales outreach | 25% for 12 mo | 60d | $500 | ✅ | on site · applied |
+| RecruiterPM | Hiring / ATS | 8–10% for 12 mo | 90d | $449 | ✅ | on site · applied |
+| Alli AI | SEO automation | 20% for 12 mo | 60d | $420 | ✅ | on site · applied |
+| Pointerpro | Assessments / lead quizzes | 25% for 12 mo | 90d | $400 | 🟡 | on site · applied |
+| WarmupInbox | Email deliverability | 20% lifetime | 60d | $340 | ✅ | on site · **approved** — link live |
+| EmailListVerify | Email verification | 15% lifetime | 60d | $300 | ✅ | on site · **approved** — link live |
 | Mera Work | Productivity | 30% lifetime | 90d | $300 | 🟡 | to-apply |
 | Superside | Ad reporting | 30–40% for 12 mo | 60d | $250 | ✅ | to-apply |
 | Kosmic AI | Business AI | 20–30% lifetime | 30d | $240 | 🟡 | to-apply |

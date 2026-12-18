@@ -1854,8 +1854,8 @@ export const partnerTools: Tool[] = [
  },
  {
   "pricingNote": "See current plans and pricing on the official website.",
-  "affiliateUrl": "",
-  "status": "not-applied",
+  "affiliateUrl": "https://guideflow.com/?red=werris",
+  "status": "approved",
   "lastVerified": "2026-12-18",
   "network": "Reditus",
   "slug": "guideflow",
@@ -2061,8 +2061,8 @@ export const partnerTools: Tool[] = [
  },
  {
   "pricingNote": "See current plans and pricing on the official website.",
-  "affiliateUrl": "",
-  "status": "not-applied",
+  "affiliateUrl": "https://www.warmupinbox.com/?red=werris",
+  "status": "approved",
   "lastVerified": "2026-12-18",
   "network": "Reditus",
   "slug": "warmupinbox",
@@ -2087,8 +2087,8 @@ export const partnerTools: Tool[] = [
  },
  {
   "pricingNote": "See current plans and pricing on the official website.",
-  "affiliateUrl": "",
-  "status": "not-applied",
+  "affiliateUrl": "https://www.emaillistverify.com/?red=werris",
+  "status": "approved",
   "lastVerified": "2026-12-18",
   "network": "Reditus",
   "slug": "emaillistverify",
