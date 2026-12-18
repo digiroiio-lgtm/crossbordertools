@@ -66,7 +66,7 @@ export function rankForNeed(intent: Intent, need: NeedId, tools: Tool[] = allToo
     .sort((a, b) => b.score.total - a.score.total || CONF_RANK[b.confidence.level] - CONF_RANK[a.confidence.level] || a.tool.name.localeCompare(b.tool.name));
 }
 
-const needOfTool = (t: Tool): NeedId | undefined =>
+export const needOfTool = (t: Tool): NeedId | undefined =>
   (Object.keys(NEED_USECASES) as NeedId[]).find((n) => profileOf(t).useCases.includes(NEED_USECASES[n].default))
   ?? (Object.keys(NEED_USECASES) as NeedId[]).find((n) => NEED_USECASES[n].all.some((u) => profileOf(t).useCases.includes(u)));
 

@@ -3,6 +3,7 @@ import type { Faq } from "@/data/seo";
 import { toolsInCategory } from "@/data/tools";
 import { profileOf } from "@/lib/match/score";
 import { REGION_LABELS } from "@/lib/match/vocab";
+import { toolFit } from "@/lib/tool-fit";
 
 /**
  * Tool-page SEO, built only from verified profile data.
@@ -51,7 +52,14 @@ export function toolFaqs(tool: Tool): Faq[] {
     a: vp ? `${vp.text}, according to ${tool.name}'s official website (checked ${month(vp.checked)}). Prices can change, so confirm before you buy.`
       : `${tool.name} ${PRICING_TEXT[p.pricing.model]}. We haven't verified current prices yet, so check the official website.`,
   });
-  faqs.push({ q: `Who is ${tool.name} best for?`, a: `${tool.bestFor.join(", ")}.` });
+  const fit = toolFit(tool);
+  faqs.push({
+    q: `Is ${tool.name} right for my business?`,
+    a: `It's a good fit for ${andList(tool.bestFor.map(lowerFirst))}.${fit.skipIf[0] ? ` Watch out for: ${fit.skipIf[0].replace(/\.$/, "")}.` : ""}`,
+  });
+  if (fit.pairs.length) {
+    faqs.push({ q: `What should I use alongside ${tool.name}?`, a: fit.pairs.map((x) => `${x.tool.name} for ${x.purpose.toLowerCase()}`).join("; ") + "." });
+  }
   if (p.notForCompaniesIn?.length && p.verification.countries === "verified") {
     const regs = p.notForCompaniesIn.filter((r) => !(r === "DE" && p.notForCompaniesIn!.includes("EU")));
     const names = regs.map((r) => REGION_LABELS[r]);
@@ -75,3 +83,4 @@ const listNames = (ids: string[]) => {
   return n.length > 1 ? `${n.slice(0, -1).join(", ")} and ${n.at(-1)}` : n[0];
 };
 const lowerFirst = (s: string) => (/^[A-Z][a-z]/.test(s) ? s.charAt(0).toLowerCase() + s.slice(1) : s);
+const andList = (xs: string[]) => (xs.length > 1 ? `${xs.slice(0, -1).join(", ")} and ${xs.at(-1)}` : xs[0] ?? "");

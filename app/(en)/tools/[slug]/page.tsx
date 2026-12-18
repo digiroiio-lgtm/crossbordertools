@@ -7,7 +7,8 @@ import { AffiliateButton } from "@/components/AffiliateButton";
 import { ToolCard } from "@/components/ToolCard";
 import { profileOf } from "@/lib/match/score";
 import { breadcrumbLd, FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd";
-import { toolDescription, toolFaqs, toolTitle, verifiedPrice } from "@/lib/tool-seo";
+import { prettyIntegration, toolDescription, toolFaqs, toolTitle, verifiedPrice } from "@/lib/tool-seo";
+import { toolFit } from "@/lib/tool-fit";
 import { site } from "@/lib/site";
 import { comparisonsFor } from "@/data/comparisons";
 import { alternativePages } from "@/lib/alternatives";
@@ -32,6 +33,12 @@ export default async function ToolPage({ params }: Props) {
   const p = profileOf(tool);
   const vp = verifiedPrice(tool);
   const faqs = toolFaqs(tool);
+  const fit = toolFit(tool);
+  const comps = comparisonsFor(tool.slug);
+  const hasAlt = alternativePages().some((a) => a.base.slug === tool.slug);
+  const firstOther = comps[0] && getTool(comps[0].a === tool.slug ? comps[0].b : comps[0].a);
+  const compareHref = hasAlt ? `/alternatives/${tool.slug}` : comps[0] ? `/compare/${comps[0].slug}` : `/categories/${category.slug}`;
+  const compareLabel = hasAlt ? `${tool.name} alternatives` : firstOther ? `${tool.name} vs ${firstOther.name}` : `Other ${category.name.toLowerCase()} tools`;
 
   return (
     <div className="container-page py-12">
@@ -65,14 +72,63 @@ export default async function ToolPage({ params }: Props) {
           </dl>
           <h2 className="mt-8 text-xl font-bold">{tool.name} pricing</h2>
           <p className="mt-3 text-slate-700">{vp ? <>{vp.text}. <span className="text-slate-500">Checked on the official website on {fmt(vp.checked)}. Prices can change, so confirm before you buy.</span></> : tool.pricingNote}</p>
-          <h2 className="mt-8 text-xl font-bold">Who is {tool.name} best for?</h2>
-          <ul className="mt-3 list-inside list-disc space-y-1 text-slate-700">
-            {tool.bestFor.map((b) => <li key={b}>{b}</li>)}
-          </ul>
-          <h2 className="mt-8 text-xl font-bold">{tool.name} pros and cons</h2>
+          <h2 className="mt-10 text-xl font-bold">Is {tool.name} right for you?</h2>
           <div className="mt-3 grid gap-4 sm:grid-cols-2">
-            <div className="rounded-2xl bg-emerald-50 p-4"><h3 className="font-semibold text-emerald-800">Pros</h3><ul className="mt-2 space-y-1 text-sm text-emerald-900">{p.benefits.map((b) => <li key={b}>✓ {b}</li>)}</ul></div>
-            <div className="rounded-2xl bg-amber-50 p-4"><h3 className="font-semibold text-amber-800">Cons</h3><ul className="mt-2 space-y-1 text-sm text-amber-900">{p.limitations.map((b) => <li key={b}>⚠ {b}</li>)}</ul></div>
+            <div className="rounded-2xl bg-emerald-50 p-5">
+              <h3 className="font-semibold text-emerald-800">A good fit if you are</h3>
+              <ul className="mt-2 space-y-1 text-sm text-emerald-900">{fit.goodFor.map((b) => <li key={b}>✓ {b}</li>)}</ul>
+              {fit.jobs.length > 0 && <>
+                <p className="mt-4 text-xs font-semibold uppercase tracking-wide text-emerald-700">and you need</p>
+                <div className="mt-2 flex flex-wrap gap-1.5">{fit.jobs.map((j) => <span key={j} className="rounded-full bg-white px-2.5 py-1 text-xs font-medium text-emerald-900">{j}</span>)}</div>
+              </>}
+            </div>
+            <div className="rounded-2xl bg-amber-50 p-5">
+              <h3 className="font-semibold text-amber-800">Watch out for</h3>
+              <ul className="mt-2 space-y-1 text-sm text-amber-900">{fit.skipIf.map((b) => <li key={b}>⚠ {b}</li>)}</ul>
+            </div>
+          </div>
+          {p.benefits.length > 0 && <>
+            <h2 className="mt-8 text-xl font-bold">What {tool.name} does well</h2>
+            <ul className="mt-3 space-y-1.5 text-slate-700">{p.benefits.map((b) => <li key={b}>✓ {b}</li>)}</ul>
+          </>}
+          {fit.pairs.length > 0 && <>
+            <h2 className="mt-8 text-xl font-bold">What do people use with {tool.name}?</h2>
+            <p className="mt-2 text-slate-600">{tool.name} covers one job. These tools fill the gap next to it.</p>
+            <div className="mt-3 grid gap-3 sm:grid-cols-2">
+              {fit.pairs.map(({ tool: t, purpose }) => (
+                <Link key={t.slug} href={`/tools/${t.slug}`} className="rounded-2xl border border-slate-200 p-4 hover:border-brand-500">
+                  <p className="font-semibold">{t.name} <span className="font-normal text-slate-500">· for {purpose.toLowerCase()}</span></p>
+                  <p className="mt-1 text-sm text-slate-600">{t.tagline}</p>
+                </Link>
+              ))}
+            </div>
+          </>}
+          {fit.integrations.length > 0 && <>
+            <h2 className="mt-8 text-xl font-bold">Does {tool.name} work with your tools?</h2>
+            <p className="mt-2 text-slate-600">{tool.name} connects with these, checked on its official website{p.verification.checkedAt ? ` (${fmt(p.verification.checkedAt)})` : ""}:</p>
+            <div className="mt-3 flex flex-wrap gap-2">{fit.integrations.map((i) => <span key={i} className="chip border-slate-200">{prettyIntegration(i)}</span>)}</div>
+          </>}
+          <h2 className="mt-10 text-xl font-bold">Not sure yet?</h2>
+          <div className="mt-3 grid gap-3 sm:grid-cols-3">
+            <Link href={compareHref} className="rounded-2xl border border-slate-200 p-4 hover:border-brand-500">
+              <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">Compare</p>
+              <p className="mt-1 font-semibold">{compareLabel} →</p>
+            </Link>
+            <Link href={fit.finderQuery ? `/find?q=${encodeURIComponent(fit.finderQuery)}` : "/find"} className="rounded-2xl border border-slate-200 p-4 hover:border-brand-500">
+              <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">Get a match</p>
+              <p className="mt-1 font-semibold">Tell us your situation, we&apos;ll pick the tool →</p>
+            </Link>
+            {fit.guide ? (
+              <Link href={`/best/${fit.guide.slug}`} className="rounded-2xl border border-slate-200 p-4 hover:border-brand-500">
+                <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">Read the guide</p>
+                <p className="mt-1 font-semibold">{fit.guide.h1} →</p>
+              </Link>
+            ) : (
+              <Link href={`/categories/${category.slug}`} className="rounded-2xl border border-slate-200 p-4 hover:border-brand-500">
+                <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">Browse</p>
+                <p className="mt-1 font-semibold">All {category.name.toLowerCase()} tools →</p>
+              </Link>
+            )}
           </div>
         </article>
         <aside className="h-fit rounded-2xl border border-slate-200 p-6 lg:sticky lg:top-24">
