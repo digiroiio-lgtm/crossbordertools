@@ -8,7 +8,7 @@ export const POPULAR = [
   "Reduce shipping costs", "Find AI tools", "Accept international payments", "Grow my online store",
 ];
 
-const EXAMPLE = "I want to start selling my products in the UK from Turkey. I need a warehouse, a payment solution and a way to find new customers.";
+const EXAMPLE = "I run an online store and need email marketing and a CRM.";
 
 export function SearchBox({ initial = "", compact = false }: { initial?: string; compact?: boolean }) {
   const [q, setQ] = useState(initial);
@@ -24,7 +24,7 @@ export function SearchBox({ initial = "", compact = false }: { initial?: string;
           <textarea
             id="need" value={q} onChange={(e) => setQ(e.target.value)} rows={compact ? 1 : 3}
             onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); go(q); } }}
-            placeholder={compact ? "Describe what you need…" : `What are you trying to achieve?\n\ne.g. ${EXAMPLE}`}
+            placeholder={compact ? "Describe what you need…" : `What are you trying to achieve?\ne.g. ${EXAMPLE}`}
             className="w-full resize-none bg-transparent text-base text-ink placeholder:text-slate-400 focus:outline-none"
           />
         </div>
