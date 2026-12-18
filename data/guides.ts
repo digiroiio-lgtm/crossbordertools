@@ -33,6 +33,8 @@ export interface Guide {
   faqs: Faq[];
   /** Category pages this guide sits under (internal links both ways). */
   categories: string[];
+  /** Date the list, prices and copy were last reviewed (ISO). Drives the year in the title. */
+  reviewedAt: string;
   /** Search phrase the page is planned around. Volumes not yet checked (Semrush unavailable). */
   keyword: string;
 }
@@ -62,6 +64,7 @@ export const guides: Guide[] = [
     ],
     categories: ["crm-sales", "trade-intelligence"],
     keyword: "cold email software",
+    reviewedAt: "2026-12-18",
   },
   {
     slug: "ecommerce-email-marketing",
@@ -87,10 +90,11 @@ export const guides: Guide[] = [
     ],
     categories: ["marketing-automation", "ecommerce"],
     keyword: "email marketing for ecommerce",
+    reviewedAt: "2026-12-18",
   },
   {
     slug: "ai-website-builders",
-    title: "Best AI Website Builders for Small Businesses",
+    title: "Best AI Website Builders for Small Business",
     h1: "Best AI website builders for small businesses",
     description: "AI website builders compared: Wix, Durable, Lovable, Framer and Squarespace. What the AI actually does, verified prices, free plans and limits.",
     need: "website",
@@ -112,10 +116,11 @@ export const guides: Guide[] = [
     ],
     categories: ["website-no-code", "ai-tools"],
     keyword: "ai website builder",
+    reviewedAt: "2026-12-18",
   },
   {
     slug: "business-bank-account-non-residents",
-    title: "Best Business Bank Accounts for Non-Residents",
+    title: "Best Business Accounts for Non-Residents",
     h1: "Best business bank accounts for non-residents",
     description: "Open a business account from abroad: Wise, Airwallex, Revolut Business, Payoneer and Mercury compared by where your company can be registered, fees and limits.",
     need: "banking",
@@ -137,6 +142,7 @@ export const guides: Guide[] = [
     ],
     categories: ["business-banking", "international-payments", "company-formation"],
     keyword: "business bank account for non residents",
+    reviewedAt: "2026-12-18",
   },
   {
     slug: "email-finder-tools",
@@ -160,6 +166,7 @@ export const guides: Guide[] = [
     ],
     categories: ["trade-intelligence", "crm-sales"],
     keyword: "email finder",
+    reviewedAt: "2026-12-18",
   },
   {
     slug: "whatsapp-business-tools",
@@ -184,6 +191,7 @@ export const guides: Guide[] = [
     ],
     categories: ["marketing-automation", "customer-support"],
     keyword: "whatsapp business tools",
+    reviewedAt: "2026-12-18",
   },
   {
     slug: "social-media-scheduling-tools",
@@ -207,10 +215,11 @@ export const guides: Guide[] = [
     ],
     categories: ["seo-social", "marketing-automation"],
     keyword: "social media scheduling tools",
+    reviewedAt: "2026-12-18",
   },
   {
     slug: "ecommerce-accounting-software",
-    title: "Best Accounting Software for E-commerce Sellers",
+    title: "Best Accounting Software for E-commerce",
     h1: "Best accounting software for e-commerce sellers",
     description: "Accounting for Shopify, Amazon and multi-channel sellers: Xero, QuickBooks, Zoho Books, Synder, Dext and Sage compared. Integrations and verified prices.",
     need: "accounting",
@@ -231,6 +240,7 @@ export const guides: Guide[] = [
     ],
     categories: ["accounting-tax", "ecommerce"],
     keyword: "ecommerce accounting software",
+    reviewedAt: "2026-12-18",
   },
   {
     slug: "pay-international-contractors",
@@ -255,10 +265,11 @@ export const guides: Guide[] = [
     ],
     categories: ["global-hiring", "international-payments"],
     keyword: "pay international contractors",
+    reviewedAt: "2026-12-18",
   },
   {
     slug: "expense-management-software",
-    title: "Best Expense Management Software and Company Cards",
+    title: "Best Expense Management Software",
     h1: "Best expense management software and company cards",
     description: "Company cards and expense tools compared: Soldo, Navan, Revolut Business, Airwallex, Mercury and Dext. Who can sign up, receipt capture and verified prices.",
     need: "banking",
@@ -279,10 +290,11 @@ export const guides: Guide[] = [
     ],
     categories: ["business-banking", "accounting-tax", "business-travel"],
     keyword: "expense management software",
+    reviewedAt: "2026-12-18",
   },
   {
     slug: "landing-page-builders",
-    title: "Best Landing Page Builders for Small Businesses",
+    title: "Best Landing Page Builders",
     h1: "Best landing page builders for small businesses",
     description: "Landing page builders compared: Leadpages, Replo, Framer, Wix and MailerLite. A/B testing, AI page creation, free plans and verified prices.",
     need: "website",
@@ -303,6 +315,7 @@ export const guides: Guide[] = [
     ],
     categories: ["website-no-code", "marketing-automation"],
     keyword: "landing page builder",
+    reviewedAt: "2026-12-18",
   },
   {
     slug: "invoicing-software",
@@ -327,6 +340,7 @@ export const guides: Guide[] = [
     ],
     categories: ["accounting-tax", "international-payments"],
     keyword: "invoicing software",
+    reviewedAt: "2026-12-18",
   },
   {
     slug: "appointment-scheduling-software",
@@ -351,10 +365,11 @@ export const guides: Guide[] = [
     ],
     categories: ["productivity", "website-no-code"],
     keyword: "appointment scheduling software",
+    reviewedAt: "2026-12-18",
   },
   {
     slug: "sms-marketing-tools",
-    title: "Best SMS Marketing Tools for Small Businesses",
+    title: "Best SMS Marketing Tools for Small Business",
     h1: "Best SMS marketing tools for small businesses",
     description: "SMS marketing compared: Omnisend, Brevo, Privy and ManyChat. Which countries you can text, how SMS is priced and which plans include it.",
     need: "marketing",
@@ -374,6 +389,7 @@ export const guides: Guide[] = [
     ],
     categories: ["marketing-automation", "ecommerce"],
     keyword: "sms marketing",
+    reviewedAt: "2026-12-18",
   },
   {
     slug: "b2b-lead-generation-tools",
@@ -398,6 +414,7 @@ export const guides: Guide[] = [
     ],
     categories: ["crm-sales", "trade-intelligence"],
     keyword: "b2b lead generation tools",
+    reviewedAt: "2026-12-18",
   },
   {
     slug: "ecommerce-shipping-software",
@@ -421,10 +438,11 @@ export const guides: Guide[] = [
     ],
     categories: ["logistics-fulfilment", "ecommerce"],
     keyword: "ecommerce shipping software",
+    reviewedAt: "2026-12-18",
   },
   {
     slug: "website-translation-tools",
-    title: "Best Website Translation and Localization Tools",
+    title: "Best Website Translation Tools",
     h1: "Best website translation and localization tools",
     description: "Translate and localise your site for new markets: Clonable, Geo Targetly, Framer and Durable compared. Languages, international SEO and prices.",
     need: "website",
@@ -445,6 +463,7 @@ export const guides: Guide[] = [
     ],
     categories: ["website-no-code", "ecommerce"],
     keyword: "website translation tool",
+    reviewedAt: "2026-12-18",
   },
   {
     slug: "ai-meeting-note-takers",
@@ -469,6 +488,7 @@ export const guides: Guide[] = [
     ],
     categories: ["ai-tools", "productivity"],
     keyword: "ai note taker",
+    reviewedAt: "2026-12-18",
   },
   {
     slug: "ai-email-assistants",
@@ -494,10 +514,11 @@ export const guides: Guide[] = [
     ],
     categories: ["ai-tools", "productivity"],
     keyword: "ai email assistant",
+    reviewedAt: "2026-12-18",
   },
   {
     slug: "e-signature-software",
-    title: "Best E-signature Software for Small Businesses",
+    title: "Best E-signature Software for Small Business",
     h1: "Best e-signature software for small businesses",
     description: "Sign contracts online: SignNow, Signeasy and Oneflow compared. Legal compliance, EU eIDs, user limits and verified prices.",
     need: "productivity",
@@ -517,6 +538,7 @@ export const guides: Guide[] = [
     ],
     categories: ["productivity", "security-compliance"],
     keyword: "e-signature software",
+    reviewedAt: "2026-12-18",
   },
 ];
 

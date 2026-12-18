@@ -96,7 +96,7 @@ export default async function ComparePage({ params }: Props) {
 
       <p className="mt-10 text-xs text-slate-500">
         Sources: {[...a.sources, ...b.sources].map((u, i) => <span key={u}>{i ? ", " : ""}<a href={u} target="_blank" rel="nofollow noopener" title={u} className="underline">{new URL(u).hostname.replace(/^www\./, "")} ({i + 1})</a></span>)}.
-        We may earn a commission if you sign up through our links; it never changes our comparisons. <Link href="/disclosure" className="underline">Disclosure</Link>.
+        We may earn a commission if you sign up through our links; it never changes our comparisons. <Link href="/disclosure" className="underline">Disclosure</Link> · <Link href="/methodology" className="underline">Methodology</Link>.
       </p>
     </div>
   );

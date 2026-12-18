@@ -5,7 +5,7 @@ import { getCategory } from "@/data/categories";
 import { categorySeo } from "@/data/seo";
 import { profileOf } from "@/lib/match/score";
 import { parseIntent } from "@/lib/match/intent";
-import { rankGuide } from "@/lib/guides";
+import { awardsFor, listYear, rankGuide, yearTitle } from "@/lib/guides";
 
 describe("buyer's guides", () => {
   it("have unique slugs and SEO-safe lengths", () => {
@@ -54,5 +54,25 @@ describe("buyer's guides", () => {
     expect(q("AI meeting note taker")).toBe("ai-meeting-note-takers");
     expect(q("e-signature for contracts")).toBe("e-signature-software");
     expect(q("AI voice generator")).toBeUndefined();
+  });
+
+  it("only show a year while the review is fresh, and keep titles within 70 characters", () => {
+    expect(listYear("2026-12-18", new Date("2027-03-01"))).toBe(2027);
+    expect(listYear("2026-06-01", new Date("2026-07-01"))).toBe(2026);
+    expect(listYear("2026-12-18", new Date("2028-01-01"))).toBeUndefined();
+    for (const g of guides) {
+      const t = yearTitle(g.title, g.tools.length, 2027);
+      expect(`${t} | YourGrowthTools`.length, t).toBeLessThanOrEqual(70);
+      expect(t, g.slug).toContain("2027");
+    }
+  });
+
+  it("give each award to a different tool, from verified data", () => {
+    for (const g of guides) {
+      const a = awardsFor(rankGuide(g));
+      expect(a[0]?.label, g.slug).toBe("Best overall");
+      expect(new Set(a.map((x) => x.match.tool.slug)).size, g.slug).toBe(a.length);
+      for (const x of a.filter((x) => x.label === "Best value")) expect(x.match.pricingVerified, g.slug).toBe(true);
+    }
   });
 });

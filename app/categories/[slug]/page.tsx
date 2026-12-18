@@ -113,6 +113,7 @@ export default async function CategoryPage({ params }: Props) {
           We check prices, supported countries and integrations on each provider&apos;s own website and show the date we checked.
           When you <Link href="/find" className="font-semibold text-brand-700 underline">describe your business</Link>, each tool gets a 100-point
           Tool Match Score based on your needs, budget, market and company size. Affiliate commissions never change the score or the order.
+          {" "}<Link href="/methodology" className="font-semibold text-brand-700 underline">How we rank</Link>
         </p>
       </section>
 

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { guides, getGuide } from "@/data/guides";
-import { rankGuide } from "@/lib/guides";
+import { awardsFor, listYear, monthLabel, rankGuide, yearTitle } from "@/lib/guides";
 import { getTool } from "@/data/tools";
 import { getCategory } from "@/data/categories";
 import { comparisons } from "@/data/comparisons";
@@ -20,22 +20,23 @@ export const generateStaticParams = () => guides.map((g) => ({ slug: g.slug }));
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const g = getGuide((await params).slug);
   if (!g) return {};
+  const title = yearTitle(g.title, g.tools.length, listYear(g.reviewedAt));
   return {
-    title: g.title,
+    title,
     description: g.description,
     alternates: { canonical: `/best/${g.slug}` },
-    openGraph: { title: g.title, description: g.description, url: `/best/${g.slug}` },
+    openGraph: { title, description: g.description, url: `/best/${g.slug}` },
   };
 }
 
-const month = (d: string) => new Date(d + "T00:00:00Z").toLocaleDateString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" });
 const list = (xs: string[]) => (xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} or ${xs.at(-1)}`);
 
 export default async function GuidePage({ params }: Props) {
   const g = getGuide((await params).slug);
   if (!g) notFound();
   const ranked = rankGuide(g);
-  const checked = ranked.map((m) => m.checkedAt).filter(Boolean).sort().at(-1);
+  const year = listYear(g.reviewedAt);
+  const awards = awardsFor(ranked);
   const slugs = new Set(g.tools);
   const related = comparisons.filter((c) => slugs.has(c.a) && slugs.has(c.b));
   const cats = g.categories.map(getCategory).filter((c): c is NonNullable<typeof c> => Boolean(c));
@@ -51,9 +52,24 @@ export default async function GuidePage({ params }: Props) {
         faqLd(g.faqs),
       ]} />
       <nav className="text-sm text-slate-500"><Link href="/best" className="hover:text-ink">Guides</Link> / {g.h1.replace(/^Best (.)/, (_, c: string) => c.toUpperCase())}</nav>
-      <h1 className="mt-4 text-3xl font-extrabold">{g.h1}</h1>
+      <h1 className="mt-4 text-3xl font-extrabold">{g.h1}{year ? ` in ${year}` : ""}</h1>
       <p className="mt-4 max-w-3xl text-lg leading-relaxed text-slate-700">{g.intro}</p>
-      {checked && <p className="mt-2 text-sm text-slate-500">Prices, features and supported countries checked on official websites · {month(checked)}</p>}
+      <p className="mt-2 text-sm text-slate-500">
+        Last reviewed {monthLabel(g.reviewedAt)} · Prices, features and countries checked on official websites ·{" "}
+        <Link href="/methodology" className="underline hover:text-ink">How we rank</Link>
+      </p>
+
+      {awards.length > 0 && (
+        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {awards.map((a) => (
+            <a key={a.label} href={`#${a.match.tool.slug}`} className="rounded-2xl border border-slate-200 p-4 hover:border-brand-500">
+              <p className="text-xs font-bold uppercase tracking-wide text-brand-700">{a.label}</p>
+              <p className="mt-1 text-lg font-bold">{a.match.tool.name}</p>
+              <p className="mt-1 text-sm text-slate-600">{a.reason}</p>
+            </a>
+          ))}
+        </div>
+      )}
 
       <div className="mt-6 rounded-2xl border border-brand-100 bg-brand-50 p-5">
         <p className="font-semibold">Want a ranking for your own business?</p>
@@ -65,13 +81,14 @@ export default async function GuidePage({ params }: Props) {
       <div className="mt-4 overflow-x-auto rounded-2xl border border-slate-200">
         <table className="w-full text-left text-sm">
           <thead className="bg-slate-50 text-slate-500">
-            <tr><th className="p-4">#</th><th className="p-4">Tool</th><th className="p-4">Best for</th><th className="p-4">Starting price</th><th className="p-4"></th></tr>
+            <tr><th className="p-4">#</th><th className="p-4">Tool</th><th className="p-4">Score</th><th className="p-4">Best for</th><th className="p-4">Starting price</th><th className="p-4"></th></tr>
           </thead>
           <tbody>
             {ranked.map((m, i) => (
               <tr key={m.tool.slug} className="border-t border-slate-100 align-top">
                 <td className="p-4 font-bold text-slate-400">{i + 1}</td>
                 <td className="p-4"><a href={`#${m.tool.slug}`} className="font-semibold hover:text-brand-700">{m.tool.name}</a><p className="mt-1 text-slate-500">{m.tool.tagline}</p></td>
+                <td className="p-4 whitespace-nowrap font-semibold">{m.score.total}<span className="font-normal text-slate-400">/100</span></td>
                 <td className="p-4 text-slate-600">{m.bestFor.slice(0, 2).join(" · ")}</td>
                 <td className="p-4 text-slate-600">{m.pricingVerified ? m.pricingModel : "See the official site"}</td>
                 <td className="p-4 text-right"><AffiliateButton tool={m.tool} source={`best-${g.slug}`} label="Visit" className="btn-secondary !py-2" /></td>
@@ -140,7 +157,9 @@ export default async function GuidePage({ params }: Props) {
         <p className="mt-3 text-slate-700">
           We check prices, supported countries and integrations on each provider&apos;s own website. The order above comes from our 100-point
           Tool Match Score for this need, then how much of the data we could verify. Affiliate commissions never change the score or the order.
-          {" "}<Link href="/disclosure" className="font-semibold text-brand-700 underline">How we make money</Link>
+          The score here is for a typical business with this need; <Link href={`/find?q=${encodeURIComponent(g.query)}`} className="font-semibold text-brand-700 underline">get your own</Link>.
+          {" "}<Link href="/methodology" className="font-semibold text-brand-700 underline">Full methodology</Link> ·{" "}
+          <Link href="/disclosure" className="font-semibold text-brand-700 underline">How we make money</Link>
         </p>
       </section>
 

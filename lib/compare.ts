@@ -37,7 +37,7 @@ const monthlyUsd = (note?: string) => (note && /\$\d+\/month/.test(note) && !/us
 const list = (xs: string[]) => (xs.length > 1 ? `${xs.slice(0, -1).join(", ")} and ${xs.at(-1)}` : xs[0] ?? "");
 const regions = (rs: Region[]) => list(rs.map((r) => REGION_LABELS[r]));
 
-function side(tool: Tool, other: Tool): Side {
+export function side(tool: Tool, other: Tool): Side {
   const p = profileOf(tool), o = profileOf(other);
   const vp = verifiedPrice(tool);
   const blocked = p.verification.countries === "verified" ? p.notForCompaniesIn ?? [] : [];
