@@ -93,8 +93,8 @@ export default async function GuideDePage({ params }: Props) {
 
       <div className="mt-12 rounded-2xl border border-brand-100 bg-brand-50 p-5">
         <p className="font-semibold">Persönliche Empfehlung gewünscht?</p>
-        <p className="mt-1 text-sm text-slate-600">Unser Tool-Finder bewertet die Optionen für Ihr Land, Budget und Team (derzeit auf Englisch).</p>
-        <Link href={`/find?q=${encodeURIComponent(en.query)}`} className="btn-primary mt-3 inline-block !py-2">Zum Tool-Finder →</Link>
+        <p className="mt-1 text-sm text-slate-600">Unser Tool-Finder bewertet die Optionen für Ihr Land, Budget und Team.</p>
+        <Link href={`/de/finder?q=${encodeURIComponent(en.query)}`} className="btn-primary mt-3 inline-block !py-2">Zum Tool-Finder →</Link>
       </div>
 
       <FaqSection title="Häufige Fragen" faqs={d.faqs} />

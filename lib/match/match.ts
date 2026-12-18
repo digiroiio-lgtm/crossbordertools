@@ -84,7 +84,7 @@ export function findMatches(intent: Intent, opts: { top?: number; tools?: Tool[]
     // (e.g. no business account accepts Türkiye companies → multi-currency accounts that do).
     if (!ranked.length && intent.origin && pool.some((t) => isIneligible(t, intent) && fitsNeed(t, intent, need))) {
       const near = [need, ...(NEAR_NEEDS[need] ?? [])];
-      ranked = rankForNeed({ ...intent, useCases: [...intent.useCases, ...NEED_USECASES[need].all] }, need, pool)
+      ranked = rankForNeed({ ...intent, useCases: [...new Set([...intent.useCases, ...NEED_USECASES[need].all])] }, need, pool)
         .filter((m) => near.includes(categories.find((c) => c.slug === m.tool.category)?.need as NeedId));
     }
     if (!ranked.length) { noMatch.push(need); return; }

@@ -31,15 +31,15 @@ const needOf = (uc: UseCase): NeedId[] =>
 
 /** Words that only name a category, so the need is known but the job is not. */
 const GENERIC: [RegExp, NeedId][] = [
-  [/\bcrm\b/, "crm"], [/\bmarketing\b|pazarlama/, "marketing"], [/\bai\b|yapay zeka|artificial intelligence/, "ai"], [/logistics|lojistik/, "logistics"],
-  [/accounting|bookkeeping|muhasebe/, "accounting"], [/\bhiring\b|işe al/, "hiring"],
+  [/\bcrm\b/, "crm"], [/\bmarketing\b|pazarlama/, "marketing"], [/\bai\b|yapay zeka|artificial intelligence|\bki\b|künstliche intelligenz/, "ai"], [/logistics|lojistik|logistik/, "logistics"],
+  [/accounting|bookkeeping|muhasebe|buchhaltung/, "accounting"], [/\bhiring\b|işe al|personalsuche/, "hiring"],
 ];
 
 const SHARED_HOME: Partial<Record<UseCase, NeedId>> = { whatsapp: "marketing", chatbot: "support", "multi-currency": "banking", "email-outreach": "leads" };
 
-const OWN_COMPANY = /\b(uk|british|us|usa|american|german|turkish|uae|emirati|dubai)\s+(company|business|firm|ltd|llc|startup)\b(?!\s+formation)/;
-const FORM_VERB = /(set ?up|setting up|start|form|open|register|incorporat|launch|create|kur|açmak|aç)\w*\s+(a\s+|an\s+|my\s+|our\s+)?(new\s+)?(uk|us|usa|american|british|delaware|wyoming)?\s*(company|llc|ltd|corp|business|şirket)|company formation/;
-const OWN_REGION: Record<string, Region> = { uk: "UK", british: "UK", us: "US", usa: "US", american: "US", german: "DE", turkish: "TR", uae: "AE", emirati: "AE", dubai: "AE" };
+const OWN_COMPANY = /\b(uk|british|us|usa|american|german|turkish|uae|emirati|dubai)\s+(company|business|firm|ltd|llc|startup)\b(?!\s+formation)|\b(deutsche|britische|türkische|amerikanische)[nrs]?\s+(firma|gmbh|ug|unternehmen|gesellschaft|ltd|llc)\b(?!\s+gründen)/;
+const FORM_VERB = /(gründen|gründung)|(set ?up|setting up|start|form|open|register|incorporat|launch|create|kur|açmak|aç)\w*\s+(a\s+|an\s+|my\s+|our\s+)?(new\s+)?(uk|us|usa|american|british|delaware|wyoming)?\s*(company|llc|ltd|corp|business|şirket)|company formation/;
+const OWN_REGION: Record<string, Region> = { uk: "UK", british: "UK", us: "US", usa: "US", american: "US", german: "DE", turkish: "TR", uae: "AE", emirati: "AE", dubai: "AE", deutsche: "DE", britische: "UK", "türkische": "TR", amerikanische: "US" };
 
 export function parseIntent(raw: string): Intent {
   const query = raw.trim().slice(0, 600);
@@ -104,17 +104,19 @@ export function parseIntent(raw: string): Intent {
     const m = t.match(re);
     if (m?.index === undefined) continue;
     const before = t.slice(Math.max(0, m.index - 28), m.index);
-    const isOrigin = /(from|based in|located in|company in|business in|i'?m in|we are in|here in|registered in)\s*(the\s*)?$/.test(before) || (region === "TR" && /turkish|türk/.test(m[0]));
+    const isOrigin = /(from|based in|located in|company in|business in|i'?m in|we are in|here in|registered in)\s*(the\s*)?$/.test(before)
+      || /(\baus|sitz in|ansässig in|firma in|unternehmen in|gmbh in|registriert in)\s*(der|den|dem)?\s*$/.test(before)
+      || (region === "TR" && /turkish|türk(?!ei)/.test(m[0]));
     if (region === "GLOBAL") { if (!targets.includes("GLOBAL")) targets.push("GLOBAL"); continue; }
     if (isOrigin && !origin) origin = region; else targets.push(region);
   }
   // "UK company …", "Turkish business …" → where the user's company is registered.
   if (own && !FORM_VERB.test(t)) {
-    const r = OWN_REGION[own[1]];
+    const r = OWN_REGION[own[1] ?? own[3]];
     if (r && !origin) { origin = r; const i = targets.indexOf(r); if (i >= 0) targets.splice(i, 1); }
   }
   // Türkiye alone, without "to/into", is almost always the home market.
-  if (!origin && targets.includes("TR") && !/\b(to|into|in)\s+(turkey|türkiye|turkiye)/.test(t)) {
+  if (!origin && targets.includes("TR") && !/\b(to|into|in|nach)\s+(turkey|türkiye|turkiye|die türkei|der türkei)/.test(t)) {
     origin = "TR"; targets.splice(targets.indexOf("TR"), 1);
   }
 
@@ -131,12 +133,12 @@ export function parseIntent(raw: string): Intent {
   if (money) {
     const n = parseFloat((money[1] ?? money[3]).replace(/,/g, ""));
     budgetUsd = (money[2] ?? money[4]) ? n * 1000 : n;
-  } else if (/\b(free|no budget|ücretsiz|bedava)\b/.test(t)) budgetUsd = 0;
+  } else if (/\b(free|no budget|ücretsiz|bedava|kostenlos|gratis|kein budget)\b/.test(t) || /kostenlos/.test(t)) budgetUsd = 0;
 
   let teamSize: number | undefined;
-  const team = t.match(/(\d+)\s*(?:-\s*\d+\s*)?(people|employees|users|staff|person|kişi|çalışan|seats?)/);
+  const team = t.match(/(\d+)\s*(?:-\s*\d+\s*)?(people|employees|users|staff|person|kişi|çalışan|seats?|personen|mitarbeiter(?:innen)?|nutzer|leute)/);
   if (team) teamSize = parseInt(team[1], 10);
-  else if (/just me|only me|by myself|solo|one[- ]person|tek başıma/.test(t)) teamSize = 1;
+  else if (/just me|only me|by myself|solo|one[- ]person|tek başıma|nur ich|alleine?\b|einzelunternehm/.test(t)) teamSize = 1;
 
   return {
     query,

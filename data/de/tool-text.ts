@@ -1,0 +1,2361 @@
+/**
+ * German translations of every tool's visible text (tagline, best for, benefits, limitations,
+ * button label, verified price). Translations only: no fact may differ from the English data.
+ * tests/de.test.ts checks every amount and percentage against the English source.
+ */
+export interface ToolTextDe { tagline: string; bestFor: string[]; benefits: string[]; limitations: string[]; ctaLabel: string; price?: string }
+
+export const toolTextDe: Record<string, ToolTextDe> = {
+ "1password": {
+  "tagline": "Passwort-Manager für Teams.",
+  "bestFor": [
+   "Jedes Team, das Logins teilt"
+  ],
+  "benefits": [
+   "Passwörter und andere sensible Daten sicher teilen – mit rollenbasierten Tresor-Berechtigungen",
+   "Ende-zu-Ende-Verschlüsselung mit AES-256 und Secret Key sowie SOC-2-Type-II-Zertifizierung",
+   "Der Business-Tarif ergänzt SSO und Nutzerbereitstellung mit Okta, Entra ID und Google Workspace",
+   "Jeder Business-Nutzer erhält einen kostenlosen Families-Tarif für die private Nutzung"
+  ],
+  "limitations": [
+   "Teams Starter Pack ist auf 20 Nutzer begrenzt; größere Teams benötigen Business mit Preis pro Nutzer",
+   "Integrationen mit Identitätsanbietern und erweiterte Berichte gibt es nur bei Business",
+   "Für Business-Tarife wird die jährliche Abrechnung angezeigt"
+  ],
+  "ctaLabel": "Team-Logins absichern",
+  "price": "Ab 24,95 $/Monat für bis zu 10 Nutzer (Teams Starter Pack, jährliche Abrechnung); Business 8,99 $ pro Nutzer/Monat; 14 Tage kostenlos testen"
+ },
+ "activecampaign": {
+  "tagline": "Fortschrittliche E-Mail-Marketing-Automatisierung.",
+  "bestFor": [
+   "Unternehmen mit komplexen Nurturing-Strecken"
+  ],
+  "benefits": [
+   "Mehrstufige Marketing-Automatisierung mit über 950 fertigen Vorlagen",
+   "Kontakt-CRM in jedem Tarif",
+   "14 Tage kostenlos testen"
+  ],
+  "limitations": [
+   "Deal-Pipelines erfordern das Add-on Enhanced CRM (ab Plus-Tarif)",
+   "Der Starter-Tarif erlaubt nur 5 Aktionen pro Automatisierung",
+   "Der Preis steigt mit der Anzahl Ihrer Kontakte"
+  ],
+  "ctaLabel": "Automatisierte Journeys erstellen",
+  "price": "Ab 15 $/Monat für 1.000 Kontakte (Starter, jährliche Abrechnung; 19 $ bei monatlicher Abrechnung); 14 Tage kostenlos testen, ohne Kreditkarte"
+ },
+ "adcreative": {
+  "tagline": "KI-generierte Werbemittel.",
+  "bestFor": [
+   "Performance-Marketer",
+   "E-Commerce-Anzeigen"
+  ],
+  "benefits": [
+   "Erstellt Werbebanner, Anzeigentexte, Produktfotos und Videoanzeigen in vielen Formaten",
+   "Creative Scoring AI bewertet Anzeigen, bevor Sie Budget ausgeben",
+   "Competitor Insights zeigt die erfolgreichsten Anzeigen der Konkurrenz",
+   "Überträgt Creatives direkt in Werbekonten bei Meta, Google und LinkedIn"
+  ],
+  "limitations": [
+   "Kein Gratis-Tarif, nur eine 7-tägige Testphase",
+   "Credits werden pro Download verbraucht; Starter bietet 20 Credits, 1 Marke und 1 Nutzer",
+   "Creatives müssen vor dem Start weiterhin markenseitig geprüft werden"
+  ],
+  "ctaLabel": "Werbemittel generieren",
+  "price": "Ab 20 $/Monat (Starter, jährliche Abrechnung; 39 $ monatlich); 7 Tage kostenlos testen"
+ },
+ "airwallex": {
+  "tagline": "Globales Geschäftskonto mit Fremdwährungs-Wallets und Karten.",
+  "bestFor": [
+   "Importeure und Exporteure",
+   "E-Commerce-Händler auf mehreren Marktplätzen",
+   "Unternehmen, die Lieferanten im Ausland bezahlen"
+  ],
+  "benefits": [
+   "Zahlungen in über 20 Währungen mit lokalen Kontodaten empfangen",
+   "Überweisungen in über 200 Länder senden",
+   "Firmenkarten in mehreren Währungen, sogar im Gratis-Tarif"
+  ],
+  "limitations": [
+   "Nicht verfügbar für Unternehmen mit Sitz in der Türkei oder den VAE",
+   "Der Grow-Tarif enthält eine nicht veröffentlichte Plattformgebühr",
+   "Die NetSuite-Synchronisierung erfordert den Grow-Tarif"
+  ],
+  "ctaLabel": "Geschäftskonten entdecken",
+  "price": "Kostenloser Explore-Tarif; Grow ab 12 $ pro Nutzer/Monat zzgl. Plattformgebühr; Devisen- und Überweisungsgebühren extra"
+ },
+ "algomo": {
+  "tagline": "KI-Agenten für Support und Vertrieb, die aus Ihrer Live-Website antworten",
+  "bestFor": [
+   "Onlineshops und SaaS-Anbieter, die einen KI-Agenten möchten",
+   "Kleine Teams ohne Entwickler",
+   "Firmen in UK/EU, die DSGVO und EU-Hosting benötigen"
+  ],
+  "benefits": [
+   "Antworten stammen von der Live-Seite; widerspricht der Agent Ihrer Website, ist der nächste Monat kostenlos.",
+   "Integriert sich selbst mit den Endpunkten, die Ihre Website bereits aufruft, und lässt sich im Dialog mit Claude oder ChatGPT erstellen.",
+   "Credit-Preise ohne Gebühren pro Nutzer: Ein hilfreiches Gespräch kostet 5 Credits, ergebnislose Chats kosten nichts.",
+   "Britisches Unternehmen mit UK/EU-DSGVO, EU-Hosting und Cyber-Essentials-Zertifizierung."
+  ],
+  "limitations": [
+   "WhatsApp, Instagram, Messenger, Telegram, SMS und E-Mail sind im Free-Tarif nicht enthalten.",
+   "Business umfasst einen Agenten und einen Workspace; mehrere Agenten erfordern Enterprise.",
+   "Sind die Credits aufgebraucht, pausiert der Agent, sofern keine automatische Aufladung aktiv ist; zusätzliche Credit-Pakete werden nicht verkauft."
+  ],
+  "ctaLabel": "Kostenlos starten",
+  "price": "Gratis-Tarif (100 Credits/Monat); kostenpflichtig ab 50 $/Monat (Business, 2.000 Credits)"
+ },
+ "alli-ai": {
+  "tagline": "Automatisierte On-Page-SEO und Optimierung für KI-Suche.",
+  "bestFor": [
+   "Agenturen, die viele Kunden-Websites betreuen",
+   "E-Commerce-Websites mit Tausenden von Seiten",
+   "Teams, die ihre Sichtbarkeit in der KI-Suche (GEO) verbessern möchten"
+  ],
+  "benefits": [
+   "Spielt technische SEO-, AEO- und GEO-Änderungen gesammelt statt Seite für Seite aus.",
+   "Der „LLM Mode“ zeigt die Version Ihrer Website, die KI-Crawler erhalten.",
+   "Installation in unter einer Stunde per Plugin, JavaScript-Snippet oder Tag-Manager.",
+   "Jeder Tarif beinhaltet eine 10-tägige kostenlose Testphase."
+  ],
+  "limitations": [
+   "Bei unserer Prüfung waren auf der offiziellen Preisseite keine Preise angegeben – bitte vor dem Kauf bestätigen.",
+   "Änderungen werden per Skript eingefügt; prüfen Sie sie daher mit Ihrem Entwickler.",
+   "Eher auf Agenturen und größere Websites ausgerichtet als auf einzelne kleine Websites."
+  ],
+  "ctaLabel": "Alli AI testen"
+ },
+ "apollo": {
+  "tagline": "B2B-Kontaktdatenbank und Sales Engagement.",
+  "bestFor": [
+   "B2B-Outbound-Vertrieb",
+   "Exporteure, die Distributoren ansprechen",
+   "Agenturen"
+  ],
+  "benefits": [
+   "Entscheider nach Branche, Land und Position finden",
+   "Verifizierte E-Mail-Adressen erhalten und per Sequenzen ansprechen",
+   "Gratis-Tarif ohne zeitliche Begrenzung"
+  ],
+  "limitations": [
+   "Der Gratis-Tarif hat begrenzte Credits – für ernsthafte Akquise ist ein bezahlter Tarif nötig",
+   "Verbindung mit jeweils nur einem CRM",
+   "Die Datenqualität variiert je nach Land und Nische"
+  ],
+  "ctaLabel": "Neue Kunden finden",
+  "price": "Gratis-Tarif; kostenpflichtig ab 49 $ pro Nutzer/Monat (Basic, jährliche Abrechnung; 65 $ bei monatlicher Abrechnung); 14 Tage kostenlos testen"
+ },
+ "beehiiv": {
+  "tagline": "Newsletter-Plattform mit Website, Anzeigen und bezahlten Abos",
+  "bestFor": [
+   "Gründer, die eine Newsletter-Zielgruppe aufbauen",
+   "Creator, die Inhalte monetarisieren",
+   "B2B-Marken, die Branchennews veröffentlichen"
+  ],
+  "benefits": [
+   "Der Gratis-Tarif umfasst bis zu 2.500 Abonnenten mit unbegrenzten Versendungen, Website und Podcast.",
+   "beehiiv behält 0 % der Einnahmen aus bezahlten Abos ein (Stripe-Gebühren fallen weiterhin an).",
+   "Integriertes Werbe- und Empfehlungsnetzwerk hilft beim Monetarisieren und Wachsen der Liste.",
+   "KI-Website-Builder in allen Tarifen; KI im Editor und Schreibzugriff für beehiiv Agent ab Lite."
+  ],
+  "limitations": [
+   "Der Gratis-Tarif bietet keine bezahlten Abos, kein Werbenetzwerk, keine digitalen Produkte und nur 1 Team-Platz.",
+   "Der Preis steigt mit der Listengröße, z. B. kostet Lite bei 25.000 Abonnenten 169 $/Monat bei jährlicher Zahlung.",
+   "Für das Publizieren gemacht, nicht für E-Commerce-Automatisierungsabläufe."
+  ],
+  "ctaLabel": "Kostenlos mit beehiiv starten",
+  "price": "Gratis-Tarif (bis zu 2.500 Abonnenten); kostenpflichtig ab 49 $/Monat (Lite, jährliche Abrechnung; 59 $ monatlich)"
+ },
+ "bill": {
+  "tagline": "Kreditoren- und Debitoren-Automatisierung für US-Unternehmen.",
+  "bestFor": [
+   "US-Unternehmen, die viele Lieferanten bezahlen",
+   "Steuerberater, die Verbindlichkeiten von Mandanten verwalten",
+   "US-Firmen, die Lieferanten im Ausland bezahlen"
+  ],
+  "benefits": [
+   "Lieferanten per ACH, virtueller Karte, Karte oder internationaler Überweisung in über 100 Währungen in über 130 Länder bezahlen.",
+   "W-9 Agent sammelt und prüft Steuerformulare von Lieferanten; Invoice Coding Agent kontiert mehrzeilige Rechnungen (ab Team).",
+   "Automatische bidirektionale Synchronisierung mit QuickBooks und Xero ab dem Team-Tarif.",
+   "Freigabe-Workflows, wiederkehrende Rechnungen und Zahlungserinnerungen an einem Ort."
+  ],
+  "limitations": [
+   "Nur für Organisationen mit Sitz in den USA (separate kanadische Konten existieren); Unternehmen aus UK, EU, Türkei oder VAE können sich nicht registrieren.",
+   "Preise pro Nutzer werden für größere Teams teuer.",
+   "Essentials bietet keine automatische Buchhaltungs-Synchronisierung, nur CSV-Import/-Export."
+  ],
+  "ctaLabel": "BILL-Preise ansehen",
+  "price": "Ab 49 $ pro Nutzer/Monat (Essentials); Team 65 $, Corporate 89 $; Enterprise auf Anfrage"
+ },
+ "brevo": {
+  "tagline": "E-Mail-, SMS- und WhatsApp-Marketing.",
+  "bestFor": [
+   "Kleine Unternehmen, die mit E-Mail-Marketing beginnen",
+   "Europäische Unternehmen (DSGVO)"
+  ],
+  "benefits": [
+   "E-Mail- und SMS-Kampagnen in jedem Tarif",
+   "Gratis-Tarif: 300 E-Mails pro Tag, bis zu 100.000 Kontakte",
+   "EU-Unternehmen (Paris) mit Datenhosting in der EU"
+  ],
+  "limitations": [
+   "WhatsApp-Kampagnen erst ab dem Professional-Tarif (499 $/Monat)",
+   "SMS-Credits werden separat gekauft",
+   "Erweiterte Automatisierung erfordert bezahlte Tarife"
+  ],
+  "ctaLabel": "E-Mail-Kampagne starten",
+  "price": "Gratis-Tarif (300 E-Mails/Tag); kostenpflichtig ab 9 $/Monat (Starter)"
+ },
+ "buffer": {
+  "tagline": "Einfache Social-Media-Planung mit Gratis-Tarif",
+  "bestFor": [
+   "Solo-Gründer und kleine Teams",
+   "Marken, die in mehreren Märkten posten",
+   "Preisbewusste Social-Media-Planer"
+  ],
+  "benefits": [
+   "Gratis-Tarif für 3 Kanäle mit je 10 geplanten Beiträgen und dem AI Assistant.",
+   "Der Preis pro Kanal sinkt ab 10 Kanälen; jährliche Abrechnung spart 20 %.",
+   "Canva im Editor integriert, dazu Zapier, Make, Google Drive und Dropbox.",
+   "Verbindet sich mit Claude, ChatGPT und anderen KI-Tools, um Beiträge zu entwerfen und zu planen."
+  ],
+  "limitations": [
+   "Zahlung nur per Karte; kein PayPal und keine Banküberweisung.",
+   "Essentials hat 1 Nutzer; Team-Freigaben erfordern den Team-Tarif ab 12 $/Kanal/Monat.",
+   "Kein Social Listening, anders als bei Hootsuite."
+  ],
+  "ctaLabel": "Buffer kostenlos testen",
+  "price": "Gratis-Tarif (3 Kanäle); kostenpflichtig ab 5 $/Kanal/Monat (Essentials, jährliche Abrechnung; 6 $ monatlich)"
+ },
+ "buzz-ai": {
+  "tagline": "KI-gestützte Vertriebsansprache über LinkedIn, E-Mail und Telefon.",
+  "bestFor": [
+   "Gründer, die selbst Outbound betreiben",
+   "SDR-Teams mit LinkedIn plus E-Mail",
+   "Agenturen, die Kunden Outbound anbieten"
+  ],
+  "benefits": [
+   "LinkedIn, E-Mail, Anrufe und Voicemail-Drops über einen einzigen Platz.",
+   "Kostenloser Einstieg, bevor Sie einen bezahlten Platz wählen.",
+   "Der AI-Employee-Tarif übernimmt Targeting und Nachrichten für Sie.",
+   "Native Integrationen mit Salesforce, HubSpot und Pipedrive."
+  ],
+  "limitations": [
+   "AI Employee kostet über 1.000 $/Monat bei 3 Monaten Mindestlaufzeit.",
+   "Zusätzliche Postfächer und Domains kosten extra.",
+   "LinkedIn-Automatisierung kann gegen die Nutzungsbedingungen von LinkedIn verstoßen – halten Sie die Volumina niedrig."
+  ],
+  "ctaLabel": "Buzz kostenlos starten",
+  "price": "Core 59 $/Platz/Monat bei jährlicher Abrechnung oder 79 $ monatlich (500 Credits); AI Employee ab 1.000 $/Monat (3 Monate Mindestlaufzeit); Enterprise auf Anfrage. Kostenloser Einstieg"
+ },
+ "cal-com": {
+  "tagline": "Open-Source-Terminplanung, kostenlos für Einzelpersonen",
+  "bestFor": [
+   "Freelancer und Berater",
+   "Vertriebsteams, die Demos buchen",
+   "Teams über Zeitzonen hinweg"
+  ],
+  "benefits": [
+   "Dauerhaft kostenlos für einen Nutzer mit unbegrenzten Links, Kalendern und Meetings",
+   "Automatische Zeitzonenerkennung, ideal für Kunden im Ausland",
+   "Zahlungen über Stripe und PayPal annehmen und Buchungen bidirektional mit HubSpot und Salesforce synchronisieren",
+   "Verbindet sich mit WhatsApp, Slack, Zapier, Make und KI-Sprachagenten wie Cal.ai"
+  ],
+  "limitations": [
+   "Round-Robin, Routing-Formulare und das Entfernen des Cal.com-Brandings erfordern den Teams-Tarif",
+   "SAML SSO, SCIM und Firmen-Subdomains gibt es ab Organizations (28 $/Nutzer)",
+   "Die angezeigten Preise gelten bei jährlicher Abrechnung"
+  ],
+  "ctaLabel": "Cal.com kostenlos nutzen",
+  "price": "Kostenlos für Einzelpersonen (unbegrenzte Links und Kalender); Teams 12 $ pro Nutzer/Monat (jährliche Abrechnung); Organizations 28 $; 14 Tage kostenlos testen"
+ },
+ "chatbase": {
+  "tagline": "KI-Support-Agenten, trainiert mit Ihren Daten, inklusive Helpdesk und Voice",
+  "bestFor": [
+   "SaaS-Anbieter und Onlineshops",
+   "Teams, die Helpdesks mit Preisen pro Platz ersetzen",
+   "Unternehmen, die KI-Sprachsupport ergänzen"
+  ],
+  "benefits": [
+   "Keine Gebühren pro Platz bei Basic und Business, Helpdesk-Posteingang inklusive.",
+   "Agenten können über Stripe, Shopify, Calendly und eigene APIs Aktionen ausführen, nicht nur Fragen beantworten.",
+   "Einsatz auf WordPress-, Webflow-, Wix- und Framer-Websites sowie in WhatsApp, Messenger, Instagram und Slack.",
+   "DSGVO und SOC 2 Type II; Kundendaten werden nicht zum Training von Modellen genutzt."
+  ],
+  "limitations": [
+   "Hobby fehlen Integrationen wie Stripe, HubSpot und Zapier sowie Helpdesk und Voice; diese gibt es ab Basic (120 $/Monat bei jährlicher Zahlung).",
+   "Credits werden monatlich zurückgesetzt und nicht übertragen; Aktionen können mehrere Credits pro Antwort verbrauchen.",
+   "Jeder Agent ist in Self-Service-Tarifen auf 40 MB Text begrenzt."
+  ],
+  "ctaLabel": "Chatbase-Preise ansehen",
+  "price": "Ab 32 $/Monat (Hobby, 700 Nachrichten-Credits, jährliche Abrechnung; 40 $ monatlich)"
+ },
+ "clickup": {
+  "tagline": "Projekte, Dokumente und Ziele in einer App.",
+  "bestFor": [
+   "Wachsende Teams",
+   "Agenturen"
+  ],
+  "benefits": [
+   "Aufgaben, Dokumente, Whiteboards und Dashboards in einer App",
+   "Free-Forever-Tarif mit unbegrenzten Aufgaben und unbegrenzten Mitgliedern",
+   "Über 1.000 Integrationen, darunter Slack, HubSpot, Google Drive und GitHub"
+  ],
+  "limitations": [
+   "Der Gratis-Tarif ist auf 60 MB Speicher, 5 Spaces und 100 Automatisierungsaktionen pro Monat begrenzt",
+   "KI-Funktionen sind im Gratis-Tarif nicht enthalten",
+   "Die vielen Funktionen können anfangs überwältigend wirken"
+  ],
+  "ctaLabel": "Team organisieren",
+  "price": "Gratis-Tarif; kostenpflichtig ab 9 $ pro Nutzer/Monat (Core, jährliche Abrechnung; 12 $ monatlich)"
+ },
+ "clonable": {
+  "tagline": "KI-Website-Übersetzung und Klonen von Websites für mehrere Länder",
+  "bestFor": [
+   "Onlineshops, die in neue Länder expandieren",
+   "B2B-Websites, die mehrsprachig werden",
+   "Agenturen, die Kunden-Websites lokalisieren"
+  ],
+  "benefits": [
+   "Übersetzt Ihre Website in über 142 Sprachen und hält jede Version automatisch mit dem Original synchron.",
+   "Unterstützt internationales SEO mit hreflang, übersetzten URLs und marktspezifischen Anpassungen.",
+   "E-Commerce-Tarife übersetzen XML-Produktfeeds für Marktplätze und Shopping-Anzeigen.",
+   "Optionale Einrichtungshilfe in bezahlten Tarifen."
+  ],
+  "limitations": [
+   "Preise in EUR, abhängig von übersetzten Seiten und Klonen; E-Commerce-Tarife beginnen bei 99 €/Monat.",
+   "Die Kündigung erfordert eine Frist von einem Kalendermonat, und es gilt eine Mindestlaufzeit.",
+   "E-Commerce-Installationen auf WooCommerce, Magento oder Shopware können 2–8 Wochen dauern."
+  ],
+  "ctaLabel": "Clonable kostenlos testen",
+  "price": "Gratis-Tarif (20 übersetzte Seiten); kostenpflichtig ab 49 €/Monat (Business, 3 Klone, 400 Seiten)"
+ },
+ "close": {
+  "tagline": "CRM mit integrierter Telefonie und E-Mail.",
+  "bestFor": [
+   "Inside-Sales-Teams",
+   "Akquise mit hohem Volumen"
+  ],
+  "benefits": [
+   "Integrierte Telefonie, SMS und E-Mail in jedem Tarif, automatisch bei jedem Lead protokolliert",
+   "Power- und Predictive-Dialer für Anrufe mit hohem Volumen (Growth- und Scale-Tarif)",
+   "Workflows versenden E-Mail- und SMS-Sequenzen automatisch (ab Growth-Tarif)",
+   "Anrufe in die meisten Zielländer ab etwa 0,02 $/Minute"
+  ],
+  "limitations": [
+   "E-Mail-/SMS-Sequenzen (Workflows) und der Power Dialer erfordern Growth (99 $ pro Nutzer/Monat bei jährlicher Abrechnung) oder höher",
+   "Close-Telefonnummern sind derzeit in der Türkei und den VAE nicht mietbar, und SMS funktioniert nur in einer Liste unterstützter Länder (z. B. USA, UK, Deutschland)",
+   "Anrufe, SMS und Telefonnummern werden zusätzlich zum Abo abgerechnet"
+  ],
+  "ctaLabel": "Close CRM testen",
+  "price": "Ab 9 $/Monat (Solo, 1 Nutzer, jährliche Abrechnung; 19 $ monatlich); Team-Tarife ab 35 $ pro Nutzer/Monat (Essentials, jährliche Abrechnung); Anrufe, SMS und Nummern nach Verbrauch; 14 Tage kostenlos testen"
+ },
+ "convert": {
+  "tagline": "Datenschutzorientiertes A/B-Testing und Experimentieren.",
+  "bestFor": [
+   "E-Commerce-Shops, die ihre Conversion optimieren",
+   "Growth-Teams mit regelmäßigen Experimenten",
+   "EU-Unternehmen, die DSGVO-konformes Testing benötigen"
+  ],
+  "benefits": [
+   "15 Tage kostenlos testen mit vollem Funktionsumfang und ohne Kreditkarte.",
+   "A/B-, Split-URL-, Heatmap- und QA-Tools im Einstiegstarif; Multivariate, Full-Stack und Feature Flags bei Pro.",
+   "Shopify-Tests für Preise, Themes und Versand.",
+   "Alle Tarife auf Servern in Frankfurt gehostet – hilfreich für EU-Datenschutzvorgaben."
+  ],
+  "limitations": [
+   "Der Einstiegstarif beginnt bei 299 $/Monat – zu teuer für Websites mit wenig Traffic.",
+   "Mehrverbrauch wird pro zusätzlichen 100.000 oder 250.000 getesteten Nutzern berechnet.",
+   "Multivariate Tests und SSO erfordern den Pro-Tarif."
+  ],
+  "ctaLabel": "Convert testen",
+  "price": "Growth 299 $/Monat bei jährlicher Abrechnung oder 399 $ monatlich (100.000 getestete Nutzer/Monat); Pro 420 $/Monat jährlich oder 599 $ monatlich; Enterprise auf Anfrage. 15 Tage kostenlos testen, ohne Karte"
+ },
+ "copper": {
+  "tagline": "CRM für die Arbeit direkt in Google Workspace",
+  "bestFor": [
+   "Teams, die in Google Workspace arbeiten",
+   "Agenturen und Beratungsfirmen",
+   "Kleine Dienstleistungsunternehmen"
+  ],
+  "benefits": [
+   "Chrome-Erweiterung bringt das CRM direkt in Gmail und Google Kalender",
+   "Verwaltet Vertriebspipelines und Kundenprojekte an einem Ort",
+   "KI-Generator für E-Mail-Vorlagen und KI-Umformulierung von E-Mails",
+   "Berichte in mehreren Währungen im Business-Tarif"
+  ],
+  "limitations": [
+   "Basic ist auf 2.500 Kontakte begrenzt",
+   "Workflow-Automatisierung, Massen-E-Mails und Integrationen gibt es ab Professional (59 $/Platz/Monat bei jährlicher Zahlung)",
+   "Am besten geeignet für Nutzer von Google Workspace"
+  ],
+  "ctaLabel": "Kostenlos testen",
+  "price": "Ab 23 $/Platz/Monat (Basic, jährliche Abrechnung; 29 $ bei monatlicher Abrechnung); 14 Tage kostenlos testen, ohne Kreditkarte"
+ },
+ "deel": {
+  "tagline": "Beliebige Mitarbeiter weltweit einstellen, bezahlen und verwalten.",
+  "bestFor": [
+   "Remote-Teams",
+   "Unternehmen, die ihren ersten Mitarbeiter im Ausland einstellen",
+   "Zahlungen an Freelancer"
+  ],
+  "benefits": [
+   "Mitarbeiter in über 130 Ländern ohne eigene lokale Gesellschaft beschäftigen",
+   "Freelancer in über 120 Währungen bezahlen",
+   "Monatlich kündbar, kein langfristiger Vertrag"
+  ],
+  "limitations": [
+   "EOR beginnt bei 599 $ pro Mitarbeiter und Monat",
+   "Keine kostenlose Testphase – nur Demo",
+   "Der Endpreis hängt von Land und Zusatzleistungen ab"
+  ],
+  "ctaLabel": "Angebot anfordern",
+  "price": "Freelancer ab 49 $/Monat pro Person; EOR-Mitarbeiter ab 599 $/Monat pro Person; monatlich kündbar"
+ },
+ "dext": {
+  "tagline": "Belege und Rechnungen automatisch erfassen.",
+  "bestFor": [
+   "Unternehmen mit vielen Lieferantenrechnungen",
+   "Steuerberater und Buchhalter"
+  ],
+  "benefits": [
+   "Extrahiert Daten aus Belegen, Rechnungen und Auszügen – laut Dext mit über 99 % Genauigkeit",
+   "Überträgt direkt an Xero, QuickBooks, Sage, FreeAgent, Zoho Books und andere Buchhaltungssoftware",
+   "Der Basistarif umfasst 5 Nutzer und 250 Dokumente pro Monat",
+   "Das Add-on Commerce Lite importiert Umsätze und Gebühren aus Shopify, eBay, Stripe, PayPal und weiteren"
+  ],
+  "limitations": [
+   "Extraktion von Einzelpositionen, Kontoauszügen und Lieferantenauszügen kostet über die kleinen Gratis-Credits hinaus extra",
+   "Nutzer und Dokumente sind gebündelt; mehr als 250 Dokumente pro Monat erfordern einen größeren Tarif",
+   "Dext Payments ist nur im Vereinigten Königreich und in Kanada verfügbar"
+  ],
+  "ctaLabel": "Belege automatisieren",
+  "price": "Ab 25,21 $/Monat (Business, 5 Nutzer und 250 Dokumente, jährliche Abrechnung von 302,50 $); monatliche Abrechnung kostet bis zu 20 % mehr; 14 Tage kostenlos testen"
+ },
+ "doola": {
+  "tagline": "US-LLC-Gründung und Compliance für Gründer außerhalb der USA.",
+  "bestFor": [
+   "Gründer außerhalb der USA, die ein US-Unternehmen eröffnen",
+   "E-Commerce-Händler, die eine US-Gesellschaft benötigen",
+   "SaaS-Gründer"
+  ],
+  "benefits": [
+   "US-LLC oder C-Corp gründen, ohne in die USA zu reisen",
+   "EIN, Registered Agent und US-Adresse im Starter-Tarif enthalten",
+   "Speziell für Gründer außerhalb der USA entwickelt"
+  ],
+  "limitations": [
+   "Jährlicher State Report und Steuererklärungen erfordern den Tarif Tax & Compliance (1.999 $/Jahr)",
+   "Buchhaltung ist ein separater Tarif (300 $/Jahr)",
+   "Ausschließlich auf US-Gesellschaften ausgerichtet"
+  ],
+  "ctaLabel": "US-Unternehmen gründen",
+  "price": "Gründung ab 297 $/Jahr + staatliche Gebühren (Starter, jährliche Abrechnung)"
+ },
+ "durable": {
+  "tagline": "KI-Business-Builder: Website, CRM, Buchungen und SEO-Agenten",
+  "bestFor": [
+   "Lokale Dienstleister",
+   "Selbstständige Berater und Coaches",
+   "Freelancer, die schnell eine Website brauchen"
+  ],
+  "benefits": [
+   "Erstellt in Sekunden eine SEO-fähige Website mit strukturierten Daten und Sitemap.",
+   "Integriertes CRM, Buchungen mit Kalendersynchronisierung und Bewertungsanfragen.",
+   "KI-Agenten veröffentlichen Blogbeiträge, beantworten Leads und Bewertungen und recherchieren Wettbewerber.",
+   "Der Grow-Tarif übersetzt die gesamte Website samt SEO-Metadaten in andere Sprachen."
+  ],
+  "limitations": [
+   "Nicht für Onlineshops konzipiert.",
+   "Als No-Code-Tool nur begrenzt per HTML anpassbar.",
+   "Im Gratis-Tarif ist die Website nur eine private Vorschau."
+  ],
+  "ctaLabel": "Durable kostenlos starten",
+  "price": "Gratis-Tarif (Vorschau, 300 KI-Credits); kostenpflichtig ab 22 $/Monat (Launch, jährliche Abrechnung; 25 $ monatlich)"
+ },
+ "edesk": {
+  "tagline": "KI-Helpdesk für Marktplatz- und Onlineshop-Händler",
+  "bestFor": [
+   "Händler auf mehreren Marktplätzen",
+   "E-Commerce-Supportteams",
+   "Marken, die auf EU-Marktplätzen verkaufen"
+  ],
+  "benefits": [
+   "Verbindet über 300 Marktplätze, Webshops und Social-Kanäle, darunter Amazon auf 21 Marktplätzen, Kaufland, Bol und Otto.",
+   "Bestell- und Sendungsdaten stehen neben jedem Ticket, sodass Agenten ohne Tab-Wechsel antworten.",
+   "AI Agent ist in jedem Tarif enthalten; Sie zahlen nur 0,99 $, wenn er antwortet oder eine Aktion wie eine Retoure ausführt.",
+   "AI Translate erkennt die Sprache des Käufers und übersetzt Antworten zurück – hilfreich beim Verkauf in vielen EU-Ländern."
+  ],
+  "limitations": [
+   "Preis pro Platz; Essential deckt nur einen Shop oder Marktplatz ab; Berichte und CSAT gibt es ab Growth (ab 99 $/Platz).",
+   "AI-Assist-Antwortentwürfe (30–39 $/Platz) und Translate (19–21 $/Platz) sind kostenpflichtige Add-ons.",
+   "Für E-Commerce gemacht; Dienstleister oder SaaS-Unternehmen profitieren weniger von den Bestelldaten-Funktionen."
+  ],
+  "ctaLabel": "Kostenlos testen",
+  "price": "Ab 45 $ pro Platz/Monat (Essential; 55 $ bei der anderen Abrechnungsoption) zzgl. 0,99 $ pro AI-Agent-Ergebnis; 14 Tage kostenlos testen"
+ },
+ "elevenlabs": {
+  "tagline": "Realistische KI-Stimmen und Synchronisation.",
+  "bestFor": [
+   "Lokalisierung von Videoinhalten",
+   "Produktdemos",
+   "Agenturen"
+  ],
+  "benefits": [
+   "Natürliche KI-Voiceovers aus Text",
+   "Video und Audio in über 90 Sprachen synchronisieren – mit der Stimme des Sprechers",
+   "Bezahlte Tarife beinhalten eine kommerzielle Lizenz",
+   "API, um Sprach- und Synchronisationsfunktionen in Ihr eigenes Produkt einzubauen"
+  ],
+  "limitations": [
+   "Der Gratis-Tarif darf nicht kommerziell genutzt werden und erfordert eine Namensnennung",
+   "Die Nutzung ist in jedem Tarif durch monatliche Credits begrenzt",
+   "Die Bearbeitung von Synchronisations-Transkripten per API gibt es nur bei Enterprise"
+  ],
+  "ctaLabel": "KI-Voiceovers erstellen",
+  "price": "Gratis-Tarif (nicht kommerziell); kostenpflichtig ab 5 $/Monat (Starter, jährliche Abrechnung; 6 $ monatlich)"
+ },
+ "emaillistverify": {
+  "tagline": "E-Mail-Verifizierung und Listenbereinigung gegen Bounces.",
+  "bestFor": [
+   "Listen vor der Kaltakquise bereinigen",
+   "E-Commerce- und Newsletter-Versender, die Bounces reduzieren",
+   "Entwickler, die Anmeldungen per API verifizieren"
+  ],
+  "benefits": [
+   "100 kostenlose Verifizierungen zum Testen mit Ihrer eigenen Liste.",
+   "Massenbereinigung mit über 100.000 E-Mails pro Stunde, dazu API-Zugriff.",
+   "Blacklist-Überwachung und Inbox-Placement-Tests in bezahlten Tarifen.",
+   "E-Mail-Finder und MCP-Server im Funktionsumfang enthalten."
+  ],
+  "limitations": [
+   "Preise in EUR; die Seite zeigt keine Pay-as-you-go-Preise.",
+   "Der E-Mail-Finder verbraucht 5 Credits pro gefundener E-Mail.",
+   "Integrationen werden auf der Preisseite nicht genannt."
+  ],
+  "ctaLabel": "100 Gratis-Verifizierungen sichern",
+  "price": "Abos ab 24 €/Monat (10.000 Credits), 45 € (25.000), 139 € (100.000); Enterprise ab 250.000 Credits. 100 kostenlose Verifizierungen bei Anmeldung"
+ },
+ "fillout": {
+  "tagline": "Formular-Builder mit Zahlungen, Terminplanung und Workflows",
+  "bestFor": [
+   "Formulare für Lead-Erfassung und Onboarding",
+   "Teams, die Airtable oder Notion nutzen",
+   "Bestell- und Angebotsanfrage-Formulare"
+  ],
+  "benefits": [
+   "Unbegrenzte Formulare und Plätze in jedem Tarif, Preis pro Konto statt pro Nutzer.",
+   "Der Gratis-Tarif enthält bereits Zahlungen, bedingte Logik, Terminplanung und PDF-Erstellung.",
+   "Verbindet sich mit Airtable, Google Sheets, Notion, HubSpot, Mailchimp und über 50 Tools, dazu eine REST-API.",
+   "Business ergänzt Formularanalysen, Abbruchraten und eigene Domains."
+  ],
+  "limitations": [
+   "Das Fillout-Branding bleibt bis zum Pro-Tarif bestehen.",
+   "Eigene Domains und Formularanalysen erfordern den Business-Tarif für 75 $/Monat.",
+   "Die Salesforce-Integration gibt es nur in den Tarifen Team und Enterprise."
+  ],
+  "ctaLabel": "Fillout kostenlos testen",
+  "price": "Gratis-Tarif (1.000 Antworten/Monat); kostenpflichtig ab 15 $/Monat (Starter, jährliche Abrechnung; 19 $ monatlich)"
+ },
+ "firstbase": {
+  "tagline": "US-Unternehmen von überall gründen und führen.",
+  "bestFor": [
+   "Startup-Gründer",
+   "Remote-first-Unternehmen"
+  ],
+  "benefits": [
+   "LLC oder C-Corp in Delaware oder Wyoming online gründen, mit beschleunigter EIN",
+   "Registered Agent sowie Annual-Report- und Franchise-Tax-Einreichungen in allen 50 Bundesstaaten (Agent-Tarif)",
+   "Optional US-Postadresse, Buchhaltung und Steuererklärungen, auch für LLCs im Besitz von Nicht-US-Personen",
+   "Gründer aus über 190 Ländern; kein US-Wohnsitz und keine US-Staatsbürgerschaft nötig"
+  ],
+  "limitations": [
+   "Gründet ausschließlich US-Gesellschaften",
+   "Der Registered Agent kostet eine separate Jahresgebühr zusätzlich zum Gründungspreis von 99 $",
+   "Keine Betreuung von Gründern, die in sanktionierten Ländern wie Russland, Iran oder Belarus leben oder von dort aus tätig sind"
+  ],
+  "ctaLabel": "US-Unternehmen gründen",
+  "price": "Ab 99 $ einmalig (Start, Delaware oder Wyoming); Registered Agent 299 $/Jahr pro Bundesstaat; Firstbase-One-Paket 199 $/Monat"
+ },
+ "framer": {
+  "tagline": "Designorientierter Website-Builder mit CMS, KI-Agenten und Lokalisierung",
+  "bestFor": [
+   "Marketing-Websites von Startups",
+   "Designer und Agenturen",
+   "Teams, die mehrsprachige Websites benötigen"
+  ],
+  "benefits": [
+   "Websites visuell gestalten und veröffentlichen, mit Hosting an über 300 Standorten.",
+   "KI-Agenten und ein MCP-Server helfen beim Erstellen und Bearbeiten von Seiten, auf Basis monatlicher Credits.",
+   "Das Lokalisierungs-Add-on übersetzt Ihre Website in bis zu 20 Locales (20 $ pro Locale).",
+   "Pro ergänzt Staging, Branching-Vorschauen, Weiterleitungen und optionales A/B-Testing."
+  ],
+  "limitations": [
+   "Der Gratis-Tarif ist für nicht kommerzielle Nutzung gedacht und erlaubt keine eigene Domain.",
+   "Bandbreite über dem Tarif-Limit wird berechnet (6 $ pro 10 GB).",
+   "Lokalisierung, A/B-Testing und zusätzliche Editoren sind kostenpflichtige Add-ons."
+  ],
+  "ctaLabel": "Framer kostenlos testen"
+ },
+ "fyxer": {
+  "tagline": "KI-Assistent, der Ihr Postfach sortiert und Meeting-Notizen erstellt",
+  "bestFor": [
+   "Vielbeschäftigte Gründer mit vollen Postfächern",
+   "Kundennahe Agenturen und Beratungen",
+   "Vertriebs- und Kundenservice-Teams"
+  ],
+  "benefits": [
+   "Sortiert E-Mails in Labels wie „Zu beantworten“, „FYI“ und „Marketing“ und entwirft Antworten in Ihrem eigenen Ton",
+   "Nimmt an Zoom- und Teams-Meetings teil, zeichnet sie auf und versendet Notizen mit zugesagten Aufgaben",
+   "Versendet nie selbstständig E-Mails; Sie prüfen jeden Entwurf",
+   "SOC 2 Type II, ISO 27001 und DSGVO-konform, mit Datenspeicherung in der EU"
+  ],
+  "limitations": [
+   "Postfachsortierung und Antwortentwürfe sind im kostenlosen Plan nicht enthalten",
+   "Nach einem 3-monatigen unbegrenzten Einführungsangebot wird die Nutzung in Credits abgerechnet",
+   "Wahl der Datenregion (EU, UK, USA), SSO und die vollständige API gibt es nur im Enterprise-Plan"
+  ],
+  "ctaLabel": "Kostenlos testen",
+  "price": "Kostenloser Plan (400 Credits/Monat); kostenpflichtig ab 37 $ pro Person/Monat (Pro, jährliche Abrechnung; 49 $ monatlich); Team 64 $; 7 Tage kostenlos testen"
+ },
+ "gamma": {
+  "tagline": "KI-Präsentationen und -Dokumente.",
+  "bestFor": [
+   "Vertriebspräsentationen",
+   "Präsentationen für Investoren und Vertriebspartner"
+  ],
+  "benefits": [
+   "Erstellt Präsentationen, Dokumente, Websites und Social-Media-Beiträge aus einem Prompt",
+   "Export nach PowerPoint, PDF, PNG und Google Slides",
+   "Importiert vorhandene PDF- und PowerPoint-Dateien, um sie zu verbessern",
+   "Eigenes Branding und eigene Themes in kostenpflichtigen Plänen"
+  ],
+  "limitations": [
+   "Der kostenlose Plan bietet 400 Credits, die nicht aufgefüllt werden, und zeigt Gamma-Branding",
+   "Kein Export als Word (.docx)",
+   "Weniger Layout-Kontrolle als PowerPoint bei detaillierten Folien"
+  ],
+  "ctaLabel": "Präsentation mit KI erstellen",
+  "price": "Kostenloser Plan (400 einmalige Credits); kostenpflichtig ab 9 $/Monat (Plus, jährliche Abrechnung)"
+ },
+ "geo-targetly": {
+  "tagline": "Geo-Weiterleitungen, Geo-Inhalte und Geo-Blocking für jede Website",
+  "bestFor": [
+   "Marken mit länderspezifischen Shops oder Domains",
+   "E-Commerce mit lokalen Preisen",
+   "Agenturen mit vielen Kunden-Websites"
+  ],
+  "benefits": [
+   "Leitet jeden Besucher automatisch auf die passende Länderseite oder Seite weiter.",
+   "Personalisiert Texte, Bilder, Sprache und Preise standortabhängig unter derselben URL.",
+   "Jeder Plan umfasst alle Produkte, unbegrenzte Domains und unbegrenzte Standort-Targets.",
+   "Geo-Links liefern eine kurze URL, die nach Standort weiterleitet – für E-Mail, Social Media und QR-Codes."
+  ],
+  "limitations": [
+   "Pläne sind nach Seitenaufrufen begrenzt; der Dienst stoppt 2 Tage nach Ausschöpfen des Kontingents, sofern Sie nicht upgraden.",
+   "Keine Rückerstattungen, und ungenutztes Kontingent verfällt.",
+   "Die Genauigkeit auf Stadtebene liegt bei etwa 70–80 %, daher ist kein Targeting innerhalb einer Stadt möglich."
+  ],
+  "ctaLabel": "Kostenlos testen",
+  "price": "14 Tage kostenlos testen; kostenpflichtig ab 9 $/Monat (Dev, jährliche Abrechnung; 12 $ monatlich)"
+ },
+ "goflow": {
+  "tagline": "Multichannel-Auftrags- und Bestandsverwaltung.",
+  "bestFor": [
+   "Händler auf mehreren Marktplätzen"
+  ],
+  "benefits": [
+   "Synchronisiert Aufträge, Bestände und Listings über Amazon, Walmart, eBay, Shopify, TikTok und über 2.100 Integrationen",
+   "Unterstützt Dropshipping, Großhandel und EDI-Anbindungen an große US-Händler",
+   "Kauft Versandetiketten bei USPS, UPS, FedEx, DHL, Royal Mail, Canada Post und weiteren",
+   "Kostenloser Core-Plan für bis zu 500 Aufträge pro Monat"
+  ],
+  "limitations": [
+   "Kostenpflichtige Pläne beginnen bei 499 $/Monat, Abrechnung in USD",
+   "Buchhaltungs-Sync nur mit QuickBooks Online oder Desktop, kein Xero oder NetSuite",
+   "Der Core-Plan verbindet nur Amazon, eBay, Shopify, TikTok und Walmart und hat keine API"
+  ],
+  "ctaLabel": "Vertriebskanäle synchronisieren",
+  "price": "Kostenloser Core-Plan (500 Aufträge/Monat, 5 Kanäle); kostenpflichtiges Subscription-Abo ab 499 $/Monat, monatlich kündbar, Preis nach Auftragsvolumen"
+ },
+ "gorgias": {
+  "tagline": "Helpdesk speziell für E-Commerce.",
+  "bestFor": [
+   "Shopify-Marken",
+   "E-Commerce-Supportteams"
+  ],
+  "benefits": [
+   "Support per E-Mail, Chat, Facebook, Instagram und WhatsApp in einem Posteingang",
+   "Preis nach Tickets, nicht nach Agenten-Lizenzen",
+   "AI Agent in jedem Plan verfügbar, nur bezahlt, wenn er eine Konversation löst",
+   "Bindet Bestelldaten aus Shopify, BigCommerce, Magento und WooCommerce an"
+  ],
+  "limitations": [
+   "Zusätzliche Tickets über Ihren Plan hinaus kosten etwa 0,36–0,40 $ pro Stück, KI-gelöste Konversationen werden zusätzlich berechnet",
+   "Voice und SMS sind kostenpflichtige Add-ons",
+   "Für E-Commerce entwickelt – weniger geeignet für B2B-Dienstleistungen"
+  ],
+  "ctaLabel": "Shop-Support verbessern",
+  "price": "Ab 10 $/Monat (Starter, 50 Tickets, monatliche Abrechnung); Basic 60 $/Monat für 300 Tickets (50 $ bei jährlicher Abrechnung); AI Agent pro gelöster Konversation abgerechnet; 7 Tage kostenlos testen"
+ },
+ "granola": {
+  "tagline": "KI-Meeting-Notizen ohne Bot für jedes Gespräch",
+  "bestFor": [
+   "Gründer mit Gesprächen im Minutentakt",
+   "Vertriebs- und Investorengespräche",
+   "Berater und Agenturen"
+  ],
+  "benefits": [
+   "Kein Meeting-Bot: Es nimmt das Geräteaudio auf und funktioniert so mit jeder Meeting-App und auch vor Ort",
+   "KI-Chat über alle Ihre Meetings, eigene Notizvorlagen und Unterstützung mehrerer Sprachen",
+   "Der Business-Plan überträgt Notizen an HubSpot, Salesforce, Attio, Notion und Zapier, mit MCP- und API-Zugang",
+   "SOC 2 Type II; Audio wird nach der Transkription gelöscht, und Sie können dem Modelltraining widersprechen"
+  ],
+  "limitations": [
+   "Der kostenlose Plan speichert den Meeting-Verlauf nur 30 Tage",
+   "SSO nur im Enterprise-Plan und erst ab 50 Lizenzen",
+   "Jährliche Abrechnung nur bei Enterprise-Verträgen"
+  ],
+  "ctaLabel": "Granola kostenlos testen",
+  "price": "Kostenloser Basic-Plan (30 Tage Verlauf); Business 14 $ pro Nutzer/Monat (monatliche Abrechnung); Enterprise ab 35 $ pro Nutzer/Monat; Startups erhalten 12 Monate Business kostenlos"
+ },
+ "guideflow": {
+  "tagline": "Interaktive Produktdemos, die Besucher zu Leads machen.",
+  "bestFor": [
+   "SaaS-Teams, die Live-Demos durch Self-Service-Touren ersetzen",
+   "Vertriebsteams, die personalisierte Demos versenden",
+   "Marketer, die interaktive Demos in Landingpages einbinden"
+  ],
+  "benefits": [
+   "Kostenloser Plan mit unbegrenzten Zuschauern, um interaktive Demos vor dem Kauf zu testen.",
+   "KI schreibt Demo-Inhalte und übersetzt Demos in andere Sprachen.",
+   "Lead-Formulare und Besucheridentifikation machen Demo-Zuschauer zu namentlich bekannten Leads.",
+   "Exportiert Demos als Video oder GIF für E-Mail und Social Media."
+  ],
+  "limitations": [
+   "Der kostenlose Plan fügt ein Wasserzeichen hinzu und speichert Analysen nur 7 Tage.",
+   "Team-Pläne springen von Solo direkt auf 499 $/Monat.",
+   "Die Preisseite zeigt zwei Preisreihen, ohne monatliche und jährliche Abrechnung zu kennzeichnen."
+  ],
+  "ctaLabel": "Guideflow kostenlos testen"
+ },
+ "gusto": {
+  "tagline": "US-Lohnabrechnung, Benefits und HR für kleine Unternehmen.",
+  "bestFor": [
+   "US-LLCs und C-Corps mit Mitarbeitern in den USA",
+   "Gründer, die sich über eine S-Corp selbst bezahlen",
+   "Kleine US-Teams mit internationalen Freelancern"
+  ],
+  "benefits": [
+   "Unbegrenzte Lohnläufe, Steuermeldungen und -zahlungen auf Bundes- und Bundesstaatsebene werden für Sie erledigt.",
+   "Bezahlen Sie Freelancer in über 120 Ländern ohne monatliche Gebühr pro Freelancer.",
+   "Add-ons decken Krankenversicherung, 401(k), Unfallversicherung und Steueranmeldung in Bundesstaaten an einem Ort ab.",
+   "Optionale Pakete für LLC-Gründung (179 $) und Delaware-C-Corp-Gründung (399 $)."
+  ],
+  "limitations": [
+   "Nur für in den USA registrierte Unternehmen mit US-Girokonto; Nicht-US-Unternehmen können sich nicht registrieren.",
+   "Gebühren pro Person und kostenpflichtige Add-ons (Auszahlung am Folgetag, Priority-Support) erhöhen die tatsächlichen Monatskosten.",
+   "Lohnabrechnung in mehreren Bundesstaaten erfordert den Plus-Plan oder höher."
+  ],
+  "ctaLabel": "Gusto-Pläne ansehen",
+  "price": "Ab 49 $/Monat + 6 $ pro Person (Simple, ein Bundesstaat); Plus 80 $/Monat + 12 $/Person; internationale Freelancer-Zahlungen als Add-on"
+ },
+ "heyy": {
+  "tagline": "KI-Mitarbeiter für WhatsApp, Instagram und Web-Chat",
+  "bestFor": [
+   "Unternehmen, die über WhatsApp und Instagram verkaufen",
+   "E-Commerce-Supportteams",
+   "Kliniken und Lead-Bearbeitung im Immobilienbereich"
+  ],
+  "benefits": [
+   "KI-Mitarbeiter beantworten FAQs, qualifizieren Leads, verfolgen Bestellungen und übergeben mit Kontext an Menschen.",
+   "Ein Builder veröffentlicht auf WhatsApp, Instagram, Messenger, Web-Chat und E-Mail.",
+   "Schon der Hobby-Plan umfasst unbegrenzte Kontakte und Kampagnen, ein gemeinsames Postfach und vollen API-Zugang.",
+   "7 Tage kostenlos testen, ohne Kreditkarte."
+  ],
+  "limitations": [
+   "WhatsApp-Nachrichtengebühren und zusätzliche Credits kosten extra zum Plan.",
+   "Hobby erlaubt nur 1 Nutzer, 1 KI-Mitarbeiter und 3 Kanäle.",
+   "Die öffentliche Integrationsliste ist dünn; viele Verbindungen laufen über API oder Webhooks."
+  ],
+  "ctaLabel": "Kostenlos testen",
+  "price": "Ab 41 $/Monat (Hobby, jährliche Abrechnung; 49 $ monatlich); 7 Tage kostenlos testen; WhatsApp-Nachrichten und zusätzliche Credits werden separat berechnet"
+ },
+ "hootsuite": {
+  "tagline": "Social-Media-Planung, Posteingang, Social Listening und Analysen",
+  "bestFor": [
+   "Marketingteams mit vielen Marken",
+   "Agenturen, die Freigaben und Reporting benötigen",
+   "Marken, die Social Listening brauchen"
+  ],
+  "benefits": [
+   "Wisdom AI schreibt Captions und Hashtags in jedem Plan.",
+   "Ab Standard kommen ein einheitlicher Posteingang und Social Listening mit Stimmungsanalyse hinzu.",
+   "Über 100 Apps, darunter Canva im Editor, Slack, Shopify und Google Drive.",
+   "14 Tage kostenlos testen in allen Self-Service-Plänen."
+  ],
+  "limitations": [
+   "Essentials hat keinen Posteingang, kein Social Listening und nur 1 Lizenz.",
+   "Die Salesforce-Integration gibt es nur für Enterprise-Kunden.",
+   "Die AGB schließen Unternehmen aus verbotenen Rechtsgebieten aus, nennen diese aber nicht."
+  ],
+  "ctaLabel": "Kostenlos testen",
+  "price": "Ab 69 $/Monat pro Nutzer (Essentials, 5 Social-Media-Konten, jährliche Abrechnung; 99 $ monatlich); 14 Tage kostenlos testen"
+ },
+ "hubspot": {
+  "tagline": "Kostenloses CRM mit Vertriebstools und KI-Agenten",
+  "bestFor": [
+   "Kleine Teams, die mit einem kostenlosen CRM starten",
+   "Wachsende Vertriebsteams, die Automatisierung brauchen",
+   "Unternehmen, die Marketing und Vertrieb an einem Ort wollen"
+  ],
+  "benefits": [
+   "Kostenloses CRM für bis zu 2 Nutzer mit 1.000 Kontakten, keine Kreditkarte nötig",
+   "Breeze Assistant im kostenlosen CRM recherchiert Unternehmen, bereitet Anrufe vor und fasst Datensätze zusammen",
+   "Starter ergänzt Telefonie (500 Minuten), Aufgabenwarteschlangen, Agent Builder und den Prospecting-Agenten",
+   "Über 2.000 Apps im HubSpot Marketplace"
+  ],
+  "limitations": [
+   "Professional beginnt bei 90 $/Lizenz/Monat und erfordert eine einmalige Onboarding-Gebühr von 1.500 $",
+   "Sequenzen und Lead-Scoring erfordern Professional oder höher",
+   "KI-Agenten verbrauchen HubSpot Credits; zusätzliche Credits kosten je 0,01 $"
+  ],
+  "ctaLabel": "HubSpot kostenlos testen",
+  "price": "Kostenloses CRM (bis zu 2 Nutzer); Sales Hub Starter 20 $/Lizenz/Monat bei monatlicher Abrechnung oder ab 7 $/Lizenz/Monat bei jährlicher Abrechnung (Neukundenrabatt)"
+ },
+ "hunter": {
+  "tagline": "Geschäftliche E-Mail-Adressen finden und verifizieren",
+  "bestFor": [
+   "Gründer auf der Suche nach B2B-Kontakten",
+   "Vertriebs- und Marketingteams in der Kaltakquise",
+   "Exporteure auf der Suche nach Käufer-E-Mails"
+  ],
+  "benefits": [
+   "Kostenloser Plan mit 50 Credits pro Monat und unbegrenzten Teammitgliedern",
+   "Der AI Assistant erstellt Lead-Listen aus einer Beschreibung in natürlicher Sprache",
+   "Automatisch verifizierte E-Mails, Lead-Anreicherung und Signale wie Finanzierungen und Neueinstellungen",
+   "Anbindung an gängige CRMs sowie ein MCP für Claude und ChatGPT"
+  ],
+  "limitations": [
+   "Monatliche Credits werden nicht übertragen",
+   "Der kostenlose Plan verbindet nur ein E-Mail-Konto für Sequenzen",
+   "Kostenpflichtige Pläne in Indien nur für Unternehmen"
+  ],
+  "ctaLabel": "Hunter kostenlos testen",
+  "price": "Kostenloser Plan (50 Credits/Monat); kostenpflichtig ab 34 $/Monat (Starter, jährliche Abrechnung; 49 $ bei monatlicher Abrechnung)"
+ },
+ "insightful": {
+  "tagline": "Zeiterfassung und Workforce-Analysen für Remote-Teams.",
+  "bestFor": [
+   "Remote- und verteilte Teams",
+   "Agenturen, die nach Projektzeit abrechnen",
+   "Operations-Verantwortliche, die Kapazität und Auslastung messen"
+  ],
+  "benefits": [
+   "Kostenlose Testversion ohne Kreditkarte im Analytics-Plan.",
+   "Deckt Zeit, Anwesenheit, App- und KI-Tool-Nutzung, Kapazität und Projektzeit in einem Plan ab.",
+   "REST-API und MCP-Server für individuelles Reporting.",
+   "On-Premise- oder Private-Cloud-Hosting ab 250 Lizenzen verfügbar."
+  ],
+  "limitations": [
+   "Die Stufen Insights und Intelligence erfordern mindestens 50 Mitarbeiter und einen Jahresvertrag.",
+   "Data-Warehouse-Integrationen sind ein kostenpflichtiges Add-on (0,50 $/Lizenz/Monat).",
+   "Monitoring-Tools erfordern eine klare Einwilligung der Mitarbeiter und eine Prüfung des lokalen Rechts."
+  ],
+  "ctaLabel": "Insightful testen",
+  "price": "Analytics 8 $/Lizenz/Monat bei jährlicher Abrechnung oder 10 $/Lizenz monatlich; Insights und Intelligence auf Anfrage (jährlich, mindestens 50 Mitarbeiter)"
+ },
+ "joiin": {
+  "tagline": "Konsolidierung und Reporting mehrerer Gesellschaften für Xero, QBO und Sage.",
+  "bestFor": [
+   "Gründer mit Unternehmen in mehreren Ländern",
+   "Steuerberater mit Konzernmandanten",
+   "Unternehmensgruppen mit Konsolidierung in mehreren Währungen"
+  ],
+  "benefits": [
+   "Fasst Gesellschaften in verschiedenen Währungen zusammen, mit Kontenplan-Mapping und konzerninterner Eliminierung.",
+   "Unbegrenzte Nutzer, Berichte und Mandanten in jedem Plan.",
+   "Joiin Intelligence bietet KI-Chat und Zusammenfassungen; Pro und Max ergänzen KI-Agenten und Prognosen.",
+   "Per MCP verbinden Sie Joiin-Daten mit Claude, ChatGPT und anderen KI-Tools."
+  ],
+  "limitations": [
+   "Nur eine Reporting-Ebene: Sie benötigen weiterhin eine Buchhaltungssoftware für jede Gesellschaft.",
+   "Core unterstützt eine einzige Berichtswährung; Reporting in mehreren Währungen erfordert Pro.",
+   "Stripe, Excel-Add-in und API/Zapier erfordern Pro oder Max."
+  ],
+  "ctaLabel": "Kostenlos testen",
+  "price": "Ab 28 $/Monat für 1 Gesellschaft (Core, jährliche Abrechnung zu 336 $) oder 35 $ monatlich; 25 £ / 33 € monatlich; 14 Tage kostenlos testen, ohne Karte"
+ },
+ "julius": {
+  "tagline": "KI-Arbeitsbereich für Datenanalyse, Diagramme und Berichte",
+  "bestFor": [
+   "Gründer, die Vertriebsdaten analysieren",
+   "Teams ohne Datenanalysten",
+   "Berater, die Kundenberichte erstellen"
+  ],
+  "benefits": [
+   "Laden Sie Dateien hoch oder verbinden Sie eine Datenbank und stellen Sie Fragen in natürlicher Sprache – für Analysen, Diagramme und Antworten mit Quellenangaben",
+   "Macht aus Daten Berichte, Dashboards und gebrandete Präsentationen, exportierbar als PPTX, PDF oder Google Slides",
+   "Kostenpflichtige Pläne nutzen Spitzenmodelle wie GPT-6.1 Sol und Claude Opus 5.5 sowie Browser- und Parallel-Agenten",
+   "SOC 2 Type II-konform"
+  ],
+  "limitations": [
+   "Die Nutzung läuft über Credits; der kostenlose Plan erhält nur ein kleines Tageskontingent",
+   "Dateien werden bei Free, Plus und Pro 7 Tage gespeichert; dauerhafte Speicherung nur im Enterprise-Plan",
+   "Teamfunktionen, gemeinsame Arbeitsbereiche und Warehouse-Konnektoren ohne Tabellenlimit erfordern den Business-Plan ab 375 $/Monat"
+  ],
+  "ctaLabel": "Julius kostenlos testen",
+  "price": "Kostenloser Plan mit täglichen Credits; kostenpflichtig ab 16 $/Monat (Plus, jährliche Abrechnung; 20 $ monatlich); Pro 37 $/Monat; Business 375 $/Monat bei jährlicher Abrechnung"
+ },
+ "kick": {
+  "tagline": "KI-Buchhaltung, die für Sie kategorisiert und abgleicht.",
+  "bestFor": [
+   "US-LLC-Inhaber, die ihre Buchhaltung selbst machen",
+   "Gründer mit mehreren US-Gesellschaften",
+   "Steuerberater mit vielen Mandanten"
+  ],
+  "benefits": [
+   "Kategorisiert Transaktionen automatisch und ordnet Belege zu – in jedem Plan, auch im kostenlosen.",
+   "MCP und CLI geben Claude, ChatGPT oder Cursor Lese-/Schreibzugriff, mit Freigaben vor dem Schreiben von Änderungen.",
+   "Plus und Advanced ergänzen Buchhaltung für mehrere Gesellschaften, AR/AP-Automatisierung und Konsolidierung.",
+   "SOC 2 Type II-geprüft, mit Änderungsverlauf und Periodensperren."
+  ],
+  "limitations": [
+   "Für in den USA steuerpflichtige Unternehmen entwickelt; Daten werden in den USA gehostet, für Nicht-US-Unternehmen ungeeignet.",
+   "Der kostenlose Plan ist auf 250 kategorisierte Transaktionen pro Jahr begrenzt.",
+   "Konsolidierung und Umsatzrealisierung erfordern den Advanced-Plan für 300 $/Monat."
+  ],
+  "ctaLabel": "Kostenlos starten",
+  "price": "Kostenloser Plan (250 Transaktionen/Jahr); kostenpflichtig ab 40 $/Monat (Basic, 480 $ bei jährlicher Abrechnung); Plus 100 $/Monat"
+ },
+ "leadpages": {
+  "tagline": "KI-Landingpage-Builder mit A/B-Tests und Lead-Anreicherung",
+  "bestFor": [
+   "Marketer mit bezahlten Werbekampagnen",
+   "Kleine Teams in der Conversion-Optimierung",
+   "Agenturen mit vielen Landingpages"
+  ],
+  "benefits": [
+   "Unbegrenzter Traffic in jedem Plan ohne Zusatzgebühren.",
+   "KI-Seitenerstellung und ein MCP-Konnektor ermöglichen das Veröffentlichen von Seiten aus Claude oder ChatGPT.",
+   "Grow und höhere Pläne ergänzen A/B-Tests, dynamischen Textersatz und Personalisierung.",
+   "Leads fließen an HubSpot, Salesforce, Mailchimp und über 200 weitere Tools."
+  ],
+  "limitations": [
+   "Pro und Business sind reine Veröffentlichungspläne ohne A/B-Tests.",
+   "Heatmaps und Smart Traffic beginnen mit dem Optimize-Plan (199 $/Monat Listenpreis).",
+   "Aktionsrabatte gelten nur im ersten Jahr; danach Verlängerung zum Standardpreis."
+  ],
+  "ctaLabel": "Kostenlos testen",
+  "price": "Kostenlose Testversion bei Monatsplänen; kostenpflichtig ab 29 $/Monat (Pro, nur Veröffentlichung; jährlich 20 % günstiger, oft mit Rabatten im ersten Jahr)"
+ },
+ "lindy": {
+  "tagline": "KI-Teamkollege für Postfach, Meetings und Workflows in Slack",
+  "bestFor": [
+   "Vielbeschäftigte Gründer",
+   "Teams, die mit Slack arbeiten",
+   "Vertriebs- und Ops-Teams, die Verwaltungsarbeit automatisieren"
+  ],
+  "benefits": [
+   "Arbeitet in Slack-Threads und über iMessage, mit täglichen Briefings und geplanten Routinen.",
+   "Zeichnet Meetings auf, erstellt Notizen und übernimmt Terminplanung, Vorbereitung und Nachfassen.",
+   "Verbindet sich mit über 3.000 Apps und jedem MCP-Server; das Modell wählen Sie pro Aufgabe.",
+   "Nichts mit Außenwirkung wird ohne Freigabe versendet; SOC 2- und DSGVO-konform."
+  ],
+  "limitations": [
+   "Jeder aktive Nutzer wird abgerechnet, die Kosten steigen also mit der Teamgröße.",
+   "Monatliche Credits werden nicht übertragen; Aufladungen kosten 10 $ pro 1.000 Credits.",
+   "Die Funktion Lindy Phone funktioniert nur mit US-Telefonnummern."
+  ],
+  "ctaLabel": "Lindy kostenlos testen",
+  "price": "50 $ Gratis-Credits für 7 Tage; danach 49,99 $ pro aktivem Nutzer/Monat (Team, 5.000 Credits)"
+ },
+ "londradepo": {
+  "tagline": "UK-Lager und 3PL für Exporteure beim Markteintritt in Großbritannien.",
+  "bestFor": [
+   "Exporteure beim Markteintritt in UK",
+   "Amazon-UK- und Shopify-Händler",
+   "B2B-Distributoren, die Lagerbestand in UK brauchen"
+  ],
+  "benefits": [
+   "UK-Lager für Exporteure beim Markteintritt in Großbritannien, mit Service auf Türkisch",
+   "B2C-Pakete und B2B-Paletten aus einem UK-Lager",
+   "Zollunterstützung und Amazon-FBA-Vorbereitung"
+  ],
+  "limitations": [
+   "Ein Standort in UK (Rayleigh, Essex) – keine Lager in den USA oder der EU",
+   "Nur für Palettenlagerung gibt es einen veröffentlichten Preis; alles andere auf Anfrage",
+   "Kein offizieller Shopify- oder Amazon-Partner – Aufträge laufen über das Mintsoft-WMS"
+  ],
+  "ctaLabel": "UK-Lagerangebot anfordern",
+  "price": "Palettenlagerung ab 4,50 £ + MwSt. pro Palette und Woche; weitere Leistungen auf Anfrage"
+ },
+ "lovable": {
+  "tagline": "KI-Builder für Apps und Websites: im Chat beschreiben, er schreibt den Code",
+  "bestFor": [
+   "Gründer, die einen SaaS-Prototyp oder ein internes Tool bauen",
+   "Nicht-technische Teams, die Web-Apps entwickeln",
+   "Agenturen, die MVPs ausliefern"
+  ],
+  "benefits": [
+   "Sie bauen Web-Apps und Websites per Chat, ganz ohne Programmierkenntnisse.",
+   "Pläne werden nach Credits statt nach Lizenzen berechnet, Sie können also unbegrenzt Mitwirkende einladen.",
+   "Über Konnektoren nutzt Ihre App Tools wie Slack, HubSpot und Google Workspace sowie jede REST-API.",
+   "Code und Daten Ihrer Projekte gehören Ihnen."
+  ],
+  "limitations": [
+   "Die Nutzung basiert auf Credits; komplexe Prompts und stark genutzte Apps verbrauchen mehr, ungenutzte Credits verfallen.",
+   "Eigene Domains und das Entfernen des Lovable-Badges erfordern einen kostenpflichtigen Plan.",
+   "Für Personen in umfassend sanktionierten Ländern gesperrt (betrifft weder TR, UK, USA, EU, DE noch AE)."
+  ],
+  "ctaLabel": "Lovable kostenlos testen",
+  "price": "Kostenloser Plan (5 tägliche Credits); kostenpflichtig ab 25 $/Monat (Pro, 100 Credits, unbegrenzte Nutzer)"
+ },
+ "mailerlite": {
+  "tagline": "Günstiges E-Mail-Marketing, Landingpages und Websites",
+  "bestFor": [
+   "Kleine Unternehmen, die mit E-Mail-Marketing starten",
+   "Creator, die digitale Produkte verkaufen",
+   "EU-/UK-Unternehmen, die einen irischen Vertragspartner wünschen"
+  ],
+  "benefits": [
+   "Jeder kostenpflichtige Plan bietet den vollen Funktionsumfang; Sie zahlen nur für Listengröße und Versand mehr.",
+   "Der kostenlose Plan umfasst Automatisierungen, eine Website, eine Landingpage und Anmeldeformulare.",
+   "KI-Schreibassistent, Betreffzeilen-Generator und Smart Sending in kostenpflichtigen Plänen.",
+   "Kunden aus dem EWR, UK und der Schweiz schließen ihren Vertrag mit MailerLite Limited in Irland."
+  ],
+  "limitations": [
+   "Im kostenlosen Plan wird der Versand ab 250 Abonnenten oder 2.500 E-Mails pro Monat pausiert.",
+   "Nicht verfügbar für Unternehmen aus Ländern, die von USA, UK, EU oder UN sanktioniert sind.",
+   "Der kostenlose Plan bietet nur Support über die Wissensdatenbank, Live-Chat gibt es nur bei Power."
+  ],
+  "ctaLabel": "MailerLite kostenlos testen",
+  "price": "Kostenloser Plan (250 Abonnenten, 2.500 E-Mails/Monat); kostenpflichtig ab 10,80 $/Monat (Comfort, jährliche Abrechnung; 12 $ monatlich)"
+ },
+ "manychat": {
+  "tagline": "Chat-Automatisierung für Instagram und Messenger.",
+  "bestFor": [
+   "Marken mit Fokus auf Instagram",
+   "Creator"
+  ],
+  "benefits": [
+   "Automatische Antworten auf Instagram-Kommentare und DMs zur Lead-Gewinnung",
+   "Funktioniert mit Instagram, TikTok, Messenger, WhatsApp, Telegram, SMS und E-Mail",
+   "Visueller Automatisierungs-Builder mit über 60 fertigen Vorlagen",
+   "Offizieller Meta Business Partner und TikTok-Partner"
+  ],
+  "limitations": [
+   "Free und Essential verbinden nur 2 Kanäle aus Instagram, TikTok, Messenger oder Telegram; WhatsApp, SMS und E-Mail erfordern Pro oder höher",
+   "Preis nach monatlich aktiven Kontakten, mit Zusatzgebühren über dem Planlimit",
+   "Integrationen wie Zapier und HubSpot erfordern einen kostenpflichtigen Plan"
+  ],
+  "ctaLabel": "Instagram-DMs automatisieren",
+  "price": "Kostenloser Plan; kostenpflichtig ab 14 $/Monat (Essential, jährliche Abrechnung; 17 $ monatlich); 14 Tage Essential oder Pro kostenlos testen; Preis variiert je nach Rechnungsland"
+ },
+ "marblism": {
+  "tagline": "KI-Mitarbeiter für Postfach, Social Media, Leads, SEO, Anrufe und Website",
+  "bestFor": [
+   "Solo-Gründer und lokale Unternehmen",
+   "Kleine Dienstleister",
+   "Teams, die eine KI-Telefonzentrale wünschen"
+  ],
+  "benefits": [
+   "Ein Preis umfasst alle KI-Mitarbeiter, unbegrenzte Unternehmen und unbegrenzte Teammitglieder.",
+   "Rachel nimmt rund um die Uhr Anrufe in über 100 Sprachen an und bucht Termine.",
+   "Stan findet Leads aus einer Datenbank mit über 700 Mio. Kontakten und führt E-Mail- und LinkedIn-Akquise durch.",
+   "Sonny postet auf 7 Plattformen, und Penny schreibt SEO-Artikel und veröffentlicht sie auf WordPress, Wix, Shopify oder Webflow."
+  ],
+  "limitations": [
+   "Rachels Telefonnummern gibt es nur in den USA, Kanada, UK, Australien und Mexiko.",
+   "Das monatliche Arbeitskontingent (etwa 50 Stunden) wird nicht übertragen; Aufgaben pausieren, wenn es aufgebraucht ist.",
+   "Eva entwirft E-Mails nur; sie versendet sie nie für Sie."
+  ],
+  "ctaLabel": "Marblism-Preise ansehen",
+  "price": "Ab 24 $/Monat (jährliche Abrechnung; 44 $ monatlich); 7 Tage Geld-zurück-Garantie"
+ },
+ "mercury": {
+  "tagline": "Banking für US-Startups und LLCs.",
+  "bestFor": [
+   "US-LLC-Inhaber",
+   "Startups"
+  ],
+  "benefits": [
+   "US-Geschäftskonto und Sparkonto für 0 $/Monat mit kostenlosen ACH-Überweisungen sowie inländischen und internationalen USD-Überweisungen",
+   "Virtuelle und physische Debit- und Kreditkarten mit Ausgabenkontrollen",
+   "Online-Eröffnung ohne US-Staatsbürgerschaft oder Wohnsitz in den USA",
+   "Synchronisiert mit QuickBooks Online, Xero und NetSuite"
+  ],
+  "limitations": [
+   "Das Unternehmen muss in den USA gegründet und registriert sein und bestehende oder geplante US-Geschäftstätigkeit haben",
+   "USD-Konten; 1 % Gebühr auf Nicht-USD-Überweisungen und 3 % auf Nicht-USD-Kartentransaktionen",
+   "Nicht verfügbar für Gründer mit Wohnsitz in einer langen Liste von Ländern, darunter die EU-Mitglieder Kroatien und Lettland"
+  ],
+  "ctaLabel": "US-Geschäftskonto eröffnen",
+  "price": "Kostenloser Plan; kostenpflichtig ab 29,90 $/Monat (Mercury Plus, jährliche Abrechnung); 30 Tage Plus kostenlos testen"
+ },
+ "miro": {
+  "tagline": "KI-gestütztes Online-Whiteboard für die Zusammenarbeit im Team",
+  "bestFor": [
+   "Remote- und grenzüberschreitende Teams",
+   "Produkt- und Strategieplanung",
+   "Agenturen mit Kunden-Workshops"
+  ],
+  "benefits": [
+   "Unbegrenzte Arbeitsfläche mit über 7.000 Vorlagen, Dokumenten, Tabellen, Kanban und Folien",
+   "Miro AI erstellt Diagramme, Tabellen, Zusammenfassungen und Prototypen und verbindet sich per MCP mit Claude, Cursor oder Copilot",
+   "Über 250 Integrationen, mit bidirektionaler Jira-, Asana- und Linear-Synchronisation im Business-Plan",
+   "Offiziell unterstützt in der Türkei, den VAE, UK, den USA und EU-Ländern"
+  ],
+  "limitations": [
+   "Im kostenlosen Plan bleiben nur 3 Boards bearbeitbar",
+   "KI ist durch monatliche Credits pro Mitglied begrenzt (25 bei Starter)",
+   "SSO, bidirektionale Integrationen und KI-Workflows erfordern den Business-Plan oder höher"
+  ],
+  "ctaLabel": "Miro kostenlos testen",
+  "price": "Kostenloser Plan (3 bearbeitbare Boards); kostenpflichtig ab 8 $ pro Mitglied/Monat (Starter, jährliche Abrechnung); Business 20 $; Enterprise ab 30 Mitgliedern auf Anfrage"
+ },
+ "monday": {
+  "tagline": "Work OS mit anpassbarem CRM.",
+  "bestFor": [
+   "Teams, die bereits mit monday.com arbeiten",
+   "Vertriebsteams, die ein CRM nach ihrem eigenen Prozess wollen"
+  ],
+  "benefits": [
+   "Anpassbares Board-basiertes CRM mit Boards für Leads, Kontakte, Deals und Accounts sowie einer Deal-Pipeline in jedem Plan",
+   "Bidirektionale Gmail- und Outlook-E-Mails in der CRM-Zeitleiste (Emails & Activities) ab dem Standard-Plan",
+   "E-Mail-Sequenzen und Massen-E-Mails mit Tracking im Pro-Plan",
+   "Teil der monday.com-Plattform mit über 850 Integrationen"
+  ],
+  "limitations": [
+   "Pläne beginnen bei 3 Lizenzen, das tatsächliche Minimum liegt also bei etwa 36 $/Monat im Basic-Plan",
+   "Basic hat keine bidirektionalen E-Mails und keine eigenen Automatisierungen: Standard bietet 250 Automatisierungsaktionen/Monat, Pro 25.000, Sequenzen gibt es nur in Pro",
+   "Vollständiges Projekt- und Portfoliomanagement ist ein separates Produkt (monday work management); das CRM ergänzt nur Boards für die Zeit nach dem Verkauf, etwa Kunden-Onboarding"
+  ],
+  "ctaLabel": "Vertrieb und Projekte organisieren",
+  "price": "monday CRM ab 12 $ pro Lizenz/Monat (Basic, jährliche Abrechnung; 18 $ monatlich), mindestens 3 Lizenzen; 14 Tage kostenlos testen. Work Management hat einen kostenlosen Plan (bis zu 2 Lizenzen)"
+ },
+ "n-rich": {
+  "tagline": "B2B-Account-based-Marketing und intentbasierte Werbung.",
+  "bestFor": [
+   "B2B-Unternehmen mit definierter Zielkundenliste",
+   "Marketingteams, die ABM auf LinkedIn und im Display-Bereich betreiben",
+   "Vertriebsgetriebene SaaS-Unternehmen im Mittelstand und Enterprise-Segment"
+  ],
+  "benefits": [
+   "Intent-Tracking zu über 25 Themen zeigt, welche Zielkunden zu Ihrer Kategorie recherchieren.",
+   "Schaltet Artikel-, Video-, kanalübergreifende und Bildanzeigen für Accounts und synchronisiert LinkedIn Matched Audiences.",
+   "Unbegrenzte Nutzer, mit Account Manager und Solutions Engineer in jedem Plan.",
+   "Bidirektionale CRM-Integration mit Salesforce und HubSpot."
+  ],
+  "limitations": [
+   "Nur Jahreslizenz – kein Monatsplan – ab 2.960 $/Monat.",
+   "Werbebudget wird zusätzlich zur Lizenz abgerechnet.",
+   "Keine kostenlose Testversion; Einstieg über eine Demo oder ein GTM-Assessment."
+  ],
+  "ctaLabel": "N.Rich-Pläne ansehen",
+  "price": "GTM Scale 2.960 $/Monat bei jährlicher Abrechnung (35.520 $/Jahr); GTM Command 4.770 $/Monat bei jährlicher Abrechnung; Enterprise individuell. Nur Jahreslizenz; Werbebudget wird separat abgerechnet"
+ },
+ "navan": {
+  "tagline": "Geschäftsreisen und Spesenmanagement.",
+  "bestFor": [
+   "Teams, die zu Messen und Kunden reisen"
+  ],
+  "benefits": [
+   "Buchen Sie Flüge, Hotels, Mietwagen und Bahn mit integrierter Reiserichtlinie und Support rund um die Uhr",
+   "Spesenmanagement mit Belegerfassung, Tagespauschalen, Kilometergeld und Erstattungen in über 45 Ländern",
+   "Navan-Firmenkarten in USD, GBP und EUR oder Verknüpfung bestehender Visa-, Mastercard- oder Amex-Karten",
+   "Synchronisiert Ausgaben mit NetSuite, QuickBooks Online, Xero und Sage"
+  ],
+  "limitations": [
+   "Der kostenlose Business-Plan ist auf Unternehmen mit bis zu 300 Mitarbeitern begrenzt; größere Firmen benötigen ein Enterprise-Angebot",
+   "Spesenmanagement ist nur für die ersten 5 Nutzer kostenlos",
+   "Karten in Landeswährung nur in unterstützten Märkten; Navan veröffentlicht keine vollständige Länderliste"
+  ],
+  "ctaLabel": "Geschäftsreisen vereinfachen",
+  "price": "Kostenlos für Unternehmen bis 300 Mitarbeiter (Reisen unbegrenzt, Spesen für 5 Nutzer kostenlos); danach 15 $ pro Spesen-Nutzer/Monat; Enterprise auf Anfrage"
+ },
+ "nocrm": {
+  "tagline": "Einfaches Lead-Management-CRM für Vertriebler",
+  "bestFor": [
+   "Kleine Vertriebsteams, die schwerfällige CRMs ablehnen",
+   "Einzelne Vertriebler mit einer Pipeline",
+   "Europäische Unternehmen, die EU-Hosting wünschen"
+  ],
+  "benefits": [
+   "15 Tage kostenlos testen, ohne Karte; 30 Tage, wenn Sie Zahlungsdaten hinterlegen",
+   "In der EU entwickelt und gehostet sowie DSGVO-konform",
+   "MCP in jedem Plan enthalten, um ChatGPT, Claude oder Gemini anzubinden",
+   "Angebote und Rechnungen ab dem Expert-Plan"
+  ],
+  "limitations": [
+   "Starter ist auf 500 Leads in einer Pipeline begrenzt",
+   "WhatsApp, VoIP, bidirektionale E-Mail-Synchronisation und Automatisierungen erfordern den höchsten Plan Dream",
+   "20 % MwSt. gilt für französische Unternehmen und EU-Unternehmen ohne USt-IdNr."
+  ],
+  "ctaLabel": "Kostenlos testen"
+ },
+ "omnimind": {
+  "tagline": "No-Code-KI-Chatbot-Agenten plus KI-Tabellen für die Lead-Recherche",
+  "bestFor": [
+   "Kleine Teams, die einen Support-Bot aufbauen",
+   "Agenturen, die White-Label-Chatbots suchen",
+   "Vertriebsteams, die Lead-Listen anreichern"
+  ],
+  "benefits": [
+   "No-Code-Chatbot-Builder, trainiert mit Websites, PDFs, Google Docs, Sheets und Notion, in rund 90 Sprachen.",
+   "Einbettbare Chat-, Pop-up- und Wissensdatenbank-Such-Widgets, mit White-Label-Optionen in höheren Tarifen.",
+   "Omnitables machen aus einer Tabelle KI-Agenten, die Leads anreichern, Entscheider finden und persönliche Nachrichten entwerfen.",
+   "Nutzen Sie Ihren eigenen OpenAI-Schlüssel, um Credit-Kosten für OpenAI-Aufrufe zu vermeiden."
+  ],
+  "limitations": [
+   "Laut Preisseite kein dauerhaft kostenloser Tarif, nur eine 7-tägige Testphase.",
+   "Essentials ist auf 5 Chatbot-Agenten, 3 Nutzer und 2 GB Wissen begrenzt; API und Webhooks gibt es ab Growth (149 $).",
+   "Credits werden durch Web-Scraping und GPT-4o-Aufrufe (je 10 Credits) schnell verbraucht."
+  ],
+  "ctaLabel": "Kostenlos testen",
+  "price": "Ab 79 $/Monat (Essentials, 1.000 Credits); 7 Tage kostenlos testen, 2 Monate gratis bei jährlicher Zahlung"
+ },
+ "omnisend": {
+  "tagline": "E-Mail- und SMS-Marketing für Onlineshops",
+  "bestFor": [
+   "Shopify- und WooCommerce-Shops",
+   "DTC-Marken mit internationalem Vertrieb",
+   "Shopbetreiber, die von Klaviyo wechseln"
+  ],
+  "benefits": [
+   "Shop-Anbindung per Klick für Shopify, WooCommerce, BigCommerce, Wix und weitere.",
+   "Vorgefertigte E-Commerce-Automationen, Segmentierung, A/B-Tests, Pop-ups und Landingpages schon im kostenlosen Tarif.",
+   "SMS werden pro Nachricht und Land abgerechnet, ab 0,007 $ im Pro-Tarif.",
+   "Die AGB erlauben die weltweite Nutzung, und 24/7-Support ist in jedem Tarif aufgeführt, auch im kostenlosen."
+  ],
+  "limitations": [
+   "Der kostenlose Tarif enthält keine SMS und ist auf 250 Kontakte und 500 E-Mails pro Monat begrenzt.",
+   "Der beworbene Standard-Preis von 11,20 $ ist ein Einführungsangebot mit 3 Monaten Vorauszahlung.",
+   "Die vollen KI-Tools (Agent Pro) gibt es nur im Pro-Tarif, ab 59 $/Monat."
+  ],
+  "ctaLabel": "Omnisend kostenlos testen",
+  "price": "Kostenloser Tarif (250 Kontakte, 500 E-Mails/Monat); kostenpflichtig ab 16 $/Monat (Standard, monatliche Abrechnung; Einführungsangebot 11,20 $/Monat für die ersten 3 Monate bei Vorauszahlung)"
+ },
+ "oneflow": {
+  "tagline": "Vertragsmanagement mit E-Signatur und KI-Prüfung",
+  "bestFor": [
+   "Europäische Vertriebs- und HR-Teams",
+   "Unternehmen mit vielen wiederkehrenden Verträgen",
+   "HubSpot- und Salesforce-Nutzer"
+  ],
+  "benefits": [
+   "Interaktive Web-Verträge mit Live-Bearbeitung, Inline-Kommentaren, Freigaben und Signaturreihenfolge",
+   "Oneflow AI erstellt, fasst zusammen und extrahiert Vertragsdaten; AI Review markiert Risiken (kostenpflichtiges Add-on)",
+   "Unterstützt EU-eIDs wie BankID, MitID, itsme und das deutsche Yes.com",
+   "ISO-27001-zertifiziert und DSGVO-orientiert, betrieben von Oneflow AB in Schweden"
+  ],
+  "limitations": [
+   "Ab 250 €/Monat und nur bei jährlicher Abrechnung, daher teuer für Einzelnutzer",
+   "eID-Signatur, SMS-Signatur, Massenversand und Premium-Integrationen für Salesforce/Dynamics kosten extra",
+   "SSO, SCIM und geteilte Vorlagen nur in Enterprise"
+  ],
+  "ctaLabel": "Oneflow kostenlos testen",
+  "price": "Ab 250 €/Monat (Business, 5 Nutzer, nur jährliche Abrechnung); Enterprise (10 Nutzer) auf Anfrage; 14 Tage kostenlos testen"
+ },
+ "oyster": {
+  "tagline": "Talente weltweit rechtskonform beschäftigen.",
+  "bestFor": [
+   "Remote-First-Startups",
+   "Teams, die vor Angestellten zunächst Freelancer einstellen"
+  ],
+  "benefits": [
+   "Employer of Record in über 120 Ländern",
+   "Freelancer in über 180 Ländern, die ersten 30 Tage kostenlos",
+   "Lokale Benefits beim EOR inklusive",
+   "Kostenloses Konto zum Ausprobieren vor der Einstellung"
+  ],
+  "limitations": [
+   "EOR-Preis gilt für einen Jahresvertrag",
+   "Für EOR-Einstellungen ist eine erstattungsfähige Kaution nötig",
+   "Einige EOR-Länder erfordern eine Mindestzahl an Einstellungen"
+  ],
+  "ctaLabel": "Angebot anfordern",
+  "price": "Freelancer 30 Tage kostenlos, danach je 29 $/Monat; EOR ab 599 $/Mitarbeiter/Monat (Jahresvertrag)"
+ },
+ "papaya-global": {
+  "tagline": "Plattform für globale Gehaltsabrechnung und Mitarbeiterzahlungen.",
+  "bestFor": [
+   "Größere Unternehmen mit Personal in mehreren Ländern",
+   "Teams, die Payroll und Zahlungen auf einer Plattform brauchen"
+  ],
+  "benefits": [
+   "Employer of Record in über 180 Ländern",
+   "Payroll, Freelancer und Zahlungen auf einer Plattform",
+   "Zahlungen in über 160 Länder und über 130 Währungen"
+  ],
+  "limitations": [
+   "Für Konzerne gebaut – mehr, als eine einzelne Einstellung braucht",
+   "Keine kostenlose Testphase – nur Demo",
+   "Nur Einstiegspreise werden veröffentlicht"
+  ],
+  "ctaLabel": "Payroll-Angebot anfordern",
+  "price": "EOR ab 499 $/Mitarbeiter/Monat; Payroll ab 29 $/Mitarbeiter/Monat; Freelancer-Management ab 5 $/Freelancer/Monat"
+ },
+ "papermark": {
+  "tagline": "Sicheres Teilen von Dokumenten und virtuelle Datenräume mit Analysen",
+  "bestFor": [
+   "Startups in der Finanzierungsrunde",
+   "M&A- und Due-Diligence-Teams",
+   "Versand von Vertriebsangeboten"
+  ],
+  "benefits": [
+   "Sehen Sie, wer jedes Dokument angesehen hat und wie lange auf jeder Seite.",
+   "Der Data-Rooms-Tarif bietet unbegrenzte Räume, NDA-Schranke, dynamische Wasserzeichen und Berechtigungen auf Dateiebene.",
+   "Eigene Domains und Branding für Dokumente und Datenräume.",
+   "Zertifiziert nach ISO 27001 und SOC 2 Type II, mit Self-Hosting-Option in Enterprise."
+  ],
+  "limitations": [
+   "Der kostenlose Tarif ist auf 50 Dokumente und 30 Tage Analysen begrenzt.",
+   "Datenräume erfordern den Tarif für 99 €/Monat; weitere Teammitglieder kosten je 20–33 €/Monat.",
+   "SSO und vollständiges White-Labeling nur in Enterprise."
+  ],
+  "ctaLabel": "Papermark kostenlos testen",
+  "price": "Kostenloser Tarif; kostenpflichtig ab 24 €/Monat (Pro); Datenräume ab 99 €/Monat"
+ },
+ "payoneer": {
+  "tagline": "Zahlungen von Marktplätzen und Kunden weltweit empfangen.",
+  "bestFor": [
+   "Marktplatz-Händler",
+   "Freelancer",
+   "Unternehmen mit internationalen Auftragnehmern"
+  ],
+  "benefits": [
+   "Auszahlungen von Amazon, Walmart, eBay, Upwork und weiteren empfangen",
+   "Offen für Unternehmen aus der Türkei, dem UK, der EU, den USA und den VAE",
+   "Lieferanten und Freelancer im Ausland bezahlen"
+  ],
+  "limitations": [
+   "29,95 $ Jahresgebühr, wenn Sie weniger als 6.000 $ pro Jahr empfangen",
+   "Gebühren variieren je nach Transaktionsart und Währung",
+   "Etsy-Auszahlungen nur in ausgewählten Märkten"
+  ],
+  "ctaLabel": "Weltweit bezahlt werden mit Payoneer",
+  "price": "Kein Monatsabo; Transaktionsgebühren, plus 29,95 $ jährliche Kontogebühr, wenn Sie in 12 Monaten unter 6.000 $ empfangen"
+ },
+ "pipedrive": {
+  "tagline": "Einfaches, visuelles CRM für die Vertriebspipeline.",
+  "bestFor": [
+   "Exporteure, die Händler-Deals verwalten",
+   "Kleine B2B-Vertriebsteams",
+   "Agenturen"
+  ],
+  "benefits": [
+   "Visuelle Pipeline für jeden Deal und jedes Angebot",
+   "Automatische Erinnerungen für Follow-ups",
+   "Kostenlose WhatsApp-Business- und Apollo.io-App im Marketplace",
+   "14 Tage kostenlos testen, ohne Kreditkarte"
+  ],
+  "limitations": [
+   "Findet selbst keine neuen Käufer – kombinieren Sie es mit Apollo oder Volza",
+   "Vollständige E-Mail-Synchronisierung und E-Mail-Automatisierung erst ab dem Growth-Tarif"
+  ],
+  "ctaLabel": "Vertriebspipeline aufbauen",
+  "price": "Ab 14 $ pro Nutzer/Monat (Lite, jährliche Abrechnung); 14 Tage kostenlos testen"
+ },
+ "pointerpro": {
+  "tagline": "Quiz und Assessments zur Leadgenerierung mit automatischen Berichten.",
+  "bestFor": [
+   "Berater, die mit Diagnosen verkaufen",
+   "B2B-Marketer, die Scorecards zur Leadgewinnung nutzen",
+   "Coaches und Trainer, die Kunden bewerten"
+  ],
+  "benefits": [
+   "KI erstellt Fragebögen in jeder Sprache.",
+   "Der Core-Tarif bietet unbegrenzte Fragebögen und personalisierte HTML-Berichte.",
+   "White-Label-E-Mails und -URLs in Core.",
+   "Datenhosting in Irland (EU) oder auf Anfrage in Australien."
+  ],
+  "limitations": [
+   "Personalisierte Berichte sind im Lite-Tarif nicht enthalten.",
+   "Zahlungen, API und Webhooks sind in Core kostenpflichtige Add-ons.",
+   "Die Testphase ist auf 3 Assessments und 20 Antworten begrenzt."
+  ],
+  "ctaLabel": "Pointerpro testen",
+  "price": "Lite 99 €/Monat oder 999 €/Jahr (109 $/1.099 $); Core 249 €/Monat oder 2.499 €/Jahr (279 $/2.799 $); Plus auf Anfrage. 7-tägige Testphase (3 Assessments, 20 Antworten)"
+ },
+ "pricefy": {
+  "tagline": "Preisüberwachung der Konkurrenz und Repricing für Onlineshops",
+  "bestFor": [
+   "Onlinehändler, die Konkurrenzpreise beobachten",
+   "Marken, die MAP/UVP überwachen",
+   "Shopify- und WooCommerce-Shops"
+  ],
+  "benefits": [
+   "KI-Produktabgleich verknüpft Ihren Katalog mit Konkurrenzangeboten, auch ohne Barcodes",
+   "Dauerhaft kostenloser Tarif für bis zu 50 Produkte, ohne Kreditkarte",
+   "Dynamisches Repricing ab dem Pro-Tarif und Autopilot-Repricing in Business",
+   "MAP/UVP-Überwachung markiert Händler, die unter Ihrem festgelegten Preis verkaufen"
+  ],
+  "limitations": [
+   "Starter deckt nur 100 SKUs ab; 2.000 SKUs erfordern den Pro-Tarif (99 $/Monat)",
+   "Repricing und MAP-Überwachung sind nicht in Free oder Starter enthalten",
+   "Preise werden täglich aktualisiert, nicht in Echtzeit"
+  ],
+  "ctaLabel": "Pricefy kostenlos testen",
+  "price": "Kostenloser Tarif (50 SKUs, 5 Wettbewerber); kostenpflichtig ab 37 $/Monat (Starter, jährliche Abrechnung; 49 $ bei monatlicher Abrechnung)"
+ },
+ "printify": {
+  "tagline": "Print-on-Demand mit weltweiten Druckpartnern.",
+  "bestFor": [
+   "Print-on-Demand-Shops",
+   "Creator"
+  ],
+  "benefits": [
+   "Individuell bedruckte Produkte ohne Lager oder Vorabkosten im kostenlosen Tarif verkaufen",
+   "Über 140 Druckereien in den USA, Kanada, der EU, dem UK, Australien und China",
+   "Anbindung an Shopify, Etsy, WooCommerce, eBay, Amazon, TikTok Shop, Wix und weitere",
+   "Der Premium-Tarif bietet bis zu 20 % Rabatt auf die meisten Produkte"
+  ],
+  "limitations": [
+   "Margen hängen von Druckpartner und Versandkosten ab",
+   "Automatischer lokaler Versand (Global Fulfillment) umfasst nur wenige Bestseller, in den USA, Kanada, dem UK, der EU und Australien",
+   "Händler aus der Türkei können den Printify Pop-Up Store nicht eröffnen. Sie müssen ihren eigenen Shop oder einen Marktplatz nutzen",
+   "TikTok-Shop-Integration nur in den USA"
+  ],
+  "ctaLabel": "Individuelle Produkte verkaufen",
+  "price": "Kostenloser Tarif; Premium ab 24,99 $/Monat bei jährlicher Abrechnung (299 $/Jahr) oder 39 $ monatlich kündbar"
+ },
+ "privy": {
+  "tagline": "Pop-ups, E-Mail und SMS für kleine Onlineshops",
+  "bestFor": [
+   "Shopify-Shops, die ihre Liste ausbauen",
+   "Kleine DTC-Marken",
+   "Shops, die Pop-ups und E-Mail in einem Tool brauchen"
+  ],
+  "benefits": [
+   "Pop-ups, E-Mail und SMS in einem Tool, mit unbegrenztem E-Mail-Versand in jedem Tarif.",
+   "Monatliche Abrechnung ohne Jahresvertrag; Sie zahlen nur für anschreibbare Kontakte.",
+   "250 SMS-Credits sind monatlich enthalten, ungenutzte Credits werden übertragen.",
+   "15 Tage kostenlos testen, ohne Kreditkarte."
+  ],
+  "limitations": [
+   "SMS-Versand derzeit nur in den USA und Kanada; UK und Australien sind als demnächst verfügbar gelistet.",
+   "Auf der Preisseite werden keine KI-Funktionen erwähnt.",
+   "Native Plattform-Synchronisierung nur mit Shopify, BigCommerce und Wix."
+  ],
+  "ctaLabel": "Kostenlos testen",
+  "price": "Ab 30 $/Monat (Email, bis 1.500 Kontakte, monatliche Abrechnung); 15 Tage kostenlos testen; reiner Pop-up-Tarif ab 24 $/Monat"
+ },
+ "quickbooks": {
+  "tagline": "Buchhaltungssoftware für kleine Unternehmen.",
+  "bestFor": [
+   "US-LLCs",
+   "Dienstleistungsunternehmen"
+  ],
+  "benefits": [
+   "Das Standard-Buchhaltungstool vieler US-Unternehmen",
+   "Rechnungen, Ausgaben und Berichte",
+   "30 Tage kostenlos testen"
+  ],
+  "limitations": [
+   "UK-Preise werden nicht öffentlich angezeigt – prüfen Sie diese auf der Website",
+   "Funktionsumfang unterscheidet sich je nach Länderversion"
+  ],
+  "ctaLabel": "QuickBooks-Tarife ansehen",
+  "price": "USA: eingeschränkter kostenloser Tarif; Simple Start ab 38 $/Monat; 30 Tage kostenlos testen"
+ },
+ "rapidmail": {
+  "tagline": "DSGVO-konforme Newsletter-Software mit Hosting in Deutschland",
+  "bestFor": [
+   "Deutsche und EU-Unternehmen, die DSGVO-Konformität brauchen",
+   "Kleine Teams mit einfachen Newslettern",
+   "Shopware- und WooCommerce-Shops"
+  ],
+  "benefits": [
+   "Server ausschließlich in Deutschland, mit Double-Opt-in und EU-DSGVO-konformem Setup.",
+   "Monatstarife sind monatlich kündbar, und eine Pay-per-Send-Option passt zu gelegentlichen Versendern.",
+   "Ihre erste Kampagne kann kostenlos an bis zu 2.000 Empfänger gehen.",
+   "KI-Betreffzeilenvorschläge und ein KI-Mailing-Planer helfen bei Text und Ideen."
+  ],
+  "limitations": [
+   "Nur für Unternehmen: Die AGB schließen Verbraucher aus.",
+   "Wenige native Integrationen (Shopware und WooCommerce); andere Systeme benötigen die API.",
+   "Der Essential-Tarif bietet keine A/B-Tests, keinen zeitgesteuerten Versand, keine Shop-Integration und nur 1 Automation."
+  ],
+  "ctaLabel": "rapidmail kostenlos starten",
+  "price": "Ab 15 €/Monat (Essential, 500 Kontakte, monatlich, zzgl. MwSt.); Pay-as-you-go 20 € pro Versand; erste Kampagne an 2.000 Empfänger kostenlos"
+ },
+ "recruiterpm": {
+  "tagline": "All-in-one-ATS und CRM für Personalvermittler und Arbeitgeber.",
+  "bestFor": [
+   "Personalagenturen",
+   "Arbeitgeber mit hohem Einstellungsvolumen",
+   "Unternehmen mit mehreren Standorten und getrennten Pipelines"
+  ],
+  "benefits": [
+   "ATS und Recruiting-CRM auf einer Plattform, mit BD-Pipeline für Agenturen.",
+   "Verteilung an Jobbörsen und gebrandete Karriereseiten inklusive.",
+   "KI-Suche & -Matching findet passende Kandidaten.",
+   "Die Employer Edition ergänzt Onboarding mit E-Signatur und EEO/OFCCP-Reporting."
+  ],
+  "limitations": [
+   "Keine kostenlose Testphase oder Jahrespreise angegeben.",
+   "KI-Notizfunktion, Kontaktsuche und Karriereseiten-Chatbot kosten extra.",
+   "Compliance-Reporting ist auf die USA ausgerichtet (EEO/OFCCP)."
+  ],
+  "ctaLabel": "RecruiterPM-Tarife ansehen",
+  "price": "Agency Edition 129,99 $/Nutzer/Monat; Employer Edition ab 499 $/Monat je nach Mitarbeiterzahl; Healthcare & Multi-Location 299 $/Standort/Monat. Monatliche Abrechnung"
+ },
+ "remote": {
+  "tagline": "EOR, globale Payroll und Freelancer-Zahlungen auf einer Plattform.",
+  "bestFor": [
+   "Erste Einstellung im Ausland ohne eigene Gesellschaft",
+   "Freelancer weltweit bezahlen",
+   "Remote-First-Teams"
+  ],
+  "benefits": [
+   "Mit EOR stellen Sie in über 90 Ländern ein, ohne eine lokale Gesellschaft zu gründen.",
+   "Contractor Management bindet Freelancer in über 190 Ländern ein und bezahlt sie; Sie zahlen nur für im Monat aktive Freelancer.",
+   "Keine Einrichtungs-, Onboarding- oder Plattformgebühren in allen Tarifen, und der Wechselkurs wird pro monatlichem Abrechnungszyklus fixiert.",
+   "Contractor Management Plus bietet bis zu 100.000 $ Freistellung bei Scheinselbstständigkeit pro Freelancer."
+  ],
+  "limitations": [
+   "EOR beginnt bei 599 $ pro Mitarbeiter/Monat mit Jahresvertrag – teuer für sehr kleine Teams.",
+   "Remote kann für manche Arbeitgeberpflichten eine erstattungsfähige Rücklage verlangen.",
+   "Unternehmen in umfassend sanktionierten Gebieten (z. B. Kuba, Iran, Nordkorea, Russland, Belarus, Syrien) können es nicht nutzen."
+  ],
+  "ctaLabel": "Remote-Preise ansehen",
+  "price": "Globale Payroll ab 19 $/Mitarbeiter/Monat; Freelancer ab je 29 $/Monat; EOR ab 599 $ pro Mitarbeiter/Monat (Jahresvertrag); keine Plattform- oder Einrichtungsgebühr"
+ },
+ "remotepeople": {
+  "tagline": "EOR-Service mit persönlicher Betreuung.",
+  "bestFor": [
+   "Unternehmen, die einen betreuten EOR-Service wünschen"
+  ],
+  "benefits": [
+   "Employer of Record und Contractor of Record in über 150 Ländern",
+   "Fester Account Manager plus HR- und Rechtsexperten, erreichbar 24/5",
+   "Bietet auch globale Payroll, US-PEO, Visa und internationales Recruiting",
+   "Übernimmt Ausstiegsgebühren von bis zu 12 Monaten beim Wechsel von einem anderen EOR (EOR Switch)"
+  ],
+  "limitations": [
+   "Der Endpreis hängt vom Einstellungsland ab und wird in einem Angebot bestätigt, ggf. mit Kautionen und Zusatzkosten",
+   "Der günstigste Tarif EOR Select hat nicht veröffentlichte Bedingungen",
+   "HRIS-Integrationen (BambooHR, HiBob, Personio, Workday u. a.) müssen vom RemotePeople-Support oder Ihrem Account Manager aktiviert werden"
+  ],
+  "ctaLabel": "RemotePeople kontaktieren",
+  "price": "EOR ab 199 $ pro Mitarbeiter/Monat (EOR Select, Bedingungen gelten) oder 499 $ (EOR Global); Freelancer-Management ab 29 $ pro Auszahlung"
+ },
+ "replo": {
+  "tagline": "KI-Plattform für Shop-Seiten, Anzeigen und Funnels",
+  "bestFor": [
+   "DTC-Marken mit bezahlten Anzeigen",
+   "Shopify-Shops, die Landingpages testen",
+   "Gründer, die ohne Entwicklerteam starten"
+  ],
+  "benefits": [
+   "Erstellt Seiten aus einer Figma-Datei, PDF, Anzeige, einem Screenshot oder einer Live-URL",
+   "Mit Ad Research durchsuchen Sie Live-Anzeigen nach Marke und erstellen Ihre eigene Version",
+   "Funktioniert mit über 30 Shop-Plattformen, von Shopify bis WooCommerce, oder verkauft über einen eigenen Checkout",
+   "AI Analyst beantwortet Fragen zu Ihren Shop-Kennzahlen"
+  ],
+  "limitations": [
+   "Der kostenlose Tarif ist eine einmalige Nutzung zum Ausprobieren",
+   "Bezahltarife ab 99 $/Monat bei jährlicher Abrechnung; Monatspreise werden nicht veröffentlicht",
+   "Nutzung ist je Tarif begrenzt; zusätzliche Credits kosten extra"
+  ],
+  "ctaLabel": "Replo kostenlos testen",
+  "price": "Kostenloser Tarif (einmalige Nutzung); kostenpflichtig ab 99 $/Monat (Starter, jährliche Abrechnung); 14 Tage Geld-zurück-Garantie"
+ },
+ "revolut-business": {
+  "tagline": "Mehrwährungs-Geschäftskonto mit Karten und Zahlungen.",
+  "bestFor": [
+   "Unternehmen aus UK und EU mit Handel in mehreren Währungen",
+   "Onlineshops mit Kartenzahlungen",
+   "Teams, die Ausgabenkarten brauchen"
+  ],
+  "benefits": [
+   "Mehrere Währungen halten und tauschen, mit monatlichem Kontingent zum Interbankenkurs in jedem Tarif.",
+   "Unbegrenzte Teammitglieder und Firmenkarten für Zahlungen in über 150 Währungen.",
+   "Online- und Vor-Ort-Zahlungen mit Revolut Pay, Zahlungslinks, Rechnungen und E-Commerce-Plugins annehmen.",
+   "Synchronisiert mit Xero, QuickBooks und Sage und bietet eine Business API ab den Grow-Tarifen."
+  ],
+  "limitations": [
+   "Nur für Unternehmen mit Sitz und physischer Präsenz in unterstützten Ländern (UK, EWR, Schweiz, USA, Australien, Singapur); Unternehmen aus der Türkei und den VAE können kein Konto eröffnen.",
+   "Devisentausch über dem Tarifkontingent kostet 0,6 %, außerhalb der Marktzeiten 1 %.",
+   "Preise unterscheiden sich je nach Land; die gezeigten UK-Tarifpreise sind in GBP."
+  ],
+  "ctaLabel": "Revolut-Business-Konto eröffnen",
+  "price": "UK: ab 10 £/Monat (Basic); Grow 30 £/Monat, Scale 90 £/Monat; Enterprise individuell; Transaktionsgebühren extra"
+ },
+ "sage": {
+  "tagline": "UK-Cloud-Buchhaltung und Payroll mit Sage Copilot KI.",
+  "bestFor": [
+   "UK-Limited-Companies und umsatzsteuerpflichtige Einzelunternehmer",
+   "Kleine UK-Teams mit eigener Lohnabrechnung",
+   "UK-Unternehmen mit Handel in mehreren Währungen (Plus)"
+  ],
+  "benefits": [
+   "Sage Copilot KI entwirft Zahlungserinnerungen und markiert USt-Fehler und ungewöhnliche Gehälter in jedem Tarif.",
+   "Making-Tax-Digital-fähige USt-Erklärungen und PAYE-Meldungen an HMRC.",
+   "Payroll inklusive, mit Self-Service-Gehaltsabrechnungen und Mitarbeiter-App.",
+   "Der Plus-Tarif ergänzt Mehrwährungs-Banking und Lagerverwaltung."
+  ],
+  "limitations": [
+   "Für das UK-Steuersystem gebaut (HMRC, MTD, CIS); nicht geeignet für Unternehmen mit Sitz in der Türkei, den VAE oder den USA.",
+   "Belegerfassung fehlt in Start und ist je Tarif begrenzt (30 oder 100, danach je 0,20 £).",
+   "Marktplatz-Anbindungen wie Shopify und Amazon laufen über Zapier oder A2X, nicht nativ."
+  ],
+  "ctaLabel": "Sage 1 Monat kostenlos testen",
+  "price": "Ab 20 £/Monat zzgl. USt (Start, 1 Nutzer, nach 1 Gratismonat); Standard 43 £, Plus 59 £; Payroll 1,85 £ pro weiterem Mitarbeiter"
+ },
+ "salesflow": {
+  "tagline": "Automatisierte LinkedIn- und E-Mail-Akquise für Vertriebsteams",
+  "bestFor": [
+   "B2B-Vertriebsteams mit Akquise auf LinkedIn",
+   "Leadgen-Agenturen (White-Label)",
+   "Recruiter auf Kandidatensuche"
+  ],
+  "benefits": [
+   "Sequenzen passen sich an Verbindungsstatus, E-Mail-Verfügbarkeit und Engagement an",
+   "Ein Posteingang für LinkedIn- und Sales-Navigator-Unterhaltungen",
+   "Native HubSpot-Synchronisierung und Zapier für andere CRMs",
+   "White-Label und API-Zugang für Agenturen"
+  ],
+  "limitations": [
+   "Der Basic-Tarif für einen Platz kostet 99 $/Platz/Monat; die günstigsten Preise pro Platz erfordern 50–100+ Plätze und eine Jahresbindung",
+   "Auf den offiziellen Seiten werden keine integrierten KI-Schreibfunktionen beschrieben",
+   "Salesflow ist nicht mit LinkedIn verbunden, daher gelten die LinkedIn-Regeln weiterhin für Ihr Konto"
+  ],
+  "ctaLabel": "Kostenlos testen",
+  "price": "Ab 99 $/Platz/Monat (Basic, ab 1 Platz); günstigere Preise pro Platz ab 5 Plätzen; 15 % Rabatt für 6 Monate oder 30 % Rabatt für 12 Monate; 7 Tage kostenlos testen, ohne Kreditkarte"
+ },
+ "scaledmail": {
+  "tagline": "Verwaltete Postfächer und Domains für Cold E-Mails",
+  "bestFor": [
+   "Agenturen mit hohem Cold-E-Mail-Volumen",
+   "Outbound-Teams, die ihren Versand skalieren",
+   "Teams, die Instantly oder Smartlead nutzen"
+  ],
+  "benefits": [
+   "Domains, DNS-Authentifizierung und Postfächer werden innerhalb von 48 Stunden für Sie eingerichtet",
+   "Google-, Outlook- und SMTP-Postfächer in einem Paket kombinieren",
+   "Eigener Slack-Supportkanal für jeden Kunden",
+   "Funktioniert mit großen Sequencern wie Instantly, Smartlead und lemlist"
+  ],
+  "limitations": [
+   "Reine Infrastruktur: Für Versand und Warm-up brauchen Sie weiterhin einen separaten Sequencer",
+   "Reporting ist ein kostenpflichtiges Add-on pro Postfach oder Domain",
+   "Kosten steigen mit dem Volumen; etwa 400–500 $/Monat für 2.000 E-Mails pro Tag"
+  ],
+  "ctaLabel": "Mail-Setup aufbauen",
+  "price": "Nutzungsbasiert: Google Workspace ab 3,50 $/Postfach/Monat; Outlook 50 $/Domain/Monat (25 Postfächer); SMTP 3,75 $/Domain/Monat"
+ },
+ "search-atlas": {
+  "tagline": "KI-SEO-Plattform, die mit OTTO Korrekturen für Sie umsetzt",
+  "bestFor": [
+   "SEO-Agenturen, die Kunden-Websites betreuen",
+   "Kleine Teams ohne Entwickler",
+   "Lokale Unternehmen mit Google-Unternehmensprofilen"
+  ],
+  "benefits": [
+   "OTTO SEO spielt Title-Tags, Schema, Canonicals und interne Links ohne Entwickler-Tickets live aus.",
+   "Funktioniert mit WordPress, Shopify, Webflow, Wix, Squarespace oder einem Cloudflare Worker.",
+   "Verfolgt die Markensichtbarkeit in ChatGPT, Gemini, Google AI Mode und anderen LLMs.",
+   "Local-SEO-Tools verwalten Beiträge und Antworten auf Bewertungen im Google-Unternehmensprofil."
+  ],
+  "limitations": [
+   "Zahlungen sind weitgehend endgültig; Erstattungen bei Jahrestarifen höchstens 50 % und nur innerhalb von 72 Stunden.",
+   "Starter umfasst 1 Projekt, 1 Platz und 2 KI-Anbieter für LLM-Sichtbarkeit.",
+   "Die AGB nennen keine juristische Person und keine Anschrift."
+  ],
+  "ctaLabel": "Kostenlos testen",
+  "price": "Ab 99 $/Monat (Starter, monatliche Abrechnung; 20 % Rabatt bei jährlicher Zahlung); 7 Tage kostenlos testen"
+ },
+ "semrush": {
+  "tagline": "All-in-one für SEO, Wettbewerbsanalyse und KI-Suchsichtbarkeit",
+  "bestFor": [
+   "Teams, die über die Suche neue Märkte erschließen",
+   "Agenturen, die SEO für Kunden betreiben",
+   "Gründer, die den Traffic der Konkurrenz prüfen"
+  ],
+  "benefits": [
+   "Kostenloser Tarif mit 1 Projekt und 10 Berichten pro Tag, ohne Kreditkarte.",
+   "AI Visibility verfolgt Prompts und Markenstimmung in ChatGPT, Perplexity, Gemini und Google AI.",
+   "Bindet Google Analytics, Search Console, Looker Studio und HubSpot für Berichte an.",
+   "Gesperrte Länder sind in den AGB aufgeführt; TR, UK, US, EU, DE und AE gehören nicht dazu."
+  ],
+  "limitations": [
+   "Teuer für kleine Teams; weitere Nutzer kosten ab je 45 $/Monat.",
+   "Tägliches Prompt-Tracking für AI Visibility ab dem Starter-Tarif (165,17 $/Monat bei jährlicher Zahlung).",
+   "Nicht verfügbar in Russland, Belarus, Iran, Kuba, Nordkorea, Syrien oder besetzten Gebieten der Ukraine."
+  ],
+  "ctaLabel": "Semrush kostenlos testen",
+  "price": "Kostenloser Tarif (10 Berichte/Tag); kostenpflichtig ab 117,33 $/Monat (SEO, jährliche Abrechnung; 139 $ monatlich)"
+ },
+ "sendcloud": {
+  "tagline": "Versandsoftware für den europäischen E-Commerce.",
+  "bestFor": [
+   "Onlineshops in EU und UK",
+   "Grenzüberschreitender Versand in der EU"
+  ],
+  "benefits": [
+   "Über 170 Versanddienstleister in UK und Europa",
+   "Zolldokumente (CN22/CN23, Rechnungen) werden automatisch ausgefüllt",
+   "Kostenloser Tarif und 14 Tage kostenlos testen"
+  ],
+  "limitations": [
+   "Gebrandetes Tracking und Retourenportal erst ab dem Growth-Tarif",
+   "Versandsoftware – kein Lager"
+  ],
+  "ctaLabel": "Europaweit versenden",
+  "price": "Kostenloser Tarif; kostenpflichtig ab 28 €/Monat (Lite, jährliche Abrechnung) + 0,10 € pro Etikett; 14 Tage kostenlos testen"
+ },
+ "shipbob": {
+  "tagline": "Globales E-Commerce-Fulfillment-Netzwerk.",
+  "bestFor": [
+   "Wachsende D2C-Marken",
+   "Shopify-Shops mit über 200 Bestellungen/Monat"
+  ],
+  "benefits": [
+   "Über 60 Fulfillment-Center in den USA, Kanada, UK, der EU und Australien",
+   "Integrationen für Shopify, Amazon und Walmart",
+   "Lagerbestand näher an Ihren Kunden verteilt"
+  ],
+  "limitations": [
+   "Preise nur auf Anfrage",
+   "Für D2C-Marken mit stetigem Bestellvolumen gebaut",
+   "Nicht geeignet für reine B2B-Palettensendungen"
+  ],
+  "ctaLabel": "Fulfillment-Preise anfragen",
+  "price": "Preis auf Anfrage; keine veröffentlichten Mindestmengen"
+ },
+ "shippo": {
+  "tagline": "Versandetiketten und Tarife mehrerer Versanddienstleister.",
+  "bestFor": [
+   "US-Onlinehändler",
+   "Kleine Shops mit eigenem Versand"
+  ],
+  "benefits": [
+   "Rabattierte Tarife von USPS, UPS, FedEx und DHL Express für US-Sendungen",
+   "Anbindung an Shopify, Etsy, WooCommerce, Amazon, eBay, Walmart und weitere",
+   "Kostenloser Starter-Tarif für bis zu 30 Etiketten pro Monat",
+   "Retourenetiketten, die Sie nur bei Nutzung durch den Kunden bezahlen (US-Versanddienstleister)"
+  ],
+  "limitations": [
+   "Rabattierte Shippo-Tarife gelten vor allem für US-Sendungen. Anderswo verbinden Sie meist Ihr eigenes Versandkonto, mit einigen lokalen Anbietern in UK, Deutschland, Frankreich, Italien, Spanien, Kanada und Australien",
+   "Retourenetiketten nur für inländische USPS-, UPS- und FedEx-Sendungen",
+   "Verpacken und Lagern übernehmen Sie weiterhin selbst"
+  ],
+  "ctaLabel": "Versandtarife vergleichen",
+  "price": "Kostenloser Tarif (bis 30 Etiketten/Monat); Pro ab 17 $/Monat bei jährlicher Abrechnung (205 $/Jahr) oder 19 $ monatlich kündbar; Porto extra"
+ },
+ "shopify": {
+  "tagline": "All-in-one-Plattform zum Aufbau und Betrieb eines Onlineshops",
+  "bestFor": [
+   "Marken, die einen Direct-to-Consumer-Shop starten",
+   "Händler, die auf Marktplätze und soziale Kanäle expandieren",
+   "Solo-Gründer, die eine gehostete Plattform wünschen"
+  ],
+  "benefits": [
+   "Die Commerce-KI Sidekick ist in jedem Tarif enthalten und kann Produkttexte schreiben, Fotos bearbeiten und Aktionen im Admin ausführen",
+   "Verkauf über Amazon, Walmart, eBay, TikTok, Instagram, YouTube und Google aus einem Produktkatalog",
+   "Tarife reichen von Basic für Solo-Gründer bis Plus für komplexe Unternehmen",
+   "Integrierter Checkout mit Shopify Payments in über 40 Ländern, darunter UK, USA, Deutschland, EU-Staaten und die VAE"
+  ],
+  "limitations": [
+   "Shopify Payments ist für in der Türkei registrierte Unternehmen nicht verfügbar; sie brauchen ein Drittanbieter-Gateway, was in Basic 2 % Transaktionsgebühr kostet",
+   "Online-Kartengebühren ab 2,9 % + 30 ¢, plus 1 % für internationale Karten",
+   "Shopify unterstützt keine Geschäfte mit Bezug zu Kuba, Iran, Nordkorea, Syrien oder besetzten Gebieten der Ukraine"
+  ],
+  "ctaLabel": "Kostenlos testen",
+  "price": "Ab 29 $/Monat (Basic, jährliche Abrechnung; 39 $ bei monatlicher Abrechnung); 3 Tage kostenlos testen, danach 1 $/Monat für 3 Monate; Kartengebühren ab 2,9 % + 30 ¢"
+ },
+ "signeasy": {
+  "tagline": "Einfache E-Signaturen mit KI-Vertragszusammenfassungen",
+  "bestFor": [
+   "Einzelunternehmer und Freelancer",
+   "Kleine Teams mit Google Workspace oder Microsoft 365",
+   "HR- und Vertriebsteams"
+  ],
+  "benefits": [
+   "Signieren direkt in Gmail, Google Docs und Microsoft-Apps oder unter iOS und Android",
+   "Der Business-Tarif ergänzt KI-Vertragszusammenfassungen und einen Signeasy-MCP für Claude und ChatGPT",
+   "Konform mit ESIGN, UETA und eIDAS sowie DSGVO und SOC",
+   "100 Tage Geld-zurück-Garantie bei Jahrestarifen und kostenlose Vorlagenmigration von Docusign"
+  ],
+  "limitations": [
+   "Der Personal-Tarif erlaubt nur 5 Umschläge pro Monat und einen Platz",
+   "Massenversand, SSO und SMS sind Add-ons oder Funktionen individueller Tarife",
+   "Angezeigte Preise beruhen auf einem zeitlich begrenzten Jahresrabatt"
+  ],
+  "ctaLabel": "Kostenlos testen",
+  "price": "Ab 7 $/Monat (Personal, 1 Platz, jährliche Abrechnung mit zeitlich begrenzt 30 % Rabatt; Listenpreis 10 $); Business 14 $ pro Platz/Monat; 14 Tage kostenlos testen"
+ },
+ "signnow": {
+  "tagline": "Günstige E-Signaturen mit unbegrenzt vielen Nutzern",
+  "bestFor": [
+   "Kleine Teams, die Verträge versenden",
+   "Unternehmen mit knappem Budget",
+   "Salesforce- und NetSuite-Nutzer"
+  ],
+  "benefits": [
+   "Unbegrenzt viele Nutzer ohne Aufpreis in jedem Tarif",
+   "Signaturen entsprechen eIDAS, UETA und ESIGN, mit Audit-Trail und Signaturreihenfolge",
+   "Business Premium ergänzt Massenversand, Signaturlinks und Zahlungseinzug",
+   "Arbeitet mit ChatGPT und Claude, um Dokumente per Prompt vorzubereiten und zu versenden"
+  ],
+  "limitations": [
+   "Tarife enthalten nur 100 Signaturanfragen pro Jahr; weitere kosten extra",
+   "Eigenes Branding, SMS-Versand und Unterzeichner-Authentifizierung erst ab Enterprise (30 $/Monat)",
+   "API-Zugang, SSO und Premium-Integrationen für Salesforce/NetSuite erfordern die Site License"
+  ],
+  "ctaLabel": "signNow-Preise ansehen",
+  "price": "Ab 8 $/Monat (Business, jährliche Abrechnung; 20 $ monatlich), unbegrenzt viele Nutzer, 100 Anfragen pro Jahr; Site License ab 1,50 $ pro Signaturanfrage"
+ },
+ "similarweb": {
+  "tagline": "Website-Traffic und Marktanalysen.",
+  "bestFor": [
+   "Marktforschung",
+   "Wettbewerbsanalyse im E-Commerce"
+  ],
+  "benefits": [
+   "Website-Traffic, Engagement und Marketingkanäle der Wettbewerber einsehen",
+   "Eigenen Traffic-Anteil mit Wettbewerbern vergleichen und Wettbewerber-Alerts erhalten",
+   "Höhere Tarife ergänzen SEO, KI-Suche (AEO) und Werbeanalysen",
+   "Daten auf Länderebene für über 100 Länder"
+  ],
+  "limitations": [
+   "Self-Service-Tarife gelten für 1 Nutzer mit 3–6 Monaten Historie",
+   "API-Zugang und Integrationen (HubSpot, Salesforce, Looker Studio, Sheets) erfordern ein API-fähiges oder individuelles Business-Paket",
+   "Nur Sicht auf Online-Traffic – in den Self-Service-Tarifen keine B2B-Kontaktdatenbank"
+  ],
+  "ctaLabel": "Markt analysieren",
+  "price": "Ab 125 $/Monat (Competitive Intelligence, 1 Nutzer, jährliche Abrechnung) oder 199 $ bei monatlicher Abrechnung; Business/Enterprise auf Anfrage; kostenlose Testphase für Self-Service-Tarife"
+ },
+ "sintra": {
+  "tagline": "Ein Team aus 12 KI-Helfern für Social Media, E-Mail, SEO und Support",
+  "bestFor": [
+   "Solo-Gründer",
+   "Kleine Online-Unternehmen",
+   "Marketer mit knappem Budget"
+  ],
+  "benefits": [
+   "Ein Abo umfasst alle 12 Helfer, etwa Soshie für Social Media, Seomi für SEO und Cassie für Support.",
+   "Brain AI speichert Ihr Unternehmenswissen, damit die Ergebnisse zu Ihrer Marke passen.",
+   "Verbindet sich mit Gmail, Outlook, Shopify, QuickBooks, Xero, HubSpot, Meta und mehr, mit Freigabekarten vor jedem Versand.",
+   "Funktioniert in über 100 Sprachen mit Support rund um die Uhr."
+  ],
+  "limitations": [
+   "250 Credits pro Monat in jedem Tarif, bei intensiver Nutzung schnell aufgebraucht.",
+   "Keine Integration mit WhatsApp, Zapier, WooCommerce oder Klaviyo und keine öffentliche API.",
+   "Beworbene Preise sind Aktionsrabatte auf höhere Listenpreise (Listenpreis 97 $/Monat)."
+  ],
+  "ctaLabel": "Sintra holen",
+  "price": "Ab 15,60 $/Monat (Sintra X, 12-Monats-Tarif, Aktionspreis); 48,50 $ im 1-Monats-Tarif; 14 Tage Geld-zurück-Garantie"
+ },
+ "snitcher": {
+  "tagline": "Sehen Sie, welche Unternehmen Ihre Website besuchen",
+  "bestFor": [
+   "B2B-Websites mit Inbound-Traffic",
+   "Vertriebsteams, die warme Accounts priorisieren",
+   "Marketer mit ABM-Kampagnen"
+  ],
+  "benefits": [
+   "Identifiziert Unternehmen weltweit, mit Kunden in über 50 Ländern",
+   "Anzeige von E-Mail und Telefon plus KI-Recherchefelder zu Accounts",
+   "Synchronisiert mit HubSpot, Salesforce, Pipedrive und anderen CRMs",
+   "Datenverarbeitung und -speicherung in der EU (Frankfurt), ISO-27001-zertifiziert"
+  ],
+  "limitations": [
+   "Kein kostenloser Tarif, nur eine 14-tägige Testphase",
+   "Automatische CRM-Synchronisierung, Kontaktanzeige und Zapier erfordern Scale (199 $/Monat)",
+   "Der Preis steigt mit der Zahl identifizierter Unternehmen"
+  ],
+  "ctaLabel": "Kostenlos testen",
+  "price": "Ab 49 $/Monat (Starter, 600 Unternehmen/Jahr, jährliche Abrechnung; monatliche Abrechnung teurer); 14 Tage kostenlos testen, keine Karte nötig"
+ },
+ "snov-io": {
+  "tagline": "B2B-E-Mail-Finder, -Verifizierung und Cold Outreach in einer Plattform",
+  "bestFor": [
+   "Exporteure auf der Suche nach B2B-Käufern im Ausland",
+   "Kleine Vertriebsteams mit Cold-E-Mail-Kampagnen",
+   "Agenturen in der Leadgenerierung"
+  ],
+  "benefits": [
+   "Jeder Tarif umfasst unbegrenzt viele Teamplätze, Absender, Follow-ups und E-Mail-Warm-ups.",
+   "Ein Credit-Pool deckt Kontaktsuche, E-Mail-Suche und 7-stufige E-Mail-Verifizierung ab.",
+   "Integrierte KI schreibt personalisierte E-Mails und LinkedIn-Nachrichten und bewertet die Stimmung von Antworten.",
+   "Bidirektionale Synchronisierung mit HubSpot und Pipedrive plus Anbindung an Zapier, Make und n8n."
+  ],
+  "limitations": [
+   "LinkedIn-Automatisierung erfordert einen separaten Slot für 69 $/Monat pro Konto.",
+   "Der kostenlose Testtarif ist klein: 50 Credits und 100 Empfänger pro Monat.",
+   "Daten aus Testkonten werden nach 90 Tagen gelöscht, wenn Sie kein Upgrade durchführen."
+  ],
+  "ctaLabel": "Snov.io kostenlos testen",
+  "price": "Kostenloser Testtarif (50 Credits, 100 Empfänger); kostenpflichtig ab 36,75 $/Monat (Starter, jährliche Abrechnung; 49 $ monatlich)"
+ },
+ "soldo": {
+  "tagline": "Prepaid-Firmenkarten und Ausgabenmanagement für Teams.",
+  "bestFor": [
+   "Unternehmen in UK und EU, die Teamausgaben steuern",
+   "Bezahlung von Werbung und Abos mit eigenen Karten",
+   "Finanzteams, die Spesenaufwand reduzieren"
+  ],
+  "benefits": [
+   "Physische oder virtuelle Prepaid-Karten für Mitarbeiter mit Regeln und Limits je Karte.",
+   "Eigene Karten für Abos und Online-Werbung halten wiederkehrende Ausgaben getrennt.",
+   "Belege in der mobilen App erfassen, mit OCR-Abgleich im Plus-Tarif.",
+   "Automatischer Export nach Xero, QuickBooks, Sage Intacct, DATEV und mehr."
+  ],
+  "limitations": [
+   "Nur Kapitalgesellschaften im UK oder in EU/EWR können sich registrieren; Einzelunternehmer sowie Unternehmen aus den USA, der Türkei oder den VAE nicht.",
+   "Kein Bankkonto: ergänzt Ihr Geschäftskonto; Kartenausgabe und Bargeldabhebungen kosten extra.",
+   "Wallets führen nur EUR, GBP und USD."
+  ],
+  "ctaLabel": "Kostenlos testen",
+  "price": "Ab 27 £/Monat zzgl. MwSt. (Standard: 1 Wallet, 3 Nutzer, 3 Karten); Plus 39 £/Monat zzgl. MwSt.; Unlimited auf Anfrage; 30 Tage kostenlos testen"
+ },
+ "spocket": {
+  "tagline": "Dropshipping mit Lieferanten aus USA und EU.",
+  "bestFor": [
+   "Dropshipper"
+  ],
+  "benefits": [
+   "Ausgewählte Lieferanten, überwiegend in den USA und Europa, für schnellere Lieferung",
+   "Produktimport per Klick, mit automatischer Aktualisierung von Preis und Bestand",
+   "Bietet auch Zugang zu AliExpress-Produkten sowie Dropshipping über Amazon und eBay",
+   "0 % Transaktionsgebühr und 7 Tage kostenlos testen"
+  ],
+  "limitations": [
+   "Lieferantenqualität und Versandzeiten variieren je Angebot",
+   "Produktlimits je Tarif: Starter erlaubt nur 25 eindeutige Produkte",
+   "Jeder weitere Shop benötigt für den vollen Funktionsumfang ein eigenes Abo"
+  ],
+  "ctaLabel": "Dropshipping-Lieferanten finden",
+  "price": "Ab 24 $/Monat (Professional, jährliche Abrechnung) oder 39,99 $/Monat (Starter, monatlich); 7 Tage kostenlos testen"
+ },
+ "square": {
+  "tagline": "Kassensystem und Online-Zahlungen für kleine Unternehmen.",
+  "bestFor": [
+   "Einzelhandel und Gastronomie mit Verkauf vor Ort und online",
+   "Dienstleister mit Buchungen und Rechnungen",
+   "Kleine Geschäfte in USA und UK"
+  ],
+  "benefits": [
+   "Kostenlos starten und nur Bearbeitungsgebühren pro Zahlung zahlen.",
+   "Eine App für Kasse, Onlineshop, Rechnungen, Buchungen und Lagerbestand.",
+   "Kunden von überall können bei einem unterstützten Händler online oder per Rechnung bezahlen.",
+   "Der App Marketplace verbindet WooCommerce, Wix, Shippo und Buchhaltungstools."
+  ],
+  "limitations": [
+   "Kartenzahlungen nur für Händler mit Sitz in USA, Kanada, UK, Irland, Frankreich, Spanien, Australien und Japan; Unternehmen in der Türkei, Deutschland oder den VAE können es nicht nutzen.",
+   "Grenzüberschreitende Kartenzahlungen vor Ort werden nicht unterstützt: Karten nur im Land Ihres Kontos.",
+   "Treueprogramme, Marketing und niedrigere Gebühren erfordern kostenpflichtige Tarife je Standort."
+  ],
+  "ctaLabel": "Kostenlos starten",
+  "price": "USA: Square Free 0 $/Monat + 2,6 % + 15 ¢ vor Ort oder 3,3 % + 30 ¢ online; Plus ab 49 $/Monat pro Standort"
+ },
+ "squarespace": {
+  "tagline": "Design-Website-Baukasten mit integriertem Verkauf und KI-Tools",
+  "bestFor": [
+   "Designorientierte Marken",
+   "Dienstleister mit Online-Verkauf",
+   "Creator, die Mitgliedschaften verkaufen"
+  ],
+  "benefits": [
+   "Vorlagen und Drag-and-drop-Editor liefern eine professionelle Website ohne Code.",
+   "Alle Tarife enthalten SSL, unbegrenzte Bandbreite, SEO-Tools und Support rund um die Uhr.",
+   "Ab Core keine Gebühren auf Onlineshop-Transaktionen, plus automatisierte Steuern und Versand.",
+   "KI-Credits und AI-Visibility-Tracking sind in jedem Tarif enthalten."
+  ],
+  "limitations": [
+   "Es gibt keinen kostenlosen Tarif, nur eine 14-tägige Testphase.",
+   "Der Basic-Tarif berechnet 2 % Transaktionsgebühr im Onlineshop und erlaubt nur 2 Mitwirkende.",
+   "Einige Funktionen sind regional begrenzt, z. B. ACH-Zahlungen nur in den USA und POS nur in USA und UK."
+  ],
+  "ctaLabel": "Kostenlos testen",
+  "price": "14 Tage kostenlos testen; kostenpflichtig ab 19 $/Monat (Basic, jährliche Abrechnung; 25 $ monatlich)"
+ },
+ "stripe-atlas": {
+  "tagline": "Gründen Sie mit Stripe ein Unternehmen in Delaware.",
+  "bestFor": [
+   "Gründer, die ab dem ersten Tag Zahlungen über Stripe annehmen möchten",
+   "Startups, die Gründeranteile und 83(b)-Anträge erledigen lassen möchten"
+  ],
+  "benefits": [
+   "Gründet eine Delaware C-Corp oder LLC, meist innerhalb eines Werktags, von fast überall auf der Welt",
+   "Beantragt Ihre EIN, gibt Gründeranteile mit Vesting aus und reicht 83(b)-Erklärungen für Sie ein",
+   "Stripe-Konto bereit für Zahlungen, plus 2.500 $ Stripe-Guthaben und Partnervorteile",
+   "Rechtsvorlagen, entwickelt mit Cooley"
+  ],
+  "limitations": [
+   "Nur Delaware; keine anderen US-Bundesstaaten",
+   "Bundes- und Staatssteuererklärungen erledigen Sie selbst; Atlas erinnert, bietet aber keine Steuer- oder Rechtsberatung",
+   "Nicht verfügbar für Unternehmen in Kuba, Iran, Nordkorea, Syrien oder auf der Krim bzw. mit Kunden/Mitarbeitern dort oder in eingeschränkten Branchen"
+  ],
+  "ctaLabel": "Mit Stripe Atlas gründen",
+  "price": "500 $ einmalige Einrichtungsgebühr (Anmeldung in Delaware und erstes Jahr Registered Agent); danach Registered Agent 100 $/Jahr"
+ },
+ "superhuman": {
+  "tagline": "KI-Suite für E-Mail, Schreiben und Dokumente (Superhuman Mail, Grammarly)",
+  "bestFor": [
+   "Gründer mit hohem E-Mail-Aufkommen",
+   "Vertriebsteams mit HubSpot oder Salesforce",
+   "Teams, die auf Englisch als Zweitsprache schreiben"
+  ],
+  "benefits": [
+   "Superhuman Mail ergänzt Gmail oder Outlook um Split Inbox, Auto-Labels, Auto-Entwürfe und Erinnerungen",
+   "Grammarly prüft und überarbeitet Texte in über 20 Sprachen und übersetzt Absätze in 17",
+   "Der Business-Tarif zeigt Datensätze aus HubSpot, Salesforce und Pipedrive direkt im Posteingang",
+   "SOC 2 Type 2, mit SAML-SSO und BYOK im Enterprise-Tarif"
+  ],
+  "limitations": [
+   "Die Superhuman-Mail-App selbst gibt es nur im Business-Tarif (ab 33 $/Mitglied/Monat); Pro erhält den Email Assistant in Gmail/Outlook",
+   "Funktioniert nur mit Gmail und Outlook; andere E-Mail-Anbieter sind nicht aufgeführt",
+   "KI-Chat und Agenten sind in niedrigeren Tarifen eingeschränkt oder nur zum Testen verfügbar"
+  ],
+  "ctaLabel": "Superhuman kostenlos testen",
+  "price": "Kostenloser Tarif (Grammarly, Docs, Go); Pro 12 $ pro Mitglied/Monat (jährliche Abrechnung; 15 $ monatlich); Superhuman Mail erfordert Business für 33 $ pro Mitglied/Monat (jährliche Abrechnung; 40 $ monatlich)"
+ },
+ "superscale": {
+  "tagline": "KI-Werbemittel und Media Buying direkt in Claude und ChatGPT",
+  "bestFor": [
+   "E-Commerce-Marken mit Meta-Anzeigen",
+   "Kleine Marketingteams",
+   "Agenturen, die mehrere Marken betreuen"
+  ],
+  "benefits": [
+   "Erstellt Feed-, Stories- und Reels-Anzeigen aus Ihren eigenen Produktfotos sowie Videoanzeigen aus einem bearbeitbaren Storyboard",
+   "Wertet Live-Anzeigen der Wettbewerber in der Meta Ad Library, Ihre Bewertungen und Reddit aus, um Anzeigenansätze vorzuschlagen",
+   "Liest Meta- und Google-Ads-Konten und entwirft Änderungen an Budget, Geboten und Targeting, die erst nach Ihrer Freigabe live gehen",
+   "Funktioniert in jedem Tarif in Claude, ChatGPT und Grok, ohne neue App, die man lernen muss"
+  ],
+  "limitations": [
+   "Nur an Unternehmen zur gewerblichen Nutzung verkauft; Verbraucher können sich nicht registrieren",
+   "Kann keine TikTok-Kampagnen ändern und liest Shopify nur, bearbeitet es nie",
+   "Preise in Euro zzgl. MwSt.; die Abrechnung erfolgt in Credits"
+  ],
+  "ctaLabel": "Superscale kostenlos testen",
+  "price": "Kostenloser Tarif (3 Credits pro Tag, erste 5 Anzeigen kostenlos); Pro ab 49 €/Monat zzgl. MwSt. für 100 Credits; weitere Marken 29 €/Monat"
+ },
+ "synder": {
+  "tagline": "E-Commerce-Umsätze mit Ihrer Buchhaltung synchronisieren.",
+  "bestFor": [
+   "Multichannel-Händler im E-Commerce"
+  ],
+  "benefits": [
+   "Synchronisiert Umsätze, Gebühren und Auszahlungen von über 30 Plattformen wie Shopify, Amazon, Stripe, PayPal und Square",
+   "Bucht in QuickBooks Online oder Desktop, Xero, NetSuite oder Sage Intacct",
+   "Multichannel-Abstimmung, mit Synchronisierung pro Transaktion oder als Zusammenfassung",
+   "15 Tage kostenlos testen, keine Kreditkarte nötig"
+  ],
+  "limitations": [
+   "Der Basic-Tarif umfasst nur 500 synchronisierte Transaktionen pro Monat; höhere Tarife richten sich nach dem Volumen",
+   "Erfordert zusätzlich eine Buchhaltungsplattform",
+   "Der Basic-Tarif bietet nur E-Mail-Support"
+  ],
+  "ctaLabel": "Shop-Umsätze synchronisieren",
+  "price": "Ab 52 $/Monat (Basic, jährliche Abrechnung) oder 65 $ monatlich kündbar; höhere Tarife nach Transaktionsvolumen; 15 Tage kostenlos testen"
+ },
+ "termly": {
+  "tagline": "Generator für Datenschutzerklärungen und Cookie-Consent-Banner",
+  "bestFor": [
+   "Kleine Websites, die DSGVO-Cookie-Einwilligung benötigen",
+   "Onlineshops mit Verkauf in EU, UK und USA",
+   "Agenturen, die Compliance für Kunden verwalten"
+  ],
+  "benefits": [
+   "Erstellt Rechtstexte, die das hauseigene Rechtsteam bei Gesetzesänderungen aktualisiert.",
+   "Cookie-Scans und ein automatischer Skript-Blocker richten ein DSGVO-taugliches Consent-Banner ein.",
+   "Pro+ ergänzt Google Consent Mode v2, IAB TCF 2.3, regionale Einwilligungsregeln und mehrsprachige Banner.",
+   "Einwilligungsprotokolle und ein einbettbares DSAR-Formular helfen bei Auskunftsanfragen."
+  ],
+  "limitations": [
+   "Preise gelten pro Website, mehrere Websites benötigen mehrere Lizenzen.",
+   "Der kostenlose Tarif bietet 1 einfache Richtlinie und 10.000 Banneraufrufe pro Monat.",
+   "Nicht verfügbar für Nutzer in US-Embargoländern (Kuba, Iran, Nordkorea, Sudan, Syrien); keines unserer Länder."
+  ],
+  "ctaLabel": "Termly kostenlos starten",
+  "price": "Kostenloser Tarif; kostenpflichtig ab 10 $/Website/Monat (Starter, jährliche Abrechnung; 14 $ monatlich)"
+ },
+ "tidio": {
+  "tagline": "Live-Chat und KI-Chatbot für kleine Unternehmen.",
+  "bestFor": [
+   "Kleine Onlineshops",
+   "Dienstleistungsunternehmen"
+  ],
+  "benefits": [
+   "Live-Chat, Ticketing sowie Instagram, Messenger und WhatsApp in einem Posteingang",
+   "Der KI-Agent Lyro beantwortet Routinefragen per Chat und E-Mail",
+   "Kostenloser Tarif mit 50 Konversationen pro Monat",
+   "Schnell in Shopify-, WordPress- und Wix-Websites eingebunden"
+  ],
+  "limitations": [
+   "Lyro AI erfordert einen „With Lyro AI“-Tarif, teurer als reine Mitarbeiter-Tarife; der kostenlose Tarif erhält einmalig nur 50 Lyro-Konversationen",
+   "Flows-Automatisierung, Inbox AI, Help Center und Entfernen des Brandings sind kostenpflichtige Add-ons",
+   "Sprachanrufe sind nur in den USA, Kanada, Australien und dem UK verfügbar"
+  ],
+  "ctaLabel": "Live-Chat hinzufügen",
+  "price": "Kostenloser Tarif; kostenpflichtig ab 29 $/Monat (Starter, nur Mitarbeiter; 2 Monate gratis bei jährlicher Abrechnung); Lyro-AI-Tarife ab 39 $/Monat; 7 Tage kostenlos testen"
+ },
+ "upwork": {
+  "tagline": "Freelancer-Marktplatz, um Talente weltweit zu beauftragen und zu bezahlen.",
+  "bestFor": [
+   "Freelancer für einmalige Projekte beauftragen",
+   "Kleine Teams, die Spezialisten auf Abruf brauchen",
+   "Gründer, die Entwicklung, Design oder Marketing auslagern"
+  ],
+  "benefits": [
+   "Keine Vorabkosten: Im Basic-Tarif zahlen Sie nur 5 % Gebühr, wenn Sie einen Freelancer bezahlen.",
+   "Treuhandgeschützte Zahlungen und Unterstützung bei Streitfällen: Sie zahlen nur für freigegebene Arbeit.",
+   "Uma, der KI-Recruiting-Agent von Upwork, schreibt Stellenanzeigen, lädt Top-Kandidaten ein und erstellt Shortlists in unter 6 Stunden.",
+   "Identität und Standort jedes Freelancers werden vor der Kontaktaufnahme verifiziert."
+  ],
+  "limitations": [
+   "Gebühren summieren sich: 5 % (Basic) oder 10 % (Business Plus) auf jede Zahlung plus Gebühren je Vertragsbeginn.",
+   "30 Tage Zahlungsziel nur für US-Unternehmen im Business-Plus-Tarif.",
+   "Nicht verfügbar für Unternehmen in Russland, Belarus, Iran, Nordkorea, Kuba, Syrien oder den besetzten Gebieten der Ukraine."
+  ],
+  "ctaLabel": "Job kostenlos ausschreiben",
+  "price": "Kostenlose Registrierung; Basic berechnet 5 % Kundengebühr pro Zahlung plus 0,99–14,99 $ Gebühr je Vertragsbeginn; Business Plus 10 % Gebühr"
+ },
+ "viktor": {
+  "tagline": "KI-Mitarbeiter in Slack oder Teams, der Aufgaben über Ihre Tools hinweg erledigt",
+  "bestFor": [
+   "Startups, die in Slack arbeiten",
+   "Ops- und Revenue-Teams",
+   "Gründer, die keine KI-Kosten pro Platz wollen"
+  ],
+  "benefits": [
+   "Preise pro Workspace ohne Gebühren pro Platz; das ganze Team teilt einen Credit-Pool.",
+   "Jeder Tarif enthält alle Funktionen und Integrationen; ungenutzte Credits werden einen Monat übertragen.",
+   "Native Lese-/Schreib-Integrationen mit Stripe, Salesforce, HubSpot, Google Ads und Meta.",
+   "Kostenlose Credits verfallen nie, und automatische Aufladungen lassen sich deckeln."
+  ],
+  "limitations": [
+   "Der Credit-Verbrauch schwankt: Eine Deep-Research-Aufgabe kann 500–2.000 Credits verbrauchen.",
+   "Manche Konten müssen vor der Gratisnutzung eine Karte mit einer 1-$-Prüfung bestätigen.",
+   "Die IP-Freistellung gilt nur für die Nutzung in den USA oder in der Dokumentation genannten Rechtsräumen."
+  ],
+  "ctaLabel": "Viktor kostenlos starten"
+ },
+ "volza": {
+  "tagline": "Import-Export-Daten, um Käufer und Lieferanten zu finden.",
+  "bestFor": [
+   "Exporteure auf Käufersuche",
+   "Hersteller",
+   "Einkaufsteams"
+  ],
+  "benefits": [
+   "Sehen Sie, wer Ihr Produkt tatsächlich importiert, nach Ländern",
+   "Sendungen und Lieferanten der Wettbewerber analysieren",
+   "Kontakte von Entscheidern inklusive (begrenzte Anzahl je Tarif)",
+   "Kostenloser Tarif, um die Daten zuerst zu erkunden"
+  ],
+  "limitations": [
+   "Kostenpflichtige Tarife werden jährlich abgerechnet",
+   "Einige Länder (z. B. Türkei, Brasilien) sind Premium-Daten, nicht im Einstiegstarif",
+   "Die Datenabdeckung variiert je Land – prüfen Sie Ihre Zielmärkte"
+  ],
+  "ctaLabel": "Käufer weltweit finden",
+  "price": "Kostenloser Tarif; kostenpflichtige Tarife ab 1.500 $/Jahr (Startup, jährliche Abrechnung)"
+ },
+ "warmupinbox": {
+  "tagline": "E-Mail-Warm-up, damit Cold E-Mails nicht im Spam landen.",
+  "bestFor": [
+   "Teams, die Cold E-Mails von neuen Domains starten",
+   "Agenturen mit vielen Kunden-Postfächern",
+   "Alle, deren Outreach im Spam landet"
+  ],
+  "benefits": [
+   "Dauerhaft kostenloser Tarif plus 7 Tage Test der Bezahltarife ohne Karte.",
+   "Warm-up über mehr als 30.000 echte Postfächer mit Spam- und Reputationsmonitoring.",
+   "Funktioniert mit Gmail/Workspace, Outlook/Microsoft 365, Amazon SES, Zoho und SendGrid.",
+   "Bezahltarife enthalten Outreach-Sequenzen und eine Entwickler-API."
+  ],
+  "limitations": [
+   "Preise pro Postfach, die Kosten steigen mit jeder Absenderadresse.",
+   "Warm-up stärkt die Reputation, behebt aber keine schlechten Listen oder Texte.",
+   "Mengenrabatte gibt es ab 6 Postfächern, sie sind aber nicht veröffentlicht."
+  ],
+  "ctaLabel": "Warmup Inbox kostenlos starten",
+  "price": "Freemium 0 $ (15 E-Mails/Woche); Basic 15 $/Postfach/Monat; Pro 49 $/Postfach/Monat; Max 79 $/Postfach/Monat; ab 51 Postfächern auf Anfrage. 7 Tage testen, keine Karte"
+ },
+ "watermelon": {
+  "tagline": "Niederländische KI-Kundenserviceplattform mit Chat, WhatsApp und Anrufen",
+  "bestFor": [
+   "E-Commerce-Marken in der EU",
+   "Teams, die eine KI-Einrichtung als Komplettservice wünschen",
+   "Unternehmen, die einen KI-Telefonagenten ergänzen"
+  ],
+  "benefits": [
+   "Ein Credit-Guthaben deckt KI-Chat, KI-Anrufe und menschliche Gespräche auf allen Kanälen ab.",
+   "Pro enthält unbegrenzt viele Agenten, unbegrenzt viele Nutzer und alle Kanäle.",
+   "Ein eigener AI Deployment Specialist konfiguriert, testet und startet den Agenten mit Ihnen.",
+   "EU-Unternehmen nach niederländischem Recht mit DSGVO-Schutzmaßnahmen für Datenübermittlungen."
+  ],
+  "limitations": [
+   "Großer Sprung vom kostenlosen Tarif zu Pro mit 299 €/Monat; die Implementierung wird separat angeboten.",
+   "Die 2.500 Credits von Pro reichen für rund 250 KI-Konversationen im Monat; mehr erfordert Credit-Pakete.",
+   "Preise nur in Euro."
+  ],
+  "ctaLabel": "Kostenlos starten",
+  "price": "Kostenloser Tarif (100 Credits/Monat); Pro 299 €/Monat bei jährlicher Abrechnung (2.500 Credits)"
+ },
+ "wati": {
+  "tagline": "WhatsApp Business API für Vertrieb und Support.",
+  "bestFor": [
+   "Unternehmen, die über WhatsApp verkaufen",
+   "Teams, die Vertriebs- und Support-Chats gemeinsam bearbeiten"
+  ],
+  "benefits": [
+   "Läuft auf der offiziellen WhatsApp Business Platform",
+   "Broadcasts, Chatbots und ein gemeinsamer Team-Posteingang in einem Tool",
+   "Native Anbindung an Shopify, WooCommerce, HubSpot und Salesforce",
+   "KI-Agenten (Astra) in jedem Tarif enthalten"
+  ],
+  "limitations": [
+   "WhatsApp-Nachrichtengebühren kommen hinzu und variieren je Land des Empfängers",
+   "Der Growth-Tarif hat 3 Nutzer ohne zusätzliche Plätze und nur 2 Integrationen; HubSpot erfordert Pro",
+   "Die Shopify-Integration ist ein kostenpflichtiges Add-on (4,99 $/Monat)"
+  ],
+  "ctaLabel": "Über WhatsApp verkaufen",
+  "price": "Ab 59 $/Monat (Growth, jährliche Abrechnung); 64 $ bei quartalsweiser oder 69 $ bei monatlicher Abrechnung; 7 Tage kostenlos testen; WhatsApp-Nachrichtengebühren extra"
+ },
+ "weav": {
+  "tagline": "KI-Agenten und zentraler Posteingang, die von Ihrer Website lernen",
+  "bestFor": [
+   "Gründergeführte Onlineshops",
+   "Kleine Support-Teams",
+   "Shopify-Händler"
+  ],
+  "benefits": [
+   "Erstellt aus Ihrer Website-Adresse in etwa einer Minute einen Agenten, ohne Kreditkarte.",
+   "Mit Shopify-Tools prüft der Agent Bestände, sucht Bestellungen, storniert sie und ändert Lieferadressen nach E-Mail-Verifizierung.",
+   "WhatsApp ist in allen Tarifen verfügbar und landet im selben Posteingang wie Chat und E-Mail.",
+   "Agenten trainieren sich automatisch neu, wenn sich Ihre Dokumente und gelösten Tickets ändern."
+  ],
+  "limitations": [
+   "Der kostenlose Lite-Tarif hat nur 20 KI-Credits pro Monat.",
+   "Integrationen sind auf der Preisseite erst ab Pro (119 $/Monat) aufgeführt.",
+   "Weniger Helpdesk- und E-Commerce-Integrationen als größere Konkurrenten."
+  ],
+  "ctaLabel": "Kostenlos starten"
+ },
+ "webflow": {
+  "tagline": "Professionelle Websites ohne Code.",
+  "bestFor": [
+   "Marketing-Websites",
+   "Agenturen"
+  ],
+  "benefits": [
+   "Professionelle Websites visuell gestalten, ohne Code zu schreiben",
+   "Hosting in jedem Site-Tarif enthalten, eigene Domain ab Basic",
+   "Vollwertiges CMS für Blogs und dynamische Inhalte im Premium-Tarif",
+   "Workspace-Tarife Freelancer und Agency für die Erstellung von Kunden-Websites"
+  ],
+  "limitations": [
+   "Der günstigste bezahlte Site-Tarif (Basic) hat kein CMS",
+   "Team-Workspace-Tarife werden getrennt von Site-Tarifen abgerechnet",
+   "Einarbeitungszeit für Einsteiger"
+  ],
+  "ctaLabel": "Website erstellen",
+  "price": "Kostenloser Starter-Tarif auf einer webflow.io-Subdomain; Site-Tarife ab 15 $/Monat (Basic, jährliche Abrechnung); CMS ab 25 $/Monat (Premium, jährliche Abrechnung)"
+ },
+ "wise-business": {
+  "tagline": "Mehrwährungskonto mit Mittelkursen.",
+  "bestFor": [
+   "Freelancer und Agenturen",
+   "Kleine Exporteure",
+   "Bezahlung internationaler Auftragnehmer"
+  ],
+  "benefits": [
+   "Über 40 Währungen halten und umtauschen",
+   "Mittelkurs mit separat ausgewiesener Gebühr",
+   "Lokale Kontodaten in 22 Währungen"
+  ],
+  "limitations": [
+   "Nicht verfügbar für Unternehmen mit Sitz in der Türkei oder den VAE",
+   "Einmalige Einrichtungsgebühr für Kontodaten",
+   "Keine Vollbank – keine Kreditprodukte"
+  ],
+  "ctaLabel": "Wise Business-Konto eröffnen",
+  "price": "Keine Monatsgebühr; einmalige Einrichtungsgebühr (31 $ in den USA, 50 £ im UK) für Kontodaten; Umtausch ab 0,23 %"
+ },
+ "wix": {
+  "tagline": "KI- und Drag-and-drop-Website-Baukasten mit Hosting und E-Commerce",
+  "bestFor": [
+   "Kleine Unternehmen, die schnell eine vollständige Website brauchen",
+   "Dienstleister mit Terminbuchungen",
+   "Der erste Onlineshop"
+  ],
+  "benefits": [
+   "Sie können eine Website per KI-Prompt erstellen und sie dann im Drag-and-drop-Editor verfeinern.",
+   "Jeder Tarif enthält Hosting, KI-Erstellungstools und Kundenservice rund um die Uhr.",
+   "Ab Core kommen Zahlungen, E-Commerce und Terminplanung für Dienstleistungen hinzu.",
+   "Bezahltarife bieten 14 Tage Geld-zurück-Garantie und bei Jahrestarifen eine kostenlose Domain im ersten Jahr."
+  ],
+  "limitations": [
+   "Der kostenlose Tarif nutzt eine Wix-URL; eigene Domain und Entfernen des Wix-Brandings erfordern einen Premium-Tarif.",
+   "Der günstigste Light-Tarif kann keine Zahlungen annehmen oder online verkaufen; das beginnt ab Core.",
+   "Preise und Währung variieren je Standort und verstehen sich ohne lokale Steuern."
+  ],
+  "ctaLabel": "Wix kostenlos starten"
+ },
+ "woodpecker": {
+  "tagline": "Cold E-Mail und LinkedIn-Outreach mit integrierter Zustellbarkeit",
+  "bestFor": [
+   "B2B-Teams, die Cold E-Mails versenden",
+   "Leadgen-Agenturen, die Kunden betreuen",
+   "Gründer, die Outbound selbst übernehmen"
+  ],
+  "benefits": [
+   "Unbegrenzt viele E-Mail-Konten, Teammitglieder und E-Mail-Verifizierung in jedem Tarif",
+   "Kostenloses Warm-up, Postfach-Rotation und Zustellbarkeitsmonitoring integriert",
+   "KI-E-Mail-Assistent und KI-Sortierung von Antworten nach Interesse",
+   "EU-Unternehmen (Polen), das DSGVO-Konformität erklärt"
+  ],
+  "limitations": [
+   "Integrationen, API und Webhooks sind ein kostenpflichtiges Add-on (20 $/Monat)",
+   "LinkedIn-Outreach kostet extra pro verbundenem LinkedIn-Konto",
+   "Nicht genutztes E-Mail-Versandkontingent wird nicht übertragen"
+  ],
+  "ctaLabel": "Kostenlos testen",
+  "price": "Ab 39 $/Monat für 5.000 gesendete E-Mails (monatliche Abrechnung) oder 312 $/Jahr; 14 Tage kostenlos testen; LinkedIn 29 $/Monat pro Konto; Add-on Integrationen/API 20 $/Monat"
+ },
+ "xero": {
+  "tagline": "Online-Buchhaltung für kleine Unternehmen.",
+  "bestFor": [
+   "Britische Limited-Gesellschaften",
+   "Kleine Unternehmen mit Steuerberater"
+  ],
+  "benefits": [
+   "Rechnungsstellung, Bankabgleich und MTD-konforme Umsatzsteuererklärungen",
+   "Beliebt bei britischen Steuerberatern",
+   "Über 1.000 App-Integrationen"
+  ],
+  "limitations": [
+   "Vertrieben für UK, USA und Irland – andere Länder bitte prüfen",
+   "Lohnabrechnung und einige Funktionen hängen von Land und Tarif ab"
+  ],
+  "ctaLabel": "Buchhaltungstarife ansehen",
+  "price": "Ab 27 $/Monat in den USA (Early) und 18 £/Monat zzgl. MwSt. im UK (Ignite)"
+ },
+ "zoho-books": {
+  "tagline": "Online-Buchhaltung mit Länderversionen und Zia AI.",
+  "bestFor": [
+   "Kleine Unternehmen, die kostenlos starten möchten",
+   "Unternehmen in VAE, UK, Deutschland oder USA mit lokalen Steueranforderungen",
+   "E-Commerce-Händler, die Amazon, Etsy, Shopify synchronisieren"
+  ],
+  "benefits": [
+   "Der kostenlose Tarif umfasst Rechnungen, Ausgaben, Bankabgleich und über 50 Berichte.",
+   "Ask Zia beantwortet Fragen in einfachem Englisch, markiert Auffälligkeiten und kategorisiert Kontoauszüge; MCP bindet KI-Agenten an.",
+   "Länderversionen unterstützen UK-MTD, die VAE-Körperschaftsteuer (FTA) und deutsche E-Rechnungen; eine globale Version deckt andere Länder ab.",
+   "Der Elite-Tarif synchronisiert Lagerbestände mit Amazon, Etsy, eBay und Shopify."
+  ],
+  "limitations": [
+   "Land, Basiswährung und Zeitzone lassen sich nach Wahl einer Version nicht mehr ändern.",
+   "Mehrere Währungen und Lagerverwaltung erfordern mindestens den Professional-Tarif.",
+   "Einige Funktionen variieren je Länderversion."
+  ],
+  "ctaLabel": "Zoho Books kostenlos testen",
+  "price": "Kostenloser Tarif (1 Nutzer + Steuerberater); kostenpflichtig ab 15 $/Organisation/Monat (Standard, jährliche Abrechnung) oder 20 $ monatlich; 14 Tage kostenlos testen"
+ }
+};

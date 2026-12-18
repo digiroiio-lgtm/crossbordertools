@@ -16,7 +16,7 @@ const T = {
     tagline: site.tagline, operated: "Operated by", other: ["/de", "Deutsch"],
   },
   de: {
-    home: "/de", find: "/find", findShort: "Tool-Finder", findLong: "Tool-Finder (EN)",
+    home: "/de", find: "/de/finder", findShort: "Tool-Finder", findLong: "Tool-Finder",
     nav: [["/de", "Startseite"], ["/de/beste", "Die besten Tools"], ["/de/rechner/geschaeftskonto-pruefen", "Konto-Check"]],
     cols: [
       ["Ratgeber", [["/de/beste", "Alle Ratgeber"], ["/de/rechner/geschaeftskonto-pruefen", "Geschäftskonto-Check"]]],

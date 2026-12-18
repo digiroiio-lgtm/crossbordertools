@@ -6,6 +6,11 @@ import { getTool } from "@/data/tools";
 import { profileOf } from "@/lib/match/score";
 import { rankGuide, listYear } from "@/lib/guides";
 import { yearTitleDe } from "@/lib/de";
+import { toolTextDe } from "@/data/de/tool-text";
+import { tools } from "@/data/tools";
+import { parseIntent } from "@/lib/match/intent";
+import { findMatches } from "@/lib/match/match";
+import { noteDe, slimDe, summarizeDe } from "@/lib/match/de";
 
 /** Money/percent amounts in German text ("29,95 $", "6.000 $", "0,23 %", "15 ¢", "50 £"), as plain numbers. */
 const deAmounts = (s: string) =>
@@ -46,5 +51,27 @@ describe("German pages", () => {
       for (const m of rankGuide(en)) expect(toolsDe[m.tool.slug], `${g.slug}: ${m.tool.slug}`).toBeTruthy();
     }
     expect(new Set(guidesDe.map((g) => g.slug)).size).toBe(guidesDe.length);
+  });
+
+  it("every amount in the German tool texts exists in the English tool data", () => {
+    expect(Object.keys(toolTextDe).sort()).toEqual(tools.map((t) => t.slug).sort());
+    const bad: string[] = [];
+    for (const [slug, d] of Object.entries(toolTextDe)) {
+      const en = enNumbers(toolText(slug));
+      for (const n of deAmounts(JSON.stringify(d))) if (!en.has(n)) bad.push(`${slug}: ${n}`);
+    }
+    expect(bad).toEqual([]);
+  });
+
+  it("German finder output has no English notes left", () => {
+    const queries = ["Geschäftskonto für meine GmbH aus der Türkei", "E-Mail-Marketing für meinen Onlineshop unter 50 €", "Mitarbeiter in Deutschland einstellen, 10 Personen",
+      "Buchhaltung und Rechnungen, kostenlos", "B2B-Kunden in den USA finden mit HubSpot", "Website mit KI erstellen", "Verträge elektronisch unterschreiben", "CRM für 5 Personen, Budget 100 $"];
+    for (const q of queries) {
+      const intent = parseIntent(q);
+      expect(intent.needs.length, q).toBeGreaterThan(0);
+      for (const m of findMatches(intent).results) for (const c of m.score.breakdown) expect(noteDe(c.note, intent), `${q}: ${c.note}`).toBeTruthy();
+      for (const m of findMatches(intent).results) expect(slimDe(m, intent).tagline, m.tool.slug).toBeTruthy();
+      expect(summarizeDe(intent).join(" "), q).not.toMatch(/Budget \$|Just you|Based in/);
+    }
   });
 });

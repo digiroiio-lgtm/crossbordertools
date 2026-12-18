@@ -4,6 +4,7 @@ import { ArrowRight, BadgeCheck, Landmark, Mail, PenLine, Receipt, ShieldCheck, 
 import { guidesDe } from "@/data/de/guides";
 import { FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd";
 import type { Faq } from "@/data/seo";
+import { SearchBox } from "@/components/match/SearchBox";
 
 export const metadata: Metadata = {
   title: { absolute: "Business-Software im Vergleich, passend für Sie | YourGrowthTools" },
@@ -37,9 +38,10 @@ export default function StartseiteDe() {
           <p className="mb-4 text-sm font-bold uppercase tracking-widest text-lime-400">YourGrowthTools · Business-Software im Vergleich</p>
           <h1 className="mx-auto max-w-3xl text-4xl font-extrabold sm:text-6xl">Die richtige Business-Software für Ihr Unternehmen.</h1>
           <p className="mx-auto mt-5 max-w-2xl text-lg text-slate-200">Unabhängige Vergleiche mit geprüften Preisen und Länderregeln: Geschäftskonten, Zahlungen ins Ausland, Rechnungen, E-Mail-Marketing und E-Signaturen.</p>
-          <div className="mt-10 flex flex-wrap justify-center gap-3">
-            <Link href="/de/rechner/geschaeftskonto-pruefen" className="btn-primary">Geschäftskonto-Check starten →</Link>
-            <Link href="/de/beste" className="btn-secondary">Alle Ratgeber</Link>
+          <div className="mx-auto mt-10 max-w-3xl"><SearchBox onDark locale="de" /></div>
+          <div className="mt-8 flex flex-wrap justify-center gap-3 text-sm">
+            <Link href="/de/rechner/geschaeftskonto-pruefen" className="font-semibold text-lime-400 underline underline-offset-4">Geschäftskonto-Check →</Link>
+            <Link href="/de/beste" className="font-semibold text-slate-200 underline underline-offset-4">Alle Ratgeber →</Link>
           </div>
           <ul className="mx-auto mt-10 flex max-w-3xl flex-wrap justify-center gap-x-6 gap-y-3 text-sm text-slate-200">
             {trust.map((t) => <li key={t.text} className="flex items-center gap-2"><t.icon aria-hidden className="h-4 w-4 text-lime-400" strokeWidth={2} />{t.text}</li>)}
@@ -63,8 +65,8 @@ export default function StartseiteDe() {
         </div>
         <div className="mt-10 rounded-2xl border border-brand-100 bg-brand-50 p-5">
           <p className="font-semibold">Persönliche Empfehlung</p>
-          <p className="mt-1 text-sm text-slate-600">Beschreiben Sie Ihr Vorhaben, und unser Tool-Finder bewertet passende Tools für Ihr Land, Budget und Team (derzeit auf Englisch).</p>
-          <Link href="/find" className="btn-primary mt-3 inline-block !py-2">Zum Tool-Finder →</Link>
+          <p className="mt-1 text-sm text-slate-600">Beschreiben Sie Ihr Vorhaben, und unser Tool-Finder bewertet passende Tools für Ihr Land, Budget und Team.</p>
+          <Link href="/de/finder" className="btn-primary mt-3 inline-block !py-2">Zum Tool-Finder →</Link>
         </div>
         <FaqSection title="Häufige Fragen" faqs={faqs} />
       </section>
