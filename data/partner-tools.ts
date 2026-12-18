@@ -4505,7 +4505,8 @@ export const partnerProfiles: Record<string, ToolProfile> = {
    "website",
    "ai-agents",
    "sales-crm",
-   "scheduling"
+   "scheduling",
+   "localization"
   ],
   "companySizes": [
    "solo",

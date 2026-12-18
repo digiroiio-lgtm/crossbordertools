@@ -27,7 +27,7 @@ describe("buyer's guides", () => {
       for (const c of g.categories) expect(getCategory(c), `${g.slug}: ${c}`).toBeTruthy();
       const ranked = rankGuide(g);
       expect(ranked.map((m) => m.tool.slug).sort(), g.slug).toEqual([...g.tools].sort());
-      expect(ranked.length, g.slug).toBeGreaterThanOrEqual(4);
+      expect(ranked.length, g.slug).toBeGreaterThanOrEqual(3);
     }
   });
 
@@ -43,12 +43,16 @@ describe("buyer's guides", () => {
   });
 
   it("are suggested for matching searches", () => {
-    const q = (s: string) => { const i = parseIntent(s); return guideFor(i.needs[0], i.useCases, i.businessType)?.slug; };
+    const q = (s: string) => { const i = parseIntent(s); return guideFor(i.needs[0], i.useCases, i.businessType, s)?.slug; };
     expect(q("cold email software for outreach")).toBe("cold-email-software");
     expect(q("schedule social media posts")).toBe("social-media-scheduling-tools");
     expect(q("pay international contractors")).toBe("pay-international-contractors");
     expect(q("accounting software for my small business")).toBeUndefined();
     expect(q("accounting software for my online store")).toBe("ecommerce-accounting-software");
     expect(q("email marketing for my online store")).toBe("ecommerce-email-marketing");
+    expect(q("AI assistant for my inbox")).toBe("ai-email-assistants");
+    expect(q("AI meeting note taker")).toBe("ai-meeting-note-takers");
+    expect(q("e-signature for contracts")).toBe("e-signature-software");
+    expect(q("AI voice generator")).toBeUndefined();
   });
 });

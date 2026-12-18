@@ -105,7 +105,7 @@ export const USECASE_PATTERNS: [RegExp, UseCase][] = [
   [/presentation|pitch deck|sunum|\bdecks?\b/, "ai-presentations"],
   [/ad creatives?|ad banners?|ads? design|reklam görsel/, "ai-ads"],
   [/ai (agents?|assistants?|employees?)|virtual assistant|yapay zeka asistan/, "ai-agents"],
-  [/meeting notes|transcri|toplantı not/, "meeting-notes"],
+  [/meeting notes?|note[- ]?taker|transcri|toplantı not/, "meeting-notes"],
   [/\bai\b|yapay zeka|artificial intelligence/, "ai-general"],
   [/live chat|canlı destek|website chat/, "live-chat"],
   [/helpdesk|help desk|support tickets?|customer support|customer service|müşteri hizmet/, "helpdesk"],

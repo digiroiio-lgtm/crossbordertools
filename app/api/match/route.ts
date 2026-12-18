@@ -43,7 +43,7 @@ export async function POST(req: Request) {
   return NextResponse.json({
     summary,
     primaryLabel: r.results[0]?.needLabel,
-    guide: (() => { const g = guideFor(intent.needs[0], intent.useCases, intent.businessType); return g ? { slug: g.slug, h1: g.h1 } : undefined; })(),
+    guide: (() => { const g = guideFor(intent.needs[0], intent.useCases, intent.businessType, intent.query); return g ? { slug: g.slug, h1: g.h1 } : undefined; })(),
     results: r.results.map(slim),
     stack: r.stack.map((s) => ({ needs: s.needs, purpose: s.purpose, match: slim(s.match) })),
     complements: r.complements.map(slim),

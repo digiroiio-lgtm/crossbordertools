@@ -21,6 +21,8 @@ export interface Guide {
   useCases: UseCase[];
   /** Who the page is for, when that should shape the score (e.g. e-commerce sellers). */
   businessType?: BusinessType;
+  /** When set, the guide is only suggested on /find if the search text matches. */
+  queryPattern?: RegExp;
   /** Tools compared on the page, in no particular order — the score decides the order. */
   tools: string[];
   /** Answer-first summary under the H1. */
@@ -278,15 +280,253 @@ export const guides: Guide[] = [
     categories: ["business-banking", "accounting-tax", "business-travel"],
     keyword: "expense management software",
   },
+  {
+    slug: "landing-page-builders",
+    title: "Best Landing Page Builders for Small Businesses",
+    h1: "Best landing page builders for small businesses",
+    description: "Landing page builders compared: Leadpages, Replo, Framer, Wix and MailerLite. A/B testing, AI page creation, free plans and verified prices.",
+    need: "website",
+    useCases: ["landing-pages"],
+    tools: ["leadpages", "replo", "framer", "wix", "mailerlite"],
+    intro: "A landing page builder lets you publish a single page for an ad, offer or launch without a developer. Leadpages starts at $29 a month with unlimited traffic and adds A/B testing on its Grow plan; Replo builds store pages from a Figma file, screenshot or live URL; MailerLite's free plan includes a landing page alongside email.",
+    query: "Landing page builder for my ad campaigns",
+    howToChoose: [
+      { title: "Do you need A/B testing?", text: "Leadpages adds A/B testing from its Grow plan; its Pro and Business plans are publishing-only. Framer Pro offers A/B testing as an optional add-on." },
+      { title: "Selling on Shopify?", text: "Replo is built for store pages and works with 30+ store platforms including Shopify and WooCommerce, but paid plans start at $99 a month billed annually." },
+      { title: "On a small budget", text: "MailerLite's free plan includes a landing page, signup forms and email automations. Framer and Wix have free plans too, but Framer's is for non-commercial use." },
+      { title: "Where do the leads go?", text: "Leadpages sends leads to HubSpot, Salesforce, Mailchimp and 200+ other tools. Check your CRM or email tool is supported before you build." },
+    ],
+    faqs: [
+      { q: "What is the best landing page builder?", a: "For campaign pages with A/B testing and many integrations, Leadpages. For Shopify and DTC store pages, Replo. For design-led startup pages, Framer. If you also need email marketing, MailerLite's builder comes free." },
+      { q: "Is there a free landing page builder?", a: "MailerLite's free plan includes a landing page, Wix and Framer have free plans (Framer's is non-commercial only), and Replo's free plan is one-time usage to try it." },
+      { q: "How much does a landing page builder cost?", a: "Leadpages starts at $29 a month, Framer at $10 a month and Replo at $99 a month billed annually; Wix starts at about $17 a month depending on location (checked December 2026)." },
+    ],
+    categories: ["website-no-code", "marketing-automation"],
+    keyword: "landing page builder",
+  },
+  {
+    slug: "invoicing-software",
+    title: "Best Invoicing Software for Small Businesses",
+    h1: "Best invoicing software for small businesses",
+    description: "Send invoices and get paid faster: Zoho Books, Xero, QuickBooks, Square, BILL and Sage compared. Free plans, country fit and verified prices.",
+    need: "accounting",
+    useCases: ["invoicing"],
+    tools: ["zoho-books", "xero", "quickbooks", "square", "bill", "sage"],
+    intro: "Invoicing software creates and sends invoices, chases late payments and records them in your books. Zoho Books has a free plan that covers invoices, expenses and bank reconciliation; Square lets you start free and pay only processing fees when customers pay; Xero and QuickBooks combine invoicing with full accounting.",
+    query: "Invoicing software for my small business",
+    howToChoose: [
+      { title: "Just invoices, or full accounting?", text: "If you need tax returns and reports too, choose an accounting platform with invoicing built in, such as Xero, QuickBooks, Zoho Books or Sage." },
+      { title: "Check your country", text: "BILL is only for US organisations and Sage is built for UK tax. Square's card processing works only in supported countries; companies in Türkiye, Germany or the UAE can't use it." },
+      { title: "How do customers pay?", text: "Square takes card payments on invoices; BILL handles payments to and from vendors by ACH, card or international wire." },
+      { title: "Plan for late payers", text: "BILL includes recurring invoices and payment reminders, and Sage Copilot drafts payment reminders on every plan." },
+    ],
+    faqs: [
+      { q: "What is the best free invoicing software?", a: "Zoho Books' free plan covers invoices, expenses and bank reconciliation for 1 user plus your accountant. Square has no monthly fee on its free plan; you pay processing fees when customers pay by card." },
+      { q: "Which invoicing software is best for UK businesses?", a: "Xero and Sage are both built for UK businesses, with Making Tax Digital-ready VAT returns. Xero starts at £18 a month + VAT and Sage at £20 a month excluding VAT (checked December 2026)." },
+      { q: "Which invoicing software is best for US businesses?", a: "QuickBooks is the default for many US businesses, with Simple Start from $38 a month. BILL suits US companies with many vendor payments, from $49 per user a month." },
+    ],
+    categories: ["accounting-tax", "international-payments"],
+    keyword: "invoicing software",
+  },
+  {
+    slug: "appointment-scheduling-software",
+    title: "Best Appointment Scheduling Software",
+    h1: "Best appointment scheduling software for small businesses",
+    description: "Online booking tools compared: Cal.com, Square, Wix, Fillout and Durable. Free plans, payments at booking, time zones and verified prices.",
+    need: "productivity",
+    useCases: ["scheduling"],
+    tools: ["cal-com", "square", "wix", "fillout", "durable"],
+    intro: "Scheduling software gives clients a booking link, checks your calendar and sends reminders. Cal.com is free for individuals with unlimited links and calendars and detects time zones automatically; Square and Wix add bookings to a store or website; Fillout's free plan includes scheduling and payments inside forms.",
+    query: "Online appointment booking for my business",
+    howToChoose: [
+      { title: "Just a booking link, or a whole site?", text: "Cal.com gives you booking links to share anywhere. Wix, Square and Durable put bookings inside a website with payments, which suits service businesses." },
+      { title: "Take payment when they book", text: "Cal.com accepts Stripe and PayPal payments; Fillout includes payments on its free plan; Square takes card payments in its supported countries." },
+      { title: "Clients in other time zones", text: "Cal.com detects each visitor's time zone automatically, a good fit for cross-border clients." },
+      { title: "Booking for a team", text: "Round-robin and routing forms on Cal.com need the Teams plan, from $12 per user a month billed yearly." },
+    ],
+    faqs: [
+      { q: "What is the best free scheduling software?", a: "Cal.com is free forever for one user with unlimited links, calendars and meetings. Fillout's free plan also includes scheduling, with 1,000 form responses a month (checked December 2026)." },
+      { q: "Can clients pay when they book?", a: "Yes. Cal.com accepts Stripe and PayPal, Fillout includes payments on every plan, and Square and Wix (Core plan and up) take payments with bookings." },
+      { q: "Which booking tool is best for a service business website?", a: "Wix and Durable both build a site with bookings included; Durable adds a CRM and review requests and is aimed at local service businesses." },
+    ],
+    categories: ["productivity", "website-no-code"],
+    keyword: "appointment scheduling software",
+  },
+  {
+    slug: "sms-marketing-tools",
+    title: "Best SMS Marketing Tools for Small Businesses",
+    h1: "Best SMS marketing tools for small businesses",
+    description: "SMS marketing compared: Omnisend, Brevo, Privy and ManyChat. Which countries you can text, how SMS is priced and which plans include it.",
+    need: "marketing",
+    useCases: ["sms"],
+    tools: ["omnisend", "brevo", "privy", "manychat"],
+    intro: "SMS marketing tools send promotions, cart reminders and order updates by text message, usually alongside email. Brevo includes email and SMS on every plan with SMS credits bought separately; Omnisend prices SMS per message by country; Privy includes 250 SMS credits a month but texts only the US and Canada for now.",
+    query: "SMS marketing for my store",
+    howToChoose: [
+      { title: "Check the countries you can text", text: "SMS rules and prices depend on the recipient's country. Privy's SMS works only in the US and Canada for now; Omnisend and Brevo price SMS by country." },
+      { title: "Email and SMS in one tool", text: "Omnisend, Brevo and Privy run email and SMS from the same contacts and automations, so a cart reminder can go by email first and SMS later." },
+      { title: "Which plan includes SMS?", text: "Omnisend's free plan has no SMS, and on ManyChat SMS needs the Pro plan." },
+    ],
+    faqs: [
+      { q: "What is the best SMS marketing tool for e-commerce?", a: "Omnisend is built for online stores and combines email and SMS automations. Privy suits US and Canadian stores that want pop-ups, email and SMS together." },
+      { q: "How much does SMS marketing cost?", a: "Most tools charge per message, and the price depends on the country. Omnisend charges from $0.007 per SMS on its Pro plan; Brevo sells SMS credits separately; Privy includes 250 SMS credits a month, and unused credits roll over (checked December 2026)." },
+      { q: "Do I need consent to send marketing texts?", a: "Yes, in most countries you need the recipient's opt-in before sending marketing SMS and must offer an easy way to stop. Check the rules where your customers live." },
+    ],
+    categories: ["marketing-automation", "ecommerce"],
+    keyword: "sms marketing",
+  },
+  {
+    slug: "b2b-lead-generation-tools",
+    title: "Best B2B Lead Generation Tools",
+    h1: "Best B2B lead generation tools",
+    description: "Find and reach B2B buyers: Apollo, Snitcher, Hunter, Snov.io, Buzz.ai and N.Rich compared. Contact data, website visitor ID, ABM and prices.",
+    need: "leads",
+    useCases: ["find-buyers", "contact-data", "visitor-id"],
+    tools: ["apollo", "snitcher", "hunter", "snov-io", "buzz-ai", "n-rich"],
+    intro: "B2B lead generation tools find companies likely to buy from you and the people to contact there. Apollo searches decision-makers by industry, country and job title; Snitcher shows which companies visit your website, from $49 a month billed annually; N.Rich runs account-based ads to target accounts and starts at $2,960 a month.",
+    query: "Find B2B leads for my company",
+    howToChoose: [
+      { title: "Outbound or inbound?", text: "Apollo, Hunter and Snov.io help you find and contact new prospects. Snitcher turns your existing website traffic into named companies, which works best when you already have visitors." },
+      { title: "Match the tool to your deal size", text: "N.Rich is an annual-licence ABM platform for mid-market and enterprise sales teams. Smaller teams usually start with Apollo, Hunter or Snov.io." },
+      { title: "Multichannel outreach", text: "Buzz.ai combines LinkedIn, email, phone calls and voicemail drops from one seat." },
+      { title: "Keep your CRM in sync", text: "Snitcher, Apollo and Snov.io sync with HubSpot and Pipedrive; check which plan includes the sync." },
+    ],
+    faqs: [
+      { q: "What is the best B2B lead generation tool for a small business?", a: "Apollo is a strong start: it has a free plan with no time limit and lets you search decision-makers by industry, country and job title. Add Snitcher if your website already gets B2B traffic." },
+      { q: "How do I see which companies visit my website?", a: "A visitor identification tool such as Snitcher identifies companies visiting your site and can reveal contacts at those accounts. It has a 14-day free trial and no free plan." },
+      { q: "What is account-based marketing (ABM)?", a: "ABM targets a defined list of companies with ads and outreach instead of a broad audience. N.Rich tracks which target accounts research your category and runs ads to them." },
+    ],
+    categories: ["crm-sales", "trade-intelligence"],
+    keyword: "b2b lead generation tools",
+  },
+  {
+    slug: "ecommerce-shipping-software",
+    title: "Best Shipping Software for E-commerce Stores",
+    h1: "Best shipping software for e-commerce stores",
+    description: "Print labels, compare carriers and handle returns: Shippo, Sendcloud and GoFlow compared, plus when to outsource to ShipBob. Free plans and verified prices.",
+    need: "logistics",
+    useCases: ["shipping-labels"],
+    tools: ["shippo", "sendcloud", "goflow"],
+    intro: "Shipping software connects your store to carriers so you can compare rates, print labels and send tracking in a few clicks. Shippo's free plan covers 30 labels a month with discounted US carrier rates; Sendcloud connects 170+ carriers across the UK and Europe and fills in customs documents automatically. If you'd rather not pack orders yourself, a fulfilment service such as ShipBob stores and ships for you.",
+    query: "Shipping labels software for my online store",
+    howToChoose: [
+      { title: "Where are you shipping from?", text: "Shippo's discounted rates are mainly for US shipments. Sendcloud is built for UK and European stores, with customs documents filled in for cross-border parcels." },
+      { title: "Selling on several marketplaces?", text: "GoFlow syncs orders and inventory across Amazon, Walmart, eBay, Shopify and TikTok and buys labels from major carriers. Its free Core plan covers 500 orders a month." },
+      { title: "Ship it yourself or outsource?", text: "Shippo, Sendcloud and GoFlow are software: you still pack and store goods. ShipBob stores and ships for you from 60+ fulfilment centres." },
+    ],
+    faqs: [
+      { q: "What is the best shipping software for a small online store?", a: "In the US, Shippo: its free plan covers up to 30 labels a month with discounted carrier rates. In the UK and EU, Sendcloud: it has a free plan and connects 170+ carriers." },
+      { q: "How much does shipping software cost?", a: "Shippo Pro starts at $17 a month billed annually and Sendcloud Lite at €28 a month billed yearly plus €0.10 per label; postage is extra. ShipBob is priced by quote (checked December 2026)." },
+      { q: "Can shipping software handle returns?", a: "Yes. Shippo creates return labels you pay for only when used (US carriers), and Sendcloud adds a branded returns portal on its Growth plan." },
+    ],
+    categories: ["logistics-fulfilment", "ecommerce"],
+    keyword: "ecommerce shipping software",
+  },
+  {
+    slug: "website-translation-tools",
+    title: "Best Website Translation and Localization Tools",
+    h1: "Best website translation and localization tools",
+    description: "Translate and localise your site for new markets: Clonable, Geo Targetly, Framer and Durable compared. Languages, international SEO and prices.",
+    need: "website",
+    useCases: ["localization"],
+    tools: ["clonable", "geo-targetly", "framer", "durable"],
+    intro: "Selling in a new country starts with a site in the local language and the right local version for each visitor. Clonable translates your site into 142+ languages and handles hreflang and translated URLs for international SEO; Geo Targetly sends each visitor to the right country site and can change prices and language by location; Framer and Durable translate sites built on their own platforms.",
+    query: "Translate my website for new countries",
+    howToChoose: [
+      { title: "Is your site built on Framer or Durable?", text: "Then use their built-in translation: Framer's localization add-on covers up to 20 locales and Durable's Grow plan translates the whole site and SEO metadata." },
+      { title: "Any other platform", text: "Clonable works on top of your existing site and keeps every language version in sync with the original. E-commerce installs on WooCommerce, Magento or Shopware can take 2-8 weeks." },
+      { title: "Translation vs routing", text: "Geo Targetly does not translate text for you; it redirects visitors to the right country site or swaps content by location. Many stores use it with a translated site." },
+      { title: "Don't forget international SEO", text: "Search engines need hreflang tags and translated URLs to show the right version in each country. Clonable sets these up." },
+    ],
+    faqs: [
+      { q: "What is the best way to translate a website?", a: "Use your website builder's own translation if it has one (Framer, Durable). Otherwise, Clonable translates any site into 142+ languages, keeps translations in sync and handles international SEO." },
+      { q: "How much does website translation software cost?", a: "Clonable has a free plan for 20 translated pages and paid plans from €49 a month; Framer charges $20 per locale; Geo Targetly starts at $9 a month billed yearly (checked December 2026)." },
+      { q: "Do I need a separate site for each country?", a: "Not always. You can serve translated versions on one domain, or send visitors to country sites with Geo Targetly. Either way, add hreflang tags so search engines show the right version." },
+    ],
+    categories: ["website-no-code", "ecommerce"],
+    keyword: "website translation tool",
+  },
+  {
+    slug: "ai-meeting-note-takers",
+    title: "Best AI Meeting Note Takers",
+    h1: "Best AI meeting note takers",
+    description: "AI meeting notes compared: Granola, Fyxer and Lindy. Bot-free recording, CRM sync, free plans, privacy and verified prices.",
+    need: "ai",
+    useCases: ["meeting-notes"],
+    tools: ["granola", "fyxer", "lindy"],
+    intro: "An AI note taker records your calls, writes a summary and lists the actions agreed. Granola records device audio with no meeting bot, so it works with any meeting app and in person; Fyxer joins Zoom and Teams meetings and also sorts your inbox; Lindy takes notes and handles scheduling, prep and follow-up from Slack.",
+    query: "AI meeting note taker",
+    howToChoose: [
+      { title: "Bot or no bot?", text: "Granola records from your device, so no bot joins the call. Fyxer joins Zoom and Teams meetings to record them." },
+      { title: "Notes only, or an assistant?", text: "Fyxer also sorts email and drafts replies; Lindy also runs routines and follow-ups inside Slack." },
+      { title: "Send notes to your CRM", text: "Granola's Business plan pushes notes to HubSpot, Salesforce, Attio, Notion and Zapier." },
+      { title: "Check the privacy terms", text: "Granola deletes audio after transcription and lets you opt out of model training; Fyxer stores data in the EU and is SOC 2 Type II and ISO 27001 certified." },
+    ],
+    faqs: [
+      { q: "What is the best AI meeting note taker?", a: "Granola for bot-free notes that work in any meeting app; Fyxer if you also want inbox help; Lindy if your team lives in Slack and wants follow-ups automated." },
+      { q: "Is there a free AI note taker?", a: "Granola's free Basic plan keeps 30 days of meeting history, and Fyxer's free plan includes 400 credits a month. Lindy gives $50 of free credits for 7 days (checked December 2026)." },
+      { q: "Do I need to tell people I'm recording?", a: "Recording rules differ by country and some require everyone's consent. Tell participants when a call is recorded or transcribed." },
+    ],
+    categories: ["ai-tools", "productivity"],
+    keyword: "ai note taker",
+  },
+  {
+    slug: "ai-email-assistants",
+    title: "Best AI Email Assistants for Your Inbox",
+    h1: "Best AI email assistants for your inbox",
+    description: "AI that sorts your inbox and drafts replies: Fyxer, Superhuman, Lindy and Marblism compared. What each one does, privacy and verified prices.",
+    need: "ai",
+    useCases: ["ai-agents", "ai-general"],
+    queryPattern: /inbox|e-?mail/i,
+    tools: ["fyxer", "superhuman", "lindy", "marblism"],
+    intro: "An AI email assistant sorts incoming mail, drafts replies in your tone and reminds you to follow up. Fyxer labels email as To respond, FYI or Marketing and never sends anything on its own; Superhuman Mail adds Split Inbox and auto-drafts on top of Gmail or Outlook; Lindy and Marblism bundle email help with other AI assistants.",
+    query: "AI assistant for my inbox",
+    howToChoose: [
+      { title: "Gmail or Outlook?", text: "Superhuman works with Gmail and Outlook only. Check your mail provider is supported before you sign up." },
+      { title: "Drafts only, or sending too?", text: "Fyxer never sends email on its own and Marblism's Eva only drafts emails, so you review every message. Lindy asks for approval before anything with outside impact is sent." },
+      { title: "Inbox only, or a wider assistant?", text: "Fyxer also takes meeting notes; Lindy runs routines in Slack; Marblism includes AI employees for calls, leads, social posts and SEO articles." },
+      { title: "Price per person", text: "Most assistants charge per user. Superhuman Mail itself needs the Business plan at $33 per member a month billed annually." },
+    ],
+    faqs: [
+      { q: "What is the best AI email assistant?", a: "Fyxer for sorting and reply drafts that sound like you; Superhuman for the fastest email app on Gmail or Outlook; Lindy if you want one assistant across email, meetings and Slack." },
+      { q: "Is there a free AI email assistant?", a: "Fyxer has a free plan with 400 credits a month, but inbox sorting and reply drafts need a paid plan. Superhuman's free plan includes Grammarly, not Superhuman Mail." },
+      { q: "Will an AI assistant send emails without asking me?", a: "Not these. Fyxer never sends email on its own, Marblism's Eva only drafts, and Lindy asks for approval before anything with outside impact is sent." },
+    ],
+    categories: ["ai-tools", "productivity"],
+    keyword: "ai email assistant",
+  },
+  {
+    slug: "e-signature-software",
+    title: "Best E-signature Software for Small Businesses",
+    h1: "Best e-signature software for small businesses",
+    description: "Sign contracts online: SignNow, Signeasy and Oneflow compared. Legal compliance, EU eIDs, user limits and verified prices.",
+    need: "productivity",
+    useCases: ["e-signature"],
+    tools: ["signnow", "signeasy", "oneflow"],
+    intro: "E-signature software sends documents for signing online with an audit trail. SignNow starts at $8 a month billed annually with unlimited users; Signeasy lets you sign inside Gmail, Google Docs and Microsoft apps; Oneflow is full contract management for European teams, with EU eIDs such as BankID and MitID.",
+    query: "E-signature for contracts",
+    howToChoose: [
+      { title: "How many contracts a year?", text: "SignNow plans include 100 signature invites a year and Signeasy's Personal plan allows 5 envelopes a month. Count your volume before choosing." },
+      { title: "Is it legally valid where you sign?", text: "SignNow and Signeasy comply with eIDAS, UETA and ESIGN. Oneflow supports EU eIDs such as BankID, MitID, itsme and German Yes.com." },
+      { title: "Signing or full contract management?", text: "Oneflow adds live editing, comments, approvals and AI contract review, but starts at €250 a month billed annually." },
+    ],
+    faqs: [
+      { q: "What is the cheapest e-signature software?", a: "Signeasy's Personal plan starts at $7 a month and SignNow's Business plan at $8 a month, both billed annually. SignNow includes unlimited users (checked December 2026)." },
+      { q: "Are e-signatures legally binding?", a: "In most countries, yes. SignNow and Signeasy state compliance with eIDAS in the EU and ESIGN and UETA in the US. Some documents still need a qualified or wet signature, so check local rules." },
+      { q: "Which e-signature tool is best for European companies?", a: "Oneflow is run from Sweden, is ISO 27001 certified and supports EU eIDs. For simpler signing, SignNow and Signeasy are eIDAS-compliant." },
+    ],
+    categories: ["productivity", "security-compliance"],
+    keyword: "e-signature software",
+  },
 ];
 
 export const getGuide = (slug: string) => guides.find((g) => g.slug === slug);
 
 /** Guide that best fits a parsed search: same need and the most shared use-cases. */
-export function guideFor(need: NeedId | undefined, useCases: UseCase[], businessType?: BusinessType): Guide | undefined {
+export function guideFor(need: NeedId | undefined, useCases: UseCase[], businessType?: BusinessType, query = ""): Guide | undefined {
   if (!need) return undefined;
   return guides
-    .filter((g) => g.need === need && (!g.businessType || g.businessType === businessType))
+    .filter((g) => g.need === need && (!g.businessType || g.businessType === businessType) && (!g.queryPattern || g.queryPattern.test(query)))
     .map((g) => ({ g, hits: g.useCases.filter((u) => useCases.includes(u)).length }))
     .filter((x) => x.hits > 0)
     .sort((a, b) => b.hits - a.hits)[0]?.g;
