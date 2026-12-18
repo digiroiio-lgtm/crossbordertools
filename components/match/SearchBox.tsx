@@ -4,8 +4,9 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 
 export const POPULAR = [
-  "Start a US company", "Find B2B customers", "Hire internationally", "Automate my marketing",
-  "Reduce shipping costs", "Find AI tools", "Accept international payments", "Grow my online store",
+  "Build a website with AI", "Email marketing for my store", "Open a business bank account", "Hire employees abroad",
+  "Find B2B customers", "Rank on Google (SEO)", "Schedule social media posts", "Accounting and invoicing",
+  "Start a US company", "AI assistant for my inbox",
 ];
 
 const EXAMPLE = "I run an online store and need email marketing and a CRM.";

@@ -1938,8 +1938,7 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   "useCases": [
    "payroll",
    "contractors",
-   "compliance",
-   "us-llc"
+   "compliance"
   ],
   "companySizes": [
    "solo",

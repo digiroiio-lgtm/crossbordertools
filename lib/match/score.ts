@@ -89,7 +89,9 @@ export function matchScore(tool: Tool, intent: Intent, need: NeedId): ScoreResul
 
   // 3. Country & market (15)
   const markets = intent.targets.length ? intent.targets : intent.origin ? [intent.origin] : [];
-  const mFit = markets.length ? markets.reduce((a, t) => a + marketFit(tool, t), 0) / markets.length : 0.8;
+  // No market given: tools that work in many countries fit a little better than single-country ones.
+  const reach = tool.regions.includes("GLOBAL") || tool.regions.length >= 3 ? 0.8 : tool.regions.length === 2 ? 0.7 : 0.6;
+  const mFit = markets.length ? markets.reduce((a, t) => a + marketFit(tool, t), 0) / markets.length : reach;
   const blocked = isBlockedFor(tool, intent);
   const market = WEIGHTS.market * mFit * (blocked ? 0.3 : 1);
   out.push({ key: "market", label: "Country & market", weight: 15, points: market, status: blocked ? "poor" : markets.length ? status(mFit) : "ok",
