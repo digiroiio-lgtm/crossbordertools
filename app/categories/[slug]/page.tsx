@@ -10,6 +10,7 @@ import { profileOf } from "@/lib/match/score";
 import { site } from "@/lib/site";
 import { comparisons } from "@/data/comparisons";
 import { getTool } from "@/data/tools";
+import { guides } from "@/data/guides";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -89,6 +90,18 @@ export default async function CategoryPage({ params }: Props) {
             <h2 className="text-2xl font-bold">Head-to-head comparisons</h2>
             <div className="mt-4 flex flex-wrap gap-3">
               {inCat.map((c) => <Link key={c.slug} href={`/compare/${c.slug}`} className="chip border-slate-200 hover:border-brand-500">{getTool(c.a)!.name} vs {getTool(c.b)!.name} →</Link>)}
+            </div>
+          </section>
+        );
+      })()}
+
+      {(() => {
+        const gs = guides.filter((g) => g.categories.includes(category.slug));
+        return gs.length > 0 && (
+          <section className="mt-12">
+            <h2 className="text-2xl font-bold">Buyer&apos;s guides</h2>
+            <div className="mt-4 flex flex-wrap gap-3">
+              {gs.map((g) => <Link key={g.slug} href={`/best/${g.slug}`} className="chip border-slate-200 hover:border-brand-500">{g.h1} →</Link>)}
             </div>
           </section>
         );

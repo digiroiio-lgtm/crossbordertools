@@ -12,7 +12,7 @@ import { MatchCard } from "@/components/match/MatchCard";
 import { CompareTable } from "@/components/match/CompareTable";
 import { StackPlan, type StackRow } from "@/components/match/StackPlan";
 
-type Results = { summary: string[]; primaryLabel?: string; results: SlimMatch[]; stack: StackRow[]; complements: SlimMatch[]; noMatch: NeedId[] };
+type Results = { summary: string[]; primaryLabel?: string; guide?: { slug: string; h1: string }; results: SlimMatch[]; stack: StackRow[]; complements: SlimMatch[]; noMatch: NeedId[] };
 type State =
   | { kind: "loading" }
   | { kind: "error"; message: string }
@@ -133,6 +133,7 @@ export function FindClient() {
           <section>
             <h2 className="text-2xl font-extrabold">Your top matches{r.primaryLabel ? ` for ${r.primaryLabel.toLowerCase()}` : ""}</h2>
             <p className="mt-1 text-sm text-slate-500">Ranked by how well each tool meets your needs. Partner commissions never affect the order.</p>
+            {r.guide && <p className="mt-2 text-sm">Want the full picture? <Link href={`/best/${r.guide.slug}`} className="font-semibold text-brand-700 underline">Read our guide: {r.guide.h1} →</Link></p>}
             <div className="mt-6 grid gap-6">
               {r.results.map((m, i) => (
                 <MatchCard key={m.slug} m={m} rank={i + 1} source="find"

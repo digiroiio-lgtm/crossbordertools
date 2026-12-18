@@ -5,6 +5,7 @@ import { categories } from "@/data/categories";
 import { calculators } from "@/lib/calculators";
 import { MIN_TOOLS_TO_INDEX } from "@/data/seo";
 import { comparisons } from "@/data/comparisons";
+import { guides } from "@/data/guides";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
@@ -13,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...categories.filter((c) => toolsInCategory(c.slug).length >= MIN_TOOLS_TO_INDEX).map((c) => `/categories/${c.slug}`),
     ...calculators.map((c) => `/calculators/${c.slug}`),
     "/compare", ...comparisons.map((c) => `/compare/${c.slug}`),
+    "/best", ...guides.map((g) => `/best/${g.slug}`),
   ];
   return paths.map((p) => ({ url: `${site.url}${p}`, lastModified: new Date() }));
 }

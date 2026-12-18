@@ -5,6 +5,7 @@ import { findMatches } from "@/lib/match/match";
 import { questionsFor } from "@/lib/match/questions";
 import { summarize } from "@/lib/match/summary";
 import { slim } from "@/lib/match/slim";
+import { guideFor } from "@/data/guides";
 
 /** Strip anything that looks like personal data before logging a search. */
 const scrub = (s: string) =>
@@ -42,6 +43,7 @@ export async function POST(req: Request) {
   return NextResponse.json({
     summary,
     primaryLabel: r.results[0]?.needLabel,
+    guide: (() => { const g = guideFor(intent.needs[0], intent.useCases, intent.businessType); return g ? { slug: g.slug, h1: g.h1 } : undefined; })(),
     results: r.results.map(slim),
     stack: r.stack.map((s) => ({ needs: s.needs, purpose: s.purpose, match: slim(s.match) })),
     complements: r.complements.map(slim),

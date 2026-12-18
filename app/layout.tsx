@@ -21,6 +21,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </Link>
             <div className="flex items-center gap-5 text-sm font-medium text-slate-600">
               <Link href="/tools" className="hidden hover:text-ink sm:inline">Tools</Link>
+              <Link href="/best" className="hidden hover:text-ink sm:inline">Guides</Link>
               <Link href="/calculators" className="hidden hover:text-ink sm:inline">Calculators</Link>
               <Link href="/find" className="btn-primary !px-4 !py-2"><span className="sm:hidden">Find Tools</span><span className="hidden sm:inline">Find My Tools</span></Link>
             </div>
@@ -34,6 +35,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <Link href="/tools" className="hover:text-ink">All tools</Link>
               <Link href="/calculators" className="hover:text-ink">Calculators</Link>
               <Link href="/compare" className="hover:text-ink">Comparisons</Link>
+              <Link href="/best" className="hover:text-ink">Guides</Link>
               <Link href="/about" className="hover:text-ink">About</Link>
               <Link href="/contact" className="hover:text-ink">Contact</Link>
             </div>
