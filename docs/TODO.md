@@ -70,3 +70,11 @@ Yeni eklenen araçların Almanca metni eksik olabilir. Bu yayını engellemez: A
 - [ ] G. /updates: fiyat ve ülke kuralı değişiklikleri, tarihli
 - [ ] H. Kaydettiklerim / planım sayfası (cihazda)
 - [ ] I. Durum rehberlerini 6 → 20 (Search Console ve /admin verisine göre)
+
+## Rehber hissini ölçmek (Aralık 2026)
+- [x] "Bu işine yaradı mı?" (👍/👎 + "Ne eksikti?") reçete kutusunda ve durum rehberlerinde; /admin'de görünür
+- [x] Durum rehberlerine tipik ekip + bütçe (sayfada yazıyor)
+- [x] Reçete cümlesine ihtiyaca göre empati satırı (EN + DE)
+- [ ] Oğuz: Upstash'i bağla (Vercel → Storage → Upstash Redis → Connect → Redeploy) — bağlanmadan oylar kaydedilmez
+- [ ] Ana sayfaya "Neden varız" bloğu (metin Oğuz'un onayıyla)
+- [ ] 5 kişiyle senaryo testi: "Seni anladı mı? Güvendin mi? Tıklar mıydın?"

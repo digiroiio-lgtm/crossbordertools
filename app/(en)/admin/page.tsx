@@ -36,8 +36,8 @@ export default async function Admin({ searchParams }: { searchParams: Promise<{ 
   if (!analyticsEnabled) {
     return <div className="mx-auto max-w-3xl px-4 py-16"><h1 className="text-2xl font-extrabold">Admin</h1><p className="mt-4">Storage isn&apos;t connected yet. In Vercel: project → Storage → Upstash Redis → Connect, then redeploy.</p></div>;
   }
-  const dims: Dim[] = ["click", "src", "country", "search", "nomatch", "rec"];
-  const [click, src, country, search, nomatch, rec] = await Promise.all(dims.map((d) => totals(d, days)));
+  const dims: Dim[] = ["click", "src", "country", "search", "nomatch", "rec", "helpful", "missing"];
+  const [click, src, country, search, nomatch, rec, helpful, missing] = await Promise.all(dims.map((d) => totals(d, days)));
   const clicks = click.reduce((a, [, v]) => a + v, 0);
   const recNoLink = rec.filter(([s]) => !linked(s)).slice(0, 30);
 
@@ -56,6 +56,10 @@ export default async function Admin({ searchParams }: { searchParams: Promise<{ 
         <Table title="Searches by need" rows={search.slice(0, 30)} label={(k) => NEED_LABELS[k as keyof typeof NEED_LABELS] ?? k} />
         <Table title="Recommended most, but no affiliate link (apply first)" rows={recNoLink} label={name} extra={{ head: "Network", cell: (k) => byslug.get(k)?.network ?? "" }} />
         <Table title="Most recommended tools (top 3 in /find)" rows={rec.slice(0, 30)} label={name} extra={{ head: "Link", cell: (k) => (linked(k) ? "affiliate" : "no link") }} />
+      </div>
+      <div className="mt-6 grid gap-6 md:grid-cols-2">
+        <Table title="Did this help? (place:yes / place:no)" rows={helpful.slice(0, 40)} />
+        <Table title="What was missing (from 'Not really')" rows={missing.slice(0, 40)} />
       </div>
       <div className="mt-6"><Table title="Searches with no good match (add tools / pages)" rows={nomatch.slice(0, 50)} /></div>
     </div>

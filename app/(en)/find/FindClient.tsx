@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
+import { Helpful } from "@/components/Helpful";
 import Link from "next/link";
 import type { SlimMatch } from "@/lib/match/slim";
 import type { Question } from "@/lib/match/questions";
@@ -161,6 +162,7 @@ export function FindClient({ locale = "en" }: { locale?: Locale }) {
                   </div>
                 )}
               </dl>
+              <div className="mt-6 border-t border-white/10 pt-4"><Helpful key={q} place={`${source}:${r.verdict.pick.slug}`} locale={locale} onDark /></div>
             </section>
           )}
           <section>

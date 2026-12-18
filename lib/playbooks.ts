@@ -13,7 +13,7 @@ export function rankStep(pb: Playbook, step: PlaybookStep): RankedStep {
   const pool = step.tools.map(getTool).filter((t): t is Tool => Boolean(t));
   const intent = {
     ...parseIntent(""), query: pb.query, needs: [step.need], specificNeeds: [step.need], useCases: step.useCases,
-    businessType: pb.businessType, teamSize: pb.teamSize, origin: step.origin, targets: pb.targets.filter((r) => r !== "GLOBAL"),
+    businessType: pb.businessType, teamSize: pb.teamSize, budgetUsd: pb.budgetUsd, origin: step.origin, targets: pb.targets.filter((r) => r !== "GLOBAL"),
   };
   const ranked = rankForNeed(intent, step.need, pool);
   return {

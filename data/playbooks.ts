@@ -35,6 +35,8 @@ export interface Playbook {
   businessType?: BusinessType;
   /** Typical team size for this situation; feeds the size criterion of the score. */
   teamSize?: number;
+  /** Typical monthly budget per tool (USD) for this situation; feeds the budget criterion. Shown on the page. */
+  budgetUsd?: number;
   steps: PlaybookStep[];
   faqs: Faq[];
   /** Pre-filled into /find. */
@@ -52,6 +54,7 @@ export const playbooks: Playbook[] = [
     who: "Founders who live outside the UK and own, or are about to register, a UK limited company.",
     intro: "Running a UK Ltd from another country mostly comes down to four jobs: an account that will open for a UK company with a non-resident director, accounting that handles UK VAT, a way to keep receipts in order for your accountant, and signing contracts online. Here is what we would use for each, ranked by our Tool Match Score.",
     teamSize: 2,
+    budgetUsd: 50,
     targets: ["UK"],
     steps: [
       { title: "Register the company", why: "UK companies are registered with Companies House, the UK government register. You can file directly or use a formation agent. We don't list a tool here because none in our catalogue does UK formation yet.", need: "formation", useCases: ["uk-ltd"], tools: [] },
@@ -77,6 +80,7 @@ export const playbooks: Playbook[] = [
     who: "Turkish founders, exporters and online sellers who want US customers or US marketplaces.",
     intro: "Many US payment and banking providers don't accept companies registered in Türkiye. The common route is to form a US LLC, open a US business account for it, and receive marketplace payouts through a provider that works with both. Below is the order we'd do it in, with our top pick for each step.",
     teamSize: 2,
+    budgetUsd: 50,
     targets: ["US"],
     steps: [
       { title: "Form a US company (LLC)", why: "A US company opens the door to US banks, Stripe and US marketplaces that turn down Turkish companies.", need: "formation", useCases: ["us-llc", "registered-agent"], tools: ["doola", "firstbase", "stripe-atlas"] },
@@ -101,6 +105,7 @@ export const playbooks: Playbook[] = [
     who: "New and growing online stores that ship to customers in more than one European country.",
     intro: "Selling across Europe means more than a shop: you need email that respects GDPR, cheaper labels for many carriers, accounting that keeps up with every order, and a support inbox that doesn't drown. Here is the stack we'd build, one step at a time, ranked by our Tool Match Score for European stores.",
     teamSize: 3,
+    budgetUsd: 100,
     targets: ["EU"],
     businessType: "ecommerce",
     steps: [
@@ -150,6 +155,7 @@ export const playbooks: Playbook[] = [
     who: "Exporters, manufacturers and B2B companies looking for importers, distributors or business customers in other countries.",
     intro: "Finding buyers abroad works best as a pipeline: find who already imports what you sell, get the right person's email, send outreach that reaches the inbox, and track every conversation until it closes. Here is the tool we'd pick for each part.",
     teamSize: 5,
+    budgetUsd: 150,
     targets: ["GLOBAL"],
     businessType: "import-export",
     steps: [
@@ -176,6 +182,7 @@ export const playbooks: Playbook[] = [
     who: "Freelancers, consultants and small agencies with clients in other countries.",
     intro: "Getting paid from abroad is three jobs: send a professional invoice, receive the money in the client's currency without losing a chunk to bank fees, and have a signed agreement before you start. Here is what we'd use for each, checked against where your business is registered.",
     teamSize: 1,
+    budgetUsd: 30,
     targets: ["GLOBAL"],
     businessType: "freelancing",
     steps: [

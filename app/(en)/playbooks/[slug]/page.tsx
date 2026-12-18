@@ -5,6 +5,7 @@ import { playbooks, getPlaybook } from "@/data/playbooks";
 import { rankPlaybook } from "@/lib/playbooks";
 import { monthLabel } from "@/lib/guides";
 import { AffiliateButton } from "@/components/AffiliateButton";
+import { Helpful } from "@/components/Helpful";
 import { breadcrumbLd, FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd";
 import { site } from "@/lib/site";
 
@@ -43,6 +44,7 @@ export default async function PlaybookPage({ params }: Props) {
       <p className="mt-3 max-w-3xl text-sm font-medium text-brand-700">For: {pb.who}</p>
       <p className="mt-4 max-w-3xl text-lg leading-relaxed text-slate-700">{pb.intro}</p>
       <p className="mt-2 text-sm text-slate-500">
+        {(pb.teamSize || pb.budgetUsd) && <>Picked for {pb.teamSize ? (pb.teamSize === 1 ? "a one-person business" : `a team of about ${pb.teamSize}`) : "a small business"}{pb.budgetUsd ? ` on a budget of up to $${pb.budgetUsd} a month per tool` : ""} · </>}
         Last reviewed {monthLabel(pb.reviewedAt)} · Picks ranked by our Tool Match Score, never by commission ·{" "}
         <Link href="/methodology" className="underline hover:text-ink">How we rank</Link>
       </p>
@@ -119,6 +121,8 @@ export default async function PlaybookPage({ params }: Props) {
         <p className="mt-1 text-sm text-slate-600">Tell us your country, budget and team size and we&apos;ll re-rank every step for you.</p>
         <Link href={`/find?q=${encodeURIComponent(pb.query)}`} className="btn-primary mt-3 inline-block !py-2">Build my own plan →</Link>
       </div>
+
+      <div className="mt-6"><Helpful place={`playbook:${pb.slug}`} /></div>
 
       <FaqSection title="Frequently asked questions" faqs={pb.faqs} />
 

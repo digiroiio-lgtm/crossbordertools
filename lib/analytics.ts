@@ -9,7 +9,7 @@ const token = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TO
 export const redis = url && token ? new Redis({ url, token }) : null;
 export const analyticsEnabled = !!redis;
 
-export type Dim = "click" | "src" | "country" | "search" | "nomatch" | "rec";
+export type Dim = "click" | "src" | "country" | "search" | "nomatch" | "rec" | "helpful" | "missing";
 const TTL = 60 * 60 * 24 * 90;
 const day = (d = new Date()) => d.toISOString().slice(0, 10);
 const key = (dim: Dim, d: string) => `d:${d}:${dim}`;

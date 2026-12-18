@@ -1,3 +1,4 @@
+import type { NeedId } from "@/data/types";
 /**
  * German output of the matcher. The ranking is computed once, in one language-neutral way
  * (lib/match/match.ts); this file only rewrites the visible text. Tool facts come from the
@@ -179,12 +180,29 @@ export function questionsDe(qs: Question[]): Question[] {
   }));
 }
 
+const FEEL_DE: Record<NeedId, string> = {
+  formation: "Zuerst muss das Unternehmen auf dem Papier stehen – ohne dass Sie dafür reisen müssen.",
+  banking: "Meist ist das Schwierigste, ein Konto zu finden, das Sie überhaupt annimmt.",
+  payments: "Ziel ist, Zahlungen aus dem Ausland zu erhalten, ohne einen großen Teil an Gebühren zu verlieren.",
+  hiring: "Sie möchten die richtige Person einstellen, ohne im Land der Person eine Firma zu gründen.",
+  accounting: "Sie möchten saubere Bücher und korrekte Steuern, ohne Ihre Abende dafür zu opfern.",
+  logistics: "Sie möchten Bestellungen ohne Versandstress auf den Weg bringen.",
+  leads: "Sie brauchen Menschen, die wirklich kaufen – und einen Weg, sie zu erreichen.",
+  crm: "Kein Deal und kein Follow-up soll mehr verloren gehen.",
+  marketing: "Kunden sollen wiederkommen, ohne dass Sie jeden Besuch bezahlen.",
+  ai: "KI soll Ihnen echte Arbeit abnehmen, nicht noch ein Tool zum Lernen sein.",
+  support: "Kunden sollen schnell Antwort bekommen, ohne dass Sie im Postfach leben.",
+  ecommerce: "Der Shop soll im Hintergrund reibungslos laufen.",
+  website: "Sie brauchen eine Website, die gut aussieht und Kunden bringt.",
+  productivity: "Weniger Verwaltung, weniger Dinge, die untergehen.",
+};
 const VERDICT_DE: VerdictText = {
   who: (bt, origin, targets = []) => {
     const parts = [bt ? BT_DE[bt] : "", origin ? `Sitz ${REGION_IN_DE[origin]}` : "", targets.length ? `Verkauf nach ${targets.map((r) => REGION_SHORT_DE[r]).join(" und ")}` : ""].filter(Boolean);
     return parts.length ? `Ihre Situation: ${parts.join(", ")}.` : "";
   },
-  job: (label) => `Was Sie wirklich brauchen: ${label}.`,
+  job: (label) => `Der erste Schritt: ${label}.`,
+  feel: (n) => FEEL_DE[n],
   needLabel: (n) => NEED_LABELS_DE[n],
   ucLabel: (u) => USECASE_LABELS_DE[u],
   reason: (m) => { const d = toolDe(m.tool); return d.benefits[0] ?? (d.tagline || "Passt am besten zu Ihrem Bedarf."); },
