@@ -1,0 +1,18 @@
+import {
+  Building2, Landmark, Globe2, Users, Calculator, Truck, LineChart, Handshake, ShoppingCart, Mail, Search,
+  Sparkles, LayoutTemplate, Headphones, ListChecks, ShieldCheck, Plane, Boxes, type LucideIcon,
+} from "lucide-react";
+
+/** Line icons for categories; one blue stroke style everywhere. */
+const CATEGORY_ICONS: Record<string, LucideIcon> = {
+  "company-formation": Building2, "business-banking": Landmark, "international-payments": Globe2,
+  "global-hiring": Users, "accounting-tax": Calculator, "logistics-fulfilment": Truck,
+  "trade-intelligence": LineChart, "crm-sales": Handshake, ecommerce: ShoppingCart,
+  "marketing-automation": Mail, "seo-social": Search, "ai-tools": Sparkles, "website-no-code": LayoutTemplate,
+  "customer-support": Headphones, productivity: ListChecks, "security-compliance": ShieldCheck, "business-travel": Plane,
+};
+
+export function CategoryIcon({ slug, className = "h-5 w-5" }: { slug: string; className?: string }) {
+  const I = CATEGORY_ICONS[slug] ?? Boxes;
+  return <I aria-hidden className={className} strokeWidth={1.75} />;
+}

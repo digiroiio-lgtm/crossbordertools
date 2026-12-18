@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { CategoryIcon } from "@/components/Icon";
 import { notFound } from "next/navigation";
 import { categories, getCategory } from "@/data/categories";
 import { toolsInCategory } from "@/data/tools";
@@ -56,7 +57,7 @@ export default async function CategoryPage({ params }: Props) {
         ...(s.faqs.length ? [faqLd(s.faqs)] : []),
       ]} />
       <nav className="text-sm text-slate-500"><Link href="/tools" className="hover:text-ink">Tools</Link> / {category.name}</nav>
-      <h1 className="mt-4 text-3xl font-extrabold">{s.h1}</h1>
+      <div className="mt-4 flex items-center gap-4"><span className="icon-tile !h-12 !w-12"><CategoryIcon slug={category.slug} className="h-6 w-6" /></span><h1 className="text-3xl font-extrabold">{s.h1}</h1></div>
       <p className="mt-4 max-w-3xl text-lg leading-relaxed text-slate-700">{s.intro}</p>
       {checked && <p className="mt-2 text-sm text-slate-500">Prices and features checked on official websites · {month(checked)}</p>}
 

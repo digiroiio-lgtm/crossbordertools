@@ -6,9 +6,9 @@ export function ToolCard({ tool, showCategory = true }: { tool: Tool; showCatego
   return (
     <Link href={`/tools/${tool.slug}`} className="card flex h-full flex-col gap-2">
       <div className="flex items-center gap-3">
-        <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-50 font-bold text-brand-700">{tool.name[0]}</span>
+        <span className="icon-tile font-extrabold text-brand-600">{tool.name[0]}</span>
         <div>
-          <h3 className="font-semibold">{tool.name}</h3>
+          <h3 className="font-bold">{tool.name}</h3>
           {showCategory && <p className="text-xs text-slate-500">{getCategory(tool.category)?.name}</p>}
         </div>
       </div>

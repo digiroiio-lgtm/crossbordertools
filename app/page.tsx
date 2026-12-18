@@ -7,6 +7,8 @@ import { SearchBox } from "@/components/match/SearchBox";
 import { FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd";
 import type { Faq } from "@/data/seo";
 import type { Metadata } from "next";
+import { ArrowRight, BadgeCheck, Compass, Rocket, ShieldCheck, Sparkles, UsersRound } from "lucide-react";
+import { CategoryIcon } from "@/components/Icon";
 
 export const metadata: Metadata = {
   title: { absolute: `Business Tools Compared & Matched to You | ${site.name}` },
@@ -21,23 +23,32 @@ const homeFaqs: Faq[] = [
   { q: "Is YourGrowthTools free?", a: "Yes. Searching, matching, comparing tools and using the calculators is free." },
 ];
 
+const trust = [
+  { icon: BadgeCheck, text: "Prices checked on official sites" },
+  { icon: ShieldCheck, text: "Commission never affects rankings" },
+  { icon: Sparkles, text: "Free, personalised matches" },
+];
+
 const journeys = [
-  { title: "Türkiye → UK exporter", text: "Banking, UK warehousing, B2B leads and a CRM to sell into Britain.", href: "/find?origin=TR&target=UK&type=import-export&needs=logistics,payments,leads,crm" },
-  { title: "Launch a US LLC", text: "Form your company, open a US account and set up accounting.", href: "/find?origin=TR&target=US&type=ecommerce&needs=formation,banking,accounting" },
-  { title: "Hire your first remote team", text: "Employer of Record, payroll and contractor payments abroad.", href: "/find?origin=UK&target=GLOBAL&type=saas&needs=hiring,payments,accounting" },
+  { icon: Compass, title: "Türkiye → UK exporter", text: "Banking, UK warehousing, B2B leads and a CRM to sell into Britain.", href: "/find?origin=TR&target=UK&type=import-export&needs=logistics,payments,leads,crm" },
+  { icon: Rocket, title: "Launch a US LLC", text: "Form your company, open a US account and set up accounting.", href: "/find?origin=TR&target=US&type=ecommerce&needs=formation,banking,accounting" },
+  { icon: UsersRound, title: "Hire your first remote team", text: "Employer of Record, payroll and contractor payments abroad.", href: "/find?origin=UK&target=GLOBAL&type=saas&needs=hiring,payments,accounting" },
 ];
 
 export default function Home() {
   const p0 = categories.filter((c) => c.priority === "P0");
   return (
     <>
-      <section className="bg-gradient-to-b from-brand-50 to-white">
+      <section className="hero-dark text-white">
         <div className="container-page py-16 text-center sm:py-24">
-          <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-brand-700">{site.name} · {site.tagline}</p>
-          <h1 className="mx-auto max-w-3xl text-4xl font-extrabold tracking-tight sm:text-6xl">Find the right business tools for your company.</h1>
-          <p className="mx-auto mt-5 max-w-2xl text-lg text-slate-600">Describe your challenge and get scored, personalised matches in seconds — for banking, hiring, accounting, logistics, sales and more.</p>
-          <div className="mx-auto mt-10 max-w-3xl"><SearchBox /></div>
-          <p className="mt-8 text-sm text-slate-500">Prefer to click? <Link href="/stack" className="font-semibold text-brand-700 underline">Build My Growth Stack</Link> in 4 steps · <Link href="/tools" className="font-semibold text-brand-700 underline">Explore All Tools</Link></p>
+          <p className="mb-4 text-sm font-bold uppercase tracking-widest text-lime-400">{site.name} · {site.tagline}</p>
+          <h1 className="mx-auto max-w-3xl text-4xl font-extrabold sm:text-6xl">Find the right business tools for your company.</h1>
+          <p className="mx-auto mt-5 max-w-2xl text-lg text-slate-200">Describe your challenge and get scored, personalised matches in seconds — for banking, hiring, accounting, logistics, sales and more.</p>
+          <div className="mx-auto mt-10 max-w-3xl"><SearchBox onDark /></div>
+          <p className="mt-8 text-sm text-slate-300">Prefer to click? <Link href="/stack" className="font-semibold text-white underline decoration-lime-400 underline-offset-4">Build My Growth Stack</Link> in 4 steps · <Link href="/tools" className="font-semibold text-white underline decoration-lime-400 underline-offset-4">Explore All Tools</Link></p>
+          <ul className="mx-auto mt-10 flex max-w-3xl flex-wrap justify-center gap-x-6 gap-y-3 text-sm text-slate-200">
+            {trust.map((t) => <li key={t.text} className="flex items-center gap-2"><t.icon aria-hidden className="h-4 w-4 text-lime-400" strokeWidth={2} />{t.text}</li>)}
+          </ul>
         </div>
       </section>
 
@@ -45,10 +56,13 @@ export default function Home() {
         <h2 className="text-2xl font-bold">Ready-made business tool stacks</h2>
         <div className="mt-6 grid gap-4 md:grid-cols-3">
           {journeys.map((j) => (
-            <Link key={j.title} href={j.href} className="card">
-              <h3 className="font-semibold">{j.title}</h3>
+            <Link key={j.title} href={j.href} className="card group">
+              <div className="flex items-center gap-3">
+                <span className="icon-tile"><j.icon aria-hidden className="h-5 w-5" strokeWidth={1.75} /></span>
+                <h3 className="font-bold leading-snug">{j.title}</h3>
+              </div>
               <p className="mt-2 text-sm text-slate-600">{j.text}</p>
-              <p className="mt-4 text-sm font-semibold text-brand-700">See my stack →</p>
+              <p className="mt-4 inline-flex items-center gap-1 text-sm font-bold text-brand-600">See my stack <ArrowRight aria-hidden className="h-4 w-4 transition group-hover:translate-x-0.5" /></p>
             </Link>
           ))}
         </div>
@@ -59,8 +73,11 @@ export default function Home() {
         <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {p0.map((c) => (
             <Link key={c.slug} href={`/categories/${c.slug}`} className="card">
-              <h3 className="font-semibold">{c.name}</h3>
-              <p className="mt-1 text-sm text-slate-600">{c.description}</p>
+              <div className="flex items-center gap-3">
+                <span className="icon-tile"><CategoryIcon slug={c.slug} /></span>
+                <h3 className="font-bold leading-snug">{c.name}</h3>
+              </div>
+              <p className="mt-3 text-sm text-slate-600">{c.description}</p>
               <p className="mt-3 text-xs text-slate-500">{toolsInCategory(c.slug).length} tools</p>
             </Link>
           ))}
@@ -88,9 +105,9 @@ export default function Home() {
       </section>
 
       <section className="container-page">
-        <div className="rounded-3xl bg-ink px-8 py-12 text-center text-white">
+        <div className="hero-dark rounded-3xl px-8 py-14 text-center text-white">
           <h2 className="text-3xl font-bold">Not sure where to start?</h2>
-          <p className="mx-auto mt-3 max-w-xl text-slate-300">Answer 4 quick questions and get a personalised list of tools for your business — free.</p>
+          <p className="mx-auto mt-3 max-w-xl text-slate-200">Answer 4 quick questions and get a personalised list of tools for your business — free.</p>
           <Link href="/stack" className="btn-primary mt-8">Build My Growth Stack</Link>
         </div>
       </section>

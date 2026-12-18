@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Trophy, Rocket, BadgeDollarSign, Globe2 } from "lucide-react";
 import { notFound } from "next/navigation";
 import { guides, getGuide } from "@/data/guides";
 import { awardsFor, listYear, monthLabel, rankGuide, yearTitle } from "@/lib/guides";
@@ -62,8 +63,8 @@ export default async function GuidePage({ params }: Props) {
       {awards.length > 0 && (
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {awards.map((a) => (
-            <a key={a.label} href={`#${a.match.tool.slug}`} className="rounded-2xl border border-slate-200 p-4 hover:border-brand-500">
-              <p className="text-xs font-bold uppercase tracking-wide text-brand-700">{a.label}</p>
+            <a key={a.label} href={`#${a.match.tool.slug}`} className="card !p-4">
+              <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-brand-700">{(() => { const I = /overall/i.test(a.label) ? Trophy : /startup/i.test(a.label) ? Rocket : /value/i.test(a.label) ? BadgeDollarSign : Globe2; return <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-lime-300/60 text-navy-900"><I aria-hidden className="h-4 w-4" strokeWidth={2} /></span>; })()}{a.label}</p>
               <p className="mt-1 text-lg font-bold">{a.match.tool.name}</p>
               <p className="mt-1 text-sm text-slate-600">{a.reason}</p>
             </a>
