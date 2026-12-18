@@ -1817,6 +1817,299 @@ export const partnerTools: Tool[] = [
    "type": "RevShare",
    "offer": "20% for 12 months"
   }
+ },
+ {
+  "pricingNote": "See current plans and pricing on the official website.",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "lastVerified": "2026-12-18",
+  "network": "Reditus",
+  "slug": "n-rich",
+  "name": "N.Rich",
+  "category": "marketing-automation",
+  "tagline": "B2B account-based marketing and intent-led ads.",
+  "description": "N.Rich is an ABM platform that tracks intent across topics, runs article, video, cross-channel and display ads to target accounts, syncs LinkedIn audiences and pushes engagement into Salesforce or HubSpot.",
+  "bestFor": [
+   "B2B companies with a defined target-account list",
+   "Marketing teams running ABM on LinkedIn and display",
+   "Mid-market and enterprise sales-led SaaS"
+  ],
+  "officialUrl": "https://nrich.io",
+  "regions": [
+   "EU",
+   "UK",
+   "US",
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "saas",
+   "agency",
+   "consulting",
+   "manufacturing"
+  ],
+  "commission": {
+   "type": "RevShare",
+   "offer": "15% for 12 months"
+  }
+ },
+ {
+  "pricingNote": "See current plans and pricing on the official website.",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "lastVerified": "2026-12-18",
+  "network": "Reditus",
+  "slug": "guideflow",
+  "name": "Guideflow",
+  "category": "website-no-code",
+  "tagline": "Interactive product demos that turn visitors into leads.",
+  "description": "Guideflow builds clickable, AI-assisted product demos and tours you can embed on your site, share by link or export as video/GIF, with lead forms, visitor identification and analytics.",
+  "bestFor": [
+   "SaaS teams replacing live demos with self-serve tours",
+   "Sales teams sending personalised demos",
+   "Marketers adding interactive demos to landing pages"
+  ],
+  "officialUrl": "https://www.guideflow.com",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "saas",
+   "agency",
+   "digital-products"
+  ],
+  "commission": {
+   "type": "RevShare",
+   "offer": "20% for 12 months"
+  }
+ },
+ {
+  "pricingNote": "See current plans and pricing on the official website.",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "lastVerified": "2026-12-18",
+  "network": "Reditus",
+  "slug": "insightful",
+  "name": "Insightful",
+  "category": "productivity",
+  "tagline": "Time tracking and workforce analytics for remote teams.",
+  "description": "Insightful tracks time and attendance, app, website and AI-tool use, workload and project time across office, hybrid and remote teams, with process intelligence on higher tiers.",
+  "bestFor": [
+   "Remote and distributed teams",
+   "Agencies billing by project time",
+   "Operations leads measuring capacity and workload"
+  ],
+  "officialUrl": "https://www.insightful.io",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "commission": {
+   "type": "RevShare",
+   "offer": "30% for 12 months"
+  }
+ },
+ {
+  "pricingNote": "See current plans and pricing on the official website.",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "lastVerified": "2026-12-18",
+  "network": "Reditus",
+  "slug": "convert",
+  "name": "Convert",
+  "category": "website-no-code",
+  "tagline": "Privacy-first A/B testing and experimentation.",
+  "description": "Convert Experiences runs A/B, split-URL, multivariate and full-stack tests with heatmaps, feature flags and Shopify price and theme testing, hosted on EU servers.",
+  "bestFor": [
+   "E-commerce stores optimising conversion",
+   "Growth teams running regular experiments",
+   "EU companies that need GDPR-friendly testing"
+  ],
+  "officialUrl": "https://www.convert.com",
+  "regions": [
+   "EU",
+   "UK",
+   "US",
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "ecommerce",
+   "saas",
+   "agency"
+  ],
+  "commission": {
+   "type": "RevShare",
+   "offer": "20% for 12 months"
+  }
+ },
+ {
+  "pricingNote": "See current plans and pricing on the official website.",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "lastVerified": "2026-12-18",
+  "network": "Reditus",
+  "slug": "buzz-ai",
+  "name": "Buzz.ai",
+  "category": "crm-sales",
+  "tagline": "AI sales outreach across LinkedIn, email and phone.",
+  "description": "Buzz.ai runs multichannel outbound — LinkedIn and email sequences, calling and voicemail drops — with AI targeting, an optional managed 'AI Employee' and a built-in pipeline CRM.",
+  "bestFor": [
+   "Founders doing their own outbound",
+   "SDR teams running LinkedIn plus email",
+   "Agencies offering outbound to clients"
+  ],
+  "officialUrl": "https://buzz.ai",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "saas",
+   "agency",
+   "consulting",
+   "import-export",
+   "wholesale"
+  ],
+  "commission": {
+   "type": "RevShare",
+   "offer": "25% for 12 months"
+  }
+ },
+ {
+  "pricingNote": "See current plans and pricing on the official website.",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "lastVerified": "2026-12-18",
+  "network": "Reditus",
+  "slug": "recruiterpm",
+  "name": "RecruiterPM",
+  "category": "global-hiring",
+  "tagline": "All-in-one ATS and CRM for recruiters and employers.",
+  "description": "RecruiterPM combines an applicant tracking system, recruiting CRM, job-board distribution, branded career pages, AI search & match and email/SMS campaigns for agencies and in-house teams.",
+  "bestFor": [
+   "Recruitment agencies",
+   "Employers hiring at volume",
+   "Multi-location businesses with separate pipelines"
+  ],
+  "officialUrl": "https://www.recruiterpm.com",
+  "regions": [
+   "US",
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "commission": {
+   "type": "RevShare",
+   "offer": "8–10% for 12 months"
+  }
+ },
+ {
+  "pricingNote": "See current plans and pricing on the official website.",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "lastVerified": "2026-12-18",
+  "network": "Reditus",
+  "slug": "alli-ai",
+  "name": "Alli AI",
+  "category": "seo-social",
+  "tagline": "Automated on-page SEO and AI-search optimisation.",
+  "description": "Alli AI applies technical SEO, AEO and GEO fixes across your pages automatically, serves pre-rendered HTML to AI crawlers and installs on WordPress, Shopify, Webflow and other stacks.",
+  "bestFor": [
+   "Agencies managing many client sites",
+   "E-commerce sites with thousands of pages",
+   "Teams wanting AI-search (GEO) visibility fixes"
+  ],
+  "officialUrl": "https://www.alliai.com",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "commission": {
+   "type": "RevShare",
+   "offer": "20% for 12 months"
+  }
+ },
+ {
+  "pricingNote": "See current plans and pricing on the official website.",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "lastVerified": "2026-12-18",
+  "network": "Reditus",
+  "slug": "pointerpro",
+  "name": "Pointerpro",
+  "category": "marketing-automation",
+  "tagline": "Lead-generating quizzes and assessments with automated reports.",
+  "description": "Pointerpro builds questionnaires, scored assessments and quizzes with AI, then sends each respondent a personalised report — used for lead generation, consulting diagnostics and training.",
+  "bestFor": [
+   "Consultants selling with diagnostics",
+   "B2B marketers using scorecards for leads",
+   "Coaches and trainers assessing clients"
+  ],
+  "officialUrl": "https://pointerpro.com",
+  "regions": [
+   "EU",
+   "UK",
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "consulting",
+   "agency",
+   "saas",
+   "digital-products"
+  ],
+  "commission": {
+   "type": "RevShare",
+   "offer": "25% for 12 months"
+  }
+ },
+ {
+  "pricingNote": "See current plans and pricing on the official website.",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "lastVerified": "2026-12-18",
+  "network": "Reditus",
+  "slug": "warmupinbox",
+  "name": "Warmup Inbox",
+  "category": "crm-sales",
+  "tagline": "Email warm-up to keep cold email out of spam.",
+  "description": "Warmup Inbox warms your sending inboxes through a network of 30K+ real inboxes, monitors spam placement and reputation, and adds outreach sequences and an API.",
+  "bestFor": [
+   "Teams starting cold email on new domains",
+   "Agencies running many client inboxes",
+   "Anyone seeing outreach land in spam"
+  ],
+  "officialUrl": "https://www.warmupinbox.com",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "commission": {
+   "type": "RevShare",
+   "offer": "20% lifetime"
+  }
+ },
+ {
+  "pricingNote": "See current plans and pricing on the official website.",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "lastVerified": "2026-12-18",
+  "network": "Reditus",
+  "slug": "emaillistverify",
+  "name": "EmailListVerify",
+  "category": "crm-sales",
+  "tagline": "Email verification and list cleaning to cut bounces.",
+  "description": "EmailListVerify cleans email lists in bulk or via API, finds emails, monitors blacklists and tests inbox placement, verifying 100K+ emails an hour.",
+  "bestFor": [
+   "Cleaning lists before cold outreach",
+   "E-commerce and newsletter senders reducing bounces",
+   "Developers verifying sign-ups by API"
+  ],
+  "officialUrl": "https://www.emaillistverify.com",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "commission": {
+   "type": "RevShare",
+   "offer": "15% lifetime"
+  }
  }
 ];
 
@@ -5638,6 +5931,523 @@ export const partnerProfiles: Record<string, ToolProfile> = {
     "https://oneflow.com/legal/terms-of-use-global-2026/",
     "https://oneflow.com/security/eid-signing-solutions/",
     "https://oneflow.com/legal/terms-of-use-north-america/"
+   ]
+  }
+ },
+ "n-rich": {
+  "useCases": [
+   "abm",
+   "find-buyers",
+   "ai-ads"
+  ],
+  "companySizes": [
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 2960,
+   "note": "GTM Scale $2,960/month billed annually ($35,520/yr); GTM Command $4,770/month billed annually; Enterprise custom. Annual licence only; ad spend billed separately"
+  },
+  "ease": 3,
+  "scalability": 5,
+  "support": 5,
+  "integrations": [
+   "salesforce",
+   "hubspot",
+   "linkedin"
+  ],
+  "benefits": [
+   "Intent tracking on 25+ topics shows which target accounts are researching your category.",
+   "Runs article, video, cross-channel and image ads to accounts and syncs LinkedIn Matched Audiences.",
+   "Unlimited users, with an account manager and solutions engineer on every plan.",
+   "Bi-directional CRM integration with Salesforce and HubSpot."
+  ],
+  "limitations": [
+   "Annual licence only — no monthly plan — starting at $2,960/month.",
+   "Ad spend is billed on top of the licence.",
+   "No free trial; starts with a demo or GTM assessment."
+  ],
+  "ctaLabel": "See N.Rich Plans",
+  "complements": [
+   "hubspot",
+   "apollo",
+   "snitcher"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-18",
+   "sources": [
+    "https://nrich.io/pricing"
+   ]
+  }
+ },
+ "guideflow": {
+  "useCases": [
+   "product-demos",
+   "landing-pages",
+   "visitor-id"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 0,
+   "note": "Free plan (5 demos, watermark); Solo from $35–40/month per user; Growth $499/month (10 members); Advanced $1,499/month; Enterprise custom"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "hubspot",
+   "salesforce",
+   "slack",
+   "zapier",
+   "pipedrive",
+   "zoho",
+   "segment",
+   "google-analytics"
+  ],
+  "benefits": [
+   "Free plan with unlimited viewers to try interactive demos before paying.",
+   "AI writes demo content and translates demos into other languages.",
+   "Lead forms and visitor identification turn demo viewers into named leads.",
+   "Exports demos as video or GIF for email and social."
+  ],
+  "limitations": [
+   "The free plan adds a watermark and keeps only 7 days of analytics.",
+   "Team plans jump from Solo to $499/month.",
+   "The pricing page shows two price sets without labelling monthly vs annual billing."
+  ],
+  "ctaLabel": "Try Guideflow Free",
+  "complements": [
+   "webflow",
+   "hubspot",
+   "convert"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "partial",
+   "integrations": "verified",
+   "checkedAt": "2026-12-18",
+   "sources": [
+    "https://www.guideflow.com/pricing"
+   ]
+  }
+ },
+ "insightful": {
+  "useCases": [
+   "time-tracking",
+   "project-management"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 8,
+   "note": "Analytics $8/seat/month billed annually or $10/seat monthly; Insights and Intelligence on quote (annual, 50-worker minimum)"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "bigquery",
+   "snowflake"
+  ],
+  "benefits": [
+   "Free trial with no credit card on the Analytics plan.",
+   "Covers time, attendance, app and AI-tool use, capacity and project time in one plan.",
+   "REST API and MCP server for custom reporting.",
+   "On-premise or private-cloud hosting available for 250+ seats."
+  ],
+  "limitations": [
+   "Insights and Intelligence tiers need at least 50 workers and an annual contract.",
+   "Data-warehouse integrations are a paid add-on ($0.50/seat/month).",
+   "Monitoring tools need clear employee consent and local-law checks."
+  ],
+  "ctaLabel": "Start Insightful Trial",
+  "complements": [
+   "clickup",
+   "monday",
+   "deel"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-18",
+   "sources": [
+    "https://www.insightful.io/pricing"
+   ]
+  }
+ },
+ "convert": {
+  "useCases": [
+   "ab-testing",
+   "landing-pages"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 299,
+   "note": "Growth $299/month billed annually or $399 monthly (100K tested users/month); Pro $420/month annually or $599 monthly; Enterprise on request. 15-day free trial, no card"
+  },
+  "ease": 3,
+  "scalability": 5,
+  "support": 5,
+  "integrations": [
+   "shopify"
+  ],
+  "benefits": [
+   "15-day free trial with full plan features and no credit card.",
+   "A/B, split-URL, heatmaps and QA tools on the entry plan; multivariate, full-stack and feature flags on Pro.",
+   "Shopify price, theme and shipping tests.",
+   "All plans hosted on Frankfurt servers, useful for EU data rules."
+  ],
+  "limitations": [
+   "Entry plan starts at $299/month — too expensive for low-traffic sites.",
+   "Overage is charged per extra 100K or 250K tested users.",
+   "Multivariate testing and SSO require the Pro plan."
+  ],
+  "ctaLabel": "Start Convert Trial",
+  "complements": [
+   "shopify",
+   "guideflow",
+   "webflow"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-18",
+   "sources": [
+    "https://www.convert.com/pricing/"
+   ]
+  }
+ },
+ "buzz-ai": {
+  "useCases": [
+   "email-outreach",
+   "calling",
+   "pipeline-automation",
+   "ai-agents",
+   "find-buyers"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 59,
+   "note": "Core $59/seat/month billed annually or $79 monthly (500 credits); AI Employee from $1,000/month (3-month minimum); Enterprise custom. Free to start"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "salesforce",
+   "hubspot",
+   "pipedrive",
+   "calendly",
+   "zapier",
+   "highlevel"
+  ],
+  "benefits": [
+   "LinkedIn, email, phone calls and voicemail drops from one seat.",
+   "Free to start before choosing a paid seat.",
+   "AI Employee plan runs targeting and messaging for you.",
+   "Native Salesforce, HubSpot and Pipedrive integrations."
+  ],
+  "limitations": [
+   "AI Employee costs $1,000+/month with a 3-month minimum.",
+   "Extra mailboxes and domains cost extra.",
+   "LinkedIn automation can breach LinkedIn's terms — keep volumes conservative."
+  ],
+  "ctaLabel": "Start Buzz Free",
+  "complements": [
+   "warmupinbox",
+   "emaillistverify",
+   "pipedrive"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-18",
+   "sources": [
+    "https://buzz.ai/pricing"
+   ]
+  }
+ },
+ "recruiterpm": {
+  "useCases": [
+   "recruiting"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 129.99,
+   "note": "Agency Edition $129.99/user/month; Employer Edition from $499/month by employee count; Healthcare & Multi-Location $299/location/month. Billed monthly"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [],
+  "benefits": [
+   "ATS and recruiting CRM in one platform, with a BD pipeline for agencies.",
+   "Job-board distribution and branded career pages included.",
+   "AI search & match to surface candidates.",
+   "Employer Edition adds onboarding with e-signature and EEO/OFCCP reporting."
+  ],
+  "limitations": [
+   "No free trial or annual pricing listed.",
+   "AI notetaker, contact search and career-page chatbot cost extra.",
+   "Compliance reporting is US-focused (EEO/OFCCP)."
+  ],
+  "ctaLabel": "See RecruiterPM Plans",
+  "complements": [
+   "deel",
+   "remote",
+   "upwork"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "pending",
+   "checkedAt": "2026-12-18",
+   "sources": [
+    "https://www.recruiterpm.com/pricing"
+   ]
+  }
+ },
+ "alli-ai": {
+  "useCases": [
+   "seo"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "note": "10-day free trial on all plans; plan prices weren't visible on the official pricing page when checked"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "wordpress",
+   "shopify",
+   "webflow",
+   "hubspot",
+   "salesforce",
+   "cloudflare"
+  ],
+  "benefits": [
+   "Pushes technical SEO, AEO and GEO changes in bulk instead of page by page.",
+   "'LLM Mode' shows the version of your site AI crawlers receive.",
+   "Installs in under an hour via plugin, JavaScript snippet or tag manager.",
+   "Every plan includes a 10-day free trial."
+  ],
+  "limitations": [
+   "Prices weren't shown on the official pricing page at our check — confirm before buying.",
+   "Changes are injected by script, so review them with your developer.",
+   "Aimed at agencies and larger sites rather than single small sites."
+  ],
+  "ctaLabel": "Start Alli AI Trial",
+  "complements": [
+   "search-atlas",
+   "semrush",
+   "webflow"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "partial",
+   "integrations": "verified",
+   "checkedAt": "2026-12-18",
+   "sources": [
+    "https://www.alliai.com/pricing"
+   ]
+  }
+ },
+ "pointerpro": {
+  "useCases": [
+   "lead-quizzes",
+   "landing-pages",
+   "market-research"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 109,
+   "note": "Lite €99/month or €999/year ($109/$1,099); Core €249/month or €2,499/year ($279/$2,799); Plus on request. 7-day trial (3 assessments, 20 responses)"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "stripe",
+   "paypal"
+  ],
+  "benefits": [
+   "AI builds questionnaires in any language.",
+   "Core plan adds unlimited questionnaires and personalised HTML reports.",
+   "White-labelled email and URLs on Core.",
+   "Data hosted in Ireland (EU), or Australia on request."
+  ],
+  "limitations": [
+   "Personalised reports aren't included on the Lite plan.",
+   "Payments, API and webhooks are paid add-ons on Core.",
+   "Trial is limited to 3 assessments and 20 responses."
+  ],
+  "ctaLabel": "Try Pointerpro",
+  "complements": [
+   "hubspot",
+   "brevo",
+   "guideflow"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-18",
+   "sources": [
+    "https://pointerpro.com/pricing/"
+   ]
+  }
+ },
+ "warmupinbox": {
+  "useCases": [
+   "email-deliverability",
+   "email-outreach"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 0,
+   "note": "Freemium $0 (15 emails/week); Basic $15/inbox/month; Pro $49/inbox/month; Max $79/inbox/month; 51+ inboxes quoted. 7-day trial, no card"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "gmail",
+   "outlook",
+   "amazon-ses",
+   "zoho-mail",
+   "sendgrid"
+  ],
+  "benefits": [
+   "Free forever plan plus a 7-day trial of paid plans with no card.",
+   "Warms through 30K+ real inboxes with spam and reputation monitoring.",
+   "Works with Gmail/Workspace, Outlook/Microsoft 365, Amazon SES, Zoho and SendGrid.",
+   "Paid plans include outreach sequences and a developer API."
+  ],
+  "limitations": [
+   "Priced per inbox, so costs grow with every sending address.",
+   "Warm-up helps reputation but doesn't fix poor lists or copy.",
+   "Volume discounts start at 6 inboxes but aren't published."
+  ],
+  "ctaLabel": "Start Warmup Inbox Free",
+  "complements": [
+   "woodpecker",
+   "emaillistverify",
+   "buzz-ai"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-18",
+   "sources": [
+    "https://www.warmupinbox.com/pricing"
+   ]
+  }
+ },
+ "emaillistverify": {
+  "useCases": [
+   "email-deliverability",
+   "contact-data"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "usage",
+   "fromMonthlyUsd": 26,
+   "note": "Subscriptions from €24/month (10,000 credits), €45 (25,000), €139 (100,000); Enterprise from 250,000 credits. 100 free verifications on sign-up"
+  },
+  "ease": 5,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "chrome"
+  ],
+  "benefits": [
+   "100 free verifications to test on your own list.",
+   "Bulk cleaning at 100K+ emails an hour, plus API access.",
+   "Blacklist monitoring and inbox placement tests on paid plans.",
+   "Email finder and MCP server included in features."
+  ],
+  "limitations": [
+   "Priced in EUR; the page doesn't show pay-as-you-go rates.",
+   "Email finder uses 5 credits per email found.",
+   "Integrations aren't named on the pricing page."
+  ],
+  "ctaLabel": "Get 100 Free Verifications",
+  "complements": [
+   "warmupinbox",
+   "woodpecker",
+   "apollo"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-18",
+   "sources": [
+    "https://www.emaillistverify.com/pricing"
    ]
   }
  }

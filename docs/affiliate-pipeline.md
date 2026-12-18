@@ -48,16 +48,16 @@ Columns: commission · cookie · avg revenue per account (as shown by Reditus).
 
 | Program | Category | Commission | Cookie | Avg | Fit | Status |
 |---|---|---|---|---|---|---|
-| N.Rich | ABM / marketing | 15% for 12 mo | 60d | €2,900 | ✅ | to-apply |
-| Guideflow | Interactive demos | 20% for 12 mo | 60d | $2,000 | ✅ | to-apply |
-| Insightful | Workforce analytics | 30% for 12 mo | 60d | $1,000 | ✅ | to-apply |
-| Convert Insights | A/B testing | 20% for 12 mo | 90d | $600 | ✅ | to-apply |
-| Buzz.ai | AI sales outreach | 25% for 12 mo | 60d | $500 | ✅ | to-apply |
-| RecruiterPM | Hiring / ATS | 8–10% for 12 mo | 90d | $449 | ✅ | to-apply |
-| Alli AI | SEO automation | 20% for 12 mo | 60d | $420 | ✅ | to-apply |
-| Pointerpro | Assessments / lead quizzes | 25% for 12 mo | 90d | $400 | 🟡 | to-apply |
-| WarmupInbox | Email deliverability | 20% lifetime | 60d | $340 | ✅ | to-apply |
-| EmailListVerify | Email verification | 15% lifetime | 60d | $300 | ✅ | to-apply |
+| N.Rich | ABM / marketing | 15% for 12 mo | 60d | €2,900 | ✅ | on site (2026-12-18) · to-apply |
+| Guideflow | Interactive demos | 20% for 12 mo | 60d | $2,000 | ✅ | on site (2026-12-18) · to-apply |
+| Insightful | Workforce analytics | 30% for 12 mo | 60d | $1,000 | ✅ | on site (2026-12-18) · to-apply |
+| Convert Insights | A/B testing | 20% for 12 mo | 90d | $600 | ✅ | on site (2026-12-18) · to-apply |
+| Buzz.ai | AI sales outreach | 25% for 12 mo | 60d | $500 | ✅ | on site (2026-12-18) · to-apply |
+| RecruiterPM | Hiring / ATS | 8–10% for 12 mo | 90d | $449 | ✅ | on site (2026-12-18) · to-apply |
+| Alli AI | SEO automation | 20% for 12 mo | 60d | $420 | ✅ | on site (2026-12-18) · to-apply |
+| Pointerpro | Assessments / lead quizzes | 25% for 12 mo | 90d | $400 | 🟡 | on site (2026-12-18) · to-apply |
+| WarmupInbox | Email deliverability | 20% lifetime | 60d | $340 | ✅ | on site (2026-12-18) · to-apply |
+| EmailListVerify | Email verification | 15% lifetime | 60d | $300 | ✅ | on site (2026-12-18) · to-apply |
 | Mera Work | Productivity | 30% lifetime | 90d | $300 | 🟡 | to-apply |
 | Superside | Ad reporting | 30–40% for 12 mo | 60d | $250 | ✅ | to-apply |
 | Kosmic AI | Business AI | 20–30% lifetime | 30d | $240 | 🟡 | to-apply |

@@ -73,7 +73,8 @@ export type UseCase =
   | "ai-voice" | "ai-dubbing" | "ai-presentations" | "ai-ads" | "ai-general" | "ai-agents" | "meeting-notes"
   | "live-chat" | "helpdesk"
   | "print-on-demand" | "dropshipping-suppliers" | "multichannel-inventory" | "price-monitoring"
-  | "website" | "landing-pages" | "localization" | "project-management" | "scheduling" | "e-signature" | "password-manager" | "travel";
+  | "website" | "landing-pages" | "localization" | "project-management" | "scheduling" | "e-signature" | "password-manager" | "travel"
+  | "recruiting" | "abm" | "product-demos" | "ab-testing" | "time-tracking" | "email-deliverability" | "lead-quizzes";
 
 export type CompanySize = "solo" | "small" | "mid" | "large";
 export type VerifyLevel = "verified" | "partial" | "pending" | "outdated";
