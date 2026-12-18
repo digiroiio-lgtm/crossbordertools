@@ -54,7 +54,11 @@ describe("German pages", () => {
   });
 
   it("every amount in the German tool texts exists in the English tool data", () => {
-    expect(Object.keys(toolTextDe).sort()).toEqual(tools.map((t) => t.slug).sort());
+    // Missing German text never blocks a release: the German pages hide those fields instead.
+    // Run `npm run de:missing` to export them for the monthly translation batch.
+    const missing = tools.map((t) => t.slug).filter((s) => !toolTextDe[s]);
+    if (missing.length) console.warn(`German text missing for ${missing.length} tool(s): ${missing.join(", ")}`);
+    expect(Object.keys(toolTextDe).filter((s) => !getTool(s)), "German text for unknown tools").toEqual([]);
     const bad: string[] = [];
     for (const [slug, d] of Object.entries(toolTextDe)) {
       const en = enNumbers(toolText(slug));
@@ -70,7 +74,12 @@ describe("German pages", () => {
       const intent = parseIntent(q);
       expect(intent.needs.length, q).toBeGreaterThan(0);
       for (const m of findMatches(intent).results) for (const c of m.score.breakdown) expect(noteDe(c.note, intent), `${q}: ${c.note}`).toBeTruthy();
-      for (const m of findMatches(intent).results) expect(slimDe(m, intent).tagline, m.tool.slug).toBeTruthy();
+      for (const m of findMatches(intent).results) {
+        const d = slimDe(m, intent);
+        if (toolTextDe[m.tool.slug]) expect(d.tagline, m.tool.slug).toBeTruthy();
+        // Never English text in place of a missing translation.
+        else expect([d.tagline, ...d.benefits, ...d.bestFor].join(""), m.tool.slug).toBe("");
+      }
       expect(summarizeDe(intent).join(" "), q).not.toMatch(/Budget \$|Just you|Based in/);
     }
   });

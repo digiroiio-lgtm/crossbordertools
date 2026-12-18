@@ -45,22 +45,22 @@ export function MatchCard({ m, rank, source, compared, onCompare, saved, onSave,
         </tbody>
       </table>
 
-      <div className="mt-5 grid gap-5 sm:grid-cols-2">
+      <div className={`mt-5 grid gap-5 ${m.benefits.length ? "sm:grid-cols-2" : ""}`}>
         <div>
           <h4 className="text-sm font-bold">{t.whyRec}</h4>
           <ul className="mt-2 space-y-1.5 text-sm text-slate-700">
             {(m.why.length ? m.why : m.benefits.slice(0, 2)).map((w) => <li key={w} className="flex gap-2"><span className="text-brand-600">✓</span>{w}</li>)}
           </ul>
         </div>
-        <div>
+        {m.benefits.length > 0 && <div>
           <h4 className="text-sm font-bold">{t.benefits}</h4>
           <ul className="mt-2 space-y-1.5 text-sm text-slate-700">
             {m.benefits.slice(0, 3).map((b) => <li key={b} className="flex gap-2"><span className="text-brand-600">•</span>{b}</li>)}
           </ul>
-        </div>
+        </div>}
       </div>
 
-      <p className="mt-4 text-sm"><span className="font-semibold">{t.bestFor}</span> <span className="text-slate-600">{m.bestFor.join(" · ")}</span></p>
+      {m.bestFor.length > 0 && <p className="mt-4 text-sm"><span className="font-semibold">{t.bestFor}</span> <span className="text-slate-600">{m.bestFor.join(" · ")}</span></p>}
       <p className="mt-1 text-sm"><span className="font-semibold">{t.pricing}</span> <span className="text-slate-600">{m.pricingModel}{m.pricingVerified && m.checkedAt ? t.checked(fmtDate(m.checkedAt)) : t.confirm}</span></p>
 
       {m.considerations.length > 0 && (
