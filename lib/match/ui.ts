@@ -8,7 +8,7 @@ export type Locale = "en" | "de";
 export const UI = {
   en: {
     findPath: "/find", toolsPath: "/tools", detailsSuffix: "",
-    heading: "Find the right tools for your business.", intro: "Describe your challenge. Get personalised recommendations in seconds.",
+    heading: "Find the right tools for your business.", intro: "Tell us what you're trying to get done, in your own words. We'll pick the tool that fits and tell you why.",
     understood: "We understood:", loading: "Matching your needs against our tool database…",
     errGeneric: "Something went wrong.", errNetwork: "We couldn't reach the matching service. Please try again.",
     qIntro: "A few quick questions so we can match you properly", showMatches: "Show My Matches →", skip: "Skip and show results",
@@ -53,7 +53,7 @@ export const UI = {
   },
   de: {
     findPath: "/de/finder", toolsPath: "/tools", detailsSuffix: " (EN)",
-    heading: "Finden Sie die richtigen Tools für Ihr Unternehmen.", intro: "Beschreiben Sie Ihr Vorhaben. Sie erhalten in Sekunden passende Empfehlungen.",
+    heading: "Finden Sie die richtigen Tools für Ihr Unternehmen.", intro: "Beschreiben Sie in eigenen Worten, was Sie erreichen wollen. Wir nennen das passende Tool und sagen Ihnen, warum.",
     understood: "Das haben wir verstanden:", loading: "Wir gleichen Ihren Bedarf mit unserer Tool-Datenbank ab…",
     errGeneric: "Etwas ist schiefgelaufen.", errNetwork: "Der Tool-Finder ist gerade nicht erreichbar. Bitte versuchen Sie es erneut.",
     qIntro: "Ein paar kurze Fragen, damit die Empfehlung passt", showMatches: "Meine Empfehlungen zeigen →", skip: "Überspringen und Ergebnisse zeigen",

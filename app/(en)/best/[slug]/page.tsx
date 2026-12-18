@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { NextStep } from "@/components/NextStep";
 import Link from "next/link";
 import { Trophy, Rocket, BadgeDollarSign, Globe2 } from "lucide-react";
 import { notFound } from "next/navigation";
@@ -168,6 +169,7 @@ export default async function GuidePage({ params }: Props) {
       </section>
 
       <FaqSection title="Frequently asked questions" faqs={g.faqs} />
+      <NextStep tools={g.tools} query={g.query} current={`/best/${g.slug}`} />
 
       {cats.length > 0 && (
         <section className="mt-12">

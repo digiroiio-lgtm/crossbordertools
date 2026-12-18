@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { getCategory } from "@/data/categories";
+import { NextStep } from "@/components/NextStep";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { altDescription, altFaqs, alternativePages, alternativesFor, MIN_ALTERNATIVES } from "@/lib/alternatives";
@@ -137,6 +139,7 @@ export default async function AlternativesPage({ params }: Props) {
       </div>
 
       <FaqSection title="Frequently asked questions" faqs={faqs} />
+      <NextStep tools={[a.base.slug, ...a.alts.map((m) => m.tool.slug)]} need={getCategory(a.base.category)?.need} current={`/alternatives/${a.base.slug}`} />
 
       {relatedGuides.length > 0 && (
         <section className="mt-12">

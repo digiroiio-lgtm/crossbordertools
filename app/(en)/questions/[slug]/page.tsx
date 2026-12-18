@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { NextStep } from "@/components/NextStep";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getQuestion, questions } from "@/data/questions";
@@ -92,6 +93,7 @@ export default async function QuestionPage({ params }: Props) {
       </div>
 
       <FaqSection title="Related questions" faqs={q.faqs} />
+      <NextStep tools={q.tools} query={q.query} current={`/questions/${q.slug}`} />
 
       {(bests.length > 0 || cmps.length > 0 || alts.length > 0) && (
         <section className="mt-12">

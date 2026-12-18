@@ -43,8 +43,8 @@ export default function Home() {
       <section className="hero-dark text-white">
         <div className="container-page py-16 text-center sm:py-24">
           <p className="mb-4 text-sm font-bold uppercase tracking-widest text-lime-400">{site.name} · {site.tagline}</p>
-          <h1 className="mx-auto max-w-3xl text-4xl font-extrabold sm:text-6xl">Find the right business tools for your company.</h1>
-          <p className="mx-auto mt-5 max-w-2xl text-lg text-slate-200">Describe your challenge and get scored, personalised matches in seconds — for banking, hiring, accounting, logistics, sales and more.</p>
+          <h1 className="mx-auto max-w-3xl text-4xl font-extrabold sm:text-6xl">The right business tool for exactly what you&apos;re trying to do.</h1>
+          <p className="mx-auto mt-5 max-w-2xl text-lg text-slate-200">Tell us what you&apos;re trying to get done. We&apos;ll name the one tool that does it, what to add next, and which ones would turn you down. Prices and country rules checked on official websites.</p>
           <div className="mx-auto mt-10 max-w-3xl"><SearchBox onDark /></div>
           <p className="mt-8 text-sm text-slate-300">Prefer to click? <Link href="/stack" className="font-semibold text-white underline decoration-lime-400 underline-offset-4">Build My Growth Stack</Link> in 4 steps · <Link href="/tools" className="font-semibold text-white underline decoration-lime-400 underline-offset-4">Explore All Tools</Link></p>
           <ul className="mx-auto mt-10 flex max-w-3xl flex-wrap justify-center gap-x-6 gap-y-3 text-sm text-slate-200">

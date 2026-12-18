@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { NextStep } from "@/components/NextStep";
 import Link from "next/link";
 import { CategoryIcon } from "@/components/Icon";
 import { notFound } from "next/navigation";
@@ -124,6 +125,7 @@ export default async function CategoryPage({ params }: Props) {
       </section>
 
       <FaqSection title="Frequently asked questions" faqs={s.faqs} />
+      <NextStep tools={list.map((t) => t.slug)} need={category.need} current={`/categories/${category.slug}`} />
     </div>
   );
 }

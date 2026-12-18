@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { NextStep } from "@/components/NextStep";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { comparisons, getComparison } from "@/data/comparisons";
@@ -94,6 +95,7 @@ export default async function ComparePage({ params }: Props) {
       </div>
 
       <FaqSection title={`${a.tool.name} vs ${b.tool.name} FAQs`} faqs={v.faqs} />
+      <NextStep tools={[a.tool.slug, b.tool.slug]} need={need} current={`/compare/${slug}`} />
 
       <p className="mt-10 text-xs text-slate-500">
         Sources: {[...a.sources, ...b.sources].map((u, i) => <span key={u}>{i ? ", " : ""}<a href={u} target="_blank" rel="nofollow noopener" title={u} className="underline">{new URL(u).hostname.replace(/^www\./, "")} ({i + 1})</a></span>)}.

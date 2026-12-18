@@ -55,3 +55,18 @@ Yeni eklenen araçların Almanca metni eksik olabilir. Bu yayını engellemez: A
 2. Dosyayı Almancaya çevirt. Anahtarlar ve liste uzunlukları aynı kalmalı. Sayılar Alman biçiminde yazılmalı: "29,95 $", "6.000 $", "0,23 %".
 3. `npm run de:merge -- cevrilmis.json`: çeviriyi siteye ekler.
 4. `npm test` çalıştır: Almanca metindeki her fiyat ve yüzde İngilizce veriyle karşılaştırılır.
+
+## "İhtiyacını anlayan rehber" — Faz 1 (Aralık 2026)
+- [x] A. Finder'da "Planın tek bakışta" reçete kutusu (EN + DE)
+- [x] B. Araç sayfaları: "Sana uygun mu?", "Yanında ne kullanılır?", entegrasyonlar, "Emin değil misin?"
+- [x] C. 6 durum rehberi (/playbooks), menü, ana sayfa, sitemap, llms.txt
+- [x] D. "Where to next?" bloğu: rehber, karşılaştırma, alternatif, kategori ve soru sayfalarında
+- [x] E. Ses rehberi (docs/voice.md), ana sayfa ve Finder giriş metinleri
+- [ ] Kategori sayfası giriş metinlerini docs/voice.md tonuna göre yeniden yaz
+- [ ] Oneflow fiyatı EUR: fromMonthlyUsd doğrulanınca durum rehberinde bütçe karşılaştırması eklenebilir
+
+## Faz 2 (katalog büyürken)
+- [ ] F. "Yapay zekâ ile çalışır" (MCP / Zapier / Make): her araç için resmî sitede doğrula, `aiConnect` alanı + tarih
+- [ ] G. /updates: fiyat ve ülke kuralı değişiklikleri, tarihli
+- [ ] H. Kaydettiklerim / planım sayfası (cihazda)
+- [ ] I. Durum rehberlerini 6 → 20 (Search Console ve /admin verisine göre)
