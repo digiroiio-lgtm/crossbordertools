@@ -15,7 +15,7 @@ Status: `approved` · `applied` · `to-apply` · `skip` (with reason). Fit: ✅ 
 | Network | Account | Notes |
 |---|---|---|
 | PartnerStack | DigiROI / Werrise Digital Ltd | Network application **rejected** (requirements not met). 14 program applications were on hold behind it. |
-| Reditus | digiroiio@gmail.com, company "Werrise Digital Ltd (YourGrowthTools)", UK | Opened 2026-12-18. Referral code `werris`. Payment details not added yet. |
+| Reditus | digiroiio@gmail.com, company "Werrise Digital Ltd (YourGrowthTools)", UK | Opened 2026-12-18. Referral code `werris` (links look like `https://vendor.com/?red=werris`; Sub IDs supported on the Links page). Payment details not added yet. Forms that ask for a phone use +90 535 399 89 99. |
 | Dub Partners | — | Not opened yet |
 | Impact | — | Not opened yet (most selective; apply once traffic grows) |
 
@@ -28,19 +28,19 @@ Columns: commission · cookie · avg revenue per account (as shown by Reditus).
 | Program | Commission | Cookie | Avg | Fit | Status |
 |---|---|---|---|---|---|
 | Joiin | 40–50% for 12 mo (auto-accept) | 90d | $1,080 | ✅ | **approved** — link live |
-| Search Atlas | 30% lifetime | 60d | $5,700 | ✅ | to-apply |
-| Algomo | 20–30% for 12–36 mo | 60d | $1,000 | ✅ | to-apply |
-| Oneflow | 20% for 12 mo | 60d | €900 | ✅ | to-apply |
-| Woodpecker | 20% lifetime | 30d | $500 | ✅ | to-apply |
-| eDesk | 20% for 12 mo | 60d | $519 | ✅ | to-apply |
-| Salesflow | 30% for 12 mo | 60d | $250 | ✅ | to-apply |
-| Snitcher | 15–20% for 12–18 mo | 90d | $240 | ✅ | to-apply |
-| Clonable | 20–25% lifetime | 90d | €175 | ✅ | to-apply |
-| Pricefy | 30% for 12 mo | 60d | $149 | ✅ | to-apply |
-| noCRM (Positive) | 30% for 12 mo | 60d | $130 | ✅ | to-apply |
-| rapidmail (Positive) | 30% for 12 mo | 90d | €115 | ✅ | to-apply |
-| Signeasy | 25% for 12 mo | 60d | $100 | ✅ | to-apply |
-| Geo Targetly | 20% lifetime | 60d | $80 | ✅ | to-apply |
+| Search Atlas | 30% lifetime | 60d | $5,700 | ✅ | applied — no paid ads allowed |
+| Algomo | 20–30% for 12–36 mo | 60d | $1,000 | ✅ | **approved** — link live |
+| Oneflow | 20% for 12 mo | 60d | €900 | ✅ | applied |
+| Woodpecker | 20% lifetime | 30d | $500 | ✅ | **approved** — link live |
+| eDesk | 20% for 12 mo | 60d | $519 | ✅ | applied |
+| Salesflow | 30% for 12 mo | 60d | $250 | ✅ | applied |
+| Snitcher | 15–20% for 12–18 mo | 90d | $240 | ✅ | applied |
+| Clonable | 20–25% lifetime | 90d | €175 | ✅ | applied |
+| Pricefy | 30% for 12 mo | 60d | $149 | ✅ | applied |
+| noCRM (Positive) | 30% for 12 mo | 60d | $130 | ✅ | to-apply — first attempt did not register, retry |
+| rapidmail (Positive) | 30% for 12 mo | 90d | €115 | ✅ | applied |
+| Signeasy | 25% for 12 mo | 60d | $100 | ✅ | **approved** — link live |
+| Geo Targetly | 20% lifetime | 60d | $80 | ✅ | **approved** — link live |
 
 **Not found on the Reditus marketplace:** Miro, Leadpages, Omnimind. The site lists them as `network: "Reditus"` — re-check where their programs live before applying.
 

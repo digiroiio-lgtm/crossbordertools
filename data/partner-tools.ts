@@ -441,8 +441,8 @@ export const partnerTools: Tool[] = [
   ],
   "pricingNote": "See current plans and pricing on the official website.",
   "officialUrl": "https://woodpecker.co",
-  "affiliateUrl": "",
-  "status": "not-applied",
+  "affiliateUrl": "https://woodpecker.co/?red=werris",
+  "status": "approved",
   "regions": [
    "GLOBAL"
   ],
@@ -1110,8 +1110,8 @@ export const partnerTools: Tool[] = [
   ],
   "pricingNote": "See current plans and pricing on the official website.",
   "officialUrl": "https://geotargetly.com",
-  "affiliateUrl": "",
-  "status": "not-applied",
+  "affiliateUrl": "https://geotargetly.com/?red=werris",
+  "status": "approved",
   "regions": [
    "GLOBAL"
   ],
@@ -1312,8 +1312,8 @@ export const partnerTools: Tool[] = [
   ],
   "pricingNote": "See current plans and pricing on the official website.",
   "officialUrl": "https://www.algomo.com",
-  "affiliateUrl": "",
-  "status": "not-applied",
+  "affiliateUrl": "https://algomo.com/?red=werris",
+  "status": "approved",
   "regions": [
    "GLOBAL"
   ],
@@ -1777,8 +1777,8 @@ export const partnerTools: Tool[] = [
   ],
   "pricingNote": "See current plans and pricing on the official website.",
   "officialUrl": "https://signeasy.com",
-  "affiliateUrl": "",
-  "status": "not-applied",
+  "affiliateUrl": "https://signeasy.com/?red=werris",
+  "status": "approved",
   "regions": [
    "GLOBAL"
   ],
