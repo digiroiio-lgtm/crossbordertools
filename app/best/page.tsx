@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export default function GuidesPage() {
   return (
     <div className="container-page py-12">
-      <JsonLd data={breadcrumbLd([{ name: "Guides", path: "/best" }])} />
+      <JsonLd data={breadcrumbLd([{ name: "Best tools", path: "/best" }])} />
       <h1 className="text-3xl font-extrabold">Buyer&apos;s guides</h1>
       <p className="mt-4 max-w-3xl text-lg text-slate-700">
         Each guide compares the tools that fit one job, with prices and supported countries checked on official websites.

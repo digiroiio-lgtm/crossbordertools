@@ -46,14 +46,14 @@ export default async function GuidePage({ params }: Props) {
   return (
     <div className="container-page py-12">
       <JsonLd data={[
-        breadcrumbLd([{ name: "Guides", path: "/best" }, { name: g.h1, path: `/best/${g.slug}` }]),
+        breadcrumbLd([{ name: "Best tools", path: "/best" }, { name: g.h1, path: `/best/${g.slug}` }]),
         {
           "@context": "https://schema.org", "@type": "ItemList", name: g.h1,
           itemListElement: ranked.map((m, i) => ({ "@type": "ListItem", position: i + 1, name: m.tool.name, url: `${site.url}/tools/${m.tool.slug}` })),
         },
         faqLd(g.faqs),
       ]} />
-      <nav className="text-sm text-slate-500"><Link href="/best" className="hover:text-ink">Guides</Link> / {g.h1.replace(/^Best (.)/, (_, c: string) => c.toUpperCase())}</nav>
+      <nav className="text-sm text-slate-500"><Link href="/best" className="hover:text-ink">Best tools</Link> / {g.h1.replace(/^Best (.)/, (_, c: string) => c.toUpperCase())}</nav>
       <h1 className="mt-4 text-3xl font-extrabold">{g.h1}{year ? ` in ${year}` : ""}</h1>
       <p className="mt-4 max-w-3xl text-lg leading-relaxed text-slate-700">{g.intro}</p>
       <p className="mt-2 text-sm text-slate-500">
@@ -62,12 +62,12 @@ export default async function GuidePage({ params }: Props) {
       </p>
 
       {awards.length > 0 && (
-        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-8 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
           {awards.map((a) => (
-            <a key={a.label} href={`#${a.match.tool.slug}`} className="card !p-4">
-              <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-brand-700">{(() => { const I = /overall/i.test(a.label) ? Trophy : /startup/i.test(a.label) ? Rocket : /value/i.test(a.label) ? BadgeDollarSign : Globe2; return <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-lime-300/60 text-navy-900"><I aria-hidden className="h-4 w-4" strokeWidth={2} /></span>; })()}{a.label}</p>
-              <p className="mt-1 text-lg font-bold">{a.match.tool.name}</p>
-              <p className="mt-1 text-sm text-slate-600">{a.reason}</p>
+            <a key={a.label} href={`#${a.match.tool.slug}`} className="card !p-3 sm:!p-4">
+              <p className="flex items-center gap-2 text-[11px] font-bold uppercase leading-tight tracking-wide text-brand-700 sm:text-xs">{(() => { const I = /overall/i.test(a.label) ? Trophy : /startup/i.test(a.label) ? Rocket : /value/i.test(a.label) ? BadgeDollarSign : Globe2; return <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-lime-300/60 text-navy-900"><I aria-hidden className="h-4 w-4" strokeWidth={2} /></span>; })()}{a.label}</p>
+              <p className="mt-2 text-base font-bold sm:mt-1 sm:text-lg">{a.match.tool.name}</p>
+              <p className="mt-1 hidden text-sm text-slate-600 sm:block">{a.reason}</p>
             </a>
           ))}
         </div>
