@@ -32,6 +32,8 @@ export interface Playbook {
   /** Answer-first summary. */
   intro: string;
   targets: Region[];
+  /** Where the reader is based, when the situation only applies to them (gates the finder's goal plan). */
+  from?: Region;
   businessType?: BusinessType;
   /** Typical team size for this situation; feeds the size criterion of the score. */
   teamSize?: number;
@@ -82,6 +84,7 @@ export const playbooks: Playbook[] = [
     teamSize: 2,
     budgetUsd: 50,
     targets: ["US"],
+    from: "TR",
     steps: [
       { title: "Form a US company (LLC)", why: "A US company opens the door to US banks, Stripe and US marketplaces that turn down Turkish companies.", need: "formation", useCases: ["us-llc", "registered-agent"], tools: ["doola", "firstbase", "stripe-atlas"] },
       { title: "Open a US business account", why: "Once the LLC exists, it needs an account in its own name to get paid in dollars.", need: "banking", useCases: ["business-account"], tools: ["mercury", "wise-business", "airwallex", "revolut-business"], origin: "US" },

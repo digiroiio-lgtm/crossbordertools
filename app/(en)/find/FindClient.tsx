@@ -14,7 +14,7 @@ import { CompareTable } from "@/components/match/CompareTable";
 import { StackPlan, type StackRow } from "@/components/match/StackPlan";
 
 type Verdict = { diagnosis: string; pick: { slug: string; name: string; reason: string }; next?: { slug: string; name: string; reason: string }; avoid?: { names: string[]; reason: string } };
-type Results = { summary: string[]; verdict?: Verdict; primaryLabel?: string; guide?: { href: string; h1: string }; results: SlimMatch[]; stack: StackRow[]; complements: SlimMatch[]; noMatch: NeedId[]; unavailable?: { country: string; tools: { slug: string; name: string }[] } };
+type Results = { summary: string[]; verdict?: Verdict; primaryLabel?: string; guide?: { href: string; h1: string }; results: SlimMatch[]; stack: StackRow[]; complements: SlimMatch[]; goal?: { href: string; title: string }; noMatch: NeedId[]; unavailable?: { country: string; tools: { slug: string; name: string }[] } };
 type State =
   | { kind: "loading" }
   | { kind: "error"; message: string }
@@ -185,9 +185,9 @@ export function FindClient({ locale = "en" }: { locale?: Locale }) {
             {unmet.length > 0 && <p className="mt-6 rounded-2xl bg-slate-50 p-4 text-sm text-slate-600">{unmetText[0]}<b>{unmetText[1]}</b>{unmetText[2]}</p>}
           </section>
 
-          {(r.stack.length > 1 || r.complements.length > 0) && (
-            <StackPlan rows={r.stack} complements={r.complements} source={source} summary={r.summary} locale={locale}
-              title={r.stack.length > 1 ? t.stackTitle : t.completeTitle} />
+          {(r.stack.length > 1 || r.complements.length > 0 || !!r.goal) && (
+            <StackPlan rows={r.stack} complements={r.complements} source={source} summary={r.summary} locale={locale} goal={r.goal}
+              title={r.goal ? t.goalTitle : r.stack.length > 1 ? t.stackTitle : t.completeTitle} />
           )}
 
           <CompareTable items={compared} source={source} locale={locale} />
