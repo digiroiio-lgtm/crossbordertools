@@ -690,6 +690,31 @@ export const guides: Guide[] = [
     keyword: "returns management software",
     reviewedAt: "2026-12-19",
   },
+  {
+    slug: "registered-agent-services",
+    title: "Best Registered Agents for Non-US Founders",
+    h1: "Best registered agent services for non-US founders",
+    description: "Every US LLC or corporation needs a registered agent. Northwest, doola, Stripe Atlas and Firstbase compared: yearly fees, what's included, who they serve.",
+    need: "formation",
+    useCases: ["registered-agent"],
+    queryPattern: /registered agent|resident agent|statutory agent|kayıtlı (acente|temsilci)|registered-agent/i,
+    tools: ["northwest-registered-agent", "doola", "stripe-atlas", "firstbase"],
+    intro: "Every US LLC or corporation must keep a registered agent with an address in its state to receive legal and tax mail. If you live outside the US, you need a service to do this. Northwest charges $125 a year per state with no per-document fees. Stripe Atlas includes the first year in its $500 setup fee and then charges $100 a year. doola includes a registered agent in its Starter plan from $297 a year, and Firstbase charges $299 a year per state on top of its formation fee.",
+    query: "Registered agent for my US LLC",
+    howToChoose: [
+      { title: "Forming now, or already have a company?", text: "If you're forming a company, Stripe Atlas, doola and Firstbase include or add a registered agent. If you already have one and only need the agent after year one, a standalone service such as Northwest costs $125 a year per state." },
+      { title: "Count the cost after year one", text: "Stripe Atlas charges $100 a year from year two, Northwest $125 and Firstbase $299 per state. doola's Starter plan is $297 a year, but annual state reports and tax filings need its Tax & Compliance plan ($1,999/year)." },
+      { title: "Which state is your company in?", text: "Stripe Atlas forms Delaware companies only, and Firstbase forms in Delaware or Wyoming. Northwest and Firstbase's Agent plan cover all US states, which matters if you register in more than one." },
+    ],
+    faqs: [
+      { q: "Do I need a registered agent if I live outside the US?", a: "Yes. Every US LLC and corporation must name a registered agent with a physical address in its state of formation. As a non-resident you can't be your own agent, so you use a service." },
+      { q: "What is the cheapest registered agent service?", a: "Stripe Atlas charges $100 a year after its first year, which is included in the $500 setup fee. Northwest charges $125 a year per state, or $100 per state for five or more states, with no per-document fees (checked December 2026)." },
+      { q: "Is the registered agent included when I form my LLC?", a: "Often for the first year. doola's Starter plan includes a registered agent and US address, Stripe Atlas includes the first year, while Firstbase's $99 formation price doesn't include it: its registered agent costs $299 a year per state." },
+    ],
+    categories: ["company-formation"],
+    keyword: "registered agent service",
+    reviewedAt: "2026-12-19",
+  },
 ];
 
 export const getGuide = (slug: string) => guides.find((g) => g.slug === slug);

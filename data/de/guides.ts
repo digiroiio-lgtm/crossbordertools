@@ -510,6 +510,24 @@ export const guidesDe: GuideDe[] = [
       { q: "Veröffentlichen 3PLs ihre Retourenpreise?", a: "Meist nicht. ShipBob nennt Preise auf Anfrage, und LondraDepo veröffentlicht nur die Palettenlagerung (ab 4,50 £ + MwSt. pro Palette und Woche), weitere Leistungen auf Anfrage. Fragen Sie vor der Unterschrift nach den Gebühren für Retouren." },
     ],
   },
+  {
+    slug: "registered-agent-usa",
+    en: "registered-agent-services",
+    title: "Registered Agent für US-Firmen aus dem Ausland",
+    h1: "Die besten Registered-Agent-Dienste für Gründer außerhalb der USA",
+    description: "Jede US-LLC und Corporation braucht einen Registered Agent. Northwest, doola, Stripe Atlas und Firstbase im Vergleich: Jahresgebühren und Leistungen.",
+    intro: "Jede US-LLC und Corporation muss einen Registered Agent mit Adresse in ihrem Bundesstaat haben, der rechtliche und steuerliche Post empfängt. Wenn Sie außerhalb der USA leben, brauchen Sie dafür einen Dienst. Northwest berechnet 125 $ pro Jahr und Bundesstaat ohne Gebühren pro Dokument. Stripe Atlas enthält das erste Jahr in der Einrichtungsgebühr von 500 $ und berechnet danach 100 $ pro Jahr. doola enthält einen Registered Agent im Starter-Tarif ab 297 $ pro Jahr, und Firstbase berechnet 299 $ pro Jahr und Bundesstaat zusätzlich zur Gründungsgebühr.",
+    howToChoose: [
+      { title: "Gründen Sie jetzt oder haben Sie schon eine Firma?", text: "Wenn Sie gründen, enthalten Stripe Atlas, doola und Firstbase einen Registered Agent oder bieten ihn dazu an. Wenn Sie schon eine Firma haben und den Agent nur ab dem zweiten Jahr brauchen, kostet ein eigenständiger Dienst wie Northwest 125 $ pro Jahr und Bundesstaat." },
+      { title: "Rechnen Sie die Kosten ab dem zweiten Jahr", text: "Stripe Atlas berechnet ab dem zweiten Jahr 100 $ pro Jahr, Northwest 125 $ und Firstbase 299 $ pro Bundesstaat. Der Starter-Tarif von doola kostet 297 $ pro Jahr, Jahresberichte und Steuererklärungen brauchen aber den Tax-&-Compliance-Tarif (1.999 $/Jahr)." },
+      { title: "In welchem Bundesstaat ist Ihre Firma?", text: "Stripe Atlas gründet nur in Delaware, Firstbase in Delaware oder Wyoming. Northwest und der Agent-Tarif von Firstbase decken alle US-Bundesstaaten ab, wichtig, wenn Sie in mehr als einem registriert sind." },
+    ],
+    faqs: [
+      { q: "Brauche ich einen Registered Agent, wenn ich außerhalb der USA lebe?", a: "Ja. Jede US-LLC und Corporation muss einen Registered Agent mit physischer Adresse im Gründungsstaat benennen. Als Nicht-Ansässiger können Sie nicht Ihr eigener Agent sein und nutzen daher einen Dienst." },
+      { q: "Was ist der günstigste Registered-Agent-Dienst?", a: "Stripe Atlas berechnet nach dem ersten Jahr 100 $ pro Jahr; das erste Jahr ist in der Einrichtungsgebühr von 500 $ enthalten. Northwest berechnet 125 $ pro Jahr und Bundesstaat oder 100 $ pro Bundesstaat ab fünf Bundesstaaten, ohne Gebühren pro Dokument (geprüft im Dezember 2026)." },
+      { q: "Ist der Registered Agent bei der LLC-Gründung enthalten?", a: "Oft im ersten Jahr. Der Starter-Tarif von doola enthält einen Registered Agent und eine US-Adresse, Stripe Atlas das erste Jahr, während der Gründungspreis von 99 $ bei Firstbase ihn nicht enthält: Der Registered Agent kostet dort 299 $ pro Jahr und Bundesstaat." },
+    ],
+  },
 ];
 
 export const getGuideDe = (slug: string) => guidesDe.find((g) => g.slug === slug);
