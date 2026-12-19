@@ -6,6 +6,8 @@ import { PLAYBOOKS_DE } from "@/data/de/playbooks";
 import { FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd";
 import type { Faq } from "@/data/seo";
 import { HomeHero } from "@/components/HomeHero";
+import { StepShowcase } from "@/components/StepShowcase";
+import { howItWorks } from "@/lib/how-it-works";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -42,6 +44,10 @@ export default function StartseiteDe() {
         faqLd(faqs),
       ]} />
       <HomeHero locale="de" />
+
+      <div className="mx-auto mt-10 w-full max-w-6xl px-3 sm:mt-14 sm:px-5">
+        <StepShowcase id="how-it-works" locale="de" heading="So funktioniert’s" intro="In vier Schritten von Ihrer Situation zum passenden Tool." items={howItWorks("de")} />
+      </div>
 
       <section className="container-page pt-16">
         <div className="flex flex-wrap items-end justify-between gap-3">

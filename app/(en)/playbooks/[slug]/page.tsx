@@ -3,6 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { playbooks, getPlaybook } from "@/data/playbooks";
 import { rankPlaybook } from "@/lib/playbooks";
+import { showcaseSteps } from "@/lib/showcase";
+import { StepShowcase } from "@/components/StepShowcase";
 import { PLAYBOOKS_DE } from "@/data/de/playbooks";
 import { monthLabel } from "@/lib/guides";
 import { AffiliateButton } from "@/components/AffiliateButton";
@@ -51,21 +53,9 @@ export default async function PlaybookPage({ params }: Props) {
         <Link href="/methodology" className="underline hover:text-ink">How we rank</Link>
       </p>
 
-      <section className="mt-8 rounded-2xl bg-ink p-6 text-white">
-        <p className="text-xs font-bold uppercase tracking-wide text-lime-300">Your plan at a glance</p>
-        <ol className="mt-4 space-y-3">
-          {steps.map((s, i) => (
-            <li key={s.step.title} className="flex gap-3">
-              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-white/10 text-sm font-bold">{i + 1}</span>
-              <span>
-                <a href={`#step-${i + 1}`} className="font-semibold hover:underline">{s.step.title}</a>
-                {s.step.optional && <span className="ml-2 text-xs text-white/60">optional</span>}
-                <span className="block text-sm text-white/70">{s.ranked[0] ? <>Our pick: <span className="font-semibold text-white">{s.ranked[0].tool.name}</span></> : "No tool needed"}</span>
-              </span>
-            </li>
-          ))}
-        </ol>
-      </section>
+      <div className="mt-8">
+        <StepShowcase id="plan" locale="en" heading="Your plan at a glance" intro="Step by step, with our top pick for each step. Prices are shown only when we have checked them." items={showcaseSteps(pb, "en").map((x) => ({ ...x, icon: x.need }))} />
+      </div>
 
       <div className="mt-10 space-y-8">
         {steps.map((s, i) => {

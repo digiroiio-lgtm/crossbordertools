@@ -40,3 +40,6 @@ h1, h2, h3 { @apply tracking-tight; }
 @utility input { @apply w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:border-brand-400 focus:outline-none focus:ring-2 focus:ring-brand-100; }
 @utility icon-tile { @apply flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-50 text-brand-500 ring-1 ring-brand-100; }
 @utility hero-dark { background: radial-gradient(120% 90% at 85% 0%, #2f6fa3 0%, transparent 55%), radial-gradient(90% 80% at 0% 100%, #2b4a6e 0%, transparent 60%), #2e3649; }
+
+@keyframes stepFill { from { width: 0%; } to { width: 100%; } }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }

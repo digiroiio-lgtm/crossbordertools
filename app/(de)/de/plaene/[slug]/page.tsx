@@ -6,6 +6,8 @@ import { PLAYBOOKS_DE, playbookDeBySlug } from "@/data/de/playbooks";
 import { toolTextDe } from "@/data/de/tool-text";
 import { toolsDe } from "@/data/de/tools";
 import { rankPlaybook } from "@/lib/playbooks";
+import { showcaseSteps } from "@/lib/showcase";
+import { StepShowcase } from "@/components/StepShowcase";
 import { AffiliateButton } from "@/components/AffiliateButton";
 import { Helpful } from "@/components/Helpful";
 import { breadcrumbLd, FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd";
@@ -69,21 +71,9 @@ export default async function PlanDePage({ params }: Props) {
         <Link href="/de/methodik" className="underline hover:text-ink">So bewerten wir</Link>
       </p>
 
-      <section className="mt-8 rounded-2xl bg-ink p-6 text-white">
-        <p className="text-xs font-bold uppercase tracking-wide text-lime-300">Ihr Plan auf einen Blick</p>
-        <ol className="mt-4 space-y-3">
-          {steps.map((s, i) => (
-            <li key={i} className="flex gap-3">
-              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-white/10 text-sm font-bold">{i + 1}</span>
-              <span>
-                <a href={`#schritt-${i + 1}`} className="font-semibold hover:underline">{titel(i)}</a>
-                {s.step.optional && <span className="ml-2 text-xs text-white/60">optional</span>}
-                <span className="block text-sm text-white/70">{s.ranked[0] ? <>Unsere Wahl: <span className="font-semibold text-white">{s.ranked[0].tool.name}</span></> : "Kein Tool nötig"}</span>
-              </span>
-            </li>
-          ))}
-        </ol>
-      </section>
+      <div className="mt-8">
+        <StepShowcase id="plan" locale="de" heading="Ihr Plan auf einen Blick" intro="Schritt für Schritt, mit unserer Top-Empfehlung je Schritt. Preise zeigen wir nur, wenn wir sie geprüft haben." items={showcaseSteps(pb, "de").map((x) => ({ ...x, icon: x.need }))} />
+      </div>
 
       <div className="mt-10 space-y-8">
         {steps.map((s, i) => {

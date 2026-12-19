@@ -4,6 +4,8 @@ import { featuredTools, toolsInCategory } from "@/data/tools";
 import { ToolCard } from "@/components/ToolCard";
 import { site } from "@/lib/site";
 import { HomeHero } from "@/components/HomeHero";
+import { StepShowcase } from "@/components/StepShowcase";
+import { howItWorks } from "@/lib/how-it-works";
 import { FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd";
 import type { Faq } from "@/data/seo";
 import type { Metadata } from "next";
@@ -36,6 +38,10 @@ export default function Home() {
   return (
     <>
       <HomeHero />
+
+      <div className="mx-auto mt-10 w-full max-w-6xl px-3 sm:mt-14 sm:px-5">
+        <StepShowcase id="how-it-works" locale="en" heading="How it works" intro="From your situation to the right tool in four steps." items={howItWorks("en")} />
+      </div>
 
       <section className="container-page py-16">
         <h2 className="text-2xl font-bold">Ready-made business tool stacks</h2>

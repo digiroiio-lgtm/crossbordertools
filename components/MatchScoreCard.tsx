@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import type { Preview, PreviewRowKey } from "@/lib/match/preview";
 import { TYPING_EVENT } from "@/components/match/SearchBox";
 import type { Scenario } from "@/lib/home-scenarios";
+import { ToolLogo } from "@/components/ToolLogo";
 
 
 const T = {
@@ -52,16 +53,6 @@ function useCount(to: number, reduced: boolean) {
     return () => cancelAnimationFrame(raf);
   }, [to, reduced]);
   return n;
-}
-
-function ToolLogo({ slug, name }: { slug: string; name: string }) {
-  const [failed, setFailed] = useState(false);
-  useEffect(() => setFailed(false), [slug]);
-  if (failed) {
-    return <span aria-hidden className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-50 text-lg font-extrabold text-brand-700 ring-1 ring-brand-100">{name.charAt(0)}</span>;
-  }
-  // eslint-disable-next-line @next/next/no-img-element
-  return <img src={`/logos/${slug}.webp`} alt="" width={40} height={40} onError={() => setFailed(true)} className="h-10 w-10 shrink-0 rounded-xl bg-white object-contain p-1.5 ring-1 ring-slate-200" />;
 }
 
 export function MatchScoreCard({ scenarios, locale = "en" }: { scenarios: Scenario[]; locale?: "en" | "de" }) {
