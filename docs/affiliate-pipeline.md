@@ -131,3 +131,5 @@ Rule unchanged: commission never affects the score; a tool with no programme can
 
 ## 2026-12-19 batch
 29 remaining Reditus programs verified on official pages and added to the site (status not-applied). Kosmic AI skipped: kosmic.ai is a parked expired domain. RankBolt, Grape Leads and Reditus prices did not render publicly — pricing marked partial.
+
+Applied same day. Auto-approved and linked: UptimeRobot, TrueReview, BabyLoveGrowth.ai, Compass, Grape Leads (+ Insightful now active). Pending: 23 others. Reditus' own program is joined separately via 'Become a Reditus affiliate'.
