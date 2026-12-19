@@ -36,6 +36,7 @@ export default function Partners() {
         <li><strong>Our tool matcher</strong>: visitors describe their business and get a ranked shortlist scored on fit (need, budget, country, size, features, integrations).</li>
         <li><strong>Playbooks</strong> for common situations, such as forming a US LLC or a UK Ltd from abroad.</li>
         <li><strong>Organic channels</strong>: search engines, AI search and answer engines, and our LinkedIn company page.</li>
+        <li><strong>Award badges</strong>: tools that win an award in one of our buyer&apos;s guides can show it on their site. <Link className="text-brand-500 underline" href="/badges">See the badges and embed code</Link>.</li>
         <li><strong>Featured partner cards</strong>: on some category pages one relevant partner is shown in a clearly labelled card. It never changes scores or the order of the list.</li>
       </ul>
 
