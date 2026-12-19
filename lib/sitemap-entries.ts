@@ -16,9 +16,14 @@ import { profileOf } from "@/lib/match/score";
 import { guidesDe } from "@/data/de/guides";
 import { hasDe } from "@/lib/tool-de";
 import { categoriesDe } from "@/data/de/categories";
+import { COUNTRY_PAGES } from "@/lib/country-pages";
+import { COUNTRY_CHECKS } from "@/data/country-checks";
 
 /** Last significant content change of the site's static pages (update when they change). */
 const SITE_UPDATED = "2026-12-18";
+
+/** Newest per-country eligibility check (country pages change when it does). */
+const COUNTRY_CHECKED = Object.values(COUNTRY_CHECKS).map((c) => c.checkedAt).sort().at(-1) ?? SITE_UPDATED;
 
 /** Newest verification date among the given tools — the page content changes when their data does. */
 const latest = (slugs: string[]) =>
@@ -39,6 +44,8 @@ export function sitemapEntries(): MetadataRoute.Sitemap {
     ...playbooks.map((p): [string, string] => [`/playbooks/${p.slug}`, p.reviewedAt]),
     ...alternativePages().map((a): [string, string] => [`/alternatives/${a.base.slug}`, latest([a.base.slug, ...a.alts.map((m) => m.tool.slug)])]),
     ...questions.map((q): [string, string] => [`/questions/${q.slug}`, q.reviewedAt]),
+    ["/business-accounts", COUNTRY_CHECKED],
+    ...COUNTRY_PAGES.map((c): [string, string] => [`/business-accounts/${c.enSlug}`, COUNTRY_CHECKED]),
   ];
   // English ↔ German page pairs, announced to search engines as language alternates.
   const pairs: [string, string, string][] = [
@@ -54,6 +61,8 @@ export function sitemapEntries(): MetadataRoute.Sitemap {
     ["/questions", "/de/fragen", SITE_UPDATED],
     ...questionsDe.map((q): [string, string, string] => [`/questions/${q.en}`, `/de/fragen/${q.slug}`, questions.find((x) => x.slug === q.en)?.reviewedAt ?? SITE_UPDATED]),
     ["/resources", "/de/ressourcen", SITE_UPDATED],
+    ["/business-accounts", "/de/geschaeftskonten", COUNTRY_CHECKED],
+    ...COUNTRY_PAGES.map((c): [string, string, string] => [`/business-accounts/${c.enSlug}`, `/de/geschaeftskonten/${c.deSlug}`, COUNTRY_CHECKED]),
     ["/methodology", "/de/methodik", SITE_UPDATED],
     ["/about", "/de/ueber-uns", SITE_UPDATED],
     ["/contact", "/de/kontakt", SITE_UPDATED],

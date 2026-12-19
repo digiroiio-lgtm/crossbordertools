@@ -11,7 +11,7 @@ const T = {
     nav: [["/playbooks", "Playbooks"], ["/best", "Best tools"], ["/tools", "Tools"], ["/resources", "Resources"]],
     cols: [
       ["Explore", [["/playbooks", "Playbooks"], ["/tools", "All tools"], ["/best", "Best tools"], ["/compare", "Comparisons"], ["/alternatives", "Alternatives"]]],
-      ["Resources", [["/resources", "Resources"], ["/questions", "Questions"], ["/calculators", "Calculators"]]],
+      ["Resources", [["/resources", "Resources"], ["/questions", "Questions"], ["/business-accounts", "Accounts by country"], ["/calculators", "Calculators"]]],
       ["Company", [["/about", "About"], ["/partners", "For partners"], ["/contact", "Contact"]]],
     ],
     legal: [["/terms", "Terms of use"], ["/privacy", "Privacy policy"], ["/cookies", "Cookie policy"], ["/disclosure", "Affiliate disclosure"]],
@@ -22,7 +22,7 @@ const T = {
     nav: [["/de/plaene", "Pläne"], ["/de/beste", "Die besten Tools"], ["/de/tools", "Alle Tools"], ["/de/rechner/geschaeftskonto-pruefen", "Konto-Check"]],
     cols: [
       ["Ratgeber", [["/de/plaene", "Pläne für Ihre Situation"], ["/de/beste", "Alle Ratgeber"], ["/de/vergleich", "Vergleiche"], ["/de/alternativen", "Alternativen"], ["/de/fragen", "Fragen"]]],
-      ["Tools", [["/de/tools", "Alle Tools"], ["/de/tool-stack", "Tool-Stack finden"], ["/de/rechner", "Rechner"], ["/de/rechner/geschaeftskonto-pruefen", "Geschäftskonto-Check"], ["/de/ressourcen", "Ressourcen"]]],
+      ["Tools", [["/de/tools", "Alle Tools"], ["/de/tool-stack", "Tool-Stack finden"], ["/de/rechner", "Rechner"], ["/de/rechner/geschaeftskonto-pruefen", "Geschäftskonto-Check"], ["/de/geschaeftskonten", "Konten nach Land"], ["/de/ressourcen", "Ressourcen"]]],
       ["Unternehmen", [["/de/ueber-uns", "Über uns"], ["/de/kontakt", "Kontakt"], ["/de/methodik", "So bewerten wir"]]],
     ],
     legal: [["/de/nutzungsbedingungen", "Nutzungsbedingungen"], ["/de/datenschutz", "Datenschutz"], ["/de/cookies", "Cookies"], ["/de/affiliate-hinweis", "Affiliate-Hinweis"]],
