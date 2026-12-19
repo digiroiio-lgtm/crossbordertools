@@ -715,6 +715,31 @@ export const guides: Guide[] = [
     keyword: "registered agent service",
     reviewedAt: "2026-12-19",
   },
+  {
+    slug: "ai-presentation-makers",
+    title: "Best AI Presentation Makers for Business",
+    h1: "Best AI presentation makers for sales and pitch decks",
+    description: "Make sales, investor and distributor decks with AI: Miro, Gamma and Gixo compared. Free plans, PowerPoint and Word export, and verified prices.",
+    need: "ai",
+    useCases: ["ai-presentations"],
+    queryPattern: /presentation|pitch ?deck|sales deck|\bdecks?\b|slides|sunum|präsentation/i,
+    tools: ["miro", "gamma", "gixo"],
+    intro: "AI presentation makers turn a prompt or an existing file into a deck you can edit and share. Gamma creates presentations from a prompt and exports to PowerPoint, PDF and Google Slides, with paid plans from $9 a month billed annually. Gixo exports editable PowerPoint and Word files from $4 a seat a month, with a 14-day trial and no card needed. Miro puts slides, docs and diagrams on one canvas for teams planning together, from $8 per member a month billed yearly.",
+    query: "AI presentation maker for sales decks",
+    howToChoose: [
+      { title: "A finished deck, or a team workspace?", text: "Gamma and Gixo are built to produce a deck quickly from a prompt or a file. Miro suits teams that plan, draw diagrams and run workshops together, then present from the same board." },
+      { title: "Which file do you need to send?", text: "Gamma exports to PowerPoint, PDF, PNG and Google Slides, but not to Word. Gixo exports editable PowerPoint and Word files, which helps if clients or distributors want Office documents." },
+      { title: "Check the free plan's limits", text: "Gamma's free plan has 400 credits that don't refill and shows Gamma branding. Miro's free plan keeps only 3 boards editable, and AI on its Starter plan is limited to 25 credits per member a month." },
+    ],
+    faqs: [
+      { q: "Is there a free AI presentation maker?", a: "Gamma has a free plan with 400 one-time credits, and Miro has a free plan with 3 editable boards. Gixo offers a 14-day trial with no card instead of a free plan (checked December 2026)." },
+      { q: "Which AI presentation tool exports to PowerPoint?", a: "Gamma and Gixo both export to PowerPoint. Gixo also exports editable Word files; Gamma also exports to PDF and Google Slides but has no Word export." },
+      { q: "What is the cheapest AI presentation maker?", a: "Gixo starts at $4 a seat a month (Keystone) and $5 a month for its other products, with Folio from $9 a month. Gamma's paid plans start at $9 a month billed annually, and Miro Starter at $8 per member a month billed yearly." },
+    ],
+    categories: ["ai-tools", "productivity"],
+    keyword: "ai presentation maker",
+    reviewedAt: "2026-12-19",
+  },
 ];
 
 export const getGuide = (slug: string) => guides.find((g) => g.slug === slug);

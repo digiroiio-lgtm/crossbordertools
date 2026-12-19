@@ -528,6 +528,24 @@ export const guidesDe: GuideDe[] = [
       { q: "Ist der Registered Agent bei der LLC-Gründung enthalten?", a: "Oft im ersten Jahr. Der Starter-Tarif von doola enthält einen Registered Agent und eine US-Adresse, Stripe Atlas das erste Jahr, während der Gründungspreis von 99 $ bei Firstbase ihn nicht enthält: Der Registered Agent kostet dort 299 $ pro Jahr und Bundesstaat." },
     ],
   },
+  {
+    slug: "ki-praesentation-tools",
+    en: "ai-presentation-makers",
+    title: "Die besten KI-Tools für Präsentationen",
+    h1: "Die besten KI-Tools für Vertriebs- und Pitch-Präsentationen",
+    description: "Vertriebs-, Investoren- und Händlerpräsentationen mit KI: Miro, Gamma und Gixo im Vergleich. Gratis-Tarife, PowerPoint- und Word-Export, geprüfte Preise.",
+    intro: "KI-Präsentationstools machen aus einem Prompt oder einer vorhandenen Datei eine Präsentation, die Sie bearbeiten und teilen können. Gamma erstellt Präsentationen aus einem Prompt und exportiert nach PowerPoint, PDF und Google Slides, mit bezahlten Tarifen ab 9 $ pro Monat bei jährlicher Abrechnung. Gixo exportiert bearbeitbare PowerPoint- und Word-Dateien ab 4 $ pro Platz und Monat, mit 14 Tagen Test ohne Karte. Miro vereint Folien, Dokumente und Diagramme auf einer Fläche für Teams, die gemeinsam planen, ab 8 $ pro Mitglied und Monat bei jährlicher Abrechnung.",
+    howToChoose: [
+      { title: "Fertige Präsentation oder Team-Arbeitsfläche?", text: "Gamma und Gixo sind darauf ausgelegt, schnell eine Präsentation aus einem Prompt oder einer Datei zu erstellen. Miro passt zu Teams, die gemeinsam planen, Diagramme zeichnen und Workshops leiten und dann vom selben Board präsentieren." },
+      { title: "Welche Datei müssen Sie verschicken?", text: "Gamma exportiert nach PowerPoint, PDF, PNG und Google Slides, aber nicht nach Word. Gixo exportiert bearbeitbare PowerPoint- und Word-Dateien, hilfreich, wenn Kunden oder Händler Office-Dokumente wollen." },
+      { title: "Prüfen Sie die Limits des Gratis-Tarifs", text: "Der Gratis-Tarif von Gamma hat 400 Credits, die sich nicht erneuern, und zeigt Gamma-Branding. Im Gratis-Tarif von Miro bleiben nur 3 Boards bearbeitbar, und KI ist im Starter-Tarif auf 25 Credits pro Mitglied und Monat begrenzt." },
+    ],
+    faqs: [
+      { q: "Gibt es ein kostenloses KI-Präsentationstool?", a: "Gamma hat einen Gratis-Tarif mit 400 einmaligen Credits, und Miro einen Gratis-Tarif mit 3 bearbeitbaren Boards. Gixo bietet statt eines Gratis-Tarifs 14 Tage Test ohne Karte (geprüft im Dezember 2026)." },
+      { q: "Welches KI-Präsentationstool exportiert nach PowerPoint?", a: "Gamma und Gixo exportieren beide nach PowerPoint. Gixo exportiert zusätzlich bearbeitbare Word-Dateien; Gamma exportiert auch nach PDF und Google Slides, aber nicht nach Word." },
+      { q: "Was ist das günstigste KI-Präsentationstool?", a: "Gixo startet bei 4 $ pro Platz und Monat (Keystone) und 5 $ pro Monat für seine anderen Produkte, Folio ab 9 $ pro Monat. Die bezahlten Tarife von Gamma starten bei 9 $ pro Monat bei jährlicher Abrechnung, Miro Starter bei 8 $ pro Mitglied und Monat bei jährlicher Abrechnung." },
+    ],
+  },
 ];
 
 export const getGuideDe = (slug: string) => guidesDe.find((g) => g.slug === slug);

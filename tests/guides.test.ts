@@ -58,6 +58,7 @@ describe("buyer's guides", () => {
     expect(q("how to get paid by international clients")).toBe("receive-international-payments");
     expect(q("returns management for my online store")).toBe("ecommerce-returns-management");
     expect(q("registered agent for my US LLC")).toBe("registered-agent-services");
+    expect(q("AI presentation maker for sales decks")).toBe("ai-presentation-makers");
     expect(q("AI voice generator")).toBeUndefined();
   });
 
