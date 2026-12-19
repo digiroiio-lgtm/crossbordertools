@@ -210,6 +210,16 @@ export const categorySeo: Record<string, CategorySeo> = {
       { q: "Is there a free scheduling tool?", a: "Yes. Cal.com is free for individuals with unlimited booking links and calendars. Team features start at $12 per user a month billed yearly." },
     ],
   },
+  "screen-recording-demos": {
+    title: "Best Screen Recording & Product Demo Tools",
+    h1: "Best screen recording and product demo tools",
+    description: "Compare Tella, Cap, Supercut, Kite and CleanShot X: record your screen, edit product demos and share async video. Prices checked.",
+    intro: "Product demos, onboarding videos and quick async updates help you sell and support customers across time zones. Cap has a free plan, with Pro at $12 per user a month; Supercut Pro costs $15 per seat a month billed yearly; Tella starts at $16 per user a month billed annually. Kite has a free plan with watermarked exports, and CleanShot X is a Mac app from $35 one-time (checked December 2026).",
+    faqs: [
+      { q: "What is the best free Loom alternative?", a: "Cap is open source and has a free plan with 25 shareable links a month, up to 5 minutes each, and 4K export. Kite also has a free plan, but its exports carry a watermark." },
+      { q: "Which tool is best for product demo videos?", a: "Tella records in up to 4K and lets you edit by transcript, from $16 per user a month billed annually. Kite adds automatic zooms, 3D device mockups and AI voiceovers for Apple-style demos (official sites, December 2026)." },
+    ],
+  },
   "security-compliance": {
     title: "GDPR, Cookie Consent & Password Tools",
     h1: "Best compliance and security tools for small businesses",

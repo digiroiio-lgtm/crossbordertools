@@ -4127,7 +4127,540 @@ export const partnerTools: Tool[] = [
    "type": "Custom",
    "offer": "Optional referral fees for qualifying partner relationships"
   }
+ },
+{
+ "slug": "peec-ai",
+ "name": "Peec AI",
+ "category": "ai-search-visibility",
+ "network": "Dub",
+ "tagline": "Track how ChatGPT, Perplexity and Gemini mention your brand versus competitors.",
+ "description": "Peec AI tracks your brand's visibility, position, sentiment and share of voice in AI answers every day, benchmarks competitors and audits how AI crawlers read your site.",
+ "bestFor": [
+  "Marketing teams measuring AI search visibility",
+  "Brands benchmarking competitors in AI answers",
+  "Agencies reporting GEO results to clients"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://peec.ai",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "lastVerified": "2026-12-20",
+ "commission": {
+  "type": "RevShare",
+  "offer": "20% for 6 months"
  }
+},
+{
+ "slug": "ranked-ai",
+ "name": "Ranked AI",
+ "category": "ai-search-visibility",
+ "network": "Dub",
+ "tagline": "Managed AI SEO: content, backlinks and AI visibility tracking from $99 a month.",
+ "description": "Ranked AI combines SEO software with a managed service: weekly blog articles, backlinks and on-page optimisation done for you, plus rank and AI visibility tracking across ChatGPT, Claude, Gemini, Perplexity, Grok and Meta.",
+ "bestFor": [
+  "Local and niche businesses that want SEO done for them",
+  "Agencies needing white-label SEO and AI visibility reports",
+  "Small teams without an in-house SEO"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://www.ranked.ai",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "lastVerified": "2026-12-20",
+ "commission": {
+  "type": "RevShare",
+  "offer": "20% lifetime"
+ }
+},
+{
+ "slug": "comp-ai",
+ "name": "Comp AI",
+ "category": "security-compliance",
+ "network": "Dub",
+ "tagline": "AI compliance automation for SOC 2, ISO 27001, HIPAA and GDPR.",
+ "description": "Comp AI automates evidence collection, policies and a trust center to get startups compliant with SOC 2, ISO 27001, HIPAA, GDPR, PCI DSS and other frameworks; pricing is quoted per framework and company size.",
+ "bestFor": [
+  "Startups selling to enterprise customers that ask for SOC 2",
+  "Teams preparing for ISO 27001 or HIPAA",
+  "Founders who want a trust center for security reviews"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://trycomp.ai",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": [
+  "saas",
+  "agency",
+  "consulting",
+  "digital-products"
+ ],
+ "lastVerified": "2026-12-20",
+ "commission": {
+  "type": "RevShare",
+  "offer": "20% for 1 year"
+ }
+},
+{
+ "slug": "testimonial",
+ "name": "Testimonial",
+ "category": "marketing-automation",
+ "network": "Dub",
+ "tagline": "Collect video and text testimonials and show them on your site with no code.",
+ "description": "Testimonial collects video and text testimonials through a hosted form, imports reviews from social and review sites, and displays them with embeddable widgets such as a Wall of Love.",
+ "bestFor": [
+  "Founders adding social proof to landing pages",
+  "Course creators and agencies collecting video reviews",
+  "Teams showing customer reviews without a developer"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://testimonial.to",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "lastVerified": "2026-12-20",
+ "commission": {
+  "type": "RevShare",
+  "offer": "30% for 1 year"
+ }
+},
+{
+ "slug": "interact",
+ "name": "Interact",
+ "category": "marketing-automation",
+ "network": "Dub",
+ "tagline": "Lead-generation quizzes that segment visitors and send leads to your email tool.",
+ "description": "Interact builds quiz funnels that capture leads, recommend products and segment people by their answers, then sends them to your email software.",
+ "bestFor": [
+  "Coaches and creators growing an email list",
+  "E-commerce brands recommending products with a quiz",
+  "Marketers segmenting leads by answers"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://www.tryinteract.com",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "lastVerified": "2026-12-20",
+ "commission": {
+  "type": "CPA",
+  "offer": "$20 for the first sale"
+ }
+},
+{
+ "slug": "dub",
+ "name": "Dub",
+ "category": "marketing-automation",
+ "network": "Dub",
+ "tagline": "Short links, conversion tracking and affiliate programs in one platform.",
+ "description": "Dub combines branded short links, click-to-sale conversion tracking and a partner program platform, so SaaS companies can run affiliate and referral programs with payouts.",
+ "bestFor": [
+  "SaaS companies launching an affiliate or referral program",
+  "Marketers tracking links through to conversions",
+  "Teams running branded short links on custom domains"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://dub.co",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": [
+  "saas",
+  "digital-products",
+  "agency"
+ ],
+ "lastVerified": "2026-12-20",
+ "commission": {
+  "type": "RevShare",
+  "offer": "30% for 1 year"
+ }
+},
+{
+ "slug": "postiz",
+ "name": "Postiz",
+ "category": "seo-social",
+ "network": "Dub",
+ "tagline": "Open-source social media scheduler with AI, an API and an MCP server.",
+ "description": "Postiz schedules and cross-posts to around 30 social platforms including X, LinkedIn, Instagram, TikTok and YouTube, with analytics, an AI copilot and an MCP server so AI agents can post for you. It can also be self-hosted.",
+ "bestFor": [
+  "Small teams scheduling posts across many channels",
+  "Agencies managing client social accounts",
+  "Builders who want an API or MCP for social posting"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://postiz.com",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "lastVerified": "2026-12-20",
+ "commission": {
+  "type": "RevShare",
+  "offer": "30% lifetime"
+ }
+},
+{
+ "slug": "tella",
+ "name": "Tella",
+ "category": "screen-recording-demos",
+ "network": "Dub",
+ "tagline": "Record polished product demos and tutorials with built-in editing.",
+ "description": "Tella is a screen recorder for Mac and Windows to create product demos, tutorials and courses, with up to 4K recording, a timeline and transcript editor, and automatic silence and filler-word removal.",
+ "bestFor": [
+  "SaaS teams recording product demos",
+  "Founders making onboarding and sales videos",
+  "Creators recording tutorials and courses"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://www.tella.com",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "lastVerified": "2026-12-20",
+ "commission": {
+  "type": "RevShare",
+  "offer": "30% lifetime"
+ }
+},
+{
+ "slug": "kite",
+ "name": "Kite",
+ "category": "screen-recording-demos",
+ "network": "Dub",
+ "tagline": "Apple-style software demo videos with auto zooms, 3D mockups and AI voiceovers.",
+ "description": "Kite records your screen and turns it into polished software demo videos with automatic cursor-follow zooms, 3D device mockups, text scenes, callouts and AI voiceovers. It is a local-first Mac app, with Windows in beta.",
+ "bestFor": [
+  "Product marketers making launch videos",
+  "SaaS founders creating demo clips",
+  "Teams producing app store and website videos"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://kite.video",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "lastVerified": "2026-12-20",
+ "commission": {
+  "type": "RevShare",
+  "offer": "20% for 1 year"
+ }
+},
+{
+ "slug": "cap",
+ "name": "Cap",
+ "category": "screen-recording-demos",
+ "network": "Dub",
+ "tagline": "Open-source Loom alternative to record and share your screen in seconds.",
+ "description": "Cap is an open-source screen recorder for Mac, Windows and Linux that records, edits and shares videos with a link, with AI titles, summaries and transcriptions on Pro and a self-hosting option.",
+ "bestFor": [
+  "Remote teams replacing Loom",
+  "Founders sharing quick async video updates",
+  "Teams that want an open-source, self-hostable recorder"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://cap.so",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "lastVerified": "2026-12-20",
+ "commission": {
+  "type": "RevShare",
+  "offer": "40% for 1 year"
+ }
+},
+{
+ "slug": "supercut",
+ "name": "Supercut",
+ "category": "screen-recording-demos",
+ "network": "Dub",
+ "tagline": "Fast AI video messaging for teams, with free unlimited viewer seats.",
+ "description": "Supercut records your screen and camera and shares polished videos instantly, with layouts and branding, an AI assistant, auto chapters and summaries, and auto-edit and zooms.",
+ "bestFor": [
+  "Sales and success teams sending video messages",
+  "Remote teams replacing meetings with async video",
+  "Teams that need many free viewer seats"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://supercut.ai",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "lastVerified": "2026-12-20",
+ "commission": {
+  "type": "RevShare",
+  "offer": "20% for 1 year"
+ }
+},
+{
+ "slug": "cleanshot",
+ "name": "CleanShot X",
+ "category": "screen-recording-demos",
+ "network": "Dub",
+ "tagline": "Mac screenshots and screen recordings with annotation and instant cloud sharing.",
+ "description": "CleanShot X is a Mac app for screenshots and screen recording with annotation tools, a video editor with smart zooms, scrolling capture and one-click cloud sharing.",
+ "bestFor": [
+  "Mac users who share screenshots all day",
+  "Support and product teams documenting bugs",
+  "Designers and marketers creating visual guides"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://cleanshot.com",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "lastVerified": "2026-12-20",
+ "commission": {
+  "type": "RevShare",
+  "offer": "25% for 1 year"
+ }
+},
+{
+ "slug": "circleback",
+ "name": "Circleback",
+ "category": "productivity",
+ "network": "Dub",
+ "tagline": "AI meeting notes, action items and automations for online and in-person meetings.",
+ "description": "Circleback writes AI meeting notes and action items with speaker-labelled transcripts for online and in-person meetings, using a bot or a bot-free desktop app, and runs automations with your other tools.",
+ "bestFor": [
+  "Teams that want notes and action items from every meeting",
+  "Founders taking notes in in-person meetings",
+  "Teams automating follow-ups after calls"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://circleback.ai",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "lastVerified": "2026-12-20",
+ "commission": {
+  "type": "RevShare",
+  "offer": "30% for 6 months"
+ }
+},
+{
+ "slug": "krisp",
+ "name": "Krisp",
+ "category": "productivity",
+ "network": "Dub",
+ "tagline": "Noise cancellation, bot-free AI meeting notes and accent conversion.",
+ "description": "Krisp removes background noise in calls and adds a bot-free AI note-taker, recordings and AI accent conversion, with a mobile app and integrations.",
+ "bestFor": [
+  "Remote workers taking calls from noisy places",
+  "Teams wanting meeting notes without a bot",
+  "Call teams using accent conversion"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://krisp.ai",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "lastVerified": "2026-12-20",
+ "commission": {
+  "type": "RevShare",
+  "offer": "30% for 1 year"
+ }
+},
+{
+ "slug": "wispr-flow",
+ "name": "Wispr Flow",
+ "category": "productivity",
+ "network": "Dub",
+ "tagline": "Voice dictation in any app, on desktop and mobile, in 100+ languages.",
+ "description": "Wispr Flow turns speech into clean, formatted text in any app on Mac, Windows, Linux, iPhone, iPad and Android, with a personal dictionary, snippets and a notetaker for meetings and voice memos.",
+ "bestFor": [
+  "Founders who write a lot of email and messages",
+  "Multilingual teams dictating in 100+ languages",
+  "People who prefer speaking to typing"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://wisprflow.ai",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "lastVerified": "2026-12-20",
+ "commission": {
+  "type": "RevShare",
+  "offer": "Up to 50% for 1 year"
+ }
+},
+{
+ "slug": "superlist",
+ "name": "Superlist",
+ "category": "productivity",
+ "network": "Dub",
+ "tagline": "Tasks, notes and AI meeting notes for work and home in one app.",
+ "description": "Superlist is a task and notes app for teams and families, with shared lists, voice AI for adding tasks, AI meeting notes and email and Slack task summaries.",
+ "bestFor": [
+  "Small teams sharing task lists",
+  "Freelancers organising work and personal tasks",
+  "Teams wanting AI meeting notes in their to-do app"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://www.superlist.com",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "lastVerified": "2026-12-20",
+ "commission": {
+  "type": "RevShare",
+  "offer": "25% lifetime"
+ }
+},
+{
+ "slug": "jace",
+ "name": "Jace",
+ "category": "ai-tools",
+ "network": "Dub",
+ "tagline": "AI email assistant that drafts replies in your voice and organises your inbox.",
+ "description": "Jace drafts replies in your voice, auto-labels and organises email, schedules meetings and lets you chat with your email history.",
+ "bestFor": [
+  "Founders handling a heavy inbox",
+  "Busy professionals who want drafts ready to send",
+  "Teams managing several inboxes"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://jace.ai",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "lastVerified": "2026-12-20",
+ "commission": {
+  "type": "RevShare",
+  "offer": "50% for 1 year"
+ }
+},
+{
+ "slug": "demi-ai",
+ "name": "Demi",
+ "category": "ai-tools",
+ "network": "Dub",
+ "tagline": "Mac AI assistant that drafts replies, chases follow-ups and preps meetings.",
+ "description": "Demi is a Mac AI assistant that drafts email replies in your voice, captures meeting notes and updates your CRM, tracks follow-ups and turns repeated tasks into routines. Nothing is sent until you approve it.",
+ "bestFor": [
+  "Founders and sales reps juggling follow-ups",
+  "Teams using Gmail and HubSpot",
+  "Busy professionals on a Mac"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://demi.ai",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "lastVerified": "2026-12-20",
+ "commission": {
+  "type": "CPA",
+  "offer": "$50 for the first sale"
+ }
+},
+{
+ "slug": "chipp",
+ "name": "Chipp",
+ "category": "website-no-code",
+ "network": "Dub",
+ "tagline": "Build AI agents, apps and websites in plain words, with HIPAA on higher plans.",
+ "description": "Chipp lets you build AI agents, voice agents, chatbots, apps, websites and internal tools by describing them in plain words, with custom domains, team workspaces and HIPAA support on Studio Pro.",
+ "bestFor": [
+  "Agencies building AI agents for clients",
+  "Small businesses creating chatbots and internal tools",
+  "Healthcare teams that need HIPAA support"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://chipp.ai",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "lastVerified": "2026-12-20",
+ "commission": {
+  "type": "RevShare",
+  "offer": "20% for 1 year"
+ }
+},
+{
+ "slug": "dex",
+ "name": "Dex",
+ "category": "crm-sales",
+ "network": "Dub",
+ "tagline": "Personal CRM that syncs LinkedIn and keeps your network in one place.",
+ "description": "Dex is a personal CRM that brings your contacts, LinkedIn connections, notes and timelines into one place so you can keep up with your professional network.",
+ "bestFor": [
+  "Founders and consultants managing a large network",
+  "Investors and advisors tracking relationships",
+  "Freelancers who win work through referrals"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://getdex.com",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": [
+  "consulting",
+  "freelancing",
+  "agency"
+ ],
+ "lastVerified": "2026-12-20",
+ "commission": {
+  "type": "CPA",
+  "offer": "$40 for the first sale"
+ }
+}
 ];
 
 export const partnerProfiles: Record<string, ToolProfile> = {
@@ -12280,6 +12813,942 @@ export const partnerProfiles: Record<string, ToolProfile> = {
     "https://www.hibob.com/platform/payroll/us/",
     "https://www.hibob.com/platform/payroll/uk/",
     "https://www.hibob.com/partner/"
+   ]
+  }
+ },
+ "peec-ai": {
+  "useCases": [
+   "seo",
+   "competitor-intel",
+   "web-analytics"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 95,
+   "note": "Starter $95/month (50 prompts, 3 AI models, 1 country), Pro $245/month (150 prompts, 3 countries), Advanced $495/month (350 prompts, 5 projects); Enterprise custom. Annual billing 15% off"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "looker-studio"
+  ],
+  "benefits": [
+   "Daily tracking of visibility, position, sentiment and share of voice against competitors.",
+   "Unlimited users on every plan.",
+   "Crawlability audit and AI referral tracking included on all plans."
+  ],
+  "limitations": [
+   "No free trial mentioned on the pricing page.",
+   "Starter covers only 1 country and 50 prompts.",
+   "API access and all models are Enterprise only."
+  ],
+  "ctaLabel": "See Peec AI Plans",
+  "complements": [
+   "alli-ai",
+   "babylovegrowth"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-20",
+   "sources": [
+    "https://peec.ai/pricing"
+   ]
+  }
+ },
+ "ranked-ai": {
+  "useCases": [
+   "seo",
+   "web-analytics"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 99,
+   "note": "Standard $99/month (25 target keywords, 1 article a week), Plus $198/month (50 keywords, 2 articles a week), Enterprise $349/month (100 keywords, 4 articles a week); 7-day free trial, month to month"
+  },
+  "ease": 5,
+  "scalability": 3,
+  "support": 4,
+  "integrations": [
+   "google-search-console",
+   "google-analytics",
+   "google-business-profile"
+  ],
+  "benefits": [
+   "Articles, backlinks and on-page fixes are implemented for you.",
+   "Tracks AI visibility across ChatGPT, Claude, Gemini, Perplexity, Grok and Meta.",
+   "White-label dashboard and reports for agencies."
+  ],
+  "limitations": [
+   "Article volume and backlinks are capped by plan.",
+   "Yearly prices are not shown on the pricing page.",
+   "A managed service gives you less direct control than DIY SEO software."
+  ],
+  "ctaLabel": "Try Ranked AI Free",
+  "complements": [
+   "peec-ai",
+   "semrush"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-20",
+   "sources": [
+    "https://www.ranked.ai/pricing"
+   ]
+  }
+ },
+ "comp-ai": {
+  "useCases": [
+   "compliance"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "quote",
+   "note": "Custom quote based on frameworks, company size and timeline, given on a 20-minute call; frameworks include SOC 2, ISO 27001, HIPAA, GDPR, PCI DSS and ISO 42001"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [],
+  "benefits": [
+   "Covers SOC 2, ISO 27001, HIPAA, GDPR, PCI DSS, ISO 42001 and more.",
+   "Automated evidence collection by connecting your stack.",
+   "Includes a trust center to share your security posture."
+  ],
+  "limitations": [
+   "No public prices; you need a sales call for a quote.",
+   "Whether the audit itself is included depends on the quote.",
+   "No free trial mentioned."
+  ],
+  "ctaLabel": "Get a Comp AI Quote",
+  "complements": [
+   "papermark",
+   "1password"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-20",
+   "sources": [
+    "https://trycomp.ai/pricing"
+   ]
+  }
+ },
+ "testimonial": {
+  "useCases": [
+   "reviews"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 0,
+   "note": "Free plan (2 video and 10 text testimonials); Starter $25/month or $300/year; Ultimate $50/month per space or $600/year; Ultimate + $95/month per space; 7-day free trial on paid plans"
+  },
+  "ease": 5,
+  "scalability": 3,
+  "support": 4,
+  "integrations": [
+   "zapier"
+  ],
+  "benefits": [
+   "Free forever plan with a public testimonial page and Wall of Love widget.",
+   "Imports reviews from X, LinkedIn and review sites.",
+   "Ultimate adds unlimited video testimonials, Google rich snippets and an API."
+  ],
+  "limitations": [
+   "Free and Starter allow only 2 video testimonials in total.",
+   "Ultimate is priced per space.",
+   "Brand Monitor and automated invitations need Ultimate or higher."
+  ],
+  "ctaLabel": "Start Free with Testimonial",
+  "complements": [
+   "truereview",
+   "framer"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-20",
+   "sources": [
+    "https://testimonial.to/pricing"
+   ]
+  }
+ },
+ "interact": {
+  "useCases": [
+   "lead-quizzes",
+   "email-marketing"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 0,
+   "note": "Free plan (100 completions a month); Lite $27/month, Growth $53/month, Pro $125/month, all billed annually; 7-day free trial on paid plans"
+  },
+  "ease": 5,
+  "scalability": 3,
+  "support": 4,
+  "integrations": [
+   "mailchimp",
+   "klaviyo",
+   "hubspot"
+  ],
+  "benefits": [
+   "Free forever plan to launch a lead magnet quiz.",
+   "Paid plans connect your email software and segment leads.",
+   "Growth removes Interact branding (fully white-labelled)."
+  ],
+  "limitations": [
+   "Free plan is capped at 100 completions a month.",
+   "Lead limits rise with each plan (500, 2,000, 8,000 email leads a month).",
+   "Listed paid prices are billed annually."
+  ],
+  "ctaLabel": "Make a Free Quiz",
+  "complements": [
+   "pointerpro",
+   "privy"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-20",
+   "sources": [
+    "https://www.tryinteract.com/plans/"
+   ]
+  }
+ },
+ "dub": {
+  "useCases": [
+   "referral-programs",
+   "web-analytics"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 90,
+   "note": "Business $90/month (10K new links, 250K tracked events, 500 partners), Advanced $300/month (unlimited partners), Enterprise custom; 14-day trial; yearly 10% off; 5% payout fee (3% on Enterprise)"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "stripe",
+   "shopify",
+   "zapier"
+  ],
+  "benefits": [
+   "Links, conversion tracking and partner payouts in one tool.",
+   "REST API, MCP server and real-time webhooks on every plan.",
+   "Advanced adds an embedded referral dashboard and email campaigns."
+  ],
+  "limitations": [
+   "No free plan on the pricing page.",
+   "Partner payouts carry a 5% fee below Enterprise.",
+   "Marketplace listing and Partner Network access are Enterprise only."
+  ],
+  "ctaLabel": "Start a Dub Trial",
+  "complements": [
+   "reditus"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-20",
+   "sources": [
+    "https://dub.co/pricing"
+   ]
+  }
+ },
+ "postiz": {
+  "useCases": [
+   "social-media"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 23,
+   "note": "Standard $29/month ($23 billed yearly, 5 channels), Team $39 ($31, 10 channels), Pro $49 ($39, 30 channels), Ultimate $99 ($79, 100 channels); 7-day free trial; open source and self-hostable"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 3,
+  "integrations": [
+   "mcp",
+   "zapier"
+  ],
+  "benefits": [
+   "Unlimited posts on every plan.",
+   "MCP server, CLI and API included on all plans.",
+   "Open source, with a self-hosted option."
+  ],
+  "limitations": [
+   "Standard has no team members.",
+   "AI image and video allowances depend on the plan.",
+   "New agent features reach the hosted version before self-hosted."
+  ],
+  "ctaLabel": "Try Postiz Free",
+  "complements": [
+   "buffer",
+   "hootsuite"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-20",
+   "sources": [
+    "https://postiz.com/pricing"
+   ]
+  }
+ },
+ "tella": {
+  "useCases": [
+   "product-demos"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 16,
+   "note": "Pro $16 per user/month and Premium $24 per user/month, billed annually; Enterprise custom; 7-day free trial"
+  },
+  "ease": 5,
+  "scalability": 3,
+  "support": 4,
+  "integrations": [],
+  "benefits": [
+   "Records up to 4K with clips up to 6 hours.",
+   "Edit by transcript and remove silences and filler words automatically.",
+   "Pro exports in 4K; Premium adds 60 FPS export."
+  ],
+  "limitations": [
+   "No free plan, only a 7-day trial.",
+   "Listed prices are billed annually.",
+   "AI features run on monthly credits."
+  ],
+  "ctaLabel": "Try Tella Free",
+  "complements": [
+   "guideflow",
+   "kite"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-20",
+   "sources": [
+    "https://www.tella.com/pricing"
+   ]
+  }
+ },
+ "kite": {
+  "useCases": [
+   "product-demos"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 0,
+   "note": "Free plan with unlimited exports (watermarked); Pro removes watermarks; Team is billed yearly per seat with a 3-seat minimum; Enterprise custom"
+  },
+  "ease": 4,
+  "scalability": 3,
+  "support": 3,
+  "integrations": [],
+  "benefits": [
+   "Free plan includes all major features and unlimited exports.",
+   "Auto cursor follow, zooms and 3D device mockups for polished demos.",
+   "AI voiceovers built in (10k characters a month on Pro)."
+  ],
+  "limitations": [
+   "Free exports carry a watermark.",
+   "Mac first; Windows is in beta.",
+   "Paid plan prices were not shown in the pricing page text."
+  ],
+  "ctaLabel": "Try Kite Free",
+  "complements": [
+   "tella",
+   "guideflow"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "partial",
+   "integrations": "partial",
+   "checkedAt": "2026-12-20",
+   "sources": [
+    "https://kite.video/pricing"
+   ]
+  }
+ },
+ "cap": {
+  "useCases": [
+   "product-demos"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 0,
+   "note": "Free plan (25 shareable links a month, up to 5 minutes each); Desktop License $29/year or $58 lifetime; Cap Pro $12 per user/month or $8.16 billed annually"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 3,
+  "integrations": [
+   "google-drive"
+  ],
+  "benefits": [
+   "Free forever plan with 4K 60fps export.",
+   "Open source with a self-hosting option.",
+   "Pro adds unlimited links, cloud storage, AI summaries and viewer analytics."
+  ],
+  "limitations": [
+   "Free plan is for personal use and 25 links a month.",
+   "SSO and SCIM are paid add-ons.",
+   "The Desktop License keeps the 25-links-a-month cloud limit."
+  ],
+  "ctaLabel": "Try Cap Free",
+  "complements": [
+   "tella",
+   "supercut"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-20",
+   "sources": [
+    "https://cap.so/pricing"
+   ]
+  }
+ },
+ "supercut": {
+  "useCases": [
+   "product-demos"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 15,
+   "note": "Pro $15 per seat/month billed yearly; Enterprise custom, billed yearly; viewer seats are free; 14-day free trial, no card needed"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 3,
+  "integrations": [
+   "mcp"
+  ],
+  "benefits": [
+   "Viewer seats are always free.",
+   "Auto chapters, summaries and auto-edit with zooms.",
+   "Unlimited videos up to 1 hour each on Pro."
+  ],
+  "limitations": [
+   "Pro is billed yearly.",
+   "SSO, SCIM and PII detection are Enterprise only.",
+   "Videos are capped at 1 hour each."
+  ],
+  "ctaLabel": "Try Supercut Free",
+  "complements": [
+   "cap",
+   "tella"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-20",
+   "sources": [
+    "https://supercut.ai/pricing"
+   ]
+  }
+ },
+ "cleanshot": {
+  "useCases": [
+   "product-demos"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "no-monthly-fee",
+   "note": "CleanShot Basic $35 one-time (1 year of updates, 1 GB cloud; optional renewal $19/year); CleanShot Pro $10 per user/month billed annually (unlimited cloud, team features); 30-day money-back guarantee"
+  },
+  "ease": 5,
+  "scalability": 3,
+  "support": 3,
+  "integrations": [],
+  "benefits": [
+   "One-time purchase option instead of a subscription.",
+   "Annotation, scrolling capture and smart-zoom video editor.",
+   "Pro adds unlimited cloud storage, custom domain and SSO."
+  ],
+  "limitations": [
+   "Mac only (macOS 13 or newer); no Windows version planned.",
+   "No free trial (30-day money-back guarantee instead).",
+   "Basic includes only 1 GB of cloud storage."
+  ],
+  "ctaLabel": "Get CleanShot X",
+  "complements": [
+   "cap",
+   "supercut"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-20",
+   "sources": [
+    "https://cleanshot.com/pricing"
+   ]
+  }
+ },
+ "circleback": {
+  "useCases": [
+   "meeting-notes"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 0,
+   "note": "Free plan (30-day history); Pro $15, Business $25 and Enterprise $35 per user/month (prices shown for yearly billing)"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "hubspot",
+   "salesforce",
+   "notion",
+   "slack"
+  ],
+  "benefits": [
+   "Free plan with AI notes, action items and transcripts.",
+   "Bot or bot-free desktop app for online meetings, mobile app for in-person.",
+   "Pro adds unlimited history and automations with all integrations."
+  ],
+  "limitations": [
+   "Free plan keeps meetings for 30 days only.",
+   "Monthly-billing prices are not shown on the pricing page.",
+   "SSO and HIPAA are Enterprise only."
+  ],
+  "ctaLabel": "Try Circleback Free",
+  "complements": [
+   "granola",
+   "krisp"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-20",
+   "sources": [
+    "https://circleback.ai/pricing"
+   ]
+  }
+ },
+ "krisp": {
+  "useCases": [
+   "meeting-notes",
+   "calling"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 8,
+   "note": "Core $16/user/month or $8 billed annually; Advanced $30/user/month or $15 annually; Enterprise custom; 7-day free trial, no card required"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "salesforce",
+   "hubspot"
+  ],
+  "benefits": [
+   "Unlimited noise cancellation and bot-free AI note-taker on Core.",
+   "AI accent conversion (1 hour a day on Core, 4 hours on Advanced).",
+   "Annual billing halves the monthly price."
+  ],
+  "limitations": [
+   "No ongoing free plan, only a 7-day trial.",
+   "SSO, SCIM and Salesforce integration need Advanced.",
+   "Storage is capped at 10 GB on Core."
+  ],
+  "ctaLabel": "Try Krisp Free",
+  "complements": [
+   "circleback",
+   "granola"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-20",
+   "sources": [
+    "https://krisp.ai/pricing/"
+   ]
+  }
+ },
+ "wispr-flow": {
+  "useCases": [
+   "text-snippets",
+   "meeting-notes"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 0,
+   "note": "Free plan with a weekly dictation allowance; Pro $15/person/month or $12 billed annually; Growth from $23/seat/month; Enterprise custom"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 3,
+  "integrations": [
+   "mcp"
+  ],
+  "benefits": [
+   "Works in any app on desktop and mobile.",
+   "Supports 100+ languages.",
+   "Personal dictionary and snippets for repeated text."
+  ],
+  "limitations": [
+   "Free plan has a limited weekly word allowance.",
+   "SSO needs Growth or Enterprise.",
+   "The notetaker is not yet on Android."
+  ],
+  "ctaLabel": "Try Wispr Flow Free",
+  "complements": [
+   "superhuman",
+   "textexpander"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-20",
+   "sources": [
+    "https://wisprflow.ai/pricing"
+   ]
+  }
+ },
+ "superlist": {
+  "useCases": [
+   "project-management",
+   "meeting-notes"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 0,
+   "note": "Free plan (up to 5 lists); Basic $5 per person/month billed annually ($59/year); Super $17 per person/month billed annually ($199/year)"
+  },
+  "ease": 5,
+  "scalability": 3,
+  "support": 3,
+  "integrations": [
+   "slack",
+   "gmail"
+  ],
+  "benefits": [
+   "Free plan with unlimited tasks and notes.",
+   "Basic unlocks unlimited lists and team members.",
+   "Super adds unlimited AI meeting notes and AI chat."
+  ],
+  "limitations": [
+   "Free plan is limited to 5 lists.",
+   "Monthly-billing prices are not shown on the pricing page.",
+   "Not built for complex project management."
+  ],
+  "ctaLabel": "Try Superlist Free",
+  "complements": [
+   "clickup",
+   "granola"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-20",
+   "sources": [
+    "https://www.superlist.com/pricing"
+   ]
+  }
+ },
+ "jace": {
+  "useCases": [
+   "ai-agents",
+   "ai-general"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 20,
+   "note": "Plus $25/month or $20 billed yearly (10,000 credits, 2 inboxes); Pro $50/month or $40 billed yearly (8 inboxes); 7-day free trial (card required)"
+  },
+  "ease": 5,
+  "scalability": 3,
+  "support": 4,
+  "integrations": [
+   "mcp"
+  ],
+  "benefits": [
+   "Drafts are waiting in your inbox, written in your voice.",
+   "Auto-labels and organises email.",
+   "Chat with up to 3 years of email history on Pro."
+  ],
+  "limitations": [
+   "Usage runs on monthly credits.",
+   "A card is required for the free trial.",
+   "Plus connects only 2 inboxes."
+  ],
+  "ctaLabel": "Try Jace Free",
+  "complements": [
+   "fyxer",
+   "superhuman"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-20",
+   "sources": [
+    "https://jace.ai/pricing"
+   ]
+  }
+ },
+ "demi-ai": {
+  "useCases": [
+   "ai-agents",
+   "meeting-notes"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 0,
+   "note": "Free plan (up to $50 in credits); Individual $25/month (5,000 credits a month); Team on request"
+  },
+  "ease": 4,
+  "scalability": 3,
+  "support": 3,
+  "integrations": [
+   "gmail",
+   "google-calendar",
+   "hubspot"
+  ],
+  "benefits": [
+   "Free plan with no credit card required.",
+   "Drafts replies in your voice and waits for your approval.",
+   "Captures meeting notes and updates your CRM."
+  ],
+  "limitations": [
+   "Mac app.",
+   "Usage runs on credits.",
+   "Team pricing is not public."
+  ],
+  "ctaLabel": "Try Demi Free",
+  "complements": [
+   "jace",
+   "fyxer"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-20",
+   "sources": [
+    "https://demi.ai"
+   ]
+  }
+ },
+ "chipp": {
+  "useCases": [
+   "website",
+   "chatbot",
+   "ai-agents"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 0,
+   "note": "Free plan (3 apps, $5 one-time AI usage); Studio $99/month ($30 AI usage); Studio Pro $299/month ($100 AI usage, HIPAA); Enterprise custom"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 3,
+  "integrations": [],
+  "benefits": [
+   "Builds agents, chatbots, apps and websites from plain-language prompts.",
+   "Studio adds unlimited apps and team members plus 20 custom domains.",
+   "HIPAA support with a BAA on Studio Pro and Enterprise."
+  ],
+  "limitations": [
+   "Free plan allows only 3 apps and no custom domains.",
+   "AI usage beyond the included amount costs extra.",
+   "Studio starts at $99 a month."
+  ],
+  "ctaLabel": "Start Free on Chipp",
+  "complements": [
+   "lovable",
+   "chatbase"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-20",
+   "sources": [
+    "https://chipp.ai/pricing"
+   ]
+  }
+ },
+ "dex": {
+  "useCases": [
+   "sales-crm"
+  ],
+  "companySizes": [
+   "solo",
+   "small"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 12,
+   "note": "Premium $12/month (2,500 LinkedIn connections), Professional $20/month (9,000), Team $39/seat/month billed annually; 7-day free trial (14 days on Team)"
+  },
+  "ease": 5,
+  "scalability": 2,
+  "support": 3,
+  "integrations": [
+   "linkedin"
+  ],
+  "benefits": [
+   "Syncs LinkedIn connections into your contact list.",
+   "Notes and timelines for every relationship.",
+   "Team plan shares a network across colleagues."
+  ],
+  "limitations": [
+   "Not a sales pipeline CRM for deals.",
+   "LinkedIn sync is capped by plan.",
+   "Team plan is billed annually."
+  ],
+  "ctaLabel": "Try Dex Free",
+  "complements": [
+   "copper",
+   "pipedrive"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-20",
+   "sources": [
+    "https://getdex.com/pricing"
    ]
   }
  }

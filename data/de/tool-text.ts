@@ -6,6 +6,106 @@
 export interface ToolTextDe { tagline: string; bestFor: string[]; benefits: string[]; limitations: string[]; ctaLabel: string; price?: string }
 
 export const toolTextDe: Record<string, ToolTextDe> = {
+ "interact": {
+  "tagline": "Lead-Quizze, die Besucher segmentieren und an Ihr E-Mail-Tool senden.",
+  "bestFor": [
+   "Coaches und Creator, die eine E-Mail-Liste aufbauen",
+   "E-Commerce-Marken, die per Quiz Produkte empfehlen",
+   "Marketer, die Leads nach Antworten segmentieren"
+  ],
+  "benefits": [
+   "Dauerhaft kostenloser Tarif für ein Lead-Magnet-Quiz",
+   "Bezahltarife verbinden Ihre E-Mail-Software und segmentieren Leads",
+   "Growth entfernt das Interact-Branding (vollständig White Label)"
+  ],
+  "limitations": [
+   "Der kostenlose Tarif ist auf 100 Abschlüsse pro Monat begrenzt",
+   "Die Lead-Limits steigen mit jedem Tarif (500, 2.000, 8.000 E-Mail-Leads pro Monat)",
+   "Die genannten Preise gelten bei jährlicher Abrechnung"
+  ],
+  "ctaLabel": "Kostenloses Quiz erstellen",
+  "price": "Kostenloser Tarif (100 Abschlüsse pro Monat); Lite 27 $/Monat, Growth 53 $/Monat, Pro 125 $/Monat, jeweils jährliche Abrechnung; 7 Tage kostenlos testen"
+ },
+ "postiz": {
+  "tagline": "Open-Source-Planer für Social Media mit KI, API und MCP-Server.",
+  "bestFor": [
+   "Kleine Teams, die auf vielen Kanälen posten",
+   "Agenturen mit Social-Media-Konten von Kunden",
+   "Entwickler, die per API oder MCP posten möchten"
+  ],
+  "benefits": [
+   "Unbegrenzte Beiträge in jedem Tarif",
+   "MCP-Server, CLI und API in allen Tarifen enthalten",
+   "Open Source, auch selbst hostbar"
+  ],
+  "limitations": [
+   "Standard enthält keine Teammitglieder",
+   "KI-Bilder und -Videos hängen vom Tarif ab",
+   "Neue Agent-Funktionen erscheinen zuerst in der gehosteten Version"
+  ],
+  "ctaLabel": "Postiz kostenlos testen",
+  "price": "Standard 29 $/Monat (23 $ bei jährlicher Abrechnung, 5 Kanäle), Team 39 $ (31 $, 10 Kanäle), Pro 49 $ (39 $, 30 Kanäle), Ultimate 99 $ (79 $, 100 Kanäle); 7 Tage kostenlos testen"
+ },
+ "peec-ai": {
+  "tagline": "Verfolgt, wie ChatGPT, Perplexity und Gemini Ihre Marke im Vergleich zu Wettbewerbern nennen.",
+  "bestFor": [
+   "Marketingteams, die ihre Sichtbarkeit in KI-Suchen messen",
+   "Marken, die sich in KI-Antworten mit Wettbewerbern vergleichen",
+   "Agenturen, die GEO-Ergebnisse an Kunden berichten"
+  ],
+  "benefits": [
+   "Tägliches Tracking von Sichtbarkeit, Position, Stimmung und Share of Voice gegenüber Wettbewerbern",
+   "Unbegrenzte Nutzer in jedem Tarif",
+   "Crawlability-Audit und KI-Referral-Tracking in allen Tarifen"
+  ],
+  "limitations": [
+   "Auf der Preisseite wird keine kostenlose Testphase genannt",
+   "Starter deckt nur 1 Land und 50 Prompts ab",
+   "API-Zugang und alle Modelle nur bei Enterprise"
+  ],
+  "ctaLabel": "Peec-AI-Tarife ansehen",
+  "price": "Starter 95 $/Monat (50 Prompts, 3 KI-Modelle, 1 Land), Pro 245 $/Monat (150 Prompts, 3 Länder), Advanced 495 $/Monat (350 Prompts, 5 Projekte); Enterprise individuell; 15 % Rabatt bei jährlicher Abrechnung"
+ },
+ "ranked-ai": {
+  "tagline": "Betreutes KI-SEO: Inhalte, Backlinks und KI-Sichtbarkeit ab 99 $ pro Monat.",
+  "bestFor": [
+   "Lokale und Nischenunternehmen, die SEO auslagern möchten",
+   "Agenturen, die White-Label-Berichte zu SEO und KI-Sichtbarkeit brauchen",
+   "Kleine Teams ohne eigenen SEO-Experten"
+  ],
+  "benefits": [
+   "Artikel, Backlinks und On-Page-Optimierung werden für Sie umgesetzt",
+   "Misst die KI-Sichtbarkeit in ChatGPT, Claude, Gemini, Perplexity, Grok und Meta",
+   "White-Label-Dashboard und Berichte für Agenturen"
+  ],
+  "limitations": [
+   "Anzahl der Artikel und Backlinks ist je nach Tarif begrenzt",
+   "Jahrespreise stehen nicht auf der Preisseite",
+   "Als betreuter Service haben Sie weniger direkte Kontrolle als mit SEO-Software zum Selbermachen"
+  ],
+  "ctaLabel": "Ranked AI kostenlos testen",
+  "price": "Standard 99 $/Monat (25 Ziel-Keywords, 1 Artikel pro Woche), Plus 198 $/Monat (50 Keywords, 2 Artikel pro Woche), Enterprise 349 $/Monat (100 Keywords, 4 Artikel pro Woche); 7 Tage kostenlos testen, monatlich kündbar"
+ },
+ "chipp": {
+  "tagline": "KI-Agenten, Apps und Websites in natürlicher Sprache bauen, mit HIPAA in höheren Tarifen.",
+  "bestFor": [
+   "Agenturen, die KI-Agenten für Kunden bauen",
+   "Kleine Unternehmen mit Chatbots und internen Tools",
+   "Gesundheitsteams, die HIPAA-Unterstützung brauchen"
+  ],
+  "benefits": [
+   "Erstellt Agenten, Chatbots, Apps und Websites aus Beschreibungen in natürlicher Sprache",
+   "Studio bietet unbegrenzte Apps und Teammitglieder sowie 20 eigene Domains",
+   "HIPAA-Unterstützung mit BAA in Studio Pro und Enterprise"
+  ],
+  "limitations": [
+   "Der kostenlose Tarif erlaubt nur 3 Apps und keine eigenen Domains",
+   "KI-Nutzung über das enthaltene Kontingent kostet extra",
+   "Studio startet bei 99 $ pro Monat"
+  ],
+  "ctaLabel": "Kostenlos mit Chipp starten",
+  "price": "Kostenloser Tarif (3 Apps, einmalig 5 $ KI-Nutzung); Studio 99 $/Monat (30 $ KI-Nutzung); Studio Pro 299 $/Monat (100 $ KI-Nutzung, HIPAA); Enterprise individuell"
+ },
  "1password": {
   "tagline": "Passwort-Manager für Teams.",
   "bestFor": [

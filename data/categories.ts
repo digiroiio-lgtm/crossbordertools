@@ -28,6 +28,7 @@ export const categories: Category[] = [
   { slug: "customer-support", name: "Customer Support", priority: "P1", description: "Live chat, helpdesk and support inboxes." },
   { slug: "business-phone", name: "Business Phone & Virtual Numbers", priority: "P1", description: "Cloud phone systems and local virtual numbers for teams at home and abroad." },
   { slug: "productivity", name: "Productivity", priority: "P1", description: "Project management, whiteboards and automation." },
+  { slug: "screen-recording-demos", name: "Screen Recording & Product Demos", priority: "P2", description: "Record your screen, edit product demos and share async video without a video team." },
   { slug: "employee-monitoring", name: "Employee Monitoring & Workforce Analytics", priority: "P1", description: "Time tracking, activity insights and workload analytics for remote and hybrid teams." },
   { slug: "security-compliance", name: "Cybersecurity & Compliance", priority: "P2", description: "Password management, SOC 2 and compliance automation." },
   { slug: "business-travel", name: "Business Travel", priority: "P2", description: "Corporate travel, rides and global connectivity." },

@@ -401,6 +401,19 @@ export const categoriesDe: CategoryDe[] = [
     ],
   },
   {
+    slug: "bildschirmaufnahme-produktdemos",
+    en: "screen-recording-demos",
+    name: "Bildschirmaufnahme & Produktdemos",
+    title: "Die besten Tools für Bildschirmaufnahmen",
+    h1: "Die besten Tools für Bildschirmaufnahmen und Produktdemos",
+    description: "Tella, Cap, Supercut, Kite und CleanShot X im Vergleich: Bildschirm aufnehmen, Produktdemos schneiden und Videos asynchron teilen. Geprüfte Preise.",
+    intro: "Produktdemos, Onboarding-Videos und kurze asynchrone Updates helfen Ihnen, Kunden über Zeitzonen hinweg zu gewinnen und zu betreuen. Cap hat einen kostenlosen Tarif, Pro kostet 12 $ pro Nutzer und Monat; Supercut Pro kostet 15 $ pro Platz und Monat bei jährlicher Abrechnung; Tella startet bei 16 $ pro Nutzer und Monat bei jährlicher Abrechnung. Kite hat einen kostenlosen Tarif mit Wasserzeichen in den Exporten, und CleanShot X ist eine Mac-App ab einmalig 35 $ (geprüft im Dezember 2026).",
+    faqs: [
+      { q: "Was ist die beste kostenlose Loom-Alternative?", a: "Cap ist Open Source und hat einen kostenlosen Tarif mit 25 teilbaren Links pro Monat, je bis zu 5 Minuten, und 4K-Export. Auch Kite hat einen kostenlosen Tarif, die Exporte tragen aber ein Wasserzeichen." },
+      { q: "Welches Tool eignet sich am besten für Produktdemo-Videos?", a: "Tella nimmt in bis zu 4K auf und lässt Sie über das Transkript schneiden, ab 16 $ pro Nutzer und Monat bei jährlicher Abrechnung. Kite ergänzt automatische Zooms, 3D-Geräte-Mockups und KI-Voiceovers für Demos im Apple-Stil (offizielle Websites, Dezember 2026)." },
+    ],
+  },
+  {
     slug: "mitarbeiter-monitoring",
     en: "employee-monitoring",
     name: "Mitarbeiter-Monitoring & Workforce Analytics",

@@ -128,7 +128,32 @@ Apply in this order once approved (commission as shown in the Dub marketplace).
 | 23 | ScaledMail | scaledmail | 10% for 1 yr | cold-email-deliverability |
 | 24 | Kick | kick | 10% for 1 yr | accounting-tax |
 
-Candidates not on the site yet (for planned categories): **Peec AI** (AI search visibility / GEO), **Testimonial** (reviews & social proof). Research from official pages before adding.
+**Added to the site on 2026-12-20** (researched from official pricing pages, `network: "Dub"`, not applied yet):
+
+| Program | Slug | Category | Commission |
+|---|---|---|---|
+| Peec AI | peec-ai | ai-search-visibility | 20% for 6 mo |
+| Ranked AI | ranked-ai | ai-search-visibility | 20% lifetime |
+| Comp AI | comp-ai | security-compliance | 20% for 1 yr |
+| Testimonial | testimonial | marketing-automation | 30% for 1 yr |
+| Interact | interact | marketing-automation | $20 first sale |
+| Dub | dub | marketing-automation | 30% for 1 yr |
+| Postiz | postiz | seo-social | 30% lifetime |
+| Tella | tella | screen-recording-demos (new) | 30% lifetime |
+| Kite | kite | screen-recording-demos (new) | 20% for 1 yr |
+| Cap | cap | screen-recording-demos (new) | 40% for 1 yr |
+| Supercut | supercut | screen-recording-demos (new) | 20% for 1 yr |
+| CleanShot X | cleanshot | screen-recording-demos (new) | 25% for 1 yr |
+| Circleback | circleback | productivity | 30% for 6 mo |
+| Krisp | krisp | productivity | 30% for 1 yr |
+| Wispr Flow | wispr-flow | productivity | up to 50% for 1 yr |
+| Superlist | superlist | productivity | 25% lifetime |
+| Jace | jace | ai-tools | 50% for 1 yr |
+| Demi | demi-ai | ai-tools | $50 first sale |
+| Chipp | chipp | website-no-code | 20% for 1 yr |
+| Dex | dex | crm-sales | $40 first sale |
+
+Skipped: off-topic for SMBs going global (Polymarket, TradeZella, Medal.TV, Superpower, Rythm Health, pliability, Hundred Health, Unusual Whales, Pinnacle Odds Dropper, intellijend, Carry, Maple, Subscribr, LottieFiles, Spline), developer APIs (CodeRabbit, Firecrawl, Context.dev, treg, Zernio, Knock), Anything (new plans no longer sold), Riverflow (no public prices), and general AI assistants that overlap existing picks (AI Fiesta, Runable, Magica, Polar, Appy.AI, Littlebird, Fabric, Anara, Superwhisper, VoiceOS, FLORA).
 
 **Linking approved programs:** list each program's state and personal link from partners.dub.co > Programs into a JSON file, then run
 `npx tsx scripts/dub-sync.ts --from dub-states.json --dry` to preview and without `--dry` to write. The script only touches `"network": "Dub"` tools and refuses an enrolled program without a valid https link.
