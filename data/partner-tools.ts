@@ -1884,8 +1884,8 @@ export const partnerTools: Tool[] = [
  },
  {
   "pricingNote": "See current plans and pricing on the official website.",
-  "affiliateUrl": "",
-  "status": "not-applied",
+  "affiliateUrl": "https://www.insightful.io/?red=werris",
+  "status": "approved",
   "lastVerified": "2026-12-18",
   "network": "Reditus",
   "slug": "insightful",
@@ -2237,7 +2237,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "not-applied",
+ "status": "pending",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "mera-work",
@@ -2263,7 +2263,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "not-applied",
+ "status": "pending",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "superside-pro",
@@ -2294,7 +2294,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "not-applied",
+ "status": "pending",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "salestarget",
@@ -2325,7 +2325,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "not-applied",
+ "status": "pending",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "firstquote",
@@ -2353,8 +2353,8 @@ export const partnerTools: Tool[] = [
 },
 {
  "pricingNote": "See current plans and pricing on the official website.",
- "affiliateUrl": "",
- "status": "not-applied",
+ "affiliateUrl": "https://icompass.io/?red=werris",
+ "status": "approved",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "compass",
@@ -2383,7 +2383,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "not-applied",
+ "status": "pending",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "leavo",
@@ -2408,8 +2408,8 @@ export const partnerTools: Tool[] = [
 },
 {
  "pricingNote": "See current plans and pricing on the official website.",
- "affiliateUrl": "",
- "status": "not-applied",
+ "affiliateUrl": "https://www.babylovegrowth.ai/?red=werris",
+ "status": "approved",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "babylovegrowth",
@@ -2440,7 +2440,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "not-applied",
+ "status": "pending",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "page-pulse",
@@ -2466,7 +2466,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "not-applied",
+ "status": "pending",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "team-pulse",
@@ -2492,7 +2492,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "not-applied",
+ "status": "pending",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "signitic",
@@ -2520,7 +2520,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "not-applied",
+ "status": "pending",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "textexpander",
@@ -2546,7 +2546,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "not-applied",
+ "status": "pending",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "gixo",
@@ -2576,7 +2576,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "not-applied",
+ "status": "pending",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "orateur",
@@ -2604,7 +2604,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "not-applied",
+ "status": "pending",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "expandi",
@@ -2633,8 +2633,8 @@ export const partnerTools: Tool[] = [
 },
 {
  "pricingNote": "See current plans and pricing on the official website.",
- "affiliateUrl": "",
- "status": "not-applied",
+ "affiliateUrl": "https://truereview.co/?red=werris",
+ "status": "approved",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "truereview",
@@ -2660,7 +2660,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "not-applied",
+ "status": "pending",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "teemyco",
@@ -2686,7 +2686,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "not-applied",
+ "status": "pending",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "webinargeek",
@@ -2714,7 +2714,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "not-applied",
+ "status": "pending",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "rankbolt",
@@ -2744,8 +2744,8 @@ export const partnerTools: Tool[] = [
 },
 {
  "pricingNote": "See current plans and pricing on the official website.",
- "affiliateUrl": "",
- "status": "not-applied",
+ "affiliateUrl": "https://uptimerobot.com/?red=werris",
+ "status": "approved",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "uptimerobot",
@@ -2771,7 +2771,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "not-applied",
+ "status": "pending",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "alttext-ai",
@@ -2801,7 +2801,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "not-applied",
+ "status": "pending",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "seospace",
@@ -2827,7 +2827,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "not-applied",
+ "status": "pending",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "authoredup",
@@ -2857,7 +2857,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "not-applied",
+ "status": "pending",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "eurekaa",
@@ -2887,7 +2887,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "not-applied",
+ "status": "pending",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "billingnow",
@@ -2917,7 +2917,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "not-applied",
+ "status": "pending",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "socialdesk",
@@ -2943,7 +2943,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "not-applied",
+ "status": "pending",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "simplybook",
@@ -2968,8 +2968,8 @@ export const partnerTools: Tool[] = [
 },
 {
  "pricingNote": "See current plans and pricing on the official website.",
- "affiliateUrl": "",
- "status": "not-applied",
+ "affiliateUrl": "https://grapeleads.com/?gr_pk=wqma",
+ "status": "approved",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "grape-leads",
@@ -2998,7 +2998,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "not-applied",
+ "status": "pending",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "user-com",
