@@ -475,7 +475,7 @@ export const partnerTools: Tool[] = [
   "pricingNote": "See current plans and pricing on the official website.",
   "officialUrl": "https://salesflow.io",
   "affiliateUrl": "",
-  "status": "not-applied",
+  "status": "pending",
   "regions": [
    "GLOBAL"
   ],
@@ -910,7 +910,7 @@ export const partnerTools: Tool[] = [
   "pricingNote": "See current plans and pricing on the official website.",
   "officialUrl": "https://searchatlas.com",
   "affiliateUrl": "",
-  "status": "not-applied",
+  "status": "pending",
   "regions": [
    "GLOBAL"
   ],
@@ -1804,7 +1804,7 @@ export const partnerTools: Tool[] = [
   "pricingNote": "See current plans and pricing on the official website.",
   "officialUrl": "https://oneflow.com",
   "affiliateUrl": "",
-  "status": "not-applied",
+  "status": "pending",
   "regions": [
    "EU",
    "DE",
@@ -3029,8 +3029,8 @@ export const partnerTools: Tool[] = [
 },
 {
  "pricingNote": "See current plans and pricing on the official website.",
- "affiliateUrl": "",
- "status": "not-applied",
+ "affiliateUrl": "https://www.getreditus.com/?red=werris",
+ "status": "approved",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "reditus",
@@ -3053,6 +3053,62 @@ export const partnerTools: Tool[] = [
  "commission": {
   "type": "RevShare",
   "offer": "30–40% for 24–36 months"
+ }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "https://ahaslides.com/?red=werris",
+ "status": "approved",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "ahaslides",
+ "name": "AhaSlides",
+ "category": "ai-tools",
+ "tagline": "Interactive presentations with live polls, quizzes and Q&A.",
+ "description": "AhaSlides adds live polls, quizzes, word clouds, Q&A and AI slide generation to presentations, webinars, trainings and team meetings.",
+ "bestFor": [
+  "Trainers and educators running interactive sessions",
+  "Teams hosting all-hands and workshops",
+  "Marketers running engaging webinars"
+ ],
+ "officialUrl": "https://ahaslides.com",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "commission": {
+  "type": "RevShare",
+  "offer": "25% for 1 month"
+ }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "pending",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "pixelfree-studio",
+ "name": "PixelFree Studio",
+ "category": "website-no-code",
+ "tagline": "Design-to-code for web, mobile and desktop apps.",
+ "description": "PixelFree Studio turns designs (including Figma imports) into front-end code for React, Angular, Vue and desktop apps, with a design prototyper and templates.",
+ "bestFor": [
+  "Front-end developers speeding up UI work",
+  "Agencies building client apps",
+  "Startups turning Figma designs into code"
+ ],
+ "officialUrl": "https://pixelfreestudio.com",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": [
+  "agency",
+  "saas",
+  "freelancing"
+ ],
+ "commission": {
+  "type": "RevShare",
+  "offer": "25% for 6 months"
  }
 }
 ];
@@ -9005,6 +9061,104 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   "checkedAt": "2026-12-19",
   "sources": [
    "https://www.getreditus.com/pricing"
+  ]
+ }
+},
+"ahaslides": {
+ "useCases": [
+  "ai-presentations",
+  "webinars"
+ ],
+ "companySizes": [
+  "solo",
+  "small",
+  "mid",
+  "large"
+ ],
+ "pricing": {
+  "model": "free-plan",
+  "note": "Free plan up to 50 participants; Essential $7.95/month billed yearly; Pro $11.15/month billed yearly; monthly billing costs more; 100% money-back guarantee",
+  "fromMonthlyUsd": 0
+ },
+ "ease": 5,
+ "scalability": 4,
+ "support": 4,
+ "integrations": [
+  "powerpoint",
+  "google-slides",
+  "zoom",
+  "microsoft-teams"
+ ],
+ "benefits": [
+  "Free plan for live sessions up to 50 participants.",
+  "Polls, quizzes and Q&A make sessions interactive.",
+  "Money-back guarantee on paid plans."
+ ],
+ "limitations": [
+  "Free plan caps participants at 50.",
+  "Best value only on yearly billing.",
+  "Not a full webinar platform on its own."
+ ],
+ "ctaLabel": "Try AhaSlides Free",
+ "complements": [
+  "webinargeek",
+  "gixo"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "partial",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://ahaslides.com/pricing/"
+  ]
+ }
+},
+"pixelfree-studio": {
+ "useCases": [
+  "website"
+ ],
+ "companySizes": [
+  "solo",
+  "small"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "$69.95/month or $699/year (~$58.25/month); 7-day free trial",
+  "fromMonthlyUsd": 58.25
+ },
+ "ease": 3,
+ "scalability": 3,
+ "support": 3,
+ "integrations": [
+  "figma",
+  "react",
+  "angular",
+  "vue"
+ ],
+ "benefits": [
+  "Exports real front-end code from designs.",
+  "Figma import built in.",
+  "7-day free trial."
+ ],
+ "limitations": [
+  "Aimed at developers rather than no-code users.",
+  "Higher price than typical site builders.",
+  "Generated code still needs developer review."
+ ],
+ "ctaLabel": "Try PixelFree Studio",
+ "complements": [
+  "webflow"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "partial",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://pixelfreestudio.com/"
   ]
  }
 }

@@ -3168,5 +3168,43 @@ export const toolTextDe: Record<string, ToolTextDe> = {
    "Die Preisseite zeigt Preise uneinheitlich in USD und GBP"
   ],
   "ctaLabel": "Timetastic kostenlos testen"
+ },
+ "ahaslides": {
+  "tagline": "Interaktive Präsentationen mit Live-Umfragen, Quiz und Q&A.",
+  "bestFor": [
+   "Trainer und Lehrkräfte mit interaktiven Sessions",
+   "Teams mit All-Hands-Meetings und Workshops",
+   "Marketer, die ansprechende Webinare durchführen"
+  ],
+  "benefits": [
+   "Kostenloser Tarif für Live-Sessions mit bis zu 50 Teilnehmenden.",
+   "Umfragen, Quiz und Q&A machen Sessions interaktiv.",
+   "Geld-zurück-Garantie für bezahlte Tarife."
+  ],
+  "limitations": [
+   "Der kostenlose Tarif ist auf 50 Teilnehmende begrenzt.",
+   "Das beste Preis-Leistungs-Verhältnis nur bei jährlicher Abrechnung.",
+   "Allein keine vollständige Webinar-Plattform."
+  ],
+  "ctaLabel": "AhaSlides kostenlos testen"
+ },
+ "pixelfree-studio": {
+  "tagline": "Design-to-Code für Web-, Mobile- und Desktop-Apps.",
+  "bestFor": [
+   "Frontend-Entwickler, die UI-Arbeit beschleunigen",
+   "Agenturen, die Kunden-Apps bauen",
+   "Startups, die Figma-Designs in Code umwandeln"
+  ],
+  "benefits": [
+   "Exportiert echten Frontend-Code aus Designs.",
+   "Figma-Import integriert.",
+   "7 Tage kostenlos testen."
+  ],
+  "limitations": [
+   "Richtet sich eher an Entwickler als an No-Code-Nutzer.",
+   "Höherer Preis als typische Website-Baukästen.",
+   "Generierter Code muss weiterhin von Entwicklern geprüft werden."
+  ],
+  "ctaLabel": "PixelFree Studio testen"
  }
 };
