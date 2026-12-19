@@ -4,6 +4,8 @@ import Link from "next/link";
 import { ArrowRight, AtSign, Bot, Calculator, CalendarCheck, CalendarClock, CreditCard, Globe, Landmark, Languages, LayoutTemplate, Mail, MessageCircle, MessageSquare, NotebookPen, PenLine, Receipt, Send, Sparkles, Target, Truck, UsersRound } from "lucide-react";
 import { guidesDe } from "@/data/de/guides";
 import { PLAYBOOKS_DE } from "@/data/de/playbooks";
+import { StackCards } from "@/components/StackCards";
+import { stackCards } from "@/lib/stacks";
 import { FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd";
 import type { Faq } from "@/data/seo";
 import { HomeHero } from "@/components/HomeHero";
@@ -58,20 +60,14 @@ export default function StartseiteDe() {
         <StepShowcase id="how-it-works" locale="de" heading="So funktioniert’s" intro="Sie beschreiben Ihre Situation, beantworten bis zu drei kurze Fragen, und jedes Tool erhält einen Tool Match Score von bis zu 100 Punkten für Ihren Bedarf, Ihr Budget, Ihr Land und Ihre Teamgröße. Provisionen zählen dabei nie. Danach vergleichen Sie die besten Treffer und gehen direkt zur offiziellen Website." items={howItWorks("de")} />
       </div>
 
-      <section className="container-page pt-16">
-        <div className="flex flex-wrap items-end justify-between gap-3">
-          <h2 className="text-2xl font-bold">Starten Sie bei Ihrer Situation</h2>
-          <Link href="/de/plaene" className="text-sm font-bold text-brand-600">Alle Pläne →</Link>
-        </div>
-        <p className="mt-3 max-w-3xl text-slate-700">Unsere {plans} Pläne sind Schritt-für-Schritt-Anleitungen für typische grenzüberschreitende Situationen, etwa eine UK Ltd aus dem Ausland führen oder aus der Türkei in die USA verkaufen. Jeder Schritt erklärt, warum er wichtig ist, und nennt ein empfohlenes Tool, sortiert nach Tool Match Score, mit geprüftem Einstiegspreis und Prüfdatum.</p>
-        <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {Object.values(PLAYBOOKS_DE).map((d) => (
-            <Link key={d.slug} href={`/de/plaene/${d.slug}`} className="rounded-2xl border border-slate-200 p-4 hover:border-brand-500">
-              <p className="font-semibold leading-snug">{d.h1}</p>
-              <p className="mt-1 text-sm text-slate-500">{d.steps.length} Schritte, je eine Empfehlung</p>
-            </Link>
-          ))}
-        </div>
+      <section className="container-page pt-16" aria-labelledby="stacks">
+        <h2 id="stacks" className="text-2xl font-bold">Tool-Stacks nach Ziel</h2>
+        <p className="mt-3 max-w-3xl text-slate-700">Ein Tool-Stack ist die Auswahl an Tools, die ein Unternehmen für ein Ziel braucht, etwa eine US-LLC gründen oder im Ausland einstellen. Jeder unserer {plans} Stacks nennt die Schritte in Reihenfolge und wählt pro Schritt ein Tool nach Tool Match Score, mit geprüften Preisen und Länderregeln. Provisionen ändern die Reihenfolge nie.</p>
+        <StackCards locale="de" cards={stackCards("de")} allHref="/de/plaene" extra={[
+          { id: "tr-uk-exporter", label: "Türkei → UK Exporteur", href: "/de/finder?origin=TR&target=UK&type=import-export&needs=logistics,payments,leads,crm" },
+          { id: "sell-to-us-from-turkiye", label: "Aus der Türkei in die USA verkaufen", href: `/de/plaene/${PLAYBOOKS_DE["sell-to-the-us-from-turkiye"].slug}` },
+          { id: "get-paid-internationally", label: "International bezahlt werden", href: `/de/plaene/${PLAYBOOKS_DE["get-paid-by-international-clients"].slug}` },
+        ]} />
       </section>
 
       <section className="container-page py-16">

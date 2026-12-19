@@ -141,6 +141,45 @@ export const PLAYBOOKS_DE: Record<string, PlaybookDe> = {
       PAID,
     ],
   },
+  "start-a-us-llc-from-anywhere": {
+    slug: "us-llc-von-ueberall-gruenden",
+    title: "US-LLC von überall gründen: der Tool-Stack",
+    h1: "Eine US-LLC von überall gründen: der Tool-Stack",
+    description: "Die Tools, mit denen Gründer außerhalb der USA eine US-LLC gründen und führen: Gründung, US-Adresse, Geschäftskonto, Zahlungen und Buchhaltung.",
+    who: "Gründer, die außerhalb der USA leben und eine US-LLC wollen, um an US-Kunden zu verkaufen, US-Plattformen zu nutzen oder in Dollar bezahlt zu werden.",
+    intro: "Eine US-LLC aus dem Ausland zu gründen, sind fünf Aufgaben: die Firma mit einem Registered Agent gründen, eine US-Adresse für Post, ein Konto auf den Namen der LLC, eine Lösung zum Bezahltwerden und eine Buchhaltung für die jährlichen US-Meldungen. Die Gründung garantiert nicht, dass eine Bank oder ein Zahlungsanbieter Sie annimmt. Deshalb wählt jeder Schritt nur Tools, die laut unseren Daten US-Firmen akzeptieren, sortiert nach unserem Tool Match Score.",
+    steps: [
+      { title: "LLC mit Registered Agent gründen", why: "Jede US-LLC braucht einen Registered Agent in ihrem Bundesstaat. Ein Gründungsservice reicht die Unterlagen ein, übernimmt diese Rolle und kann die EIN beantragen, die US-Steuernummer, nach der Banken fragen." },
+      { title: "US-Geschäftsadresse einrichten", why: "Banken und Plattformen verlangen oft eine US-Adresse, die nicht die des Registered Agent ist. Ein virtuelles Postfach scannt Ihre Post, damit Sie sie überall lesen." },
+      { title: "Geschäftskonto für die LLC eröffnen", why: "Die LLC braucht ein Konto auf ihren eigenen Namen. Online-Anbieter sind für Inhaber ohne US-Wohnsitz meist der praktische Weg; eine Zusage ist nie automatisch." },
+      { title: "Zahlungen von Kunden und Marktplätzen empfangen", why: "Kartenzahlungen, Marktplatz-Auszahlungen und Überweisungen brauchen jeweils einen Anbieter, der Ihre LLC akzeptiert." },
+      { title: "Bücher für die jährlichen US-Meldungen führen", why: "Auch eine US-LLC mit Inhaber im Ausland meldet jedes Jahr an den IRS. Saubere Bücher ab Tag eins sparen Geld bei der Steuer." },
+    ],
+    faqs: [
+      { q: "Muss ich in den USA leben, um eine LLC zu gründen?", a: "Nein. Gründungsservices wie doola, Firstbase und Stripe Atlas gründen LLCs für Gründer außerhalb der USA. Gründer aus sanktionierten Ländern bedienen sie nicht, prüfen Sie also zuerst die Länderregeln." },
+      { q: "Garantiert die LLC-Gründung ein US-Bankkonto?", a: "Nein. Jede Bank und jeder Zahlungsanbieter prüft Inhaber, Wohnsitz und Geschäftsmodell selbst. Der Konto-Schritt zeigt die Anbieter, die laut unseren Daten US-Firmen annehmen; die Entscheidung liegt trotzdem bei ihnen." },
+      PAID,
+    ],
+  },
+  "open-a-global-business-account": {
+    slug: "globales-geschaeftskonto-eroeffnen",
+    title: "Globales Geschäftskonto eröffnen: der Stack",
+    h1: "Ein globales Geschäftskonto eröffnen: der Mehrwährungs-Stack",
+    description: "Die Tools, um Geld in mehreren Währungen zu halten, zu empfangen und auszugeben: Mehrwährungskonto, Auszahlungen, Firmenkarten und Buchhaltung.",
+    who: "Unternehmen, die ins Ausland verkaufen, Lieferanten in anderen Währungen bezahlen oder lokale Kontodaten in USD, EUR und GBP wollen.",
+    intro: "Ein globales Geschäftskonto sind vier Aufgaben: ein Mehrwährungskonto mit lokalen Kontodaten, ein Weg, Zahlungen von Kunden und Marktplätzen zu empfangen, Firmenkarten für Ausgaben und eine Verbindung zur Buchhaltung, damit jede Währung in den Büchern landet. Welche Anbieter Sie annehmen, hängt vom Sitz Ihrer Firma ab. Personalisieren Sie diesen Stack deshalb mit Ihrem Land, bevor Sie sich bewerben.",
+    steps: [
+      { title: "Mehrwährungs-Geschäftskonto eröffnen", why: "Lokale Kontodaten in mehreren Währungen lassen Kunden wie bei einer lokalen Firma zahlen und sparen Umrechnungsgebühren." },
+      { title: "Zahlungen von Kunden und Marktplätzen empfangen", why: "Marktplätze und manche Kunden zahlen nur an bestimmte Anbieter aus. Achten Sie darauf, dass Ihrer dazugehört." },
+      { title: "Firmenkarten ausgeben", why: "Karten pro Mitarbeiter oder Lieferant halten Ausgaben sichtbar und getrennt." },
+      { title: "Jede Währung mit der Buchhaltung synchronisieren", why: "Mehrwährungsbuchungen brauchen eine Buchhaltung, die Wechselkurse verarbeitet, sonst stimmen die Bücher nicht mehr." },
+    ],
+    faqs: [
+      { q: "Kann eine Firma aus jedem Land diese Konten eröffnen?", a: "Nein. Wise Business, Airwallex und Revolut Business nehmen laut unserer letzten Prüfung keine Firmen mit Sitz in der Türkei oder den VAE an, und Mercury bedient nur US-Firmen. Mit „Stack personalisieren“ sehen Sie nur Anbieter, die Ihre Firma akzeptieren." },
+      { q: "Ist ein Mehrwährungskonto dasselbe wie ein Bankkonto?", a: "Nicht immer. Mehrere Anbieter sind Zahlungs- oder E-Geld-Institute statt Banken, daher gelten andere Regeln zur Einlagensicherung. Prüfen Sie die Lizenzseite des Anbieters für Ihr Land." },
+      PAID,
+    ],
+  },
 };
 
 export const playbookDeBySlug = (slug: string) => Object.entries(PLAYBOOKS_DE).find(([, d]) => d.slug === slug);

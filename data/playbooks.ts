@@ -43,6 +43,8 @@ export interface Playbook {
   faqs: Faq[];
   /** Pre-filled into /find. */
   query: string;
+  /** false = never offered as the finder's "next steps" plan (single-need stacks). */
+  goalPlan?: boolean;
   keyword: string;
   reviewedAt: string;
 }
@@ -201,6 +203,58 @@ export const playbooks: Playbook[] = [
     query: "freelancer getting paid by international clients: multi-currency account and invoicing",
     keyword: "get paid by international clients",
     reviewedAt: "2026-12-18",
+  },
+  {
+    slug: "start-a-us-llc-from-anywhere",
+    title: "Start a US LLC From Anywhere: The Tool Stack",
+    h1: "Starting a US LLC from anywhere: the tool stack",
+    description: "The tools non-US founders use to start and run a US LLC: formation and registered agent, a US address, a business account, payments and bookkeeping.",
+    who: "Founders who live outside the US and want a US LLC to sell to US customers, use US platforms or get paid in dollars.",
+    intro: "Starting a US LLC from abroad is five jobs: form the company with a registered agent, get a US address for mail, open an account in the LLC's name, set up a way to get paid, and keep books for the yearly US filings. Forming the LLC does not guarantee that a bank or payment provider will accept you, so each step below only picks tools our data shows accept a US-registered company. Picks are ranked by our Tool Match Score.",
+    teamSize: 1,
+    budgetUsd: 50,
+    targets: ["US"],
+    steps: [
+      { title: "Form the LLC with a registered agent", why: "Every US LLC needs a registered agent in its state. A formation service files the paperwork, acts as your agent and can get your EIN, the US tax number banks ask for.", need: "formation", useCases: ["us-llc", "registered-agent"], tools: ["doola", "firstbase", "stripe-atlas"] },
+      { title: "Get a US business address", why: "Banks and platforms often ask for a US address that isn't the registered agent's. A virtual mailbox scans your post so you can read it from anywhere.", need: "formation", useCases: ["virtual-address"], tools: ["ipostal1", "anytime-mailbox", "northwest-registered-agent"], optional: true },
+      { title: "Open a business account for the LLC", why: "The LLC needs an account in its own name. Online providers are usually the practical route for non-resident owners; approval is never automatic.", need: "banking", useCases: ["business-account"], tools: ["mercury", "wise-business", "airwallex", "revolut-business"], origin: "US" },
+      { title: "Get paid by clients and marketplaces", why: "Card payments, marketplace payouts and client transfers each need a provider that accepts your LLC.", need: "payments", useCases: ["receive-payments", "marketplace-payouts"], tools: ["payoneer", "airwallex", "wise-business", "paddle"], origin: "US" },
+      { title: "Keep books for the yearly US filings", why: "A US LLC owned by a non-resident still files with the IRS every year, so clean books from day one save money at tax time.", need: "accounting", useCases: ["bookkeeping"], tools: ["quickbooks", "xero", "zoho-books", "doola"], origin: "US" },
+    ],
+    faqs: [
+      { q: "Do I need to live in the US to form an LLC?", a: "No. Formation services such as doola, Firstbase and Stripe Atlas form LLCs for founders who live outside the US. They do not serve founders in sanctioned countries, so check their country rules first." },
+      { q: "Does forming an LLC guarantee a US bank account?", a: "No. Each bank and payment provider runs its own checks on the owners, where they live and what the business does. The account step shows the providers our data says accept a US-registered company; approval is still their decision." },
+      { q: "Is this tool order paid for?", a: "No. Each step is ranked by our Tool Match Score from verified prices, features and country rules. Affiliate commissions never change the order." },
+    ],
+    query: "non-US founder starting a US LLC: formation, US address, business account, payments and bookkeeping",
+    keyword: "start us llc from abroad",
+    reviewedAt: "2026-12-19",
+  },
+  {
+    slug: "open-a-global-business-account",
+    title: "Open a Global Business Account: Multi-Currency Stack",
+    h1: "Opening a global business account: the multi-currency stack",
+    description: "The tools for holding, receiving and spending money in several currencies: a multi-currency business account, payouts, company cards and accounting sync.",
+    who: "Companies that sell abroad, pay suppliers in other currencies or want local account details in USD, EUR and GBP.",
+    intro: "A global business account setup is four jobs: a multi-currency account with local details, a way to receive client and marketplace payments, company cards for spending, and a link to your accounting so every currency lands in the books. Which providers will open depends on where your company is registered, so personalise this stack with your country before you apply.",
+    teamSize: 3,
+    budgetUsd: 50,
+    targets: ["GLOBAL"],
+    goalPlan: false,
+    steps: [
+      { title: "Open a multi-currency business account", why: "Local account details in several currencies let customers pay you like a local company and cut conversion fees.", need: "banking", useCases: ["business-account", "multi-currency"], tools: ["wise-business", "airwallex", "revolut-business", "paysera", "mercury"] },
+      { title: "Receive client and marketplace payments", why: "Marketplaces and some clients pay out only to certain providers; make sure yours is one of them.", need: "payments", useCases: ["receive-payments", "marketplace-payouts"], tools: ["payoneer", "airwallex", "wise-business"] },
+      { title: "Issue company cards", why: "Cards per employee or per supplier keep spending visible and separate.", need: "banking", useCases: ["corporate-cards"], tools: ["airwallex", "revolut-business", "soldo", "mercury"], optional: true },
+      { title: "Sync every currency to your accounting", why: "Multi-currency transactions need accounting software that handles exchange rates, or your books drift.", need: "accounting", useCases: ["bookkeeping", "multi-currency"], tools: ["xero", "quickbooks", "zoho-books"] },
+    ],
+    faqs: [
+      { q: "Can a company from any country open these accounts?", a: "No. Wise Business, Airwallex and Revolut Business don't accept companies registered in Türkiye or the UAE as of our last check, and Mercury only serves US companies. Use Personalise this stack to see only providers that accept your company." },
+      { q: "Is a multi-currency account the same as a bank account?", a: "Not always. Several providers are licensed payment or e-money institutions rather than banks, so deposit protection rules differ. Check each provider's licence page for your country." },
+      { q: "Is this tool order paid for?", a: "No. Each step is ranked by our Tool Match Score from verified prices, features and country rules. Affiliate commissions never change the order." },
+    ],
+    query: "global multi-currency business account: receive payments, company cards and accounting",
+    keyword: "global business account",
+    reviewedAt: "2026-12-19",
   },
 ];
 

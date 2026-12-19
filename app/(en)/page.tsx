@@ -9,7 +9,8 @@ import { howItWorks } from "@/lib/how-it-works";
 import { FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd";
 import type { Faq } from "@/data/seo";
 import type { Metadata } from "next";
-import { ArrowRight, Compass, Rocket, UsersRound } from "lucide-react";
+import { StackCards } from "@/components/StackCards";
+import { stackCards } from "@/lib/stacks";
 import { CategoryIcon } from "@/components/Icon";
 import { playbooks } from "@/data/playbooks";
 import { tools } from "@/data/tools";
@@ -32,11 +33,6 @@ const homeFaqs: Faq[] = [
 ];
 
 
-const journeys = [
-  { icon: Compass, title: "Türkiye → UK exporter", text: "Banking, UK warehousing, B2B leads and a CRM to sell into Britain.", href: "/find?origin=TR&target=UK&type=import-export&needs=logistics,payments,leads,crm" },
-  { icon: Rocket, title: "Launch a US LLC", text: "Form your company, open a US account and set up accounting.", href: "/find?origin=TR&target=US&type=ecommerce&needs=formation,banking,accounting" },
-  { icon: UsersRound, title: "Hire your first remote team", text: "Employer of Record, payroll and contractor payments abroad.", href: "/find?origin=UK&target=GLOBAL&type=saas&needs=hiring,payments,accounting" },
-];
 
 export default function Home() {
   const p0 = categories.filter((c) => c.priority === "P0");
@@ -50,37 +46,14 @@ export default function Home() {
         <StepShowcase id="how-it-works" locale="en" heading="How it works" intro="You describe your situation, answer up to three questions, and every tool gets a 100-point Tool Match Score for your need, budget, country and team size. Commission is never part of the score. Then you compare the top matches side by side and go to the official site." items={howItWorks("en")} />
       </div>
 
-      <section className="container-page py-16">
-        <h2 className="text-2xl font-bold">Ready-made business tool stacks</h2>
-        <p className="mt-3 max-w-3xl text-slate-700">A tool stack is the set of tools one business needs to get a job done, such as forming a company, opening an account and keeping the books. Pick the stack closest to your situation and we pre-fill the finder with your countries and needs, so you get a scored shortlist for each step in one go.</p>
-        <div className="mt-6 grid gap-4 md:grid-cols-3">
-          {journeys.map((j) => (
-            <Link key={j.title} href={j.href} className="card group">
-              <div className="flex items-center gap-3">
-                <span className="icon-tile"><j.icon aria-hidden className="h-5 w-5" strokeWidth={1.75} /></span>
-                <p className="font-bold leading-snug">{j.title}</p>
-              </div>
-              <p className="mt-2 text-sm text-slate-600">{j.text}</p>
-              <p className="mt-4 inline-flex items-center gap-1 text-sm font-bold text-brand-600">See my stack <ArrowRight aria-hidden className="h-4 w-4 transition group-hover:translate-x-0.5" /></p>
-            </Link>
-          ))}
-        </div>
-      </section>
-
-      <section className="container-page pb-8">
-        <div className="flex flex-wrap items-end justify-between gap-3">
-          <h2 className="text-2xl font-bold">Start from your situation</h2>
-          <Link href="/playbooks" className="text-sm font-bold text-brand-600">All playbooks →</Link>
-        </div>
-        <p className="mt-3 max-w-3xl text-slate-700">Our {playbooks.length} playbooks are step-by-step plans for common cross-border situations, such as running a UK Ltd from abroad or selling to the US from Türkiye. Each step explains why it matters and names one recommended tool, ranked by Tool Match Score, with its verified starting price and the date we checked it.</p>
-        <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {playbooks.map((p) => (
-            <Link key={p.slug} href={`/playbooks/${p.slug}`} className="rounded-2xl border border-slate-200 p-4 hover:border-brand-500">
-              <p className="font-semibold leading-snug">{p.h1}</p>
-              <p className="mt-1 text-sm text-slate-500">{p.steps.length} steps, one pick each</p>
-            </Link>
-          ))}
-        </div>
+      <section className="container-page py-16" aria-labelledby="stacks">
+        <h2 id="stacks" className="text-2xl font-bold">Business tool stacks by goal</h2>
+        <p className="mt-3 max-w-3xl text-slate-700">A tool stack is the set of tools one business needs for one goal, such as starting a US LLC or hiring abroad. Each of our {playbooks.length} stacks lists the steps in order and picks one tool per step by Tool Match Score, with verified prices and country rules. Commission never changes the order.</p>
+        <StackCards locale="en" cards={stackCards("en")} allHref="/playbooks" extra={[
+          { id: "tr-uk-exporter", label: "Türkiye → UK exporter", href: "/find?origin=TR&target=UK&type=import-export&needs=logistics,payments,leads,crm" },
+          { id: "sell-to-us-from-turkiye", label: "Sell to the US from Türkiye", href: "/playbooks/sell-to-the-us-from-turkiye" },
+          { id: "get-paid-internationally", label: "Get paid internationally", href: "/playbooks/get-paid-by-international-clients" },
+        ]} />
       </section>
 
       <section className="container-page py-8">

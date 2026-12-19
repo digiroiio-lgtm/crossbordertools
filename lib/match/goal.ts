@@ -23,6 +23,7 @@ function covered(step: PlaybookStep, intent: Intent): boolean {
 
 /** Does this situation guide describe what the user is trying to do? Conservative: no guess on region or audience. */
 function fits(pb: Playbook, intent: Intent): number {
+  if (pb.goalPlan === false) return 0;
   const primary = intent.needs[0];
   // The search must be about where the situation starts (its first step), unless the user named that business type.
   const first = pb.steps[0];
