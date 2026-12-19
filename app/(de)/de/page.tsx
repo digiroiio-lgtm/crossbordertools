@@ -6,6 +6,7 @@ import { PLAYBOOKS_DE } from "@/data/de/playbooks";
 import { FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd";
 import type { Faq } from "@/data/seo";
 import { HomeHero } from "@/components/HomeHero";
+import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: { absolute: "Business-Software im Vergleich, passend für Sie | YourGrowthTools" },
@@ -34,7 +35,12 @@ const HOME_GUIDES = 6;
 export default function StartseiteDe() {
   return (
     <>
-      <JsonLd data={faqLd(faqs)} />
+      <JsonLd data={[
+        { "@context": "https://schema.org", "@type": "Organization", name: site.name, legalName: site.legal.entity, url: site.url, logo: `${site.url}/icon-512.png`, email: site.legal.email },
+        { "@context": "https://schema.org", "@type": "WebSite", name: site.name, url: `${site.url}/de`, inLanguage: "de",
+          potentialAction: { "@type": "SearchAction", target: `${site.url}/de/finder?q={search_term_string}`, "query-input": "required name=search_term_string" } },
+        faqLd(faqs),
+      ]} />
       <HomeHero locale="de" />
 
       <section className="container-page pt-16">

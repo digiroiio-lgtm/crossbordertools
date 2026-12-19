@@ -96,7 +96,7 @@ export default function Home() {
 
       <section className="container-page pb-16">
         <JsonLd data={[
-          { "@context": "https://schema.org", "@type": "Organization", name: site.name, url: site.url, slogan: site.tagline },
+          { "@context": "https://schema.org", "@type": "Organization", name: site.name, legalName: site.legal.entity, url: site.url, logo: `${site.url}/icon-512.png`, slogan: site.tagline, email: site.legal.email },
           { "@context": "https://schema.org", "@type": "WebSite", name: site.name, url: site.url,
             potentialAction: { "@type": "SearchAction", target: `${site.url}/find?q={search_term_string}`, "query-input": "required name=search_term_string" } },
           faqLd(homeFaqs),
