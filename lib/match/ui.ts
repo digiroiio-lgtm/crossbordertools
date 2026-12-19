@@ -69,7 +69,7 @@ export const UI = {
     notShownWhy: "Ihre eigenen Anmelderegeln schließen das Sitzland Ihres Unternehmens aus, daher empfehlen wir sie nicht.",
     unmet: (xs: string) => <const>["Für ", xs, " haben wir noch keinen guten Partner – wir haben es notiert."],
     stackTitle: "Alles, was Sie brauchen, in einem Plan", completeTitle: "Vervollständigen Sie Ihr Setup",
-    goalTitle: "Ihre nächsten Schritte", goalLead: "Die Aufgaben, die bei diesem Ziel meist als Nächstes kommen, je eine Empfehlung nach demselben Score.", goalLink: (h: string) => `Ganzer Plan (auf Englisch): ${h}`,
+    goalTitle: "Ihre nächsten Schritte", goalLead: "Die Aufgaben, die bei diesem Ziel meist als Nächstes kommen, je eine Empfehlung nach demselben Score.", goalLink: (h: string) => `Ganzer Plan: ${h}`,
     saved: (n: number) => `★ Sie haben ${n} ${n > 1 ? "Tools" : "Tool"} auf diesem Gerät gespeichert.`,
     affiliate: "Einige Links sind Affiliate-Links: Wir erhalten eventuell eine Provision, ohne Mehrkosten für Sie.", disclosure: "Hinweis (EN)",
     status: { good: "Hervorragend", ok: "Gut", check: "Bitte prüfen", poor: "Schwach" },

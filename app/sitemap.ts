@@ -7,6 +7,7 @@ import { MIN_TOOLS_TO_INDEX } from "@/data/seo";
 import { comparisons } from "@/data/comparisons";
 import { guides } from "@/data/guides";
 import { playbooks } from "@/data/playbooks";
+import { PLAYBOOKS_DE } from "@/data/de/playbooks";
 import { questions } from "@/data/questions";
 import { alternativePages } from "@/lib/alternatives";
 import { profileOf } from "@/lib/match/score";
@@ -39,6 +40,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ["", "/de", latest(all)],
     ["/best", "/de/beste", SITE_UPDATED],
     ["/calculators/business-account-eligibility", "/de/rechner/geschaeftskonto-pruefen", SITE_UPDATED],
+    ["/playbooks", "/de/plaene", SITE_UPDATED],
+    ...playbooks.filter((p) => PLAYBOOKS_DE[p.slug]).map((p): [string, string, string] => [`/playbooks/${p.slug}`, `/de/plaene/${PLAYBOOKS_DE[p.slug].slug}`, p.reviewedAt]),
     ...guidesDe.map((g): [string, string, string] => [`/best/${g.en}`, `/de/beste/${g.slug}`, guides.find((x) => x.slug === g.en)?.reviewedAt ?? SITE_UPDATED]),
   ];
   const alt = new Map<string, Record<string, string>>();

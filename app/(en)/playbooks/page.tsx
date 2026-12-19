@@ -6,7 +6,7 @@ import { breadcrumbLd, JsonLd } from "@/components/seo/JsonLd";
 export const metadata: Metadata = {
   title: "Playbooks: The Exact Tools for Your Situation",
   description: "Step-by-step tool plans for real situations: running a UK Ltd from abroad, selling to the US, hiring abroad, finding foreign buyers and more.",
-  alternates: { canonical: "/playbooks" },
+  alternates: { canonical: "/playbooks", languages: { en: "/playbooks", de: "/de/plaene", "x-default": "/playbooks" } },
 };
 
 export default function PlaybooksPage() {

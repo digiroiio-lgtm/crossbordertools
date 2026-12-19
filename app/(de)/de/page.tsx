@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, BadgeCheck, Landmark, Mail, PenLine, Receipt, ShieldCheck, Sparkles, UsersRound } from "lucide-react";
 import { guidesDe } from "@/data/de/guides";
+import { PLAYBOOKS_DE } from "@/data/de/playbooks";
 import { FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd";
 import type { Faq } from "@/data/seo";
 import { SearchBox } from "@/components/match/SearchBox";
@@ -46,6 +47,21 @@ export default function StartseiteDe() {
           <ul className="mx-auto mt-10 flex max-w-3xl flex-wrap justify-center gap-x-6 gap-y-3 text-sm text-slate-200">
             {trust.map((t) => <li key={t.text} className="flex items-center gap-2"><t.icon aria-hidden className="h-4 w-4 text-lime-400" strokeWidth={2} />{t.text}</li>)}
           </ul>
+        </div>
+      </section>
+
+      <section className="container-page pt-16">
+        <div className="flex flex-wrap items-end justify-between gap-3">
+          <h2 className="text-2xl font-bold">Starten Sie bei Ihrer Situation</h2>
+          <Link href="/de/plaene" className="text-sm font-bold text-brand-600">Alle Pläne →</Link>
+        </div>
+        <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {Object.values(PLAYBOOKS_DE).map((d) => (
+            <Link key={d.slug} href={`/de/plaene/${d.slug}`} className="rounded-2xl border border-slate-200 p-4 hover:border-brand-500">
+              <p className="font-semibold leading-snug">{d.h1}</p>
+              <p className="mt-1 text-sm text-slate-500">{d.steps.length} Schritte, je eine Empfehlung</p>
+            </Link>
+          ))}
         </div>
       </section>
 

@@ -2357,5 +2357,103 @@ export const toolTextDe: Record<string, ToolTextDe> = {
   ],
   "ctaLabel": "Zoho Books kostenlos testen",
   "price": "Kostenloser Tarif (1 Nutzer + Steuerberater); kostenpflichtig ab 15 $/Organisation/Monat (Standard, jährliche Abrechnung) oder 20 $ monatlich; 14 Tage kostenlos testen"
+ },
+ "1st-formations": {
+  "tagline": "Gründung einer UK-Ltd mit eigenem Paket für Gründer ohne Wohnsitz im Vereinigten Königreich.",
+  "bestFor": [
+   "Gründer ohne UK-Wohnsitz, die eine UK-Ltd gründen",
+   "Gründer, die eine Londoner Geschäftsadresse brauchen",
+   "Gebündelte Umsatzsteuer-Registrierung und Compliance-Hilfe"
+  ],
+  "benefits": [
+   "Das Paket für 199,99 £ enthält bereits die Companies-House-Gebühr von 100 £",
+   "Geschäftsadresse, Zustelladresse und Londoner Firmenadresse für 12 Monate",
+   "Kostenlose Identitätsprüfung beim Companies House als zugelassener Dienstleister (ACSP)"
+  ],
+  "limitations": [
+   "Nimmt nur Gründer an, die in einem Land seiner Liste wohnen; die VAE stehen nicht darauf",
+   "Gesellschafter müssen Personen ab 18 Jahren sein, keine Firmen",
+   "Bankkonten sind nur Empfehlungen: Revolut, Wise oder Payoneer entscheiden selbst"
+  ],
+  "ctaLabel": "UK-Firma gründen",
+  "price": "Paket für Nicht-Residenten 199,99 £ zzgl. MwSt., inkl. 100 £ Companies-House-Gebühr; ab Jahr 2 Adressdienste 161 £ und Compliance-Service 149,99 £/Jahr"
+ },
+ "rapid-formations": {
+  "tagline": "Günstige UK-Ltd-Pakete für Gründer ohne Wohnsitz im Vereinigten Königreich.",
+  "bestFor": [
+   "Niedrigste Startkosten für Gründer ohne UK-Wohnsitz",
+   "Gründer, die eine Wise-Empfehlung möchten",
+   "Umsatzsteuer- und Lohnsteuer-Registrierung im Plus-Paket"
+  ],
+  "benefits": [
+   "Geschäftsadresse, Zustelladresse und Firmenadresse für 12 Monate",
+   "Compliance-Service in den ersten 12 Monaten kostenlos",
+   "Kostenlose Identitätsprüfung und eine kostenlose Prüfung Ihres Antrags vor der Einreichung"
+  ],
+  "limitations": [
+   "Nimmt nur Gründer an, die in einem Land seiner Liste wohnen; die VAE stehen nicht darauf",
+   "Das Wise-Konto ist eine Empfehlung; Wise prüft selbst",
+   "Die Umsatzsteuer-Registrierung gibt es nur im Plus-Paket"
+  ],
+  "ctaLabel": "UK-Firma gründen"
+ },
+ "paddle": {
+  "tagline": "Merchant of Record für Software-Verkäufer, globale Steuern inklusive.",
+  "bestFor": [
+   "Türkische SaaS- und Softwarefirmen mit Kunden im Ausland",
+   "Globale Umsatzsteuer auslagern",
+   "Abo-Abrechnung"
+  ],
+  "benefits": [
+   "Tritt als Merchant of Record auf und zieht Umsatzsteuer und Sales Tax für Sie ein und ab",
+   "Keine Monatsgebühr im Pay-as-you-go-Tarif",
+   "Übernimmt Betrugsschutz, Rückbuchungen und Zahlungsfragen von Käufern"
+  ],
+  "limitations": [
+   "Nur für Software und digitale Produkte, nicht für physische Waren oder Dienstleistungen",
+   "Nicht verfügbar für Verkäufer in nicht unterstützten Ländern wie Iran, Russland, Belarus und Syrien",
+   "Jeder Verkäufer durchläuft eine Risikoprüfung, bevor Auszahlungen freigegeben werden"
+  ],
+  "ctaLabel": "Mit Paddle verkaufen",
+  "price": "5 % + 50¢ pro Checkout-Transaktion, keine Monatsgebühr; individuelle Preise bei hohem Volumen"
+ },
+ "paysera": {
+  "tagline": "EU-Geschäftskonto mit IBAN, offen für in der Türkei registrierte Firmen.",
+  "bestFor": [
+   "Türkische Firmen, die eine EU-IBAN brauchen",
+   "Euro-Zahlungen von europäischen Kunden empfangen",
+   "Konto komplett online eröffnen"
+  ],
+  "benefits": [
+   "Die Türkei steht auf der offiziellen Länderliste für Geschäftskonten",
+   "Die Eröffnung läuft komplett online mit Upload der Firmenunterlagen",
+   "Niedrige, veröffentlichte Fixgebühren für Firmen außerhalb des SEPA-Raums"
+  ],
+  "limitations": [
+   "Die Türkei steht auf der Liste für verstärkte Identitätsprüfung und Überwachung – rechnen Sie mit Rückfragen",
+   "Firmen, die als „internationale Unternehmen“ gelten, zahlen höhere Gebühren",
+   "Arbeitet nicht mit verbotenen Ländern wie Russland, Iran, Syrien oder Belarus"
+  ],
+  "ctaLabel": "Geschäftskonto eröffnen",
+  "price": "Firmen außerhalb des SEPA-Raums (auch Türkei): 10 € Eröffnungsgebühr und 5 €/Monat; „internationale Unternehmen“ zahlen 100 € und 20 €/Monat"
+ },
+ "iyzico": {
+  "tagline": "Türkischer Zahlungsanbieter, der Kartenzahlungen in USD, EUR und GBP annimmt.",
+  "bestFor": [
+   "Türkische Onlineshops mit Kunden im Ausland",
+   "Zahlungslinks ohne eigene Website",
+   "Marktplätze mit türkischen Unterhändlern"
+  ],
+  "benefits": [
+   "Nimmt Kartenzahlungen in USD, EUR, GBP, CHF und NOK sowie TRY an",
+   "Mit Zahlungslinks werden Sie ohne Website aus dem Ausland bezahlt",
+   "Keine Einrichtungs- oder Monatsgebühr für die virtuelle Kasse"
+  ],
+  "limitations": [
+   "Fremdwährungszahlungen werden nach Umrechnung in TRY ausgezahlt, nicht in der Währung gehalten",
+   "Keine Ratenzahlung bei Fremdwährungszahlungen",
+   "Nur für in der Türkei registrierte Unternehmen"
+  ],
+  "ctaLabel": "Mit iyzico starten"
  }
 };

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { playbooks, getPlaybook } from "@/data/playbooks";
 import { rankPlaybook } from "@/lib/playbooks";
+import { PLAYBOOKS_DE } from "@/data/de/playbooks";
 import { monthLabel } from "@/lib/guides";
 import { AffiliateButton } from "@/components/AffiliateButton";
 import { Helpful } from "@/components/Helpful";
@@ -17,7 +18,8 @@ export const generateStaticParams = () => playbooks.map((p) => ({ slug: p.slug }
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const pb = getPlaybook((await params).slug);
   if (!pb) return {};
-  return { title: pb.title, description: pb.description, alternates: { canonical: `/playbooks/${pb.slug}` }, openGraph: { title: pb.title, description: pb.description, url: `/playbooks/${pb.slug}` } };
+  const de = PLAYBOOKS_DE[pb.slug];
+  return { title: pb.title, description: pb.description, alternates: { canonical: `/playbooks/${pb.slug}`, ...(de ? { languages: { en: `/playbooks/${pb.slug}`, de: `/de/plaene/${de.slug}`, "x-default": `/playbooks/${pb.slug}` } } : {}) }, openGraph: { title: pb.title, description: pb.description, url: `/playbooks/${pb.slug}` } };
 }
 
 const list = (xs: string[]) => (xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} and ${xs.at(-1)}`);

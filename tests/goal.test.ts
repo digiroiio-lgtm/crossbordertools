@@ -28,7 +28,12 @@ describe("goal plan (next steps for the user's goal)", () => {
   });
 
   it("has German labels for every guide and step", () => {
-    for (const pb of playbooks) expect(PLAYBOOKS_DE[pb.slug]?.steps.length, pb.slug).toBe(pb.steps.length);
+    for (const pb of playbooks) {
+      const d = PLAYBOOKS_DE[pb.slug];
+      expect(d?.steps.length, pb.slug).toBe(pb.steps.length);
+      expect(`${d.title} | YourGrowthTools`.length, d.slug).toBeLessThanOrEqual(70);
+      expect(d.description.length, d.slug).toBeLessThanOrEqual(160);
+    }
   });
 
   it("recognises the goal from a German search", () => {

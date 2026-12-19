@@ -69,10 +69,10 @@ export async function POST(req: Request) {
     // A recognised goal replaces the one-tool complements with the next steps of that situation guide.
     stack: [
       ...(goal && r.stack.length < 2 ? [] : r.stack.map((s) => ({ needs: s.needs, purpose: de ? NEED_LABELS_DE[s.needs[0]] : s.purpose, match: out(s.match) }))),
-      ...(goal?.rows.map((g) => { const label = goalDe?.steps[g.step] ?? g.label; return { needs: [g.match.need], purpose: label, label, optional: g.optional, match: out(g.match) }; }) ?? []),
+      ...(goal?.rows.map((g) => { const label = goalDe?.steps[g.step]?.title ?? g.label; return { needs: [g.match.need], purpose: label, label, optional: g.optional, match: out(g.match) }; }) ?? []),
     ],
     complements: goal ? [] : r.complements.map(out),
-    goal: goal ? { href: `/playbooks/${goal.playbook.slug}`, title: goalDe?.h1 ?? goal.playbook.h1 } : undefined,
+    goal: goal ? { href: goalDe ? `/de/plaene/${goalDe.slug}` : `/playbooks/${goal.playbook.slug}`, title: goalDe?.h1 ?? goal.playbook.h1 } : undefined,
     noMatch: r.noMatch,
     unavailable: r.unavailable.length && intent.origin ? { country: de ? REGION_AUS_DE[intent.origin] : REGION_LABELS[intent.origin], tools: r.unavailable } : undefined,
   });

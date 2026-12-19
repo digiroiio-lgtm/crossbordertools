@@ -17,9 +17,9 @@ const T = {
   },
   de: {
     home: "/de", find: "/de/finder", findShort: "Tool-Finder", findLong: "Tool-Finder",
-    nav: [["/de", "Startseite"], ["/de/beste", "Die besten Tools"], ["/de/rechner/geschaeftskonto-pruefen", "Konto-Check"]],
+    nav: [["/de/plaene", "Pläne"], ["/de/beste", "Die besten Tools"], ["/de/rechner/geschaeftskonto-pruefen", "Konto-Check"]],
     cols: [
-      ["Ratgeber", [["/de/beste", "Alle Ratgeber"], ["/de/rechner/geschaeftskonto-pruefen", "Geschäftskonto-Check"]]],
+      ["Ratgeber", [["/de/plaene", "Pläne für Ihre Situation"], ["/de/beste", "Alle Ratgeber"], ["/de/rechner/geschaeftskonto-pruefen", "Geschäftskonto-Check"]]],
       ["Auf Englisch", [["/tools", "Alle Tools"], ["/compare", "Vergleiche"], ["/calculators", "Rechner"]]],
       ["Unternehmen", [["/about", "Über uns (EN)"], ["/contact", "Kontakt (EN)"]]],
     ],
