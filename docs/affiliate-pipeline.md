@@ -137,3 +137,32 @@ Applied same day. Auto-approved and linked: UptimeRobot, TrueReview, BabyLoveGro
 Follow-up (same day): country terms read on each vendor's official terms page for 18 of the pending programs; none excludes TR, UK, US, DE, EU or AE companies, so their `countries` is now verified (SalesTarget.ai stays partial: its terms page is incomplete). Competitors added for fair comparisons (no programme, data/competitor-tools.ts): Calendly, Taplio, PandaDoc, Livestorm, Gather, Text Blaze, WiseStamp, Timetastic. New comparisons: simplybook-vs-calendly, calendly-vs-cal-com, authoredup-vs-taplio, webinargeek-vs-livestorm, textexpander-vs-text-blaze, signitic-vs-wisestamp, leavo-vs-timetastic, teemyco-vs-gather, billingnow-vs-zoho-books, rankbolt-vs-semrush, team-pulse-vs-clickup. Guides now include SimplyBook.me, Calendly, SocialDesk, AuthoredUp, Taplio, BillingNow, SalesTarget.ai and Expandi.
 
 2026-12-19: Audiorista added (35% for 12 mo, $600 avg revenue, auto-accepted) — link live.
+
+## Short-term step 1 — direct programs & PartnerStack brand forms (researched 2026-12-19)
+
+Ranked by expected earnings per conversion × audience fit × ease of approval. Sources: official program pages unless marked (3p).
+
+| # | Tool | Commission | Where to apply | Network |
+|---|---|---|---|---|
+| 1 | Deel | $500 per SQL + $1,000 per paying customer | deel.com/partner/affiliates (own form) | PartnerStack (brand form) |
+| 2 | doola | up to $1,000 per referral (VIP tiers) | doola.com/affiliates/apply | own form → PartnerStack |
+| 3 | Helium 10 | 100–125% of first month upfront + 25% for 12 mo above 10 subs/mo; annual 25% one-time | helium10.com/affiliates | Impact |
+| 4 | Kinsta | $50–$500 one-time + 10% monthly recurring | kinsta.com affiliate (in-house) | Own |
+| 5 | Cloudways | up to $125 per sale (slabs), 90-day cookie | cloudways.com/en/web-hosting-affiliate-program.php | Own (also Awin) |
+| 6 | Mercury | referral fees per partner agreement; no paid ads without approval | mercury.com/partnerships | Own |
+| 7 | Wise Business | CPA, higher for business users (3p: £50 business) | wise.com/gb/affiliate-program | Partnerize |
+| 8 | Hostinger | from 40% per sale, grows with volume | hostinger.com/affiliates | Own |
+| 9 | Webflow | 50% for up to 12 months | webflow.com/solutions/affiliates | PartnerStack (brand form) |
+| 10 | Payoneer | per qualified referral, terms at onboarding | payoneer.com/affiliates | Own |
+| 11 | Quo | 20% for first 12 months | dash.partnerstack.com/application?company=quo&group=affiliate | PartnerStack (brand form) |
+| 12 | Firstbase | 10% per incorporation (one-time) | firstbase.io/referral-partner-program | PartnerStack |
+| 13 | Zoho (Books etc.) | 15% for first 12 months, 90-day cookie | zoho.com/affiliate | Own |
+| 14 | sellerboard | 20% recurring | sellerboard.com/partners | Own |
+| 15 | SellerApp | 20% of monthly billing, 21-day tracking | sellerapp.com/affiliates.html | Own |
+| 16 | Northwest Registered Agent | not public ("among highest payouts") | northwestregisteredagent.com/affiliate-program | Own or Awin |
+| 17 | Namecheap | 20–35% per sale (3p) | namecheap.com/affiliates | Impact / CJ |
+| 18 | Anytime Mailbox | $20 per converted customer | Awin merchant 61685 | Awin |
+| 19 | iPostal1 | 10% of rental, up to 10 months (3p) | — | — |
+| — | Hoxton Mix | no affiliate programme found | — | — |
+
+Networks still to open: Impact (Helium 10, Namecheap + Phase 2 list), Partnerize (Wise), Awin (Anytime Mailbox; Northwest/Cloudways alternative).
