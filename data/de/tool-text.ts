@@ -2455,5 +2455,556 @@ export const toolTextDe: Record<string, ToolTextDe> = {
    "Nur für in der Türkei registrierte Unternehmen"
   ],
   "ctaLabel": "Mit iyzico starten"
+ },
+ "mera-work": {
+  "tagline": "Günstige Zeiterfassung und Mitarbeiter-Monitoring.",
+  "bestFor": [
+   "Kleine Remote-Teams, die günstige Zeiterfassung brauchen",
+   "Agenturen, die abrechenbare Stunden erfassen",
+   "Führungskräfte, die App- und Website-Nutzung auswerten wollen"
+  ],
+  "benefits": [
+   "Einer der günstigsten Preise pro Nutzer für Zeiterfassung und Monitoring.",
+   "14 Tage Testphase mit allen Funktionen, ohne Karte.",
+   "Private Cloud oder On-Premise-Hosting im Enterprise-Tarif."
+  ],
+  "limitations": [
+   "Monitoring-Funktionen (Screenshots, Live-Ansicht) brauchen die klare Zustimmung der Mitarbeitenden.",
+   "Auf der Preisseite werden keine Drittanbieter-Integrationen genannt.",
+   "Mindestens 2 Nutzer."
+  ],
+  "ctaLabel": "Mera Work kostenlos testen"
+ },
+ "superside-pro": {
+  "tagline": "Anzeigen-Reporting, KI-Analyse und Creative-Konzepte für Paid Social.",
+  "bestFor": [
+   "Marken mit nennenswertem Budget für Meta und andere Paid-Social-Kanäle",
+   "Performance-Marketer, die datenbasierte Creative-Ideen brauchen",
+   "Agenturen, die viele Werbekonten betreuen"
+  ],
+  "benefits": [
+   "Unbegrenzte Nutzer, Werbebudgets und Werbekonten in einem Tarif.",
+   "Anzeigenkonzepte auf Basis Ihrer Leistungsdaten und der Konkurrenz.",
+   "14 Tage kostenlos testen, ohne Vertrag."
+  ],
+  "limitations": [
+   "499 $/Monat richtet sich an Teams mit echten Werbebudgets.",
+   "Die Preisseite nennt nicht, welche Werbeplattformen angebunden werden.",
+   "Arbeit des Creative-Teams wird zusätzlich bezahlt."
+  ],
+  "ctaLabel": "Superside Pro testen"
+ },
+ "salestarget": {
+  "tagline": "Lead-Daten, Cold E-Mail, LinkedIn-Automatisierung und CRM in einem.",
+  "bestFor": [
+   "Gründer, die Outbound selbst betreiben",
+   "Agenturen, die Cold E-Mails für Kunden versenden",
+   "Kleine SDR-Teams, die ein einziges Outbound-Tool wollen"
+  ],
+  "benefits": [
+   "Unbegrenzte E-Mail-Konten mit Warm-up in jedem Tarif.",
+   "Lead-Daten, E-Mail, LinkedIn und Posteingang in einem Tool.",
+   "7 Tage Testphase mit 500 E-Mail- und 50 Lead-Credits."
+  ],
+  "limitations": [
+   "CRM und Dialer sind kostenpflichtige Add-ons.",
+   "Lead-Credits über die Testphase hinaus kosten extra.",
+   "Jahrespreise werden nicht angezeigt, nur ein Rabatt von 15%."
+  ],
+  "ctaLabel": "SalesTarget kostenlos testen"
+ },
+ "firstquote": {
+  "tagline": "KI-Antworten auf Leads von Yelp, Thumbtack und Google LSA.",
+  "bestFor": [
+   "Handwerks- und Servicebetriebe, die Marktplatz-Leads kaufen",
+   "Handwerker, die Leads während der Arbeit verpassen",
+   "Lokale Agenturen, die Lead-Antworten für Kunden übernehmen"
+  ],
+  "benefits": [
+   "Keine Monatsgebühr – Sie zahlen nur pro qualifiziertem Lead.",
+   "Doppelte und unqualifizierte Leads werden nie berechnet.",
+   "Die ersten 5 qualifizierten Leads sind kostenlos."
+  ],
+  "limitations": [
+   "Für US-Lead-Marktplätze gebaut (Yelp, Thumbtack, Google LSA).",
+   "Die Kosten pro Lead summieren sich bei hohem Volumen.",
+   "Nicht nützlich für B2B- oder E-Commerce-Verkäufer."
+  ],
+  "ctaLabel": "FirstQuote kostenlos testen"
+ },
+ "compass": {
+  "tagline": "Digital Adoption: In-App-Anleitungen, Tipps und Wissensdatenbank.",
+  "bestFor": [
+   "SaaS-Teams, die das Onboarding verbessern",
+   "Unternehmen, die Mitarbeitende in interner Software schulen",
+   "Support-Teams, die Anleitungs-Tickets reduzieren wollen"
+  ],
+  "benefits": [
+   "Dauerhaft kostenloser Tarif für bis zu 300 monatlich aktive Nutzer.",
+   "Anleitungen, Hilfen und Wissensartikel in einem Tool.",
+   "Skaliert im Self-Service-Tarif auf 15,000 Nutzer."
+  ],
+  "limitations": [
+   "Die Preisseite zeigt zwei unterschiedliche Preisreihen.",
+   "Keine genannten Integrationen und keine Angaben zur Testphase.",
+   "Kleinere Marke als Userpilot oder WalkMe."
+  ],
+  "ctaLabel": "Compass kostenlos testen"
+ },
+ "leavo": {
+  "tagline": "Urlaubs-, Abwesenheits- und Schichtverwaltung für Teams.",
+  "bestFor": [
+   "Kleine und mittlere Teams, die Urlaub in Tabellen verwalten",
+   "Führungskräfte, die Schichten und Vertretungen planen",
+   "Remote-Teams in mehreren Ländern"
+  ],
+  "benefits": [
+   "Niedriger Preis pro Nutzer für Urlaubs- und Schichtverwaltung.",
+   "30 Tage kostenlos testen mit vollem Zugriff.",
+   "Genehmigungen, Zeiterfassung und Schichten in einer App."
+  ],
+  "limitations": [
+   "Als Integration wird nur die Google-Anmeldung genannt.",
+   "Die Preise in der Meta-Beschreibung ($3/$5) weichen von den sichtbaren ab.",
+   "Keine Lohnabrechnung – kombinieren Sie es mit einem Payroll-Tool."
+  ],
+  "ctaLabel": "Leavo kostenlos testen"
+ },
+ "babylovegrowth": {
+  "tagline": "SEO- und KI-Such-Artikel mit Backlinks auf Autopilot.",
+  "bestFor": [
+   "Gründer, die SEO-Content ohne Autoren wollen",
+   "Kleine SaaS- und E-Commerce-Websites",
+   "Agenturen, die Content für Kunden skalieren"
+  ],
+  "benefits": [
+   "Veröffentlicht direkt auf WordPress, Shopify, Webflow und mehr.",
+   "Misst die Sichtbarkeit in ChatGPT und Perplexity, nicht nur in Google.",
+   "90 Tage Geld-zurück-Garantie."
+  ],
+  "limitations": [
+   "Nur 3 Tage Testphase.",
+   "Automatisch erzeugte Inhalte brauchen weiterhin redaktionelle Prüfung.",
+   "Posts auf Reddit und Quora bergen bei Übertreibung ein Markenrisiko."
+  ],
+  "ctaLabel": "BabyLoveGrowth testen"
+ },
+ "page-pulse": {
+  "tagline": "Einfache Website-Analyse mit Heatmaps und KI-Insights.",
+  "bestFor": [
+   "Marketer, denen GA4 zu komplex ist",
+   "Agenturen, die viele Landingpages messen",
+   "Gründer, die Antworten statt Berichte wollen"
+  ],
+  "benefits": [
+   "Dauerhaft kostenloser Tarif, ohne Karte.",
+   "Erfasst Klicks und Conversions automatisch ohne Tag-Setup.",
+   "Heatmaps und KI-Insights inklusive."
+  ],
+  "limitations": [
+   "Die Tarife richten sich nach der Zahl der erfassten Seiten.",
+   "Neueres Produkt ohne genannte Integrationen.",
+   "Kein vollständiger Ersatz für GA4-Explorations und BigQuery."
+  ],
+  "ctaLabel": "Page Pulse kostenlos testen"
+ },
+ "team-pulse": {
+  "tagline": "Projekte und Vertriebspipelines in einem einfachen Workspace.",
+  "bestFor": [
+   "Kleine Teams, die Projekte und CRM in einer App wollen",
+   "Agenturen, die Kundenarbeit und Deals verfolgen",
+   "Gründer, die Asana plus CRM ersetzen"
+  ],
+  "benefits": [
+   "Kostenloser Tarif mit unbegrenzten Mitwirkenden.",
+   "Projekte und Deal-Pipeline in einem Tool.",
+   "Pauschale Teampreise statt Preis pro Platz."
+  ],
+  "limitations": [
+   "Pipelines erst ab dem Growth-Tarif.",
+   "Begrenzte Zahl an Projekten je Tarif.",
+   "Neueres Produkt mit weniger Integrationen als etablierte Tools."
+  ],
+  "ctaLabel": "Team Pulse kostenlos testen"
+ },
+ "signitic": {
+  "tagline": "Zentral verwaltete E-Mail-Signaturen mit Banner-Kampagnen.",
+  "bestFor": [
+   "Unternehmen mit 20+ Mitarbeitenden, die einheitliche Signaturen wollen",
+   "Marketing-Teams, die Signaturen als Werbekanal nutzen",
+   "Unternehmensgruppen mit mehreren Gesellschaften"
+  ],
+  "benefits": [
+   "Kostenloser Tarif für Teams unter 20 Personen.",
+   "Im Standard-Tarif nur €1 pro Nutzer und Monat.",
+   "Banner-Kampagnen mit A/B-Tests und Statistiken."
+  ],
+  "limitations": [
+   "Standard erfordert mindestens 20 Lizenzen.",
+   "Der kostenlose Tarif zeigt ein Signitic-Badge.",
+   "HRIS-Sync und CRM-Targeting nur im Custom-Tarif."
+  ],
+  "ctaLabel": "Signitic kostenlos testen"
+ },
+ "textexpander": {
+  "tagline": "Textbausteine, die Ihre häufigsten Texte für Sie tippen.",
+  "bestFor": [
+   "Support- und Vertriebsteams mit wiederkehrenden Antworten",
+   "Gründer, die täglich dieselben E-Mails schreiben",
+   "Teams, die einheitliche Formulierungen wollen"
+  ],
+  "benefits": [
+   "Dauerhaft kostenloser Tarif ohne Karte.",
+   "Funktioniert app-übergreifend auf Mac, Windows und Chrome.",
+   "Gemeinsame Snippet-Bibliotheken sorgen für einheitliche Team-Kommunikation."
+  ],
+  "limitations": [
+   "Der kostenlose Tarif ist auf 5 aktive Snippets begrenzt.",
+   "Monatliche Abrechnung kostet mehr als jährliche.",
+   "SSO und Admin-Funktionen nur in höheren Tarifen."
+  ],
+  "ctaLabel": "TextExpander kostenlos testen"
+ },
+ "gixo": {
+  "tagline": "KI-Präsentationen, Diagramme, Angebote und Dokumente aus Ihren Dateien.",
+  "bestFor": [
+   "Berater, die Präsentationen und Angebote erstellen",
+   "Gründer, die Pitch- und Sales-Decks vorbereiten",
+   "Teams, die bearbeitbare Office-Dateien brauchen"
+  ],
+  "benefits": [
+   "Exportiert bearbeitbare PowerPoint- und Word-Dateien.",
+   "Sehr niedriger Einstiegspreis ab $4–5 pro Monat.",
+   "14 Tage Testphase ohne Karte."
+  ],
+  "limitations": [
+   "Die Preise unterscheiden sich je Produkt, was verwirren kann.",
+   "Kleinere Marke als Gamma oder Beautiful.ai.",
+   "Jedes Produkt wird separat gekauft."
+  ],
+  "ctaLabel": "Gixo kostenlos testen"
+ },
+ "orateur": {
+  "tagline": "KI-Sprachrezeption rund um die Uhr, die Termine bucht und Anrufe weiterleitet.",
+  "bestFor": [
+   "Praxen, Salons und lokale Dienstleister, die Anrufe verpassen",
+   "Kleine Unternehmen ohne Empfang",
+   "Agenturen, die Telefonleitungen für Kunden betreiben"
+  ],
+  "benefits": [
+   "Kostenlose Telefonnummer in jedem Tarif.",
+   "Bucht Termine und leitet Anrufe automatisch weiter.",
+   "Kostenlose Testphase ohne Verpflichtung."
+  ],
+  "limitations": [
+   "Preise in GBP mit begrenzten Inklusivminuten.",
+   "Zusätzliche Minuten werden pro Minute berechnet.",
+   "Sprachqualität und Sprachabdeckung sollten in der Testphase geprüft werden."
+  ],
+  "ctaLabel": "Orateur kostenlos testen"
+ },
+ "expandi": {
+  "tagline": "Cloud-Automatisierung für LinkedIn- und E-Mail-Outreach.",
+  "bestFor": [
+   "Berater und Agenturen, die auf LinkedIn akquirieren",
+   "B2B-Gründer mit Social Selling",
+   "Lead-Gen-Agenturen mit vielen Konten"
+  ],
+  "benefits": [
+   "Cloudbasiert – Kampagnen laufen auch ohne geöffneten Browser.",
+   "LinkedIn und E-Mail in einer Sequenz.",
+   "Mengenrabatt für Agenturen mit mehreren Konten."
+  ],
+  "limitations": [
+   "LinkedIn-Automatisierung birgt das Risiko von Kontosperren.",
+   "Preis pro LinkedIn-Konto.",
+   "Nur 7 Tage Testphase."
+  ],
+  "ctaLabel": "Expandi kostenlos testen"
+ },
+ "truereview": {
+  "tagline": "Mehr Google-Bewertungen sammeln und auf jede antworten.",
+  "bestFor": [
+   "Lokale Dienstleister, die auf Google-Bewertungen angewiesen sind",
+   "Praxen und Agenturen mit Reputationsmanagement",
+   "Unternehmen mit mehreren Standorten"
+  ],
+  "benefits": [
+   "Automatische Bewertungsanfragen nach jedem Auftrag.",
+   "Konkurrenz-Tracking im Small-Business-Tarif.",
+   "Jährliche Abrechnung spart bis zu 40%."
+  ],
+  "limitations": [
+   "Monatliche Abrechnung ist deutlich teurer.",
+   "Auf Google-Bewertungen fokussiert.",
+   "Am nützlichsten für lokale Unternehmen."
+  ],
+  "ctaLabel": "TrueReview testen"
+ },
+ "teemyco": {
+  "tagline": "Ein virtuelles Büro für Remote- und Hybrid-Teams.",
+  "bestFor": [
+   "Voll remote arbeitende Teams, denen spontane Gespräche fehlen",
+   "Hybrid-Teams über Zeitzonen hinweg",
+   "Agenturen mit verteilten Mitarbeitenden"
+  ],
+  "benefits": [
+   "Niedriger Preis pro Nutzer.",
+   "14 Tage kostenlos im virtuellen Büro testen.",
+   "Macht Verfügbarkeit ohne Statusmeldungen sichtbar."
+  ],
+  "limitations": [
+   "Ein weiteres Tool neben Slack oder Teams.",
+   "Der Nutzen hängt davon ab, dass das ganze Team mitmacht.",
+   "Keine genannten Integrationen auf der Preisseite."
+  ],
+  "ctaLabel": "Teemyco kostenlos testen"
+ },
+ "webinargeek": {
+  "tagline": "Europäische Webinar-Plattform für Live- und automatisierte Webinare.",
+  "bestFor": [
+   "B2B-Marketer, die Webinare zur Lead-Generierung nutzen",
+   "Trainer und Bildungsanbieter",
+   "EU-Unternehmen, die in der EU gehostete Webinare wollen"
+  ],
+  "benefits": [
+   "Browserbasiert – Teilnehmende installieren nichts.",
+   "Live-, automatisierte und On-Demand-Webinare.",
+   "Europäisches Unternehmen, attraktiv für DSGVO-bewusste Käufer."
+  ],
+  "limitations": [
+   "Preise in Euro nach Zuschauerzahl.",
+   "Mehrere Funktionen sind kostenpflichtige Add-ons.",
+   "Enterprise springt auf €349/Monat."
+  ],
+  "ctaLabel": "WebinarGeek testen"
+ },
+ "rankbolt": {
+  "tagline": "KI-SEO-Engine, die Blogartikel schreibt und veröffentlicht.",
+  "bestFor": [
+   "Gründer, die automatisiertes SEO-Blogging wollen",
+   "Kleine E-Commerce- und SaaS-Websites",
+   "Agenturen, die Content in großem Umfang produzieren"
+  ],
+  "benefits": [
+   "Veröffentlicht direkt auf WordPress, Webflow und Shopify.",
+   "Keyword-Recherche und Schreiben in einem Ablauf.",
+   "Misst die Sichtbarkeit in der KI-Suche."
+  ],
+  "limitations": [
+   "Die Preise konnten auf der offiziellen Seite nicht bestätigt werden.",
+   "Automatisch geschriebene Artikel brauchen menschliche Prüfung.",
+   "Ergebnisse hängen von der Domain-Autorität ab."
+  ],
+  "ctaLabel": "RankBolt-Tarife ansehen"
+ },
+ "uptimerobot": {
+  "tagline": "Uptime-Monitoring für Websites und Server mit Statusseiten.",
+  "bestFor": [
+   "Alle, die eine Website oder SaaS betreiben",
+   "Agenturen, die Kundenseiten überwachen",
+   "Kleine Dev-Teams, die Alarme brauchen"
+  ],
+  "benefits": [
+   "Großzügiger kostenloser Tarif für private und kommerzielle Nutzung.",
+   "Statusseiten in den bezahlten Tarifen.",
+   "Sehr einfache Einrichtung in Minuten."
+  ],
+  "limitations": [
+   "Der kostenlose Tarif prüft nur alle 5 Minuten.",
+   "Erweiterte Alarme erst ab Team.",
+   "Begrenzte Login-Plätze in den kleineren Tarifen."
+  ],
+  "ctaLabel": "UptimeRobot kostenlos testen"
+ },
+ "alttext-ai": {
+  "tagline": "Automatische SEO-Alt-Texte für jedes Bild.",
+  "bestFor": [
+   "Onlineshops mit großen Katalogen",
+   "Verlage, die Barrierefreiheit verbessern",
+   "Agenturen bei SEO-Aufräumarbeiten"
+  ],
+  "benefits": [
+   "25 kostenlose Bilder zum Testen.",
+   "Günstig pro Bild bei Volumen (2¢ oder weniger).",
+   "Verbessert Barrierefreiheit und Bild-SEO zugleich."
+  ],
+  "limitations": [
+   "Credit-basiert – große Kataloge brauchen einen größeren Tarif.",
+   "Eng gefasstes Spezialwerkzeug.",
+   "Regeln für ungenutzte Credits unterscheiden sich je Tarif."
+  ],
+  "ctaLabel": "AltText.ai kostenlos testen"
+ },
+ "seospace": {
+  "tagline": "SEO-Plugin und KI-Agenten für Squarespace-Websites.",
+  "bestFor": [
+   "Betreiber von Squarespace-Websites",
+   "Kleine Unternehmen auf Squarespace",
+   "Agenturen mit Squarespace-Kunden"
+  ],
+  "benefits": [
+   "Speziell für Squarespace gebaut.",
+   "Misst die KI-Sichtbarkeit in ChatGPT, Gemini, Claude und Perplexity.",
+   "14 Tage Testphase in allen Tarifen."
+  ],
+  "limitations": [
+   "Funktioniert nur mit Squarespace.",
+   "KI-Agenten erfordern Orbit AI ($99/Monat).",
+   "Preis pro Website."
+  ],
+  "ctaLabel": "SEOSpace kostenlos testen"
+ },
+ "authoredup": {
+  "tagline": "LinkedIn-Editor, KI-Schreiben und Content-Analysen.",
+  "bestFor": [
+   "Gründer, die eine LinkedIn-Reichweite aufbauen",
+   "Ghostwriter und Agenturen",
+   "B2B-Teams, die über mehrere Profile posten"
+  ],
+  "benefits": [
+   "Speziell für das Schreiben und Formatieren auf LinkedIn.",
+   "Analysen zeigen, welche Beiträge funktionieren.",
+   "Testphase ohne Kreditkarte."
+  ],
+  "limitations": [
+   "Nur LinkedIn.",
+   "KI-Credits über die enthaltenen 50 hinaus kosten extra.",
+   "Monatliche Abrechnung kostet mehr."
+  ],
+  "ctaLabel": "AuthoredUp kostenlos testen"
+ },
+ "eurekaa": {
+  "tagline": "Online-Kurse, Bücher und Content-Ideen validieren und erstellen.",
+  "bestFor": [
+   "Coaches und Berater, die Kurse erstellen",
+   "Creator, die Ideen für digitale Produkte prüfen",
+   "Lehrkräfte, die Unterrichtspläne erstellen"
+  ],
+  "benefits": [
+   "Prüft die Nachfrage, bevor Sie einen Kurs oder ein Buch erstellen.",
+   "Keyword-Volumen und Wettbewerb integriert.",
+   "Kostenlose Testphase."
+  ],
+  "limitations": [
+   "Eng gefasster Anwendungsfall – Creator digitaler Produkte.",
+   "Monatliche Zahlung ist deutlich teurer als jährliche.",
+   "Keine genannten Integrationen."
+  ],
+  "ctaLabel": "Eurekaa kostenlos testen"
+ },
+ "billingnow": {
+  "tagline": "KI-gestützte Rechnungen und Ausgaben für Freelancer.",
+  "bestFor": [
+   "Freelancer und Berater",
+   "Kleine Agenturen mit internationalen Kunden",
+   "Gründer, die einfache Abrechnung ohne Steuerberater wollen"
+  ],
+  "benefits": [
+   "Ein pauschaler niedriger Preis ohne Limits.",
+   "KI-Assistent für Rechnungen und Ausgaben.",
+   "SOC 2 Type II wird auf der Website genannt."
+  ],
+  "limitations": [
+   "Nur 3 Tage Testphase.",
+   "Keine genannten Buchhaltungs-Integrationen.",
+   "Kein vollständiges Buchhaltungssystem."
+  ],
+  "ctaLabel": "BillingNow testen"
+ },
+ "socialdesk": {
+  "tagline": "KI-Social-Media-Planung, Bilder und gemeinsamer Posteingang.",
+  "bestFor": [
+   "Solo-Creator und kleine Marken",
+   "Agenturen mit mehreren Social-Konten",
+   "Teams, die Planer und Posteingang in einem wollen"
+  ],
+  "benefits": [
+   "Planer, KI-Bilder und Posteingang in einem Abo.",
+   "Niedriger Einstiegspreis.",
+   "API-Zugang ab Team."
+  ],
+  "limitations": [
+   "KI-Bild-Kontingente je Tarif.",
+   "Neuere Marke als Buffer oder Hootsuite.",
+   "Unterstützte Netzwerke sollten für Ihren Mix geprüft werden."
+  ],
+  "ctaLabel": "SocialDesk kostenlos testen"
+ },
+ "simplybook": {
+  "tagline": "Online-Buchungssystem mit Website, Zahlungen und Apps.",
+  "bestFor": [
+   "Salons, Praxen und Studios",
+   "Berater und Coaches, die Sitzungen verkaufen",
+   "Dienstleister mit mehreren Standorten"
+  ],
+  "benefits": [
+   "Kostenloser Tarif, um mit Buchungen zu starten.",
+   "Zahlungen, Anzahlungen und Kassensystem integriert.",
+   "HIPAA-Option ab Standard."
+  ],
+  "limitations": [
+   "Buchungslimits je Tarif.",
+   "SMS, WhatsApp und KI-Sprachbuchung kosten extra.",
+   "Viele Einstellungen zu konfigurieren."
+  ],
+  "ctaLabel": "SimplyBook.me kostenlos testen"
+ },
+ "grape-leads": {
+  "tagline": "Lokale Unternehmen ohne Website finden.",
+  "bestFor": [
+   "Webdesigner und Freelancer",
+   "Kleine Agenturen, die Websites verkaufen",
+   "Lokale Marketing-Berater"
+  ],
+  "benefits": [
+   "Sehr speziell: Unternehmen ohne Website.",
+   "Kartenbasierte Suche ist einfach zu bedienen.",
+   "Kostenlos testbar."
+  ],
+  "limitations": [
+   "Eng gefasster Anwendungsfall für Web-Agenturen.",
+   "Preise waren bei der Prüfung nicht öffentlich sichtbar.",
+   "Kein CRM und keine Outreach-Funktion integriert."
+  ],
+  "ctaLabel": "Grape Leads kostenlos testen"
+ },
+ "user-com": {
+  "tagline": "Marketing-Automatisierung, CRM, Chat und CDP für wachsende Unternehmen.",
+  "bestFor": [
+   "Mittelständische Unternehmen, die mehrere Marketing-Tools ersetzen",
+   "E-Commerce-Marken mit Automatisierung",
+   "EU-Unternehmen, die einen EU-Anbieter wollen"
+  ],
+  "benefits": [
+   "Automatisierung, Chat, CRM und CDP von einem Anbieter.",
+   "Europäisches Unternehmen.",
+   "Kostenlose Testphase."
+  ],
+  "limitations": [
+   "Höherer Einstiegspreis als einfache E-Mail-Tools.",
+   "Viele Module sind kostenpflichtige Add-ons.",
+   "Die vollständige Einrichtung braucht Zeit."
+  ],
+  "ctaLabel": "User.com testen"
+ },
+ "reditus": {
+  "tagline": "Affiliate- und Empfehlungsprogramm-Software für B2B-SaaS.",
+  "bestFor": [
+   "B2B-SaaS-Gründer, die ein Affiliate-Programm starten",
+   "SaaS-Teams, die In-App-Empfehlungen wollen",
+   "Unternehmen auf der Suche nach B2B-Affiliates"
+  ],
+  "benefits": [
+   "Für B2B-SaaS statt für E-Commerce gebaut.",
+   "Marktplatz mit 28,000+ B2B-SaaS-Affiliates.",
+   "Persönlicher Support in den Tarifen."
+  ],
+  "limitations": [
+   "Nur für SaaS-Unternehmen relevant.",
+   "Die Tarifstufen hängen von Ihrem ARR ab.",
+   "Marktplatz-Eintrag nur in höheren Tarifen."
+  ],
+  "ctaLabel": "Reditus-Tarife ansehen"
  }
 };

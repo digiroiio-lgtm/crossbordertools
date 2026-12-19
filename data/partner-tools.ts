@@ -2233,7 +2233,828 @@ export const partnerTools: Tool[] = [
   ],
   "businessTypes": "all",
   "lastVerified": "2026-12-19"
+ },
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "mera-work",
+ "name": "Mera Work",
+ "category": "productivity",
+ "tagline": "Low-cost time tracking and employee monitoring.",
+ "description": "Mera Work (formerly Mera Monitor) tracks time, app and website use, takes interval screenshots and offers live screen views and productivity reports for remote and office teams.",
+ "bestFor": [
+  "Small remote teams that need cheap time tracking",
+  "Agencies tracking billable hours",
+  "Managers who want app and website usage reports"
+ ],
+ "officialUrl": "https://mera.work",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "commission": {
+  "type": "RevShare",
+  "offer": "30% lifetime"
  }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "superside-pro",
+ "name": "Superside Pro (Superads)",
+ "category": "marketing-automation",
+ "tagline": "Ad reporting, AI analysis and creative concepts for paid social.",
+ "description": "Superside Pro (formerly Superads) gives paid-social teams AI-built ad reports, competitor research and performance-based ad concepts, with pay-as-you-go access to Superside's creative team.",
+ "bestFor": [
+  "Brands spending meaningfully on Meta and other paid social",
+  "Performance marketers who need creative ideas from data",
+  "Agencies reporting on many ad accounts"
+ ],
+ "officialUrl": "https://www.superads.ai",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": [
+  "ecommerce",
+  "saas",
+  "agency",
+  "digital-products"
+ ],
+ "commission": {
+  "type": "RevShare",
+  "offer": "30–40% for 12 months"
+ }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "salestarget",
+ "name": "SalesTarget.ai",
+ "category": "crm-sales",
+ "tagline": "Lead data, cold email, LinkedIn automation and CRM in one.",
+ "description": "SalesTarget.ai combines a B2B lead database, unlimited-mailbox cold email with warmup, LinkedIn automation, a unified inbox and an optional CRM and dialer.",
+ "bestFor": [
+  "Founders running their own outbound",
+  "Agencies sending cold email for clients",
+  "Small SDR teams wanting one outbound tool"
+ ],
+ "officialUrl": "https://salestarget.ai",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": [
+  "saas",
+  "agency",
+  "consulting",
+  "import-export"
+ ],
+ "commission": {
+  "type": "RevShare",
+  "offer": "25% for 12 months"
+ }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "firstquote",
+ "name": "FirstQuote.ai",
+ "category": "crm-sales",
+ "tagline": "AI auto-replies to Yelp, Thumbtack and Google LSA leads.",
+ "description": "FirstQuote.ai answers new job leads from Yelp, Thumbtack and Google Local Services within seconds, filters out duplicates and books estimates straight onto your calendar.",
+ "bestFor": [
+  "Home-service and trades businesses buying marketplace leads",
+  "Contractors who miss leads while on jobs",
+  "Local agencies managing lead replies for clients"
+ ],
+ "officialUrl": "https://firstquote.ai",
+ "regions": [
+  "US"
+ ],
+ "businessTypes": [
+  "agency",
+  "consulting"
+ ],
+ "commission": {
+  "type": "RevShare",
+  "offer": "35% for 12 months"
+ }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "compass",
+ "name": "Compass",
+ "category": "customer-support",
+ "tagline": "Digital adoption: in-app guides, tips and knowledge base.",
+ "description": "Compass is a digital adoption platform that adds step-by-step guides, automatic in-app assists and knowledge articles on top of your web app or internal tools.",
+ "bestFor": [
+  "SaaS teams improving user onboarding",
+  "Companies training staff on internal software",
+  "Support teams cutting how-to tickets"
+ ],
+ "officialUrl": "https://icompass.io",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": [
+  "saas",
+  "agency"
+ ],
+ "commission": {
+  "type": "RevShare",
+  "offer": "20–35% for 12 months"
+ }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "leavo",
+ "name": "Leavo",
+ "category": "global-hiring",
+ "tagline": "Leave, time-off and shift management for teams.",
+ "description": "Leavo handles leave requests and approvals, time tracking, shift planning and overtime with an AI assistant and an audit trail.",
+ "bestFor": [
+  "Small and mid-size teams tracking holidays in spreadsheets",
+  "Managers planning shifts and cover",
+  "Remote teams across several countries"
+ ],
+ "officialUrl": "https://leavo.com",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "commission": {
+  "type": "RevShare",
+  "offer": "35% for 36 months to lifetime"
+ }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "babylovegrowth",
+ "name": "BabyLoveGrowth.ai",
+ "category": "seo-social",
+ "tagline": "Autopilot SEO and AI-search articles with backlinks.",
+ "description": "BabyLoveGrowth writes and publishes branded SEO articles to your site, builds contextual backlinks, posts on Reddit and Quora and tracks visibility on Google, ChatGPT and Perplexity.",
+ "bestFor": [
+  "Founders who want SEO content without hiring writers",
+  "Small SaaS and e-commerce sites",
+  "Agencies scaling content for clients"
+ ],
+ "officialUrl": "https://www.babylovegrowth.ai",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": [
+  "saas",
+  "ecommerce",
+  "agency",
+  "digital-products"
+ ],
+ "commission": {
+  "type": "RevShare",
+  "offer": "25–35% for 12 months"
+ }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "page-pulse",
+ "name": "Page Pulse",
+ "category": "website-no-code",
+ "tagline": "Simple site analytics with heatmaps and AI insights.",
+ "description": "Page Pulse is a simple GA4 alternative: visitors, conversions, channels, auto-tracked clicks, heatmaps and AI page grading across all your sites in one dashboard.",
+ "bestFor": [
+  "Marketers who find GA4 too complex",
+  "Agencies tracking many landing pages",
+  "Founders who want answers, not reports"
+ ],
+ "officialUrl": "https://getpagepulse.io",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "commission": {
+  "type": "RevShare",
+  "offer": "30–40% for 12–24 months"
+ }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "team-pulse",
+ "name": "Team Pulse",
+ "category": "productivity",
+ "tagline": "Projects and sales pipelines in one simple workspace.",
+ "description": "Team Pulse combines drag-and-drop project boards, tasks, chat and a lightweight sales pipeline with leaderboards and AI insights.",
+ "bestFor": [
+  "Small teams that want projects and a CRM in one app",
+  "Agencies tracking client work and deals",
+  "Founders replacing Asana plus a CRM"
+ ],
+ "officialUrl": "https://goteampulse.io",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "commission": {
+  "type": "RevShare",
+  "offer": "30–40% for 12–24 months"
+ }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "signitic",
+ "name": "Signitic",
+ "category": "marketing-automation",
+ "tagline": "Centrally managed email signatures with banner campaigns.",
+ "description": "Signitic (part of Positive) deploys consistent email signatures across Google Workspace and Microsoft 365, with banner campaigns, segmentation, A/B tests and stats.",
+ "bestFor": [
+  "Companies with 20+ staff wanting consistent signatures",
+  "Marketing teams using email signatures as an ad channel",
+  "Multi-entity groups"
+ ],
+ "officialUrl": "https://www.signitic.com",
+ "regions": [
+  "EU",
+  "UK",
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "commission": {
+  "type": "RevShare",
+  "offer": "30% for 12 months"
+ }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "textexpander",
+ "name": "TextExpander",
+ "category": "productivity",
+ "tagline": "Snippets that type your most-used text for you.",
+ "description": "TextExpander turns frequently typed replies, templates and code into shortcuts that expand anywhere, with shared team libraries, fill-ins and AI snippet suggestions.",
+ "bestFor": [
+  "Support and sales teams with repeated replies",
+  "Founders writing the same emails daily",
+  "Teams wanting consistent messaging"
+ ],
+ "officialUrl": "https://textexpander.com",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "commission": {
+  "type": "RevShare",
+  "offer": "20% for 12 months"
+ }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "gixo",
+ "name": "Gixo",
+ "category": "ai-tools",
+ "tagline": "AI decks, charts, proposals and documents from your files.",
+ "description": "Gixo is a set of AI tools (Lumen, Prism, Quill, Keystone, Folio) that turn files into editable PowerPoint decks, Word documents, charts, proposals and PDFs.",
+ "bestFor": [
+  "Consultants producing decks and proposals",
+  "Founders preparing pitch and sales decks",
+  "Teams that need editable Office output"
+ ],
+ "officialUrl": "https://gixo.ai",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": [
+  "consulting",
+  "agency",
+  "saas"
+ ],
+ "commission": {
+  "type": "RevShare",
+  "offer": "30% for 12 months"
+ }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "orateur",
+ "name": "Orateur",
+ "category": "ai-tools",
+ "tagline": "24/7 AI voice receptionist that books and transfers calls.",
+ "description": "Orateur answers calls with an AI voice agent that takes messages, books appointments, transfers calls and can work on WhatsApp, with call history and analytics.",
+ "bestFor": [
+  "Clinics, salons and local services missing calls",
+  "Small businesses without a receptionist",
+  "Agencies running phone lines for clients"
+ ],
+ "officialUrl": "https://orateur.ai",
+ "regions": [
+  "UK",
+  "EU",
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "commission": {
+  "type": "RevShare",
+  "offer": "30% for 24 months"
+ }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "expandi",
+ "name": "Expandi",
+ "category": "crm-sales",
+ "tagline": "Cloud LinkedIn and email outreach automation.",
+ "description": "Expandi automates LinkedIn connection requests, messages and follow-ups alongside email in multichannel sequences, running from the cloud with dedicated IPs.",
+ "bestFor": [
+  "Consultants and agencies prospecting on LinkedIn",
+  "B2B founders doing social selling",
+  "Lead-gen agencies managing many accounts"
+ ],
+ "officialUrl": "https://expandi.io",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": [
+  "agency",
+  "consulting",
+  "saas"
+ ],
+ "commission": {
+  "type": "RevShare",
+  "offer": "20–30% for 12 months"
+ }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "truereview",
+ "name": "TrueReview",
+ "category": "marketing-automation",
+ "tagline": "Get more Google reviews and reply to every one.",
+ "description": "TrueReview automates review requests after each job, helps reply to Google reviews and tracks competitors, aimed at local and service businesses.",
+ "bestFor": [
+  "Local service businesses relying on Google reviews",
+  "Clinics and agencies managing reputation",
+  "Multi-location businesses"
+ ],
+ "officialUrl": "https://truereview.co",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "commission": {
+  "type": "RevShare",
+  "offer": "20% lifetime"
+ }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "teemyco",
+ "name": "Teemyco",
+ "category": "productivity",
+ "tagline": "A virtual office for remote and hybrid teams.",
+ "description": "Teemyco gives remote teams a visual virtual office with rooms, presence and one-click voice and video, so colleagues can see who is available and talk instantly.",
+ "bestFor": [
+  "Fully remote teams missing office spontaneity",
+  "Hybrid teams across time zones",
+  "Agencies with distributed staff"
+ ],
+ "officialUrl": "https://www.teemyco.com",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "commission": {
+  "type": "RevShare",
+  "offer": "30% for 12 months"
+ }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "webinargeek",
+ "name": "WebinarGeek",
+ "category": "marketing-automation",
+ "tagline": "European webinar platform for live and automated webinars.",
+ "description": "WebinarGeek runs live, automated and on-demand webinars in the browser with registration pages, interaction tools, branding and marketing integrations.",
+ "bestFor": [
+  "B2B marketers using webinars for lead generation",
+  "Trainers and educators",
+  "EU companies that want EU-hosted webinars"
+ ],
+ "officialUrl": "https://www.webinargeek.com",
+ "regions": [
+  "EU",
+  "UK",
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "commission": {
+  "type": "RevShare",
+  "offer": "20% lifetime"
+ }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "rankbolt",
+ "name": "RankBolt",
+ "category": "seo-social",
+ "tagline": "AI SEO engine that writes and publishes blog posts.",
+ "description": "RankBolt researches your market and keywords, writes SEO blog posts and publishes them to WordPress, Webflow or Shopify, and tracks AI-search visibility.",
+ "bestFor": [
+  "Founders who want automated SEO blogging",
+  "Small e-commerce and SaaS sites",
+  "Agencies producing content at scale"
+ ],
+ "officialUrl": "https://rankbolt.ai",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": [
+  "saas",
+  "ecommerce",
+  "agency",
+  "digital-products"
+ ],
+ "commission": {
+  "type": "RevShare",
+  "offer": "30% for 36 months"
+ }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "uptimerobot",
+ "name": "UptimeRobot",
+ "category": "website-no-code",
+ "tagline": "Website and server uptime monitoring with status pages.",
+ "description": "UptimeRobot checks websites, APIs, ports and SSL on a schedule and alerts by email, SMS, Slack, webhooks and more, with public status pages.",
+ "bestFor": [
+  "Anyone running a website or SaaS",
+  "Agencies monitoring client sites",
+  "Small dev teams needing alerts"
+ ],
+ "officialUrl": "https://uptimerobot.com",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "commission": {
+  "type": "RevShare",
+  "offer": "20% lifetime"
+ }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "alttext-ai",
+ "name": "AltText.ai",
+ "category": "seo-social",
+ "tagline": "Automatic SEO alt text for every image.",
+ "description": "AltText.ai generates image alt text for accessibility and SEO, in bulk, for websites and e-commerce catalogues.",
+ "bestFor": [
+  "E-commerce stores with large catalogues",
+  "Publishers fixing accessibility",
+  "Agencies doing SEO cleanup"
+ ],
+ "officialUrl": "https://alttext.ai",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": [
+  "ecommerce",
+  "agency",
+  "digital-products"
+ ],
+ "commission": {
+  "type": "RevShare",
+  "offer": "25% for 12 months"
+ }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "seospace",
+ "name": "SEOSpace",
+ "category": "seo-social",
+ "tagline": "SEO plugin and AI agents for Squarespace sites.",
+ "description": "SEOSpace audits Squarespace pages, tracks keywords and AI visibility, and on higher plans uses AI agents to draft titles, blog posts and review replies for approval.",
+ "bestFor": [
+  "Squarespace site owners",
+  "Small businesses on Squarespace",
+  "Agencies managing Squarespace clients"
+ ],
+ "officialUrl": "https://www.seospace.co",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "commission": {
+  "type": "RevShare",
+  "offer": "25% for 12 months"
+ }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "authoredup",
+ "name": "AuthoredUp",
+ "category": "seo-social",
+ "tagline": "LinkedIn post editor, AI writing and content analytics.",
+ "description": "AuthoredUp is a LinkedIn writing tool with a formatting editor, previews, AI writing in your voice, saved posts, content analytics and API/MCP access.",
+ "bestFor": [
+  "Founders building a LinkedIn audience",
+  "Ghostwriters and agencies",
+  "B2B teams posting from several profiles"
+ ],
+ "officialUrl": "https://authoredup.com",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": [
+  "consulting",
+  "agency",
+  "saas"
+ ],
+ "commission": {
+  "type": "RevShare",
+  "offer": "25% for 12 months"
+ }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "eurekaa",
+ "name": "Eurekaa",
+ "category": "ai-tools",
+ "tagline": "Validate and build online courses, books and content ideas.",
+ "description": "Eurekaa helps creators, coaches and consultants research and score topics with demand data, then outline and draft courses, books and how-to content with AI.",
+ "bestFor": [
+  "Coaches and consultants creating courses",
+  "Creators validating digital product ideas",
+  "Teachers building lesson plans"
+ ],
+ "officialUrl": "https://eurekaa.io",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": [
+  "digital-products",
+  "consulting",
+  "freelancing"
+ ],
+ "commission": {
+  "type": "RevShare",
+  "offer": "25% for 12 months"
+ }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "billingnow",
+ "name": "BillingNow",
+ "category": "accounting-tax",
+ "tagline": "AI-assisted invoicing and expenses for freelancers.",
+ "description": "BillingNow creates and sends invoices, tracks expenses and payments and offers an AI assistant, with unlimited usage on one flat plan.",
+ "bestFor": [
+  "Freelancers and consultants",
+  "Small agencies invoicing international clients",
+  "Founders who want simple billing without an accountant"
+ ],
+ "officialUrl": "https://billingnow.com",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": [
+  "freelancing",
+  "consulting",
+  "agency"
+ ],
+ "commission": {
+  "type": "RevShare",
+  "offer": "35% for 36 months to lifetime"
+ }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "socialdesk",
+ "name": "SocialDesk",
+ "category": "seo-social",
+ "tagline": "AI social media scheduling, images and unified inbox.",
+ "description": "SocialDesk schedules posts across social networks, generates AI images and captions and brings comments and DMs into one inbox.",
+ "bestFor": [
+  "Solo creators and small brands",
+  "Agencies managing several social accounts",
+  "Teams wanting a scheduler plus inbox in one"
+ ],
+ "officialUrl": "https://socialdesk.ai",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "commission": {
+  "type": "RevShare",
+  "offer": "30% for 24 months"
+ }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "simplybook",
+ "name": "SimplyBook.me",
+ "category": "productivity",
+ "tagline": "Online booking system with website, payments and apps.",
+ "description": "SimplyBook.me gives service businesses a booking website and widget, client app, payments and deposits, POS, SMS and WhatsApp reminders and an AI voice booking add-on.",
+ "bestFor": [
+  "Salons, clinics and studios",
+  "Consultants and coaches selling sessions",
+  "Multi-location service businesses"
+ ],
+ "officialUrl": "https://simplybook.me",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "commission": {
+  "type": "RevShare",
+  "offer": "25% for 24 months"
+ }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "grape-leads",
+ "name": "Grape Leads",
+ "category": "crm-sales",
+ "tagline": "Find local businesses that have no website.",
+ "description": "Grape Leads searches a map area for small businesses without a website, giving web designers and agencies a ready list of prospects.",
+ "bestFor": [
+  "Web designers and freelancers",
+  "Small agencies selling websites",
+  "Local marketing consultants"
+ ],
+ "officialUrl": "https://grapeleads.com",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": [
+  "agency",
+  "freelancing"
+ ],
+ "commission": {
+  "type": "RevShare",
+  "offer": "25% for 12 months"
+ }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "user-com",
+ "name": "User.com (Positive)",
+ "category": "marketing-automation",
+ "tagline": "Marketing automation, CRM, chat and CDP for growing companies.",
+ "description": "User.com (part of Positive) combines email and multichannel campaigns, marketing automation, forms and landing pages, live chat, a sales CRM and customer data activation.",
+ "bestFor": [
+  "Mid-size companies replacing several marketing tools",
+  "E-commerce brands running automation",
+  "EU companies wanting an EU vendor"
+ ],
+ "officialUrl": "https://user.com",
+ "regions": [
+  "EU",
+  "UK",
+  "GLOBAL"
+ ],
+ "businessTypes": [
+  "ecommerce",
+  "saas",
+  "agency"
+ ],
+ "commission": {
+  "type": "RevShare",
+  "offer": "30% for 12 months"
+ }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "reditus",
+ "name": "Reditus",
+ "category": "marketing-automation",
+ "tagline": "Affiliate and referral program software for B2B SaaS.",
+ "description": "Reditus lets B2B SaaS companies launch in-app referral and affiliate programs, track partners and payouts, and get listed in a marketplace of 28,000+ B2B affiliates.",
+ "bestFor": [
+  "B2B SaaS founders launching an affiliate program",
+  "SaaS teams wanting in-app referrals",
+  "Companies seeking B2B affiliates"
+ ],
+ "officialUrl": "https://www.getreditus.com",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": [
+  "saas"
+ ],
+ "commission": {
+  "type": "RevShare",
+  "offer": "30–40% for 24–36 months"
+ }
+}
 ];
 
 export const partnerProfiles: Record<string, ToolProfile> = {
@@ -6817,5 +7638,1356 @@ export const partnerProfiles: Record<string, ToolProfile> = {
     "https://www.iyzico.com/gelistirici/cozum-ortaklarimiz"
    ]
   }
+ },
+"mera-work": {
+ "useCases": [
+  "time-tracking"
+ ],
+ "companySizes": [
+  "small",
+  "mid"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "$4/user/month billed monthly or $3/user/month billed yearly; minimum 2 users; 14-day free trial, no card; Enterprise on-premise custom",
+  "fromMonthlyUsd": 4
+ },
+ "ease": 5,
+ "scalability": 3,
+ "support": 3,
+ "integrations": [
+  "sso",
+  "api"
+ ],
+ "benefits": [
+  "One of the cheapest per-user prices for time tracking and monitoring.",
+  "14-day trial with all features and no card.",
+  "Private-cloud or on-premise hosting on Enterprise."
+ ],
+ "limitations": [
+  "Monitoring features (screenshots, live view) need clear employee consent.",
+  "No named third-party integrations on the pricing page.",
+  "Minimum of 2 users."
+ ],
+ "ctaLabel": "Try Mera Work Free",
+ "complements": [
+  "insightful",
+  "clickup"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "pending",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://mera.work/pricing"
+  ]
  }
+},
+"superside-pro": {
+ "useCases": [
+  "ai-ads",
+  "competitor-intel"
+ ],
+ "companySizes": [
+  "small",
+  "mid",
+  "large"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "Superside Pro $499/month billed monthly with unlimited seats, spend and ad accounts; 14-day free trial; Enterprise custom",
+  "fromMonthlyUsd": 499
+ },
+ "ease": 4,
+ "scalability": 5,
+ "support": 4,
+ "integrations": [
+  "meta-ads"
+ ],
+ "benefits": [
+  "Unlimited seats, ad spend and ad accounts on one plan.",
+  "Ad concepts built from your performance data and competitors.",
+  "14-day free trial with no contract."
+ ],
+ "limitations": [
+  "$499/month is aimed at teams with real ad budgets.",
+  "The pricing page does not name which ad platforms connect.",
+  "Creative-team work is paid on top."
+ ],
+ "ctaLabel": "Try Superside Pro",
+ "complements": [
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "pending",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://www.superads.ai/pricing"
+  ]
+ }
+},
+"salestarget": {
+ "useCases": [
+  "email-outreach",
+  "contact-data",
+  "email-deliverability"
+ ],
+ "companySizes": [
+  "solo",
+  "small",
+  "mid"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "Growth $30/month (10K emails), Hypergrowth $79/month (100K), Light Speed $299/month (500K); 15% off yearly; CRM add-on $40/month, Dialer $29/month; 7-day free trial, no card",
+  "fromMonthlyUsd": 30
+ },
+ "ease": 4,
+ "scalability": 4,
+ "support": 4,
+ "integrations": [
+  "hubspot",
+  "salesforce",
+  "zapier",
+  "slack",
+  "calendly",
+  "google-calendar",
+  "zoom"
+ ],
+ "benefits": [
+  "Unlimited email accounts with warmup on every plan.",
+  "Lead data, email, LinkedIn and inbox in one tool.",
+  "7-day trial with 500 email and 50 lead credits."
+ ],
+ "limitations": [
+  "CRM and dialer are paid add-ons.",
+  "Lead credits beyond the trial cost extra.",
+  "Annual prices are not listed, only a 15% discount."
+ ],
+ "ctaLabel": "Try SalesTarget Free",
+ "complements": [
+  "apollo",
+  "woodpecker",
+  "warmupinbox"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "verified",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://salestarget.ai/pricing"
+  ]
+ }
+},
+"firstquote": {
+ "useCases": [
+  "ai-agents",
+  "scheduling"
+ ],
+ "companySizes": [
+  "solo",
+  "small"
+ ],
+ "pricing": {
+  "model": "usage",
+  "note": "Pay-as-you-go: $2.49/lead for the first 30 leads a week, then $1.49/lead; no monthly fee; first 5 qualified leads free; Enterprise $1.49/lead for 500+ leads/month",
+  "fromMonthlyUsd": 0
+ },
+ "ease": 5,
+ "scalability": 3,
+ "support": 3,
+ "integrations": [
+  "yelp",
+  "thumbtack",
+  "google-lsa",
+  "google-calendar",
+  "outlook"
+ ],
+ "benefits": [
+  "No monthly fee — you pay only per qualified lead.",
+  "Duplicate and unqualified leads are never billed.",
+  "First 5 qualified leads free."
+ ],
+ "limitations": [
+  "Built for US lead marketplaces (Yelp, Thumbtack, Google LSA).",
+  "Per-lead cost adds up at high volume.",
+  "Not useful for B2B or e-commerce sellers."
+ ],
+ "ctaLabel": "Try FirstQuote Free",
+ "complements": [
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "verified",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://firstquote.ai/pricing"
+  ]
+ }
+},
+"compass": {
+ "useCases": [
+  "product-demos",
+  "helpdesk"
+ ],
+ "companySizes": [
+  "small",
+  "mid",
+  "large"
+ ],
+ "pricing": {
+  "model": "free-plan",
+  "note": "Free plan up to 300 active users/month; Standard ~$100–120/month (3,000 users); Advanced ~$400–450/month (15,000 users); Large scale custom. The page shows two conflicting price sets",
+  "fromMonthlyUsd": 0
+ },
+ "ease": 4,
+ "scalability": 4,
+ "support": 4,
+ "integrations": [],
+ "benefits": [
+  "Always-free plan for up to 300 monthly active users.",
+  "Guides, assists and knowledge articles in one tool.",
+  "Scales to 15,000 users on a self-serve plan."
+ ],
+ "limitations": [
+  "The pricing page shows two different price sets.",
+  "No named integrations or trial details listed.",
+  "Smaller brand than Userpilot or WalkMe."
+ ],
+ "ctaLabel": "Try Compass Free",
+ "complements": [
+  "guideflow"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "partial",
+  "integrations": "pending",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://icompass.io/pricing"
+  ]
+ }
+},
+"leavo": {
+ "useCases": [
+  "time-tracking",
+  "scheduling"
+ ],
+ "companySizes": [
+  "small",
+  "mid"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "Professional $2.50/user/month, Premium $4.17/user/month (annual figures shown for 15 members); 30-day free trial, no card",
+  "fromMonthlyUsd": 2.5
+ },
+ "ease": 5,
+ "scalability": 3,
+ "support": 4,
+ "integrations": [
+  "google"
+ ],
+ "benefits": [
+  "Low per-user price for leave and shift management.",
+  "30-day free trial with full access.",
+  "Approvals, time tracking and shifts in one app."
+ ],
+ "limitations": [
+  "Only Google sign-in is named as an integration.",
+  "Meta description prices ($3/$5) differ from the visible ones.",
+  "No payroll — pair with a payroll tool."
+ ],
+ "ctaLabel": "Try Leavo Free",
+ "complements": [
+  "deel",
+  "insightful"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "partial",
+  "integrations": "partial",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://leavo.com/pricing"
+  ]
+ }
+},
+"babylovegrowth": {
+ "useCases": [
+  "seo"
+ ],
+ "companySizes": [
+  "solo",
+  "small",
+  "mid"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "Grow $59/month (30 articles, 1 seat); Scale $239/month (120 articles, unlimited seats); yearly discount; 3-day trial and 90-day money-back guarantee",
+  "fromMonthlyUsd": 59
+ },
+ "ease": 5,
+ "scalability": 4,
+ "support": 3,
+ "integrations": [
+  "wordpress",
+  "shopify",
+  "webflow",
+  "api"
+ ],
+ "benefits": [
+  "Publishes directly to WordPress, Shopify, Webflow and more.",
+  "Tracks visibility in ChatGPT and Perplexity, not just Google.",
+  "90-day money-back guarantee."
+ ],
+ "limitations": [
+  "Only a 3-day trial.",
+  "Auto-generated content still needs editorial review.",
+  "Reddit and Quora posting carries brand risk if overused."
+ ],
+ "ctaLabel": "Try BabyLoveGrowth",
+ "complements": [
+  "semrush",
+  "alli-ai",
+  "rankbolt"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "verified",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://www.babylovegrowth.ai/pricing"
+  ]
+ }
+},
+"page-pulse": {
+ "useCases": [
+  "web-analytics",
+  "landing-pages"
+ ],
+ "companySizes": [
+  "solo",
+  "small",
+  "mid"
+ ],
+ "pricing": {
+  "model": "free-plan",
+  "note": "Free $0 (1 page); Starter $29/month (2 pages); Growth $79/month (5 pages); Pro $129/month (10 pages); Scale $199/month (20 pages, 10 members); 20% off annual",
+  "fromMonthlyUsd": 0
+ },
+ "ease": 5,
+ "scalability": 3,
+ "support": 3,
+ "integrations": [],
+ "benefits": [
+  "Free forever plan, no card.",
+  "Auto-tracks clicks and conversions without tag setup.",
+  "Heatmaps and AI insights included."
+ ],
+ "limitations": [
+  "Plans are priced by number of tracked pages.",
+  "Newer product with no named integrations.",
+  "Not a full replacement for GA4 exploration and BigQuery work."
+ ],
+ "ctaLabel": "Try Page Pulse Free",
+ "complements": [
+  "convert",
+  "webflow"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "pending",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://getpagepulse.io/#pricing"
+  ]
+ }
+},
+"team-pulse": {
+ "useCases": [
+  "project-management"
+ ],
+ "companySizes": [
+  "solo",
+  "small"
+ ],
+ "pricing": {
+  "model": "free-plan",
+  "note": "Free $0 (2 projects); Starter $29/month; Growth $79/month (10 projects, 1 pipeline); Pro $159/month (20 projects, 2 pipelines); 20% off annual",
+  "fromMonthlyUsd": 0
+ },
+ "ease": 5,
+ "scalability": 3,
+ "support": 3,
+ "integrations": [],
+ "benefits": [
+  "Free plan with unlimited collaborators.",
+  "Projects and deal pipeline in one tool.",
+  "Flat team pricing instead of per-seat."
+ ],
+ "limitations": [
+  "Pipelines only on Growth and above.",
+  "Limited number of projects per plan.",
+  "Newer product with fewer integrations than established tools."
+ ],
+ "ctaLabel": "Try Team Pulse Free",
+ "complements": [
+  "clickup",
+  "pipedrive"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "pending",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://goteampulse.io/#pricing"
+  ]
+ }
+},
+"signitic": {
+ "useCases": [
+  "email-signatures",
+  "email-marketing"
+ ],
+ "companySizes": [
+  "small",
+  "mid",
+  "large"
+ ],
+ "pricing": {
+  "model": "free-plan",
+  "note": "Free for up to 19 employees (1 template, Signitic badge); Standard €1/user/month excl. VAT, minimum 20 licences; Custom plan on demo",
+  "fromMonthlyUsd": 0
+ },
+ "ease": 5,
+ "scalability": 4,
+ "support": 4,
+ "integrations": [
+  "google-workspace",
+  "microsoft-365"
+ ],
+ "benefits": [
+  "Free plan for teams under 20.",
+  "Only €1 per user per month on Standard.",
+  "Banner campaigns with A/B testing and stats."
+ ],
+ "limitations": [
+  "Standard needs at least 20 licences.",
+  "Free plan shows a Signitic badge.",
+  "HRIS sync and CRM targeting only on Custom."
+ ],
+ "ctaLabel": "Try Signitic Free",
+ "complements": [
+  "hubspot",
+  "rapidmail"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "partial",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://www.signitic.com/en/pricing"
+  ]
+ }
+},
+"textexpander": {
+ "useCases": [
+  "text-snippets",
+  "helpdesk"
+ ],
+ "companySizes": [
+  "solo",
+  "small",
+  "mid",
+  "large"
+ ],
+ "pricing": {
+  "model": "free-plan",
+  "note": "Free $0 (5 active snippets); Pro $5/user/month; Business $10/user/month (billed annually); Enterprise custom; 30-day preview of advanced features",
+  "fromMonthlyUsd": 0
+ },
+ "ease": 5,
+ "scalability": 5,
+ "support": 4,
+ "integrations": [
+  "chrome",
+  "mac",
+  "windows",
+  "mcp"
+ ],
+ "benefits": [
+  "Free plan forever with no card.",
+  "Works across apps on Mac, Windows and Chrome.",
+  "Shared snippet libraries keep team messaging consistent."
+ ],
+ "limitations": [
+  "Free plan limited to 5 active snippets.",
+  "Monthly billing costs more than annual.",
+  "SSO and admin controls on higher tiers only."
+ ],
+ "ctaLabel": "Try TextExpander Free",
+ "complements": [
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "partial",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://textexpander.com/pricing"
+  ]
+ }
+},
+"gixo": {
+ "useCases": [
+  "ai-presentations",
+  "ai-general"
+ ],
+ "companySizes": [
+  "solo",
+  "small",
+  "mid"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "Products from $4/seat/month (Keystone) and $5/month (Lumen, Quill, Prism); Folio from $9/month; 14-day trial, no card",
+  "fromMonthlyUsd": 4
+ },
+ "ease": 4,
+ "scalability": 3,
+ "support": 3,
+ "integrations": [
+  "powerpoint",
+  "word",
+  "azure-marketplace"
+ ],
+ "benefits": [
+  "Exports editable PowerPoint and Word files.",
+  "Very low entry price from $4–5 a month.",
+  "14-day trial with no card."
+ ],
+ "limitations": [
+  "Pricing differs per product, which can be confusing.",
+  "Smaller brand than Gamma or Beautiful.ai.",
+  "Each product is bought separately."
+ ],
+ "ctaLabel": "Try Gixo Free",
+ "complements": [
+  "gamma"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "partial",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://gixo.ai/pricing"
+  ]
+ }
+},
+"orateur": {
+ "useCases": [
+  "ai-voice",
+  "scheduling"
+ ],
+ "companySizes": [
+  "solo",
+  "small"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "Creator £49/month (~4 hours of agent time); Pro £99/month (~9 hours, WhatsApp); Scale £199/month (~19 hours); extra minutes £0.20–0.24; free trial",
+  "fromMonthlyUsd": 62
+ },
+ "ease": 5,
+ "scalability": 3,
+ "support": 3,
+ "integrations": [
+  "whatsapp"
+ ],
+ "benefits": [
+  "Free phone number included on every plan.",
+  "Books appointments and transfers calls automatically.",
+  "Free trial with no commitment."
+ ],
+ "limitations": [
+  "Priced in GBP with included-minute caps.",
+  "Extra minutes billed per minute.",
+  "Voice quality and language coverage should be tested in a trial."
+ ],
+ "ctaLabel": "Try Orateur Free",
+ "complements": [
+  "simplybook"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "partial",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://orateur.ai/"
+  ]
+ }
+},
+"expandi": {
+ "useCases": [
+  "social-dm",
+  "email-outreach"
+ ],
+ "companySizes": [
+  "solo",
+  "small",
+  "mid"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "Solo $99/month or $79/month billed annually per LinkedIn account; Studio (2–10 accounts) $89 or $69 per account/month; 7-day free trial",
+  "fromMonthlyUsd": 79
+ },
+ "ease": 4,
+ "scalability": 4,
+ "support": 4,
+ "integrations": [
+  "linkedin",
+  "email",
+  "zapier"
+ ],
+ "benefits": [
+  "Cloud-based, so campaigns run without your browser open.",
+  "LinkedIn and email in one sequence.",
+  "Volume discount for agencies with several accounts."
+ ],
+ "limitations": [
+  "LinkedIn automation carries account-restriction risk.",
+  "Priced per LinkedIn account.",
+  "Only a 7-day trial."
+ ],
+ "ctaLabel": "Try Expandi Free",
+ "complements": [
+  "salestarget",
+  "authoredup",
+  "woodpecker"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "partial",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://expandi.io/pricing/"
+  ]
+ }
+},
+"truereview": {
+ "useCases": [
+  "reviews"
+ ],
+ "companySizes": [
+  "solo",
+  "small",
+  "mid"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "Starter $29/month billed annually ($49 monthly); Small Business $59/month billed annually ($99 monthly); Premium higher; free trial on Small Business and Premium",
+  "fromMonthlyUsd": 29
+ },
+ "ease": 5,
+ "scalability": 3,
+ "support": 4,
+ "integrations": [
+  "google-business-profile"
+ ],
+ "benefits": [
+  "Automated review requests after every job.",
+  "Competitor tracking on Small Business.",
+  "Annual billing saves up to 40%."
+ ],
+ "limitations": [
+  "Monthly billing is much more expensive.",
+  "Focused on Google reviews.",
+  "Most useful for local businesses."
+ ],
+ "ctaLabel": "Try TrueReview",
+ "complements": [
+  "simplybook",
+  "orateur"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "pending",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://truereview.co/"
+  ]
+ }
+},
+"teemyco": {
+ "useCases": [
+  "project-management",
+  "meeting-notes"
+ ],
+ "companySizes": [
+  "small",
+  "mid"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "$8/user/month monthly or $6/user/month billed yearly; 14-day free trial",
+  "fromMonthlyUsd": 6
+ },
+ "ease": 5,
+ "scalability": 3,
+ "support": 3,
+ "integrations": [],
+ "benefits": [
+  "Low per-user price.",
+  "14-day free virtual office trial.",
+  "Makes availability visible without status messages."
+ ],
+ "limitations": [
+  "Another tool alongside Slack or Teams.",
+  "Value depends on whole-team adoption.",
+  "No named integrations on the pricing page."
+ ],
+ "ctaLabel": "Try Teemyco Free",
+ "complements": [
+  "clickup"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "pending",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://www.teemyco.com/pricing"
+  ]
+ }
+},
+"webinargeek": {
+ "useCases": [
+  "webinars",
+  "email-marketing"
+ ],
+ "companySizes": [
+  "small",
+  "mid",
+  "large"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "Premium €59/month billed yearly (€99 monthly) from 75 viewers; Enterprise €349/month billed yearly; add-ons such as extra users €10/month and HubSpot integration",
+  "fromMonthlyUsd": 64
+ },
+ "ease": 4,
+ "scalability": 5,
+ "support": 4,
+ "integrations": [
+  "hubspot",
+  "zapier"
+ ],
+ "benefits": [
+  "Browser-based — attendees install nothing.",
+  "Live, automated and on-demand webinars.",
+  "European company, attractive for GDPR-minded buyers."
+ ],
+ "limitations": [
+  "Priced in euros by viewer count.",
+  "Several features are paid add-ons.",
+  "Enterprise jumps to €349/month."
+ ],
+ "ctaLabel": "Try WebinarGeek",
+ "complements": [
+  "hubspot",
+  "mailerlite"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "partial",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://www.webinargeek.com/pricing"
+  ]
+ }
+},
+"rankbolt": {
+ "useCases": [
+  "seo"
+ ],
+ "companySizes": [
+  "solo",
+  "small",
+  "mid"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "Plans on the official pricing page (prices did not render when checked)"
+ },
+ "ease": 5,
+ "scalability": 4,
+ "support": 3,
+ "integrations": [
+  "wordpress",
+  "webflow",
+  "shopify",
+  "mcp"
+ ],
+ "benefits": [
+  "Publishes directly to WordPress, Webflow and Shopify.",
+  "Keyword research and writing in one flow.",
+  "Tracks visibility in AI search."
+ ],
+ "limitations": [
+  "Pricing could not be confirmed on the official page.",
+  "Auto-written posts need human review.",
+  "Results depend on domain authority."
+ ],
+ "ctaLabel": "See RankBolt Plans",
+ "complements": [
+  "babylovegrowth",
+  "alli-ai"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "partial",
+  "integrations": "partial",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://rankbolt.ai/"
+  ]
+ }
+},
+"uptimerobot": {
+ "useCases": [
+  "uptime-monitoring"
+ ],
+ "companySizes": [
+  "solo",
+  "small",
+  "mid",
+  "large"
+ ],
+ "pricing": {
+  "model": "free-plan",
+  "note": "Free plan (50 monitors, 5-minute checks); Solo from $9/month billed annually ($10 monthly); Team $35/month annually ($41 monthly); Scale from $65/month annually",
+  "fromMonthlyUsd": 0
+ },
+ "ease": 5,
+ "scalability": 5,
+ "support": 4,
+ "integrations": [
+  "slack",
+  "webhook",
+  "zapier",
+  "pagerduty",
+  "email",
+  "sms"
+ ],
+ "benefits": [
+  "Generous free plan for personal and commercial use.",
+  "Status pages on paid plans.",
+  "Very easy setup in minutes."
+ ],
+ "limitations": [
+  "Free plan checks every 5 minutes only.",
+  "Advanced alerting needs Team or higher.",
+  "Login seats limited on lower plans."
+ ],
+ "ctaLabel": "Try UptimeRobot Free",
+ "complements": [
+  "webflow"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "verified",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://uptimerobot.com/pricing/"
+  ]
+ }
+},
+"alttext-ai": {
+ "useCases": [
+  "seo"
+ ],
+ "companySizes": [
+  "solo",
+  "small",
+  "mid",
+  "large"
+ ],
+ "pricing": {
+  "model": "free-plan",
+  "note": "25 images free; yearly credit plans from Bronze $49/yr (1,200 images) to Platinum $2,199/yr (120,000 images); monthly plans from $5/month",
+  "fromMonthlyUsd": 0
+ },
+ "ease": 5,
+ "scalability": 5,
+ "support": 3,
+ "integrations": [
+  "wordpress",
+  "shopify"
+ ],
+ "benefits": [
+  "25 free images to try.",
+  "Cheap per image at volume (2¢ or less).",
+  "Improves accessibility and image SEO at once."
+ ],
+ "limitations": [
+  "Credit-based, so large catalogues need a bigger plan.",
+  "Narrow single-purpose tool.",
+  "Unused-credit rules vary by plan."
+ ],
+ "ctaLabel": "Try AltText.ai Free",
+ "complements": [
+  "shopify",
+  "alli-ai"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "partial",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://alttext.ai/pricing"
+  ]
+ }
+},
+"seospace": {
+ "useCases": [
+  "seo"
+ ],
+ "companySizes": [
+  "solo",
+  "small"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "Launch $19/site/month; Orbit AI $99; Supernova $499; yearly billing takes 3 months off; 14-day trial on every plan",
+  "fromMonthlyUsd": 19
+ },
+ "ease": 5,
+ "scalability": 3,
+ "support": 3,
+ "integrations": [
+  "squarespace",
+  "google-search-console",
+  "google-business-profile",
+  "chatgpt",
+  "gemini",
+  "claude",
+  "perplexity"
+ ],
+ "benefits": [
+  "Built specifically for Squarespace.",
+  "Tracks AI visibility in ChatGPT, Gemini, Claude and Perplexity.",
+  "14-day trial on all plans."
+ ],
+ "limitations": [
+  "Only works with Squarespace.",
+  "AI agents need Orbit AI ($99/month).",
+  "Priced per site."
+ ],
+ "ctaLabel": "Try SEOSpace Free",
+ "complements": [
+  "babylovegrowth"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "verified",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://www.seospace.co/pricing"
+  ]
+ }
+},
+"authoredup": {
+ "useCases": [
+  "social-media"
+ ],
+ "companySizes": [
+  "solo",
+  "small"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "Individual $16.63/month billed yearly ($199.50/yr); Business (3+ profiles) $37.38/month billed yearly; AI credits 200 for $15; no card for trial",
+  "fromMonthlyUsd": 16.63
+ },
+ "ease": 5,
+ "scalability": 3,
+ "support": 4,
+ "integrations": [
+  "linkedin",
+  "api",
+  "mcp"
+ ],
+ "benefits": [
+  "Purpose-built for LinkedIn writing and formatting.",
+  "Analytics show which posts work.",
+  "Trial with no credit card."
+ ],
+ "limitations": [
+  "LinkedIn only.",
+  "AI credits beyond the included 50 cost extra.",
+  "Monthly billing costs more."
+ ],
+ "ctaLabel": "Try AuthoredUp Free",
+ "complements": [
+  "expandi",
+  "socialdesk"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "partial",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://authoredup.com/pricing"
+  ]
+ }
+},
+"eurekaa": {
+ "useCases": [
+  "market-research",
+  "ai-general"
+ ],
+ "companySizes": [
+  "solo",
+  "small"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "Researcher $14/month billed annually; Creator $16/month billed annually; Pro $44/month billed annually; month-to-month $39/month; free trial",
+  "fromMonthlyUsd": 14
+ },
+ "ease": 4,
+ "scalability": 3,
+ "support": 3,
+ "integrations": [],
+ "benefits": [
+  "Validates demand before you build a course or book.",
+  "Keyword volume and competition built in.",
+  "Free trial."
+ ],
+ "limitations": [
+  "Narrow use case — digital product creators.",
+  "Month-to-month is much pricier than annual.",
+  "No named integrations."
+ ],
+ "ctaLabel": "Try Eurekaa Free",
+ "complements": [
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "pending",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://eurekaa.io/pricing"
+  ]
+ }
+},
+"billingnow": {
+ "useCases": [
+  "invoicing"
+ ],
+ "companySizes": [
+  "solo",
+  "small"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "One plan: $9.99/month or $99.90/year ($8.33/month); unlimited invoices and expenses; 3-day free trial, no card",
+  "fromMonthlyUsd": 8.33
+ },
+ "ease": 5,
+ "scalability": 3,
+ "support": 3,
+ "integrations": [],
+ "benefits": [
+  "One flat low price with no limits.",
+  "AI assistant for invoices and expenses.",
+  "SOC 2 Type II noted on the site."
+ ],
+ "limitations": [
+  "Only a 3-day trial.",
+  "No named accounting integrations.",
+  "Not a full bookkeeping system."
+ ],
+ "ctaLabel": "Try BillingNow",
+ "complements": [
+  "xero"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "pending",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://billingnow.com/"
+  ]
+ }
+},
+"socialdesk": {
+ "useCases": [
+  "social-media"
+ ],
+ "companySizes": [
+  "solo",
+  "small",
+  "mid"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "Starter $19/month; Team $39/month; Pro $59/month (50 social accounts); Max $99/month; 2 months free yearly; free trial",
+  "fromMonthlyUsd": 19
+ },
+ "ease": 5,
+ "scalability": 4,
+ "support": 3,
+ "integrations": [
+  "api"
+ ],
+ "benefits": [
+  "Scheduler, AI images and inbox in one subscription.",
+  "Low entry price.",
+  "API access on Team and above."
+ ],
+ "limitations": [
+  "AI image quotas per plan.",
+  "Newer brand than Buffer or Hootsuite.",
+  "Supported networks should be checked for your mix."
+ ],
+ "ctaLabel": "Try SocialDesk Free",
+ "complements": [
+  "authoredup"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "partial",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://socialdesk.ai/pricing"
+  ]
+ }
+},
+"simplybook": {
+ "useCases": [
+  "scheduling"
+ ],
+ "companySizes": [
+  "solo",
+  "small",
+  "mid"
+ ],
+ "pricing": {
+  "model": "free-plan",
+  "note": "Free €0 (10 bookings/month); Basic €11.90/month; Standard €24.90/month; Premium €49.90/month (billed annually, 17% saving); SMS and WhatsApp credits extra",
+  "fromMonthlyUsd": 0
+ },
+ "ease": 4,
+ "scalability": 5,
+ "support": 4,
+ "integrations": [
+  "wordpress",
+  "whatsapp",
+  "stripe",
+  "paypal"
+ ],
+ "benefits": [
+  "Free plan to start taking bookings.",
+  "Payments, deposits and POS built in.",
+  "HIPAA option on Standard and above."
+ ],
+ "limitations": [
+  "Booking limits per plan.",
+  "SMS, WhatsApp and AI voice cost extra.",
+  "Many settings to configure."
+ ],
+ "ctaLabel": "Try SimplyBook.me Free",
+ "complements": [
+  "orateur",
+  "truereview"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "partial",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://simplybook.me/en/pricing"
+  ]
+ }
+},
+"grape-leads": {
+ "useCases": [
+  "find-buyers",
+  "contact-data"
+ ],
+ "companySizes": [
+  "solo",
+  "small"
+ ],
+ "pricing": {
+  "model": "free-plan",
+  "note": "Free to try; paid plans on the official site (no prices shown when checked)"
+ },
+ "ease": 5,
+ "scalability": 2,
+ "support": 3,
+ "integrations": [],
+ "benefits": [
+  "Very specific: businesses without websites.",
+  "Map-based search is simple to use.",
+  "Free to try."
+ ],
+ "limitations": [
+  "Narrow use case for web agencies.",
+  "Pricing not shown publicly when checked.",
+  "No CRM or outreach built in."
+ ],
+ "ctaLabel": "Try Grape Leads Free",
+ "complements": [
+  "woodpecker",
+  "hunter"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "partial",
+  "integrations": "pending",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://grapeleads.com/"
+  ]
+ }
+},
+"user-com": {
+ "useCases": [
+  "email-marketing",
+  "live-chat",
+  "sales-crm"
+ ],
+ "companySizes": [
+  "small",
+  "mid",
+  "large"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "Campaigns €69/month billed annually (1 seat); Marketing Automation Suite €199/month billed annually (2 seats); add-ons such as Sales and Customer Service €59/month each",
+  "fromMonthlyUsd": 75
+ },
+ "ease": 3,
+ "scalability": 5,
+ "support": 4,
+ "integrations": [],
+ "benefits": [
+  "Automation, chat, CRM and CDP from one vendor.",
+  "European company.",
+  "Free trial."
+ ],
+ "limitations": [
+  "Higher entry price than simple email tools.",
+  "Many modules are paid add-ons.",
+  "Takes time to set up fully."
+ ],
+ "ctaLabel": "Try User.com",
+ "complements": [
+  "rapidmail",
+  "hubspot"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "pending",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://user.com/en/pricing/"
+  ]
+ }
+},
+"reditus": {
+ "useCases": [
+  "referral-programs"
+ ],
+ "companySizes": [
+  "small",
+  "mid"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "Tiered by ARR (Growth up to $60K ARR, next tier up to $360K ARR); see the official pricing page for current prices"
+ },
+ "ease": 4,
+ "scalability": 4,
+ "support": 5,
+ "integrations": [],
+ "benefits": [
+  "Built for B2B SaaS rather than e-commerce.",
+  "Marketplace with 28,000+ B2B SaaS affiliates.",
+  "Hands-on support on plans."
+ ],
+ "limitations": [
+  "Only relevant to SaaS companies.",
+  "Pricing tiers depend on your ARR.",
+  "Marketplace listing only on higher tiers."
+ ],
+ "ctaLabel": "See Reditus Plans",
+ "complements": [
+  "joiin"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "partial",
+  "integrations": "pending",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://www.getreditus.com/pricing"
+  ]
+ }
+}
 };

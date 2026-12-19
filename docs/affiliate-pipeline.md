@@ -60,7 +60,7 @@ Columns: commission · cookie · avg revenue per account (as shown by Reditus).
 | EmailListVerify | Email verification | 15% lifetime | 60d | $300 | ✅ | on site · **approved** — link live |
 | Mera Work | Productivity | 30% lifetime | 90d | $300 | 🟡 | to-apply |
 | Superside | Ad reporting | 30–40% for 12 mo | 60d | $250 | ✅ | to-apply |
-| Kosmic AI | Business AI | 20–30% lifetime | 30d | $240 | 🟡 | to-apply |
+| Kosmic AI (kosmic.ai domain expired — skipped) | Business AI | 20–30% lifetime | 30d | $240 | 🟡 | to-apply |
 | SalesTarget.ai | Sales prospecting | 25% for 12 mo | 60d | $200 | ✅ | to-apply |
 | FirstQuote.ai | Sales quoting | 35% for 12 mo | 60d | $200 | ✅ | to-apply |
 | Compass | Onscreen guidance | 20–35% for 12 mo | 110d | $200 | 🟡 | to-apply |
@@ -127,3 +127,7 @@ PartnerStack network application was rejected, so PartnerStack-only programs are
 **Phase 4 – after traffic (~1k visitors/month, Upstash data):** re-apply to PartnerStack; Semrush, Shopify, Lovable.
 
 Rule unchanged: commission never affects the score; a tool with no programme can still be the pick.
+
+
+## 2026-12-19 batch
+29 remaining Reditus programs verified on official pages and added to the site (status not-applied). Kosmic AI skipped: kosmic.ai is a parked expired domain. RankBolt, Grape Leads and Reditus prices did not render publicly — pricing marked partial.
