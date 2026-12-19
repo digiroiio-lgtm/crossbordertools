@@ -299,6 +299,18 @@ export const comparisons: Comparison[] = [
       b: ["you run a service business, not only an online store"],
     },
   },
+  // ── Reditus programs applied 2026-12-19 vs their main competitors (checked 2026-12-19) ──
+  { slug: "simplybook-vs-calendly", a: "simplybook", b: "calendly" },
+  { slug: "calendly-vs-cal-com", a: "calendly", b: "cal-com" },
+  { slug: "authoredup-vs-taplio", a: "authoredup", b: "taplio" },
+  { slug: "webinargeek-vs-livestorm", a: "webinargeek", b: "livestorm" },
+  { slug: "textexpander-vs-text-blaze", a: "textexpander", b: "text-blaze" },
+  { slug: "signitic-vs-wisestamp", a: "signitic", b: "wisestamp" },
+  { slug: "leavo-vs-timetastic", a: "leavo", b: "timetastic" },
+  { slug: "teemyco-vs-gather", a: "teemyco", b: "gather" },
+  { slug: "billingnow-vs-zoho-books", a: "billingnow", b: "zoho-books" },
+  { slug: "rankbolt-vs-semrush", a: "rankbolt", b: "semrush" },
+  { slug: "team-pulse-vs-clickup", a: "team-pulse", b: "clickup" },
 ];
 
 export const getComparison = (slug: string) => comparisons.find((c) => c.slug === slug);

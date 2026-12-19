@@ -221,3 +221,29 @@ describe("verdict (your plan in one look)", () => {
     expect(v.avoid?.names).toContain("Wise Business");
   });
 });
+
+describe("pending Reditus programs and their competitors (2026-12-19)", () => {
+  it("pending programs have no affiliate link, and commission never changes the score", async () => {
+    const { tools } = await import("@/data/tools");
+    const { matchScore } = await import("@/lib/match/score");
+    const { parseIntent } = await import("@/lib/match/intent");
+    for (const t of tools) if (t.status === "pending") expect(t.affiliateUrl, t.slug).toBe("");
+    const intent = parseIntent("webinar software for a small team");
+    const t = tools.find((x) => x.slug === "webinargeek")!;
+    const base = matchScore(t, intent, "marketing").total;
+    expect(matchScore({ ...t, commission: { type: "RevShare", offer: "90% lifetime" } }, intent, "marketing").total).toBe(base);
+  });
+  it("competitors added for fair comparisons carry no affiliate link", async () => {
+    const { competitorTools } = await import("@/data/competitor-tools");
+    for (const t of competitorTools) {
+      expect(t.status, t.slug).toBe("not-applied");
+      expect(t.affiliateUrl, t.slug).toBe("");
+    }
+  });
+  it("the finder understands the new jobs", async () => {
+    const { parseIntent } = await import("@/lib/match/intent");
+    expect(parseIntent("webinar software").useCases).toContain("webinars");
+    expect(parseIntent("email signature generator for my team").useCases).toContain("email-signatures");
+    expect(parseIntent("randevu sistemi lazım").useCases).toContain("scheduling");
+  });
+});

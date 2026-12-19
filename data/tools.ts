@@ -1,5 +1,6 @@
 import type { Tool } from "./types";
 import { partnerTools } from "./partner-tools";
+import { competitorTools } from "./competitor-tools";
 
 /**
  * P0/P1 launch inventory (hand-curated). The full 413-program PartnerStack list
@@ -255,6 +256,7 @@ export const tools: Tool[] = [
     officialUrl: "https://navan.com", regions: ["GLOBAL"], businessTypes: "all" }),
   // ── Impact.com, Reditus and Dub Partners programs (data/partner-tools.ts) ──
   ...partnerTools,
+  ...competitorTools,
 ];
 
 export const getTool = (slug: string) => tools.find((x) => x.slug === slug);

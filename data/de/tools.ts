@@ -74,4 +74,13 @@ export const toolsDe: Record<string, ToolDe> = {
   granola: { bestFor: ["Gründer mit Gesprächen im Minutentakt","Vertriebs- und Investorengespräche","Berater und Agenturen"], price: "Kostenloser Basic-Plan (30 Tage Verlauf); Business 14 $ pro Nutzer/Monat (monatliche Abrechnung); Enterprise ab 35 $ pro Nutzer/Monat; Startups erhalten 12 Monate Business kostenlos" },
   fyxer: { bestFor: ["Vielbeschäftigte Gründer mit vollen Postfächern","Kundennahe Agenturen und Beratungen","Vertriebs- und Kundenservice-Teams"], price: "Kostenloser Plan (400 Credits/Monat); kostenpflichtig ab 37 $ pro Person/Monat (Pro, jährliche Abrechnung; 49 $ monatlich); Team 64 $; 7 Tage kostenlos testen" },
   superhuman: { bestFor: ["Gründer mit hohem E-Mail-Aufkommen","Vertriebsteams mit HubSpot oder Salesforce","Teams, die auf Englisch als Zweitsprache schreiben"], price: "Kostenloser Tarif (Grammarly, Docs, Go); Pro 12 $ pro Mitglied/Monat (jährliche Abrechnung; 15 $ monatlich); Superhuman Mail erfordert Business für 33 $ pro Mitglied/Monat (jährliche Abrechnung; 40 $ monatlich)" },
+  // Reditus programs and competitors in buyer's guides: bestFor/price copied from data/de/tool-text.ts.
+  "simplybook": {"bestFor": ["Salons, Praxen und Studios", "Berater und Coaches, die Sitzungen verkaufen", "Dienstleister mit mehreren Standorten"]},
+  "calendly": {"bestFor": ["Vertriebs- und Kundengespräche", "Teams, die Meetings verteilen", "Solo-Gründer, die einen Buchungslink teilen"]},
+  "socialdesk": {"bestFor": ["Solo-Creator und kleine Marken", "Agenturen mit mehreren Social-Konten", "Teams, die Planer und Posteingang in einem wollen"]},
+  "authoredup": {"bestFor": ["Gründer, die eine LinkedIn-Reichweite aufbauen", "Ghostwriter und Agenturen", "B2B-Teams, die über mehrere Profile posten"]},
+  "taplio": {"bestFor": ["Gründer, die eine Zielgruppe auf LinkedIn aufbauen", "B2B-Leadgenerierung auf LinkedIn", "Agenturen, die LinkedIn für Kunden betreuen"]},
+  "billingnow": {"bestFor": ["Freelancer und Berater", "Kleine Agenturen mit internationalen Kunden", "Gründer, die einfache Abrechnung ohne Steuerberater wollen"]},
+  "salestarget": {"bestFor": ["Gründer, die Outbound selbst betreiben", "Agenturen, die Cold E-Mails für Kunden versenden", "Kleine SDR-Teams, die ein einziges Outbound-Tool wollen"]},
+  "expandi": {"bestFor": ["Berater und Agenturen, die auf LinkedIn akquirieren", "B2B-Gründer mit Social Selling", "Lead-Gen-Agenturen mit vielen Konten"]},
 };

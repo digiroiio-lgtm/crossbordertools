@@ -2565,7 +2565,7 @@ export const toolTextDe: Record<string, ToolTextDe> = {
   ],
   "limitations": [
    "Als Integration wird nur die Google-Anmeldung genannt.",
-   "Die Preise in der Meta-Beschreibung ($3/$5) weichen von den sichtbaren ab.",
+   "Die Preisangaben auf der Website (3 $ bzw. 5 $) sind nicht einheitlich; prüfen Sie den aktuellen Tarif vor dem Kauf.",
    "Keine Lohnabrechnung – kombinieren Sie es mit einem Payroll-Tool."
   ],
   "ctaLabel": "Leavo kostenlos testen"
@@ -2674,7 +2674,7 @@ export const toolTextDe: Record<string, ToolTextDe> = {
   ],
   "benefits": [
    "Exportiert bearbeitbare PowerPoint- und Word-Dateien.",
-   "Sehr niedriger Einstiegspreis ab $4–5 pro Monat.",
+   "Sehr niedriger Einstiegspreis ab 4–5 $ pro Monat.",
    "14 Tage Testphase ohne Karte."
   ],
   "limitations": [
@@ -2850,7 +2850,7 @@ export const toolTextDe: Record<string, ToolTextDe> = {
   ],
   "limitations": [
    "Funktioniert nur mit Squarespace.",
-   "KI-Agenten erfordern Orbit AI ($99/Monat).",
+   "KI-Agenten erfordern Orbit AI (99 $/Monat).",
    "Preis pro Website."
   ],
   "ctaLabel": "SEOSpace kostenlos testen"
@@ -3006,5 +3006,167 @@ export const toolTextDe: Record<string, ToolTextDe> = {
    "Marktplatz-Eintrag nur in höheren Tarifen."
   ],
   "ctaLabel": "Reditus-Tarife ansehen"
+ },
+ "calendly": {
+  "tagline": "Terminlinks und Buchungsseiten für Meetings",
+  "bestFor": [
+   "Vertriebs- und Kundengespräche",
+   "Teams, die Meetings verteilen",
+   "Solo-Gründer, die einen Buchungslink teilen"
+  ],
+  "benefits": [
+   "Der Gratis-Tarif enthält einen Termintyp, eine Kalenderverbindung und eine anpassbare Buchungsseite",
+   "Der Standard-Tarif ergänzt Integrationen mit HubSpot, Mailchimp, Stripe und PayPal",
+   "Der Teams-Tarif ergänzt Integrationen mit Salesforce, Marketo und Pardot",
+   "Funktioniert mit Zoom, Google Meet und Microsoft Teams für Videomeetings"
+  ],
+  "limitations": [
+   "Der Gratis-Tarif ist auf einen Termintyp und eine Kalenderverbindung begrenzt",
+   "Kostenpflichtige Tarife werden pro Platz berechnet",
+   "Enterprise-Preise beginnen bei 15k $ pro Jahr"
+  ],
+  "ctaLabel": "Calendly kostenlos testen"
+ },
+ "taplio": {
+  "tagline": "KI-Tool für LinkedIn-Wachstum: Posts, Planung und Akquise",
+  "bestFor": [
+   "Gründer, die eine Zielgruppe auf LinkedIn aufbauen",
+   "B2B-Leadgenerierung auf LinkedIn",
+   "Agenturen, die LinkedIn für Kunden betreuen"
+  ],
+  "benefits": [
+   "Plant LinkedIn-Posts und erfasst Analysen",
+   "Der Growth-Tarif ergänzt KI-gestütztes Schreiben von Posts und Zusammenarbeit im Team",
+   "Der Pro-Tarif ergänzt unbegrenzte KI-Posts/-Kommentare und automatisierte Lead-Akquise",
+   "Bietet Zapier, eine API und einen MCP für KI-Assistenten"
+  ],
+  "limitations": [
+   "Nur auf LinkedIn ausgerichtet",
+   "Höherer Einstiegspreis als einfachere LinkedIn-Editoren",
+   "Die Preisseite zeigt ohne Erklärung zwei unterschiedliche Preissätze"
+  ],
+  "ctaLabel": "Taplio kostenlos testen"
+ },
+ "pandadoc": {
+  "tagline": "Angebote, Kostenvoranschläge und Verträge erstellen, versenden und elektronisch unterschreiben lassen",
+  "bestFor": [
+   "Vertriebsteams, die Angebote und Kostenvoranschläge versenden",
+   "Agenturen und Beratungen",
+   "Unternehmen, die E-Signaturen mit CRM-Synchronisierung brauchen"
+  ],
+  "benefits": [
+   "Erstellt Angebote, Kostenvoranschläge und Verträge mit Vorlagen und rechtsverbindlichen E-Signaturen",
+   "Nimmt Zahlungen direkt im Dokument an – über Stripe, PayPal, Square und weitere",
+   "Integriert mit HubSpot, Salesforce, Pipedrive und Monday"
+  ],
+  "limitations": [
+   "Preise pro Platz summieren sich bei größeren Teams",
+   "Die Salesforce-Integration ist in einigen Tarifen ein kostenpflichtiges Add-on",
+   "Die Tabellen auf der Preisseite zeigen den in den FAQ erwähnten Free-Tarif nicht"
+  ],
+  "ctaLabel": "PandaDoc kostenlos testen",
+  "price": "Starter 19 $/Platz/Monat bei jährlicher Abrechnung (35 $ bei monatlicher Abrechnung); Business 49 $/Platz/Monat bei jährlicher Abrechnung (65 $ bei monatlicher Abrechnung); Enterprise individuell; 14 Tage kostenlos testen; die FAQ nennen einen Free-Tarif für bis zu 5 Dokumente/Monat"
+ },
+ "livestorm": {
+  "tagline": "Browserbasierte Plattform für Webinare und virtuelle Events",
+  "bestFor": [
+   "Marketing-Webinare",
+   "Virtuelle Events",
+   "EU-Hosting für DSGVO-Anforderungen"
+  ],
+  "benefits": [
+   "Läuft im Browser; Teilnehmende müssen nichts herunterladen",
+   "Bis zu 3.000 Live-Teilnehmende pro Event und 25 gleichzeitige Sprecher in beiden Tarifen",
+   "Pro enthält unbegrenzte Events, Aufzeichnungen und Teammitglieder",
+   "Laut offizieller Website in der EU gehostet, ISO-27001-zertifiziert und DSGVO-konform"
+  ],
+  "limitations": [
+   "Kein Gratis-Tarif aufgeführt; Pro wird als jährliches Credit-Paket abgerechnet",
+   "Integrationen mit Salesforce, Marketo, Pardot, Microsoft Dynamics und Brevo gibt es nur bei Enterprise",
+   "Pro-Sessions sind auf 4 Stunden begrenzt"
+  ],
+  "ctaLabel": "Livestorm testen",
+  "price": "Pro: 2,50 € pro Teilnehmendem, gekauft als jährliches Paket mit Teilnehmer-Credits, die über 12 Monate genutzt werden; Enterprise: individuell."
+ },
+ "gather": {
+  "tagline": "Virtuelles Büro, in dem sich Remote-Teams treffen, chatten und zusammenarbeiten",
+  "bestFor": [
+   "Präsenz im Remote-Team",
+   "Neue Mitarbeitende remote einarbeiten",
+   "Teams, die einen individuellen Büroraum wünschen"
+  ],
+  "benefits": [
+   "Essential enthält ein individuelles virtuelles Büro mit unbegrenzten Meetings und Chat",
+   "Aufzeichnungen und Transkriptionen von Meetings sind inklusive",
+   "Abgerechnet wird pro Teammitglied; Gäste kosten nichts",
+   "30 Tage kostenlos testen – mit allen Funktionen und ohne Kreditkarte"
+  ],
+  "limitations": [
+   "Kein Gratis-Tarif aufgeführt",
+   "SSO und regionale Preise erfordern den Custom Plan",
+   "Namentlich genannte Integrationen beschränken sich auf Google Calendar, GitHub, Spotify und Webhooks"
+  ],
+  "ctaLabel": "Gather kostenlos testen",
+  "price": "Essential Plan 12 $ (USD) pro Mitglied/Monat (jährliche Abrechnung −20 %); Custom Plan auf Anfrage. 30 Tage kostenlos testen."
+ },
+ "text-blaze": {
+  "tagline": "Textbaustein- und Vorlagen-Tool mit Formularen für Chrome, Windows und Mac",
+  "bestFor": [
+   "Günstige Textbausteine",
+   "Dynamische Vorlagen mit Formularen",
+   "Teams, die Snippet-Ordner teilen"
+  ],
+  "benefits": [
+   "Ein dauerhaft kostenloser Tarif ist verfügbar",
+   "Pro ergänzt vollen Formularzugriff, Bilder und Tabellen in Snippets sowie dynamische Wenn-dann-Regeln",
+   "Business ergänzt unbegrenztes Teilen von Snippets, Rollen und unternehmensweite Nutzungsberichte",
+   "Verfügbar als Chrome-Erweiterung sowie als App für Windows und macOS"
+  ],
+  "limitations": [
+   "Der Gratis-Tarif begrenzt Snippets und das Teilen",
+   "Daten aus externen Quellen lassen sich nur in der Chrome-Erweiterung abrufen",
+   "SAML-SSO und SCIM gibt es nur bei Enterprise"
+  ],
+  "ctaLabel": "Text Blaze kostenlos testen",
+  "price": "Preise in USD: Free 0 $; Pro 2,99 $/Monat bei jährlicher Abrechnung oder 3,49 $ bei monatlicher Abrechnung; Business 6,99 $ pro Nutzer/Monat bei jährlicher Abrechnung oder 8,39 $ bei monatlicher Abrechnung; Enterprise individuell."
+ },
+ "wisestamp": {
+  "tagline": "E-Mail-Signatur-Generator und Signaturverwaltung für Unternehmen",
+  "bestFor": [
+   "Freelancer, die eine professionelle Signatur brauchen",
+   "Kleine Teams, die Gmail oder Outlook synchronisieren",
+   "Unternehmen, die Signaturen zentral verwalten"
+  ],
+  "benefits": [
+   "Gmail- und Outlook-Synchronisierung per Klick ab Pro+",
+   "Integration mit Google Workspace und Microsoft 365 (Entra) ab dem Basic-Tarif",
+   "14 Tage kostenlos testen ohne Kreditkarte; die Testphase endet ohne Abbuchung"
+  ],
+  "limitations": [
+   "Kein Gratis-Tarif aufgeführt; kostenpflichtige Tarife werden jährlich abgerechnet",
+   "Firmentarife berechnen zusätzlich zum Grundpreis eine Gebühr pro Mitarbeitendem"
+  ],
+  "ctaLabel": "WiseStamp kostenlos testen",
+  "price": "Jährliche Abrechnung: Pro+ 9 $/Monat (bis zu 10 Teammitglieder zu je 2 $/Monat); Basic 19 $/Monat + 1 $/Monat pro Mitarbeitendem; Grow 49 $/Monat + 1 $/Monat pro Mitarbeitendem; Platform 189 $/Monat + 1 $/Monat pro Mitarbeitendem; Enterprise individueller Preis; 14 Tage kostenlos testen, ohne Kreditkarte"
+ },
+ "timetastic": {
+  "tagline": "Urlaubsplaner für Mitarbeitende mit Teamkalender und Mobile-App",
+  "bestFor": [
+   "Kleine Teams im UK, die Urlaub buchen",
+   "Führungskräfte, die Urlaub mobil genehmigen",
+   "Teams mit Slack, Google Workspace oder Teams"
+  ],
+  "benefits": [
+   "Monatliche Abrechnung ohne Mindestlaufzeit",
+   "Kostenlose Testphase ohne Karte",
+   "Kalendersynchronisierung mit Google, Outlook und Apple Calendar",
+   "Lastschrift (Direct Debit) für britische Bankkonten verfügbar"
+  ],
+  "limitations": [
+   "Rota & Time Clock ist ein separates Abo",
+   "Die Integration mit Microsoft Teams gibt es nur im Pro-Tarif",
+   "Die Preisseite zeigt Preise uneinheitlich in USD und GBP"
+  ],
+  "ctaLabel": "Timetastic kostenlos testen"
  }
 };

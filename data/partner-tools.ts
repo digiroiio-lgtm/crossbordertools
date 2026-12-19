@@ -2267,7 +2267,7 @@ export const partnerTools: Tool[] = [
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "superside-pro",
- "name": "Superside Pro (Superads)",
+ "name": "Superside Pro",
  "category": "marketing-automation",
  "tagline": "Ad reporting, AI analysis and creative concepts for paid social.",
  "description": "Superside Pro (formerly Superads) gives paid-social teams AI-built ad reports, competitor research and performance-based ad concepts, with pay-as-you-go access to Superside's creative team.",
@@ -3002,7 +3002,7 @@ export const partnerTools: Tool[] = [
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "user-com",
- "name": "User.com (Positive)",
+ "name": "User.com",
  "category": "marketing-automation",
  "tagline": "Marketing automation, CRM, chat and CDP for growing companies.",
  "description": "User.com (part of Positive) combines email and multichannel campaigns, marketing automation, forms and landing pages, live chat, a sales CRM and customer data activation.",
@@ -7824,12 +7824,13 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "verification": {
   "features": "verified",
-  "countries": "partial",
+  "countries": "verified",
   "pricing": "verified",
   "integrations": "verified",
   "checkedAt": "2026-12-19",
   "sources": [
-   "https://firstquote.ai/pricing"
+   "https://firstquote.ai/pricing",
+   "https://firstquote.ai/terms"
   ]
  }
 },
@@ -7914,12 +7915,13 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "verification": {
   "features": "verified",
-  "countries": "partial",
+  "countries": "verified",
   "pricing": "partial",
   "integrations": "partial",
   "checkedAt": "2026-12-19",
   "sources": [
-   "https://leavo.com/pricing"
+   "https://leavo.com/pricing",
+   "https://leavo.com/en/terms"
   ]
  }
 },
@@ -8009,12 +8011,13 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "verification": {
   "features": "verified",
-  "countries": "partial",
+  "countries": "verified",
   "pricing": "verified",
   "integrations": "pending",
   "checkedAt": "2026-12-19",
   "sources": [
-   "https://getpagepulse.io/#pricing"
+   "https://getpagepulse.io/#pricing",
+   "https://getpagepulse.io/legal?tab=terms"
   ]
  }
 },
@@ -8052,12 +8055,13 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "verification": {
   "features": "verified",
-  "countries": "partial",
+  "countries": "verified",
   "pricing": "verified",
   "integrations": "pending",
   "checkedAt": "2026-12-19",
   "sources": [
-   "https://goteampulse.io/#pricing"
+   "https://goteampulse.io/#pricing",
+   "https://goteampulse.io/legal?tab=terms"
   ]
  }
 },
@@ -8100,12 +8104,13 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "verification": {
   "features": "verified",
-  "countries": "partial",
+  "countries": "verified",
   "pricing": "verified",
   "integrations": "partial",
   "checkedAt": "2026-12-19",
   "sources": [
-   "https://www.signitic.com/en/pricing"
+   "https://www.signitic.com/en/pricing",
+   "https://get.signitic.com/en/legal/terms"
   ]
  }
 },
@@ -8149,12 +8154,13 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "verification": {
   "features": "verified",
-  "countries": "partial",
+  "countries": "verified",
   "pricing": "verified",
   "integrations": "partial",
   "checkedAt": "2026-12-19",
   "sources": [
-   "https://textexpander.com/pricing"
+   "https://textexpander.com/pricing",
+   "https://textexpander.com/terms"
   ]
  }
 },
@@ -8197,12 +8203,13 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "verification": {
   "features": "verified",
-  "countries": "partial",
+  "countries": "verified",
   "pricing": "verified",
   "integrations": "partial",
   "checkedAt": "2026-12-19",
   "sources": [
-   "https://gixo.ai/pricing"
+   "https://gixo.ai/pricing",
+   "https://gixo.ai/terms"
   ]
  }
 },
@@ -8292,12 +8299,13 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "verification": {
   "features": "verified",
-  "countries": "partial",
+  "countries": "verified",
   "pricing": "verified",
   "integrations": "partial",
   "checkedAt": "2026-12-19",
   "sources": [
-   "https://expandi.io/pricing/"
+   "https://expandi.io/pricing/",
+   "https://expandi.io/terms-conditions/"
   ]
  }
 },
@@ -8381,12 +8389,13 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "verification": {
   "features": "verified",
-  "countries": "partial",
+  "countries": "verified",
   "pricing": "verified",
   "integrations": "pending",
   "checkedAt": "2026-12-19",
   "sources": [
-   "https://www.teemyco.com/pricing"
+   "https://www.teemyco.com/pricing",
+   "https://www.teemyco.com/legal/terms-conditions"
   ]
  }
 },
@@ -8429,12 +8438,13 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "verification": {
   "features": "verified",
-  "countries": "partial",
+  "countries": "verified",
   "pricing": "verified",
   "integrations": "partial",
   "checkedAt": "2026-12-19",
   "sources": [
-   "https://www.webinargeek.com/pricing"
+   "https://www.webinargeek.com/pricing",
+   "https://www.webinargeek.com/terms-and-conditions"
   ]
  }
 },
@@ -8477,12 +8487,13 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "verification": {
   "features": "verified",
-  "countries": "partial",
+  "countries": "verified",
   "pricing": "partial",
   "integrations": "partial",
   "checkedAt": "2026-12-19",
   "sources": [
-   "https://rankbolt.ai/"
+   "https://rankbolt.ai/",
+   "https://rankbolt.ai/terms"
   ]
  }
 },
@@ -8576,12 +8587,13 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "verification": {
   "features": "verified",
-  "countries": "partial",
+  "countries": "verified",
   "pricing": "verified",
   "integrations": "partial",
   "checkedAt": "2026-12-19",
   "sources": [
-   "https://alttext.ai/pricing"
+   "https://alttext.ai/pricing",
+   "https://alttext.ai/terms"
   ]
  }
 },
@@ -8626,12 +8638,13 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "verification": {
   "features": "verified",
-  "countries": "partial",
+  "countries": "verified",
   "pricing": "verified",
   "integrations": "verified",
   "checkedAt": "2026-12-19",
   "sources": [
-   "https://www.seospace.co/pricing"
+   "https://www.seospace.co/pricing",
+   "https://www.seospace.co/terms-and-conditions"
   ]
  }
 },
@@ -8673,12 +8686,13 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "verification": {
   "features": "verified",
-  "countries": "partial",
+  "countries": "verified",
   "pricing": "verified",
   "integrations": "partial",
   "checkedAt": "2026-12-19",
   "sources": [
-   "https://authoredup.com/pricing"
+   "https://authoredup.com/pricing",
+   "https://authoredup.com/terms-and-conditions"
   ]
  }
 },
@@ -8715,12 +8729,13 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "verification": {
   "features": "verified",
-  "countries": "partial",
+  "countries": "verified",
   "pricing": "verified",
   "integrations": "pending",
   "checkedAt": "2026-12-19",
   "sources": [
-   "https://eurekaa.io/pricing"
+   "https://eurekaa.io/pricing",
+   "https://eurekaa.io/tos"
   ]
  }
 },
@@ -8757,12 +8772,13 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "verification": {
   "features": "verified",
-  "countries": "partial",
+  "countries": "verified",
   "pricing": "verified",
   "integrations": "pending",
   "checkedAt": "2026-12-19",
   "sources": [
-   "https://billingnow.com/"
+   "https://billingnow.com/",
+   "https://www.billingnow.com/terms"
   ]
  }
 },
@@ -8802,12 +8818,13 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "verification": {
   "features": "verified",
-  "countries": "partial",
+  "countries": "verified",
   "pricing": "verified",
   "integrations": "partial",
   "checkedAt": "2026-12-19",
   "sources": [
-   "https://socialdesk.ai/pricing"
+   "https://socialdesk.ai/pricing",
+   "https://socialdesk.ai/terms"
   ]
  }
 },
@@ -8851,12 +8868,13 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "verification": {
   "features": "verified",
-  "countries": "partial",
+  "countries": "verified",
   "pricing": "verified",
   "integrations": "partial",
   "checkedAt": "2026-12-19",
   "sources": [
-   "https://simplybook.me/en/pricing"
+   "https://simplybook.me/en/pricing",
+   "https://simplybook.me/en/terms-and-conditions"
   ]
  }
 },

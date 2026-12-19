@@ -47,7 +47,7 @@ export const guides: Guide[] = [
     description: "Compare cold email tools for B2B outreach: Apollo, Woodpecker, Snov.io, Hunter, Salesflow and Buzz.ai. Verified prices, limits and who each one suits.",
     need: "leads",
     useCases: ["email-outreach"],
-    tools: ["apollo", "woodpecker", "snov-io", "hunter", "salesflow", "buzz-ai"],
+    tools: ["apollo", "woodpecker", "snov-io", "hunter", "salesflow", "buzz-ai", "salestarget", "expandi"],
     intro: "Cold email software finds prospects, sends personalised sequences and stops when someone replies. Apollo and Hunter have free plans to start; Woodpecker starts at $39 a month for 5,000 emails; Snov.io includes unlimited team seats and email warm-ups on every plan. If you also want LinkedIn steps, Salesflow and Buzz.ai combine both channels.",
     query: "Cold email software to reach B2B prospects",
     howToChoose: [
@@ -200,7 +200,7 @@ export const guides: Guide[] = [
     description: "Schedule posts across social networks: Buffer, Hootsuite, Sintra and Marblism compared. Free plans, AI writing, per-channel pricing and limits.",
     need: "marketing",
     useCases: ["social-media"],
-    tools: ["buffer", "hootsuite", "sintra", "marblism"],
+    tools: ["buffer", "hootsuite", "socialdesk", "authoredup", "taplio", "sintra", "marblism"],
     intro: "A scheduling tool lets you plan posts for every network from one calendar. Buffer has a free plan for 3 channels and paid plans from $5 per channel a month; Hootsuite adds a unified inbox and social listening on its Standard plan and above. Sintra and Marblism are AI assistants that write and post content for you as part of a wider bundle.",
     query: "Schedule social media posts",
     howToChoose: [
@@ -324,7 +324,7 @@ export const guides: Guide[] = [
     description: "Send invoices and get paid faster: Zoho Books, Xero, QuickBooks, Square, BILL and Sage compared. Free plans, country fit and verified prices.",
     need: "accounting",
     useCases: ["invoicing"],
-    tools: ["zoho-books", "xero", "quickbooks", "square", "bill", "sage"],
+    tools: ["zoho-books", "xero", "quickbooks", "square", "bill", "sage", "billingnow"],
     intro: "Invoicing software creates and sends invoices, chases late payments and records them in your books. Zoho Books has a free plan that covers invoices, expenses and bank reconciliation; Square lets you start free and pay only processing fees when customers pay; Xero and QuickBooks combine invoicing with full accounting.",
     query: "Invoicing software for my small business",
     howToChoose: [
@@ -349,7 +349,7 @@ export const guides: Guide[] = [
     description: "Online booking tools compared: Cal.com, Square, Wix, Fillout and Durable. Free plans, payments at booking, time zones and verified prices.",
     need: "productivity",
     useCases: ["scheduling"],
-    tools: ["cal-com", "square", "wix", "fillout", "durable"],
+    tools: ["cal-com", "simplybook", "calendly", "square", "wix", "fillout", "durable"],
     intro: "Scheduling software gives clients a booking link, checks your calendar and sends reminders. Cal.com is free for individuals with unlimited links and calendars and detects time zones automatically; Square and Wix add bookings to a store or website; Fillout's free plan includes scheduling and payments inside forms.",
     query: "Online appointment booking for my business",
     howToChoose: [
@@ -398,7 +398,7 @@ export const guides: Guide[] = [
     description: "Find and reach B2B buyers: Apollo, Snitcher, Hunter, Snov.io, Buzz.ai and N.Rich compared. Contact data, website visitor ID, ABM and prices.",
     need: "leads",
     useCases: ["find-buyers", "contact-data", "visitor-id"],
-    tools: ["apollo", "snitcher", "hunter", "snov-io", "buzz-ai", "n-rich"],
+    tools: ["apollo", "snitcher", "hunter", "snov-io", "buzz-ai", "n-rich", "salestarget"],
     intro: "B2B lead generation tools find companies likely to buy from you and the people to contact there. Apollo searches decision-makers by industry, country and job title; Snitcher shows which companies visit your website, from $49 a month billed annually; N.Rich runs account-based ads to target accounts and starts at $2,960 a month.",
     query: "Find B2B leads for my company",
     howToChoose: [
