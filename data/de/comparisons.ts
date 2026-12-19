@@ -16,14 +16,14 @@ export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }>
       "Sie EU-eIDs wie BankID, MitID oder Yes.com benötigen",
     ],
     b: [
-      "Sie nur einfache E-Signaturen zu einem niedrigen Preis brauchen (ab $8/Monat bei jährlicher Abrechnung)",
+      "Sie nur einfache E-Signaturen zu einem niedrigen Preis brauchen (ab 8 $/Monat bei jährlicher Abrechnung)",
       "Sie unbegrenzt viele Nutzer möchten",
     ],
   },
   "hunter-vs-apollo": {
     a: [
       "Sie hauptsächlich E-Mail-Adressen bei Unternehmen finden und verifizieren müssen, die Sie bereits kennen",
-      "Sie einen günstigeren Einstieg (ab $34/Monat bei jährlicher Abrechnung) mit unbegrenzt vielen Teammitgliedern möchten",
+      "Sie einen günstigeren Einstieg (ab 34 $/Monat bei jährlicher Abrechnung) mit unbegrenzt vielen Teammitgliedern möchten",
     ],
     b: [
       "Sie eine große B2B-Datenbank brauchen, die sich nach Branche, Land und Jobtitel durchsuchen lässt",
@@ -52,7 +52,7 @@ export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }>
   },
   "mailerlite-vs-brevo": {
     a: [
-      "Sie einen kostenlosen Tarif nach Abonnentenzahl möchten (250 Abonnenten, 2,500 E-Mails pro Monat)",
+      "Sie einen kostenlosen Tarif nach Abonnentenzahl möchten (250 Abonnenten, 2.500 E-Mails pro Monat)",
       "Sie im selben Tool auch eine einfache Website und Landingpages möchten",
     ],
     b: [
@@ -66,7 +66,7 @@ export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }>
       "Sie über Shopify, WooCommerce oder BigCommerce verkaufen",
     ],
     b: [
-      "Sie den günstigsten kostenpflichtigen Tarif möchten (ab $10.80/Monat bei jährlicher Abrechnung)",
+      "Sie den günstigsten kostenpflichtigen Tarif möchten (ab 10,80 $/Monat bei jährlicher Abrechnung)",
       "Sie Newsletter versenden und zusätzlich Landingpages und eine einfache Website brauchen",
     ],
   },
@@ -76,7 +76,7 @@ export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }>
       "Sie E-Mail und SMS in einem auf Shops ausgerichteten Flow-Builder möchten",
     ],
     b: [
-      "Sie einen niedrigeren Einstiegspreis (ab $9/Monat) möchten",
+      "Sie einen niedrigeren Einstiegspreis (ab 9 $/Monat) möchten",
       "Sie neben E-Mail und SMS auch WhatsApp-Kampagnen möchten",
     ],
   },
@@ -86,7 +86,7 @@ export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }>
       "Sie Live-Chat, Chatbots und Marketing-Tools auf derselben Plattform möchten",
     ],
     b: [
-      "Sie eine einfache, visuelle Vertriebspipeline möchten (ab $14 pro Nutzer/Monat bei jährlicher Abrechnung)",
+      "Sie eine einfache, visuelle Vertriebspipeline möchten (ab 14 $ pro Nutzer/Monat bei jährlicher Abrechnung)",
       "Ihr Team nur Deal-Tracking braucht, keine Marketing- oder Service-Tools",
     ],
   },
@@ -97,7 +97,7 @@ export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }>
     ],
     b: [
       "Ihr Vertriebsteam ständig telefoniert und integrierte Anruf- und SMS-Funktionen braucht",
-      "Sie allein verkaufen (Solo-Tarif ab $9/Monat bei jährlicher Abrechnung)",
+      "Sie allein verkaufen (Solo-Tarif ab 9 $/Monat bei jährlicher Abrechnung)",
     ],
   },
   "copper-vs-pipedrive": {
@@ -106,7 +106,7 @@ export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }>
       "Sie nach dem Abschluss eines Deals Projekt-Tracking möchten",
     ],
     b: [
-      "Sie einen niedrigeren Einstiegspreis möchten (ab $14 pro Nutzer/Monat bei jährlicher Abrechnung)",
+      "Sie einen niedrigeren Einstiegspreis möchten (ab 14 $ pro Nutzer/Monat bei jährlicher Abrechnung)",
       "Sie eine visuelle Pipeline mit automatischen Follow-up-Erinnerungen möchten",
     ],
   },
@@ -117,16 +117,16 @@ export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }>
     ],
     b: [
       "Sie ausgefeilte Designvorlagen und einen einfachen Editor möchten",
-      "Sie das vollständige Produkt vor dem Bezahlen 14 Tage kostenlos testen möchten (ab $19/Monat bei jährlicher Abrechnung)",
+      "Sie das vollständige Produkt vor dem Bezahlen 14 Tage kostenlos testen möchten (ab 19 $/Monat bei jährlicher Abrechnung)",
     ],
   },
   "framer-vs-webflow": {
     a: [
-      "Sie eine schnelle, designorientierte Website mit einem günstigen kostenpflichtigen Tarif (ab $10/Monat) möchten",
+      "Sie eine schnelle, designorientierte Website mit einem günstigen kostenpflichtigen Tarif (ab 10 $/Monat) möchten",
       "Sie integrierte Lokalisierung zum Übersetzen Ihrer Website benötigen",
     ],
     b: [
-      "Sie ein leistungsstarkes CMS für eine inhaltsreiche Website brauchen (CMS ab $25/Monat bei jährlicher Abrechnung)",
+      "Sie ein leistungsstarkes CMS für eine inhaltsreiche Website brauchen (CMS ab 25 $/Monat bei jährlicher Abrechnung)",
       "Sie genaue Kontrolle über Layout, Interaktionen und Code möchten",
     ],
   },
@@ -147,7 +147,7 @@ export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }>
     ],
     b: [
       "Ihr Unternehmen außerhalb Großbritanniens sitzt (die britische Edition von Sage akzeptiert nur britische Unternehmen)",
-      "Sie 1,000+ App-Integrationen und ein Tool möchten, das viele Steuerberater bereits nutzen",
+      "Sie 1.000+ App-Integrationen und ein Tool möchten, das viele Steuerberater bereits nutzen",
     ],
   },
   "kick-vs-quickbooks": {
@@ -166,23 +166,23 @@ export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }>
       "Sie Zahlungen an Auftragnehmer in 190+ Ländern benötigen und nur für Auftragnehmer zahlen möchten, die im jeweiligen Monat aktiv sind",
     ],
     b: [
-      "Sie monatlich kündbare Konditionen möchten (der EOR-Preis von $599 bei Remote gilt für einen Jahresvertrag)",
-      "Sie alles, einschließlich Auftragnehmern ab $49 pro Monat, auf einer HR-Plattform möchten",
+      "Sie monatlich kündbare Konditionen möchten (der EOR-Preis von 599 $ bei Remote gilt für einen Jahresvertrag)",
+      "Sie alles, einschließlich Auftragnehmern ab 49 $ pro Monat, auf einer HR-Plattform möchten",
     ],
   },
   "remote-vs-oyster": {
     a: [
-      "Sie auch globale Lohnabrechnung für Ihre eigenen Gesellschaften brauchen (ab $19 pro Mitarbeiter und Monat)",
+      "Sie auch globale Lohnabrechnung für Ihre eigenen Gesellschaften brauchen (ab 19 $ pro Mitarbeiter und Monat)",
       "Sie Schutz vor Scheinselbstständigkeit bei Auftragnehmern möchten (Contractor Management Plus)",
     ],
     b: [
-      "Sie die Auftragnehmer-Verwaltung 30 Tage kostenlos testen möchten, danach $29 pro Monat und Person",
+      "Sie die Auftragnehmer-Verwaltung 30 Tage kostenlos testen möchten, danach 29 $ pro Monat und Person",
       "Sie ein Start-up oder kleines Team sind, das seine ersten Mitarbeiter im Ausland einstellt",
     ],
   },
   "gusto-vs-deel": {
     a: [
-      "Ihr Unternehmen in den USA registriert ist und eine US-Lohnabrechnung durchführt (ab $49 pro Monat + $6 pro Person)",
+      "Ihr Unternehmen in den USA registriert ist und eine US-Lohnabrechnung durchführt (ab 49 $ pro Monat + 6 $ pro Person)",
       "Sie US-Lohnsteuern auf Bundes- und Bundesstaatsebene für sich abführen lassen möchten",
     ],
     b: [
@@ -256,7 +256,7 @@ export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }>
       "Sie unbegrenzt viele Mitwirkende in einem Credit-basierten Tarif möchten",
     ],
     b: [
-      "Sie eine Marketing-Website mit visuellem Designer und CMS möchten (Website-Tarife ab $15/Monat bei jährlicher Abrechnung)",
+      "Sie eine Marketing-Website mit visuellem Designer und CMS möchten (Website-Tarife ab 15 $/Monat bei jährlicher Abrechnung)",
       "Sie kostenlos auf einer webflow.io-Subdomain starten möchten",
     ],
   },
@@ -266,7 +266,7 @@ export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }>
       "Sie eine KI möchten, die Diagramme und Prototypen auf einem gemeinsamen Canvas erstellt",
     ],
     b: [
-      "Sie Aufgaben, Dokumente und Projekt-Tracking in einem Tool möchten (ab $9 pro Nutzer und Monat bei jährlicher Abrechnung)",
+      "Sie Aufgaben, Dokumente und Projekt-Tracking in einem Tool möchten (ab 9 $ pro Nutzer und Monat bei jährlicher Abrechnung)",
       "Sie Projekte eher im Tagesgeschäft steuern als planen",
     ],
   },
@@ -276,45 +276,45 @@ export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }>
       "Sie ein kleines oder mittelgroßes Team sind, das seine ersten Mitarbeiter im Ausland einstellt",
     ],
     b: [
-      "Sie den niedrigeren veröffentlichten EOR-Einstiegspreis möchten ($499 vs. $599 pro Mitarbeiter und Monat)",
+      "Sie den niedrigeren veröffentlichten EOR-Einstiegspreis möchten (499 $ vs. 599 $ pro Mitarbeiter und Monat)",
       "Sie EOR in mehr Ländern benötigen (180+ vs. 130+)",
       "Sie ein größeres Unternehmen sind, das Lohnabrechnungen in mehreren Ländern durchführt",
     ],
   },
   "deel-vs-oyster": {
     a: [
-      "Sie monatlich kündbare Konditionen möchten (der EOR-Preis von $599 bei Oyster gilt für einen Jahresvertrag)",
+      "Sie monatlich kündbare Konditionen möchten (der EOR-Preis von 599 $ bei Oyster gilt für einen Jahresvertrag)",
       "Sie EOR in einigen Ländern mehr benötigen (130+ vs. 120+)",
     ],
     b: [
-      "Sie die Auftragnehmer-Verwaltung 30 Tage kostenlos testen möchten, danach $29 pro Monat und Person (Deel: ab $49)",
+      "Sie die Auftragnehmer-Verwaltung 30 Tage kostenlos testen möchten, danach 29 $ pro Monat und Person (Deel: ab 49 $)",
       "Sie ein kostenloses Konto möchten, um sich vor der Einstellung umzusehen",
     ],
   },
   "papaya-global-vs-oyster": {
     a: [
-      "Sie den niedrigeren veröffentlichten EOR-Einstiegspreis möchten ($499 vs. $599 pro Mitarbeiter und Monat)",
+      "Sie den niedrigeren veröffentlichten EOR-Einstiegspreis möchten (499 $ vs. 599 $ pro Mitarbeiter und Monat)",
       "Sie EOR in mehr Ländern benötigen (180+ vs. 120+)",
       "Sie ein größeres Unternehmen sind, das Lohnabrechnungen in mehreren Ländern durchführt",
     ],
     b: [
       "Sie ein Start-up oder kleines Team sind",
-      "Sie die Auftragnehmer-Verwaltung 30 Tage kostenlos testen möchten, danach $29 pro Monat und Person",
+      "Sie die Auftragnehmer-Verwaltung 30 Tage kostenlos testen möchten, danach 29 $ pro Monat und Person",
     ],
   },
   "doola-vs-firstbase": {
     a: [
-      "Sie Gründung, EIN, Registered Agent und eine US-Adresse zu einem Jahrespreis möchten ($297/Jahr)",
+      "Sie Gründung, EIN, Registered Agent und eine US-Adresse zu einem Jahrespreis möchten (297 $/Jahr)",
       "Sie Buchhaltung und Steuererklärungen vom selben Anbieter möchten",
     ],
     b: [
-      "Sie die niedrigsten Anfangskosten möchten ($99 einmalig für die Firmengründung)",
+      "Sie die niedrigsten Anfangskosten möchten (99 $ einmalig für die Firmengründung)",
       "Sie Jahresberichte und Franchise Tax für sich einreichen lassen möchten (Agent-Tarif)",
     ],
   },
   "doola-vs-stripe-atlas": {
     a: [
-      "Sie Gründung, EIN, Registered Agent und eine US-Adresse zu einem Jahrespreis möchten ($297/Jahr)",
+      "Sie Gründung, EIN, Registered Agent und eine US-Adresse zu einem Jahrespreis möchten (297 $/Jahr)",
       "Sie Buchhaltung und Steuererklärungen vom selben Anbieter möchten",
     ],
     b: [
@@ -324,7 +324,7 @@ export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }>
   },
   "firstbase-vs-stripe-atlas": {
     a: [
-      "Sie die niedrigeren Anfangskosten möchten ($99 vs. $500 einmalig)",
+      "Sie die niedrigeren Anfangskosten möchten (99 $ vs. 500 $ einmalig)",
       "Sie eine Gesellschaft in Wyoming möchten, nicht nur in Delaware",
       "Sie Jahresberichte und Franchise Tax für sich einreichen lassen möchten (Agent-Tarif)",
     ],
@@ -351,7 +351,7 @@ export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }>
       "Ihr Team hauptsächlich per E-Mail und in Meetings verkauft, nicht am Telefon",
     ],
     b: [
-      "Sie ein Ein-Personen-Vertriebsteam sind (Solo-Tarif ab $9 pro Monat, vs. $14 pro Nutzer bei Pipedrive)",
+      "Sie ein Ein-Personen-Vertriebsteam sind (Solo-Tarif ab 9 $ pro Monat, vs. 14 $ pro Nutzer bei Pipedrive)",
     ],
   },
   "pipedrive-vs-monday": {
@@ -366,7 +366,7 @@ export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }>
   },
   "close-vs-monday": {
     a: [
-      "Sie ein Ein-Personen-Vertriebsteam sind (Solo-Tarif ab $9 pro Monat; monday CRM erfordert mindestens 3 Seats)",
+      "Sie ein Ein-Personen-Vertriebsteam sind (Solo-Tarif ab 9 $ pro Monat; monday CRM erfordert mindestens 3 Seats)",
     ],
     b: [
       "Ihr Team bereits mit monday.com arbeitet",

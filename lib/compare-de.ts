@@ -42,7 +42,7 @@ export function sideDe(tool: Tool, other: Tool): SideDe {
   const opens = otherBlocked.filter((r) => !blocked.includes(r) && !(r === "DE" && otherBlocked.includes("EU") && !blocked.includes("EU")));
   if (opens.length) reasons.push(`Ihre Firma in ${oder(places(opens))} registriert ist (${other.name} nimmt keine Firmen von dort an)`);
   const mine = monthlyUsd(verifiedPrice(tool)?.text), theirs = monthlyUsd(verifiedPrice(other)?.text);
-  if (mine !== undefined && theirs !== undefined && mine < theirs) reasons.push(`Sie den günstigeren Einstiegspreis möchten ($${mine} statt $${theirs} im Monat)`);
+  if (mine !== undefined && theirs !== undefined && mine < theirs) reasons.push(`Sie den günstigeren Einstiegspreis möchten (${mine} $ statt ${theirs} $ im Monat)`);
   const unique = p.useCases.filter((u) => !o.useCases.includes(u)).slice(0, 2);
   for (const u of unique) reasons.push(`Sie auch „${USECASE_LABELS_DE[u]}“ brauchen`);
   if (p.pricing.model === "free-plan" && o.pricing.model !== "free-plan") reasons.push("Sie mit einem Gratis-Tarif starten möchten");
