@@ -57,7 +57,9 @@ export function matchScore(tool: Tool, intent: Intent, need: NeedId): ScoreResul
   let conditional = false;
 
   // 1. Core need (30)
-  const core = WEIGHTS.core * coverage * (btFits ? 1 : 0.75);
+  // A tool built only for some business types loses a little when we don't know the user's type.
+  const btFactor = !btFits ? 0.75 : !bt && tool.businessTypes !== "all" ? 0.9 : 1;
+  const core = WEIGHTS.core * coverage * btFactor;
   out.push({ key: "core", label: "Core need", weight: 30, points: core, status: status(core / 30),
     note: coverage === 1 ? (btFits ? "Does exactly what you asked for" : "Does what you asked, but isn't built for your business type") : `Covers ${covered.length} of ${req.length} things you need` });
 

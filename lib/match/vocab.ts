@@ -56,7 +56,7 @@ export const USECASE_LABELS: Record<UseCase, string> = {
 /** Keyword rules (EN + TR). Order inside a need matters only for readability. */
 export const USECASE_PATTERNS: [RegExp, UseCase][] = [
   [/\b(us|usa|american|delaware|wyoming|abd)\b[^.]{0,30}\b(company|llc|corp|şirket)|\bllc\b|stripe atlas|incorporat/, "us-llc"],
-  [/\b(uk|british|ingiltere|i̇ngiltere)\b[^.]{0,30}\b(company|ltd|limited|şirket)|\bltd\b|companies house/, "uk-ltd"],
+  [/\b(uk|british|ingiltere|i̇ngiltere)\b[^.]{0,30}\b(company|ltd|limited|şirket)|\b(company|ltd|business)\b[^.]{0,12}\bin (the )?(uk|england|britain)\b|(ingiltere|i̇ngiltere)'de şirket|\bltd\b|companies house/, "uk-ltd"],
   [/start (a |my )?(company|business)|company formation|form (a |an )?(company|business)|şirket kur|registered agent/, "registered-agent"],
   [/bank account|business account|banka|hesap aç|open an account/, "business-account"],
   [/multi[- ]?currency|currencies|çoklu döviz|döviz hesab|fx\b|exchange rate/, "multi-currency"],

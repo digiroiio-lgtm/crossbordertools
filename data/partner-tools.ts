@@ -2110,6 +2110,129 @@ export const partnerTools: Tool[] = [
    "type": "RevShare",
    "offer": "15% lifetime"
   }
+ },
+ {
+  "slug": "1st-formations",
+  "name": "1st Formations",
+  "category": "company-formation",
+  "network": "Impact",
+  "tagline": "UK Ltd formation with a package for non-UK residents.",
+  "description": "1st Formations registers UK limited companies and has a Non-Residents Package with the Companies House fee, three London address services and a Revolut, Wise or Payoneer referral. It only accepts residents of a published list of countries, which includes Türkiye.",
+  "bestFor": [
+   "Non-UK residents forming a UK Ltd",
+   "Founders who need a London registered office",
+   "Bundled VAT registration and compliance support"
+  ],
+  "pricingNote": "Non-Residents Package £199.99 + VAT, including the £100 Companies House fee.",
+  "officialUrl": "https://www.1stformations.co.uk/package/non-residents/",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "UK"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-19",
+  "commission": {
+   "type": "RevShare",
+   "offer": "Up to 15% of net order value, 30-day cookie (Impact)"
+  }
+ },
+ {
+  "slug": "rapid-formations",
+  "name": "Rapid Formations",
+  "category": "company-formation",
+  "network": "Impact",
+  "tagline": "Low-cost UK Ltd packages for non-residents.",
+  "description": "Rapid Formations registers UK limited companies with Non-Residents packages that include three London address services, 12 months of its compliance service and a Wise Business referral. It only accepts residents of a published list of countries, which includes Türkiye.",
+  "bestFor": [
+   "Lowest upfront cost for non-residents",
+   "Founders who want a Wise account referral",
+   "VAT and PAYE registration in the Plus package"
+  ],
+  "pricingNote": "See current non-resident packages on the official website.",
+  "officialUrl": "https://www.rapidformations.co.uk/compare-packages/non-residents/",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "UK"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-19",
+  "commission": {
+   "type": "RevShare",
+   "offer": "Up to 20% (network to confirm on application)"
+  }
+ },
+ {
+  "slug": "paddle",
+  "name": "Paddle",
+  "category": "international-payments",
+  "network": "PartnerStack",
+  "tagline": "Merchant of record for software sellers, global tax handled.",
+  "description": "Paddle sells your software or SaaS as merchant of record: it runs checkout and subscriptions, collects and pays global sales tax and VAT, and handles fraud and payment support. It works with software businesses in every country except a published unsupported list, which does not include Türkiye.",
+  "bestFor": [
+   "Turkish SaaS and software companies selling abroad",
+   "Offloading global VAT and sales tax",
+   "Subscription billing"
+  ],
+  "pricingNote": "5% + 50¢ per checkout transaction, no monthly fee.",
+  "officialUrl": "https://www.paddle.com/",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL",
+   "TR"
+  ],
+  "businessTypes": [
+   "saas",
+   "digital-products"
+  ],
+  "lastVerified": "2026-12-19"
+ },
+ {
+  "slug": "paysera",
+  "name": "Paysera",
+  "category": "business-banking",
+  "network": "Direct",
+  "tagline": "EU business account with an IBAN, open to Türkiye-registered companies.",
+  "description": "Paysera is a Lithuania-based payment institution with online business accounts. Its official list of countries where business accounts are available includes Türkiye; companies registered outside SEPA pay an opening fee and a monthly fee.",
+  "bestFor": [
+   "Turkish companies that need an EU IBAN",
+   "Receiving EUR from European clients",
+   "Opening an account fully online"
+  ],
+  "pricingNote": "Companies outside SEPA: €10 opening fee, €5/month.",
+  "officialUrl": "https://www.paysera.com/v2/en/business-account-opening",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "TR",
+   "EU"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-19"
+ },
+ {
+  "slug": "iyzico",
+  "name": "iyzico",
+  "category": "international-payments",
+  "network": "Direct",
+  "tagline": "Turkish payment gateway that accepts USD, EUR and GBP card payments.",
+  "description": "iyzico is a Türkiye-based payment provider with Virtual POS, pay-by-link and marketplace payments for Turkish companies. With its Multi Currency add-on, you can take Visa and Mastercard payments in USD, EUR, GBP, CHF and NOK as well as TRY.",
+  "bestFor": [
+   "Turkish online shops with foreign buyers",
+   "Pay-by-link sales without a website",
+   "Marketplaces paying Turkish sub-sellers"
+  ],
+  "pricingNote": "See current fees on the official website.",
+  "officialUrl": "https://www.iyzico.com/isim-icin/sanal-pos",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "TR"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-19"
  }
 ];
 
@@ -6449,6 +6572,249 @@ export const partnerProfiles: Record<string, ToolProfile> = {
    "checkedAt": "2026-12-18",
    "sources": [
     "https://www.emaillistverify.com/pricing"
+   ]
+  }
+ },
+ "1st-formations": {
+  "useCases": [
+   "uk-ltd",
+   "registered-agent",
+   "compliance"
+  ],
+  "companySizes": [
+   "solo",
+   "small"
+  ],
+  "pricing": {
+   "model": "quote",
+   "note": "Non-Residents Package £199.99 + VAT, including the £100 Companies House fee; after year 1, address services £161 and the compliance service £149.99/yr."
+  },
+  "ease": 4,
+  "scalability": 3,
+  "support": 4,
+  "integrations": [],
+  "benefits": [
+   "The £199.99 package already includes the £100 Companies House fee.",
+   "Registered office, service address and a London business address for 12 months.",
+   "Does Companies House identity verification free as an Authorised Corporate Service Provider."
+  ],
+  "limitations": [
+   "Only accepts founders living in its list of eligible countries; the UAE is not on it.",
+   "Shareholders must be individuals aged 18 or over, not companies.",
+   "Bank accounts are referrals only: Revolut, Wise or Payoneer decide whether to open them."
+  ],
+  "ctaLabel": "Form Your UK Company",
+  "complements": [
+   "wise-business",
+   "revolut-business",
+   "xero"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "pending",
+   "checkedAt": "2026-12-19",
+   "sources": [
+    "https://www.1stformations.co.uk/package/non-residents/",
+    "https://www.1stformations.co.uk/pricing/",
+    "https://help.1stformations.co.uk/non-uk-residents/eligible-countries/article",
+    "https://www.1stformations.co.uk/affiliate-program/"
+   ]
+  }
+ },
+ "rapid-formations": {
+  "useCases": [
+   "uk-ltd",
+   "registered-agent",
+   "compliance"
+  ],
+  "companySizes": [
+   "solo",
+   "small"
+  ],
+  "pricing": {
+   "model": "quote",
+   "note": "Non-resident packages plus the £100 Companies House fee; the site shows two different price lists, so check the current price."
+  },
+  "ease": 4,
+  "scalability": 3,
+  "support": 4,
+  "integrations": [],
+  "benefits": [
+   "Registered office, service address and business address for 12 months.",
+   "Its compliance service is free for the first 12 months.",
+   "Free identity verification and a free check of your application before it is filed."
+  ],
+  "limitations": [
+   "Only accepts founders living in its list of eligible countries; the UAE is not on it.",
+   "The Wise account is a referral; Wise runs its own checks.",
+   "VAT registration is only in the Plus package."
+  ],
+  "ctaLabel": "Form Your UK Company",
+  "complements": [
+   "wise-business",
+   "xero"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "partial",
+   "integrations": "pending",
+   "checkedAt": "2026-12-19",
+   "sources": [
+    "https://www.rapidformations.co.uk/compare-packages/non-residents/",
+    "https://help.rapidformations.co.uk/overseas-residents/eligible-countries-who-can-register",
+    "https://www.rapidformations.co.uk/affiliate-program/"
+   ]
+  }
+ },
+ "paddle": {
+  "useCases": [
+   "receive-payments",
+   "vat-tax"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "no-monthly-fee",
+   "note": "5% + 50¢ per checkout transaction, no monthly fee; custom pricing for high volume."
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [],
+  "benefits": [
+   "Acts as merchant of record, so it collects and pays sales tax and VAT for you.",
+   "No monthly fee on the pay-as-you-go plan.",
+   "Handles fraud, chargebacks and payment questions from buyers."
+  ],
+  "limitations": [
+   "Software and digital products only: not for physical goods or services.",
+   "Not available to sellers in its unsupported countries, such as Iran, Russia, Belarus and Syria.",
+   "Every seller goes through a risk review before payouts are released."
+  ],
+  "ctaLabel": "Start Selling with Paddle",
+  "complements": [
+   "payoneer",
+   "xero",
+   "quickbooks"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "pending",
+   "checkedAt": "2026-12-19",
+   "sources": [
+    "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+    "https://www.paddle.com/pricing"
+   ]
+  }
+ },
+ "paysera": {
+  "useCases": [
+   "business-account",
+   "multi-currency",
+   "receive-payments"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "note": "Companies registered outside SEPA (including Türkiye): €10 opening fee and €5/month; 'international companies' pay €100 and €20/month."
+  },
+  "ease": 3,
+  "scalability": 3,
+  "support": 3,
+  "integrations": [],
+  "benefits": [
+   "Türkiye is on its official list of countries for business accounts.",
+   "You open the account fully online by uploading company documents.",
+   "Low published fixed fees for companies outside SEPA."
+  ],
+  "limitations": [
+   "Türkiye is on its list for enhanced identity checks and monitoring, so expect extra questions.",
+   "Companies it classes as 'international companies' pay higher fees.",
+   "Will not work with prohibited countries such as Russia, Iran, Syria or Belarus."
+  ],
+  "ctaLabel": "Open a Business Account",
+  "complements": [
+   "payoneer",
+   "iyzico"
+  ],
+  "verification": {
+   "features": "partial",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "pending",
+   "checkedAt": "2026-12-19",
+   "sources": [
+    "https://www.paysera.com/v2/en/faq/where-paysera-works",
+    "https://www.paysera.com/v2/en/business-account-opening",
+    "https://www.paysera.com/v2/en/fees/account-management-and-identification-business"
+   ]
+  }
+ },
+ "iyzico": {
+  "useCases": [
+   "receive-payments",
+   "marketplace-payouts"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "no-monthly-fee",
+   "note": "Virtual POS: 4.29% + ₺0.25 per successful payment, no setup or monthly fee; foreign-currency payments are converted to TRY at payout."
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 3,
+  "integrations": [
+   "shopify"
+  ],
+  "benefits": [
+   "Takes card payments in USD, EUR, GBP, CHF and NOK as well as TRY.",
+   "Pay-by-link lets you get paid from abroad without a website.",
+   "No setup fee or monthly fee for Virtual POS."
+  ],
+  "limitations": [
+   "Foreign-currency payments are paid out in TRY after conversion, not held in that currency.",
+   "No instalments on foreign-currency payments.",
+   "Only for businesses registered in Türkiye."
+  ],
+  "ctaLabel": "Get Started with iyzico",
+  "complements": [
+   "paysera",
+   "payoneer"
+  ],
+  "notForCompaniesIn": [
+   "UK",
+   "US",
+   "EU",
+   "DE",
+   "AE"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "partial",
+   "integrations": "partial",
+   "checkedAt": "2026-12-19",
+   "sources": [
+    "https://www.iyzico.com/destek/yardim-merkezi",
+    "https://www.iyzico.com/isim-icin/sanal-pos",
+    "https://www.iyzico.com/gelistirici/cozum-ortaklarimiz"
    ]
   }
  }

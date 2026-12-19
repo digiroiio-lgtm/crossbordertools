@@ -60,11 +60,18 @@ describe("matching", () => {
     expect(uk.results.map((m) => m.tool.slug)).toContain("airwallex");
   });
 
+  it("routes 'start a company in the UK' to UK formation agents, not US ones", () => {
+    const r = findMatches(parseIntent("I want to start a company in the UK"));
+    expect(["1st-formations", "rapid-formations"]).toContain(r.results[0].tool.slug);
+    const sw = findMatches(parseIntent("Turkish company wants to get paid in euros"));
+    expect(sw.results[0].tool.slug).not.toBe("paddle"); // software-only tool shouldn't lead a generic query
+  });
+
   it("removes tools that verifiably don't accept the user's company country, and lists them separately", () => {
     const tr = findMatches(parseIntent("Turkish company needs a business bank account"));
     const shown = [...tr.results, ...tr.stack.map((s) => s.match), ...tr.complements].map((m) => m.tool.slug);
     for (const s of ["wise-business", "airwallex", "revolut-business", "mercury"]) expect(shown).not.toContain(s);
-    expect(tr.results.map((m) => m.tool.slug)).toContain("payoneer");
+    expect(tr.results.map((m) => m.tool.slug)).toContain("paysera");
     expect(tr.unavailable.map((u) => u.slug)).toEqual(expect.arrayContaining(["wise-business", "airwallex", "revolut-business"]));
     const uk = findMatches(parseIntent("UK company needs a business bank account"));
     expect(uk.unavailable.map((u) => u.slug)).not.toContain("wise-business");
@@ -210,7 +217,7 @@ describe("verdict (your plan in one look)", () => {
     }
     const tr = parseIntent("Turkish company needs a business bank account");
     const v = buildVerdict(tr, findMatches(tr))!;
-    expect(v.pick.slug).toBe("payoneer");
+    expect(v.pick.slug).toBe("paysera");
     expect(v.avoid?.names).toContain("Wise Business");
   });
 });
