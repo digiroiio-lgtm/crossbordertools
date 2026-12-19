@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Logo } from "@/components/Logo";
 import { site } from "@/lib/site";
 
 export type Locale = "en" | "de";
@@ -31,11 +32,11 @@ const T = {
 export function SiteHeader({ locale }: { locale: Locale }) {
   const t = T[locale];
   return (
-    <header className="sticky top-0 z-20 border-b border-white/10 bg-navy-800/95 text-white backdrop-blur">
+    <header className="sticky top-0 z-20 border-b border-slate-200 bg-white/95 text-ink backdrop-blur">
       <nav className="container-page flex h-16 items-center justify-between">
-        <Link href={t.home} className="text-lg font-extrabold tracking-tight text-white">YourGrowth<span className="text-brand-400">Tools</span></Link>
-        <div className="flex items-center gap-6 text-sm font-semibold text-slate-200">
-          {t.nav.map(([href, label]) => <Link key={href} href={href} className="hidden whitespace-nowrap transition hover:text-white md:inline">{label}</Link>)}
+        <Link href={t.home} aria-label="YourGrowthTools home"><Logo /></Link>
+        <div className="flex items-center gap-6 text-sm font-semibold text-slate-600">
+          {t.nav.map(([href, label]) => <Link key={href} href={href} className="hidden whitespace-nowrap transition hover:text-brand-700 md:inline">{label}</Link>)}
           <Link href={t.find} className="btn-primary !px-4 !py-2"><span className="sm:hidden">{t.findShort}</span><span className="hidden sm:inline">{t.findLong}</span></Link>
         </div>
       </nav>
@@ -49,7 +50,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
     <footer className="mt-24 bg-navy-900 text-sm text-slate-300">
       <div className="container-page grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
         <div>
-          <Link href={t.home} className="text-lg font-extrabold tracking-tight text-white">YourGrowth<span className="text-brand-400">Tools</span></Link>
+          <Link href={t.home} aria-label="YourGrowthTools home"><Logo dark /></Link>
           <p className="mt-3 max-w-xs leading-relaxed text-slate-400">{t.tagline}</p>
           <Link href={t.find} className="btn-primary mt-5 !py-2">{t.findLong}</Link>
         </div>
