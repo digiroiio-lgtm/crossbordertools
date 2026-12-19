@@ -33,11 +33,11 @@ export function SiteHeader({ locale }: { locale: Locale }) {
   const t = T[locale];
   return (
     <header className="sticky top-0 z-20 border-b border-slate-200 bg-white/95 text-ink backdrop-blur">
-      <nav className="container-page flex h-16 items-center justify-between">
-        <Link href={t.home} aria-label="YourGrowthTools home"><Logo /></Link>
-        <div className="flex items-center gap-6 text-sm font-semibold text-slate-600">
-          {t.nav.map(([href, label]) => <Link key={href} href={href} className="hidden whitespace-nowrap transition hover:text-brand-700 md:inline">{label}</Link>)}
-          <Link href={t.find} className="btn-primary !px-4 !py-2"><span className="sm:hidden">{t.findShort}</span><span className="hidden sm:inline">{t.findLong}</span></Link>
+      <nav className="mx-auto flex h-16 w-full max-w-[1432px] items-center justify-between gap-3 px-3 sm:h-20 sm:px-4">
+        <Link href={t.home} aria-label="YourGrowthTools home" className="shrink-0"><Logo large /></Link>
+        <div className="flex items-center gap-7 text-[15px] font-semibold text-slate-600">
+          {t.nav.map(([href, label]) => <Link key={href} href={href} className="hidden whitespace-nowrap transition hover:text-brand-700 lg:inline">{label}</Link>)}
+          <Link href={t.find} className="btn-primary whitespace-nowrap !px-3.5 !py-2 sm:!px-5 sm:!py-2.5"><span className="sm:hidden">{t.findShort}</span><span className="hidden sm:inline">{t.findLong}</span></Link>
         </div>
       </nav>
     </header>
