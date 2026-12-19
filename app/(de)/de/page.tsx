@@ -10,6 +10,9 @@ import { HomeHero } from "@/components/HomeHero";
 import { StepShowcase } from "@/components/StepShowcase";
 import { howItWorks } from "@/lib/how-it-works";
 import { site } from "@/lib/site";
+import { tools } from "@/data/tools";
+import { comparisons } from "@/data/comparisons";
+import { profileOf } from "@/lib/match/score";
 
 export const metadata: Metadata = {
   title: { absolute: "Business-Software im Vergleich, passend für Sie | YourGrowthTools" },
@@ -19,8 +22,9 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   { q: "Wie wählt YourGrowthTools die empfohlenen Tools aus?", a: "Jedes Tool erhält einen Tool Match Score von 100 Punkten: Kernbedarf (30), Budget (15), Land und Markt (15), Funktionen (10), Unternehmensgröße (10), Integrationen (5), einfache Einrichtung (5), Skalierbarkeit (5) und Support (5). Tools, die Unternehmen aus Ihrem Land nachweislich nicht annehmen, empfehlen wir nicht." },
-  { q: "Beeinflussen Affiliate-Provisionen das Ranking?", a: "Nein. Wir erhalten eventuell eine Provision, wenn Sie sich über unsere Links anmelden, aber Provisionen fließen nie in den Tool Match Score oder die Reihenfolge ein. Ein automatischer Test prüft das bei jeder Veröffentlichung." },
-  { q: "Wie prüfen Sie Preise und Funktionen?", a: "Wir prüfen Preise, unterstützte Länder und Integrationen auf der offiziellen Website jedes Anbieters und zeigen das Prüfdatum. Wenn ein Preis nicht veröffentlicht ist, sagen wir das, statt zu raten." },
+  { q: "Beeinflussen Affiliate-Provisionen das Ranking?", a: "Nein. Wir erhalten eventuell eine Provision, wenn Sie sich über einige unserer Links anmelden, aber Provisionen fließen nie in den Tool Match Score oder die Reihenfolge ein. Der Bewertungscode liest überhaupt keine Provisionsdaten, und ein automatischer Test prüft das bei jeder Veröffentlichung. Ein Tool, das uns nichts zahlt, kann trotzdem auf Platz eins stehen, und das kommt oft vor." },
+  { q: "Wie prüfen Sie Preise und Funktionen?", a: "Wir prüfen Preise, unterstützte Länder und Integrationen auf der offiziellen Website jedes Anbieters und zeigen das Prüfdatum direkt neben dem Preis. Wenn ein Preis nicht veröffentlicht ist oder wir ihn noch nicht geprüft haben, sagen wir das, statt zu raten. Besonders wichtig sind Länderregeln: Nimmt ein Anbieter keine Firmen aus Ihrem Land an, markieren wir das oder lassen ihn weg." },
+  { q: "Ist YourGrowthTools kostenlos?", a: "Ja. Suchen, Vergleichen, die Ratgeber und der Tool-Finder sind kostenlos, und Sie brauchen kein Konto. Einige Software-Anbieter zahlen uns eine Provision, wenn sich jemand über unseren Link anmeldet; so bleibt die Website kostenlos. Diese Zahlung ändert nie die Bewertung eines Tools oder seine Position in der Liste." },
 ];
 
 
@@ -37,6 +41,8 @@ const HOME_GUIDES = 6;
 
 export default function StartseiteDe() {
   const updated = siteLastUpdated();
+  const verified = tools.filter((t) => profileOf(t).verification.pricing === "verified").length;
+  const plans = Object.values(PLAYBOOKS_DE).length;
   return (
     <>
       <JsonLd data={[
@@ -49,7 +55,7 @@ export default function StartseiteDe() {
       <HomeHero locale="de" updated={updated} />
 
       <div className="mx-auto mt-10 w-full max-w-6xl px-3 sm:mt-14 sm:px-5">
-        <StepShowcase id="how-it-works" locale="de" heading="So funktioniert’s" intro="In vier Schritten von Ihrer Situation zum passenden Tool." items={howItWorks("de")} />
+        <StepShowcase id="how-it-works" locale="de" heading="So funktioniert’s" intro="Sie beschreiben Ihre Situation, beantworten bis zu drei kurze Fragen, und jedes Tool erhält einen Tool Match Score von bis zu 100 Punkten für Ihren Bedarf, Ihr Budget, Ihr Land und Ihre Teamgröße. Provisionen zählen dabei nie. Danach vergleichen Sie die besten Treffer und gehen direkt zur offiziellen Website." items={howItWorks("de")} />
       </div>
 
       <section className="container-page pt-16">
@@ -57,6 +63,7 @@ export default function StartseiteDe() {
           <h2 className="text-2xl font-bold">Starten Sie bei Ihrer Situation</h2>
           <Link href="/de/plaene" className="text-sm font-bold text-brand-600">Alle Pläne →</Link>
         </div>
+        <p className="mt-3 max-w-3xl text-slate-700">Unsere {plans} Pläne sind Schritt-für-Schritt-Anleitungen für typische grenzüberschreitende Situationen, etwa eine UK Ltd aus dem Ausland führen oder aus der Türkei in die USA verkaufen. Jeder Schritt erklärt, warum er wichtig ist, und nennt ein empfohlenes Tool, sortiert nach Tool Match Score, mit geprüftem Einstiegspreis und Prüfdatum.</p>
         <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {Object.values(PLAYBOOKS_DE).map((d) => (
             <Link key={d.slug} href={`/de/plaene/${d.slug}`} className="rounded-2xl border border-slate-200 p-4 hover:border-brand-500">
@@ -69,12 +76,13 @@ export default function StartseiteDe() {
 
       <section className="container-page py-16">
         <h2 className="text-2xl font-bold">Ratgeber auf Deutsch</h2>
+        <p className="mt-3 max-w-3xl text-slate-700">Unsere {guidesDe.length} deutschen Ratgeber vergleichen die besten Tools für eine bestimmte Aufgabe, von Geschäftskonten ohne Wohnsitz bis zu Rechnungsprogrammen und E-Mail-Marketing. Insgesamt vergleichen wir {tools.length} Tools; bei {verified} davon sind die Preise auf der offiziellen Website geprüft. Dazu kommen {comparisons.length} direkte Vergleiche zwischen zwei Anbietern.</p>
         <div className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {guidesDe.slice(0, HOME_GUIDES).map((g) => {
             const I = ICONS[g.slug] ?? Sparkles;
             return (
               <Link key={g.slug} href={`/de/beste/${g.slug}`} className="card group">
-                <div className="flex items-center gap-3"><span className="icon-tile"><I aria-hidden className="h-5 w-5" strokeWidth={2} /></span><h3 className="font-bold">{g.h1}</h3></div>
+                <div className="flex items-center gap-3"><span className="icon-tile"><I aria-hidden className="h-5 w-5" strokeWidth={2} /></span><p className="font-bold">{g.h1}</p></div>
                 <p className="mt-3 text-sm text-slate-600">{g.description}</p>
                 <p className="mt-3 flex items-center gap-1 text-sm font-semibold text-brand-700">Zum Ratgeber <ArrowRight aria-hidden className="h-4 w-4 transition group-hover:translate-x-0.5" /></p>
               </Link>
@@ -87,7 +95,7 @@ export default function StartseiteDe() {
           <p className="mt-1 text-sm text-slate-600">Beschreiben Sie Ihr Vorhaben, und unser Tool-Finder bewertet passende Tools für Ihr Land, Budget und Team.</p>
           <Link href="/de/finder" className="btn-primary mt-3 inline-block !py-2">Zum Tool-Finder →</Link>
         </div>
-        <FaqSection title="Häufige Fragen" faqs={faqs} />
+        <FaqSection title="Häufige Fragen" faqs={faqs} intro="Wir wählen Tools mit einem Tool Match Score von 100 Punkten aus, der auf Ihrer eigenen Beschreibung beruht: Kernbedarf, Budget, Land, Funktionen und Teamgröße. Preise und Länderregeln prüfen wir auf der offiziellen Website jedes Anbieters, und Affiliate-Provisionen fließen nie in die Bewertung oder die Reihenfolge ein." />
       </section>
     </>
   );
