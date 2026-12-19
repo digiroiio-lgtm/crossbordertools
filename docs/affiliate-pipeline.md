@@ -95,6 +95,44 @@ Columns: commission · cookie · avg revenue per account (as shown by Reditus).
 Adding a new tool to the site means researching it from official pages first (pricing, countries, features), like every other entry —
 the commission never affects the Tool Match Score.
 
+## Dub Partners marketplace (scanned 2026-12-20, 78 programs)
+
+Network application **pending** — "Apply" is locked on every program until Dub approves the network profile.
+All 24 tools below are already on the site with `"network": "Dub"`, `status: "not-applied"`, empty `affiliateUrl`.
+Apply in this order once approved (commission as shown in the Dub marketplace).
+
+| # | Program | Slug | Commission | Category |
+|---:|---|---|---|---|
+| 1 | beehiiv | beehiiv | 50% for 1 yr, up to $15,000 per customer | marketing-automation |
+| 2 | Framer | framer | 50% for 1 yr | website-no-code |
+| 3 | Replo | replo | up to 50% for 1 yr | ecommerce |
+| 4 | Heyy | heyy | 50% lifetime | marketing-automation |
+| 5 | Julius | julius | 50% for 1 yr | ai-tools |
+| 6 | Marblism | marblism | 30% lifetime | ai-tools |
+| 7 | Superhuman | superhuman | 35% for 1 yr | productivity |
+| 8 | Weav | weav | 30% for 2 yrs | customer-support |
+| 9 | Fillout | fillout | 30% for 1 yr | website-no-code |
+| 10 | Durable | durable | 30% for 1 yr | website-no-code |
+| 11 | Chatbase | chatbase | up to 30% for 1 yr | customer-support |
+| 12 | Fyxer | fyxer | 20–30% for 12 mo (3 tiers) | ai-tools |
+| 13 | Buffer | buffer | 25% for 1 yr | seo-social |
+| 14 | Watermelon | watermelon | 25% for 1 yr | customer-support |
+| 15 | Superscale | superscale | up to 25% for 1 yr | ai-tools |
+| 16 | Granola | granola | $20 per lead | productivity |
+| 17 | Viktor.com | viktor | up to 20% for 1 yr | ai-tools |
+| 18 | Lindy | lindy | 20% for 1 yr | ai-tools |
+| 19 | Privy | privy | up to 20% for 12 mo | marketing-automation |
+| 20 | Cal.com | cal-com | 20% for 1 yr | productivity |
+| 21 | Papermark | papermark | 20% for 1 yr | security-compliance |
+| 22 | Copper | copper | 15% for 1 yr | crm-sales |
+| 23 | ScaledMail | scaledmail | 10% for 1 yr | cold-email-deliverability |
+| 24 | Kick | kick | 10% for 1 yr | accounting-tax |
+
+Candidates not on the site yet (for planned categories): **Peec AI** (AI search visibility / GEO), **Testimonial** (reviews & social proof). Research from official pages before adding.
+
+**Linking approved programs:** list each program's state and personal link from partners.dub.co > Programs into a JSON file, then run
+`npx tsx scripts/dub-sync.ts --from dub-states.json --dry` to preview and without `--dry` to write. The script only touches `"network": "Dub"` tools and refuses an enrolled program without a valid https link.
+
 ## Where the core tools' programs live (researched 2026-12-19, official pages)
 
 PartnerStack network application was rejected, so PartnerStack-only programs are blocked for now
