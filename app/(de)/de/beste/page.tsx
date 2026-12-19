@@ -4,7 +4,7 @@ import { guidesDe } from "@/data/de/guides";
 
 export const metadata: Metadata = {
   title: "Die besten Business-Tools: Ratgeber",
-  description: "Unabhängige Ratgeber zu Geschäftskonten, Zahlungen an Auftragnehmer, Rechnungsprogrammen, E-Mail-Marketing und E-Signaturen, mit geprüften Preisen.",
+  description: "Unabhängige Ratgeber zu Geschäftskonten, Buchhaltung, CRM, E-Mail- und SMS-Marketing, Versand, KI-Tools und mehr – mit geprüften Preisen.",
   alternates: { canonical: "/de/beste", languages: { en: "/best", de: "/de/beste", "x-default": "/best" } },
 };
 
@@ -21,7 +21,6 @@ export default function BesteIndex() {
           </Link>
         ))}
       </div>
-      <p className="mt-8 text-sm text-slate-500">Weitere Ratgeber gibt es auf Englisch: <Link href="/best" hrefLang="en" className="underline">alle Ratgeber (EN)</Link>.</p>
     </div>
   );
 }

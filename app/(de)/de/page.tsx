@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, BadgeCheck, Landmark, Mail, PenLine, Receipt, ShieldCheck, Sparkles, UsersRound } from "lucide-react";
+import { ArrowRight, AtSign, BadgeCheck, Bot, Calculator, CalendarCheck, CalendarClock, CreditCard, Globe, Landmark, Languages, LayoutTemplate, Mail, MessageCircle, MessageSquare, NotebookPen, PenLine, Receipt, Send, ShieldCheck, Sparkles, Target, Truck, UsersRound } from "lucide-react";
 import { guidesDe } from "@/data/de/guides";
 import { PLAYBOOKS_DE } from "@/data/de/playbooks";
 import { FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd";
@@ -28,7 +28,13 @@ const trust = [
 const ICONS: Record<string, typeof Landmark> = {
   "geschaeftskonto-ohne-wohnsitz": Landmark, "auftragnehmer-im-ausland-bezahlen": UsersRound, rechnungsprogramm: Receipt,
   "e-mail-marketing-onlineshop": Mail, "e-signatur-software": PenLine,
+  "cold-email-tools": Send, "ki-website-builder": Globe, "e-mail-adressen-finden": AtSign, "whatsapp-marketing-tools": MessageCircle,
+  "social-media-planer": CalendarClock, "buchhaltung-onlineshop": Calculator, spesenmanagement: CreditCard, "landingpage-builder": LayoutTemplate,
+  "terminbuchung-software": CalendarCheck, "sms-marketing": MessageSquare, "b2b-leadgenerierung": Target, "versandsoftware-onlineshop": Truck,
+  "website-uebersetzen": Languages, "ki-meeting-notizen": NotebookPen, "ki-e-mail-assistent": Bot,
 };
+/** Guides shown on the start page; the rest are on /de/beste. */
+const HOME_GUIDES = 6;
 
 export default function StartseiteDe() {
   return (
@@ -68,7 +74,7 @@ export default function StartseiteDe() {
       <section className="container-page py-16">
         <h2 className="text-2xl font-bold">Ratgeber auf Deutsch</h2>
         <div className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-          {guidesDe.map((g) => {
+          {guidesDe.slice(0, HOME_GUIDES).map((g) => {
             const I = ICONS[g.slug] ?? Sparkles;
             return (
               <Link key={g.slug} href={`/de/beste/${g.slug}`} className="card group">
@@ -79,6 +85,7 @@ export default function StartseiteDe() {
             );
           })}
         </div>
+        <Link href="/de/beste" className="mt-6 inline-flex items-center gap-1 font-semibold text-brand-700">Alle {guidesDe.length} Ratgeber ansehen <ArrowRight aria-hidden className="h-4 w-4" /></Link>
         <div className="mt-10 rounded-2xl border border-brand-100 bg-brand-50 p-5">
           <p className="font-semibold">Persönliche Empfehlung</p>
           <p className="mt-1 text-sm text-slate-600">Beschreiben Sie Ihr Vorhaben, und unser Tool-Finder bewertet passende Tools für Ihr Land, Budget und Team.</p>
