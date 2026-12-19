@@ -3110,6 +3110,36 @@ export const partnerTools: Tool[] = [
   "type": "RevShare",
   "offer": "25% for 6 months"
  }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "https://www.audiorista.com/?red=werris",
+ "status": "approved",
+ "lastVerified": "2026-12-19",
+ "network": "Reditus",
+ "slug": "audiorista",
+ "name": "Audiorista",
+ "category": "website-no-code",
+ "tagline": "No-code branded apps for audio, video and text creators.",
+ "description": "Audiorista lets coaches, publishers, educators and media businesses launch their own branded iOS, Android and web apps for audio, video and text content, with subscriptions and full control of user data.",
+ "bestFor": [
+  "Coaches and educators selling courses or memberships",
+  "Publishers and podcasters launching a branded app",
+  "Media businesses moving off marketplaces"
+ ],
+ "officialUrl": "https://www.audiorista.com",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": [
+  "digital-products",
+  "agency",
+  "consulting"
+ ],
+ "commission": {
+  "type": "RevShare",
+  "offer": "35% for 12 months"
+ }
 }
 ];
 
@@ -9159,6 +9189,50 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   "checkedAt": "2026-12-19",
   "sources": [
    "https://pixelfreestudio.com/"
+  ]
+ }
+},
+"audiorista": {
+ "useCases": [
+  "website"
+ ],
+ "companySizes": [
+  "solo",
+  "small",
+  "mid"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "Demo $29/month; Lite $240/month with a 30-day free trial; Business from $400/month; Enterprise from $5,000/month",
+  "fromMonthlyUsd": 29
+ },
+ "ease": 4,
+ "scalability": 4,
+ "support": 4,
+ "integrations": [],
+ "benefits": [
+  "Branded iOS and Android apps without code.",
+  "You keep control of subscriptions, pricing and user data.",
+  "30-day free trial on Lite."
+ ],
+ "limitations": [
+  "Real branded apps start at $240/month.",
+  "Aimed at content and subscription businesses.",
+  "Business and Enterprise plans need a sales call."
+ ],
+ "ctaLabel": "Try Audiorista Free",
+ "complements": [
+  "ahaslides",
+  "webinargeek"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "pending",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://www.audiorista.com/pricing"
   ]
  }
 }

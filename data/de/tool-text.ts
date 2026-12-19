@@ -3206,5 +3206,24 @@ export const toolTextDe: Record<string, ToolTextDe> = {
    "Generierter Code muss weiterhin von Entwicklern geprüft werden."
   ],
   "ctaLabel": "PixelFree Studio testen"
+ },
+ "audiorista": {
+  "tagline": "No-Code-Marken-Apps für Audio-, Video- und Text-Creator.",
+  "bestFor": [
+   "Coaches und Lehrkräfte, die Kurse oder Mitgliedschaften verkaufen",
+   "Verlage und Podcaster, die eine eigene App starten",
+   "Medienunternehmen, die sich von Plattformen lösen"
+  ],
+  "benefits": [
+   "Eigene iOS- und Android-Apps ohne Programmierung.",
+   "Sie behalten die Kontrolle über Abos, Preise und Nutzerdaten.",
+   "30 Tage kostenlos testen im Lite-Tarif."
+  ],
+  "limitations": [
+   "Echte Marken-Apps beginnen bei $240/Monat.",
+   "Richtet sich an Content- und Abo-Unternehmen.",
+   "Business- und Enterprise-Tarife erfordern ein Vertriebsgespräch."
+  ],
+  "ctaLabel": "Audiorista kostenlos testen"
  }
 };
