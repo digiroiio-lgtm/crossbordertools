@@ -11,6 +11,7 @@ import { REGION_LABELS } from "@/lib/match/vocab";
 import { questionsDe, slimDe, summarizeDe, verdictDe } from "@/lib/match/de";
 import { buildVerdict } from "@/lib/match/verdict";
 import { goalPlan } from "@/lib/match/goal";
+import { PLAYBOOKS_DE } from "@/data/de/playbooks";
 import { NEED_LABELS_DE, REGION_AUS_DE } from "@/lib/match/labels-de";
 import { deGuideForEn } from "@/data/de/guides";
 
@@ -54,7 +55,8 @@ export async function POST(req: Request) {
     console.log(JSON.stringify({ event: "no_match", query: scrub(query), needs: r.noMatch.length ? r.noMatch : intent.needs, targets: intent.targets }));
   }
 
-  const goal = de ? undefined : goalPlan(intent, r);
+  const goal = goalPlan(intent, r);
+  const goalDe = goal && de ? PLAYBOOKS_DE[goal.playbook.slug] : undefined;
   const g = guideFor(intent.needs[0], intent.useCases, intent.businessType, intent.query);
   const gDe = g && de ? deGuideForEn(g.slug) : undefined;
   const out = de ? (m: Parameters<typeof slim>[0]) => slimDe(m, intent) : slim;
@@ -64,13 +66,13 @@ export async function POST(req: Request) {
     primaryLabel: r.results[0] ? (de ? NEED_LABELS_DE[r.results[0].need] : r.results[0].needLabel) : undefined,
     guide: de ? (gDe ? { href: `/de/beste/${gDe.slug}`, h1: gDe.h1 } : undefined) : g ? { href: `/best/${g.slug}`, h1: g.h1 } : undefined,
     results: r.results.map(out),
-    // A recognised goal replaces the one-tool complements with the next steps of that situation guide (EN only for now).
+    // A recognised goal replaces the one-tool complements with the next steps of that situation guide.
     stack: [
       ...(goal && r.stack.length < 2 ? [] : r.stack.map((s) => ({ needs: s.needs, purpose: de ? NEED_LABELS_DE[s.needs[0]] : s.purpose, match: out(s.match) }))),
-      ...(goal?.rows.map((g) => ({ needs: [g.match.need], purpose: g.label, label: g.label, optional: g.optional, match: out(g.match) })) ?? []),
+      ...(goal?.rows.map((g) => { const label = goalDe?.steps[g.step] ?? g.label; return { needs: [g.match.need], purpose: label, label, optional: g.optional, match: out(g.match) }; }) ?? []),
     ],
     complements: goal ? [] : r.complements.map(out),
-    goal: goal ? { href: `/playbooks/${goal.playbook.slug}`, title: goal.playbook.h1 } : undefined,
+    goal: goal ? { href: `/playbooks/${goal.playbook.slug}`, title: goalDe?.h1 ?? goal.playbook.h1 } : undefined,
     noMatch: r.noMatch,
     unavailable: r.unavailable.length && intent.origin ? { country: de ? REGION_AUS_DE[intent.origin] : REGION_LABELS[intent.origin], tools: r.unavailable } : undefined,
   });

@@ -2,6 +2,8 @@ import { describe, expect, it } from "vitest";
 import { applyAnswers, parseIntent } from "@/lib/match/intent";
 import { findMatches } from "@/lib/match/match";
 import { goalPlan } from "@/lib/match/goal";
+import { playbooks } from "@/data/playbooks";
+import { PLAYBOOKS_DE } from "@/data/de/playbooks";
 
 const plan = (q: string, a = {}) => { const i = applyAnswers(parseIntent(q), a); const r = findMatches(i); return { r, g: goalPlan(i, r) }; };
 
@@ -23,5 +25,13 @@ describe("goal plan (next steps for the user's goal)", () => {
   it("only uses the Türkiye→US plan for someone in Türkiye", () => {
     expect(plan("Turkish company wants to sell on Amazon US, need an LLC").g?.playbook.slug).toBe("sell-to-the-us-from-turkiye");
     expect(plan("German founder needs a US LLC").g).toBeUndefined();
+  });
+
+  it("has German labels for every guide and step", () => {
+    for (const pb of playbooks) expect(PLAYBOOKS_DE[pb.slug]?.steps.length, pb.slug).toBe(pb.steps.length);
+  });
+
+  it("recognises the goal from a German search", () => {
+    expect(plan("Ich möchte eine Firma in England gründen").g?.playbook.slug).toBe("run-a-uk-company-from-abroad");
   });
 });

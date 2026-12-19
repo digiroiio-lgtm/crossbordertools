@@ -126,7 +126,7 @@ export const USECASE_PATTERNS: [RegExp, UseCase][] = [
   [/business travel|corporate travel|iş seyahati/, "travel"],
   // German
   [/us-(firma|unternehmen|gesellschaft)|amerikanische (firma|gesellschaft)|(firma|unternehmen|gesellschaft) in den usa/, "us-llc"],
-  [/uk-(firma|ltd|gesellschaft)|britische (firma|ltd|gesellschaft)|englische ltd/, "uk-ltd"],
+  [/uk-(firma|ltd|gesellschaft)|britische (firma|ltd|gesellschaft)|englische ltd|\b(firma|ltd|gesellschaft|unternehmen)\b[^.]{0,12}\bin (uk|england|großbritannien|grossbritannien)\b/, "uk-ltd"],
   [/(firma|unternehmen|gmbh|gesellschaft) gründen|firmengründung|unternehmensgründung|gründung einer/, "registered-agent"],
   [/geschäftskonto|firmenkonto|bankkonto|konto eröffnen/, "business-account"],
   [/mehrere währungen|mehrwährung|fremdwährung|währungskont|wechselkurs/, "multi-currency"],

@@ -5,7 +5,7 @@ import type { Intent } from "./intent";
 import { rankForNeed, type Match, type MatchResult } from "./match";
 import { NEED_USECASES } from "./vocab";
 
-export interface GoalRow { label: string; optional: boolean; match: Match }
+export interface GoalRow { label: string; step: number; optional: boolean; match: Match }
 export interface GoalPlan { playbook: Playbook; rows: GoalRow[] }
 
 const FREELANCE = ["freelancing", "consulting", "agency"];
@@ -69,7 +69,7 @@ export function goalPlan(intent: Intent, r: MatchResult, max = 4): GoalPlan | un
     const pick = rankForNeed(stepIntent, step.need, pool).find((m) => !shown.has(m.tool.slug));
     if (!pick) continue;
     shown.add(pick.tool.slug);
-    rows.push({ label: step.title, optional: !!step.optional, match: pick });
+    rows.push({ label: step.title, step: pb.steps.indexOf(step), optional: !!step.optional, match: pick });
     if (rows.length === max) break;
   }
   return rows.length ? { playbook: pb, rows } : undefined;
