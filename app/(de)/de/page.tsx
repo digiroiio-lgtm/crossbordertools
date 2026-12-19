@@ -1,3 +1,4 @@
+import { siteLastUpdated } from "@/lib/freshness";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, AtSign, Bot, Calculator, CalendarCheck, CalendarClock, CreditCard, Globe, Landmark, Languages, LayoutTemplate, Mail, MessageCircle, MessageSquare, NotebookPen, PenLine, Receipt, Send, Sparkles, Target, Truck, UsersRound } from "lucide-react";
@@ -35,6 +36,7 @@ const ICONS: Record<string, typeof Landmark> = {
 const HOME_GUIDES = 6;
 
 export default function StartseiteDe() {
+  const updated = siteLastUpdated();
   return (
     <>
       <JsonLd data={[
@@ -42,8 +44,9 @@ export default function StartseiteDe() {
         { "@context": "https://schema.org", "@type": "WebSite", name: site.name, url: `${site.url}/de`, inLanguage: "de",
           potentialAction: { "@type": "SearchAction", target: `${site.url}/de/finder?q={search_term_string}`, "query-input": "required name=search_term_string" } },
         faqLd(faqs),
+        { "@context": "https://schema.org", "@type": "WebPage", name: "Business-Software verglichen und passend ausgewählt", url: `${site.url}/de`, inLanguage: "de", datePublished: "2026-12-16", dateModified: updated, isPartOf: { "@type": "WebSite", name: site.name, url: site.url } },
       ]} />
-      <HomeHero locale="de" />
+      <HomeHero locale="de" updated={updated} />
 
       <div className="mx-auto mt-10 w-full max-w-6xl px-3 sm:mt-14 sm:px-5">
         <StepShowcase id="how-it-works" locale="de" heading="So funktioniert’s" intro="In vier Schritten von Ihrer Situation zum passenden Tool." items={howItWorks("de")} />

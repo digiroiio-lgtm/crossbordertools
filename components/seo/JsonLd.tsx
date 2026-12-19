@@ -17,11 +17,12 @@ export const breadcrumbLd = (items: { name: string; path: string }[]) => ({
   itemListElement: items.map((it, i) => ({ "@type": "ListItem", position: i + 1, name: it.name, item: `${site.url}${it.path}` })),
 });
 
-export function FaqSection({ title, faqs }: { title: string; faqs: Faq[] }) {
+export function FaqSection({ title, faqs, intro }: { title: string; faqs: Faq[]; intro?: string }) {
   if (!faqs.length) return null;
   return (
     <section className="mt-16">
       <h2 className="text-2xl font-bold">{title}</h2>
+      {intro && <p className="mt-3 max-w-3xl text-slate-700">{intro}</p>}
       <div className="mt-4 divide-y divide-slate-100 rounded-2xl border border-slate-200">
         {faqs.map((f) => (
           <div key={f.q} className="p-5">

@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { longDate } from "@/lib/freshness";
 import { BadgeCheck, Calculator, Globe2, Landmark, Megaphone, Rocket, ShieldCheck, Sparkles, UsersRound } from "lucide-react";
 import { SearchBox } from "@/components/match/SearchBox";
 import { tools } from "@/data/tools";
@@ -65,7 +66,7 @@ const T = {
   },
 } as const;
 
-export function HomeHero({ locale = "en" }: { locale?: Locale }) {
+export function HomeHero({ locale = "en", updated }: { locale?: Locale; updated?: string }) {
   const t = T[locale];
 
   return (
@@ -76,6 +77,11 @@ export function HomeHero({ locale = "en" }: { locale?: Locale }) {
           <p className="text-xs font-bold uppercase tracking-widest text-lime-400 sm:text-sm">{t.eyebrow}</p>
           <h1 lang={locale} className="mt-4 max-w-2xl text-[2rem] font-extrabold leading-[1.05] tracking-tight sm:text-5xl xl:text-[3.4rem]">{t.h1}</h1>
           <p className="mt-5 max-w-xl text-base text-slate-200 sm:text-lg">{t.sub}</p>
+          {updated && (
+            <p className="mt-3 text-sm text-slate-300">
+              {locale === "de" ? "Zuletzt aktualisiert" : "Last updated"}: <time dateTime={updated} className="font-semibold text-white">{longDate(updated, locale)}</time>
+            </p>
+          )}
           <div className="mt-8 max-w-2xl"><SearchBox onDark showPopular={false} broadcast locale={locale} /></div>
 
           <p className="mt-8 text-lg font-bold">{t.ask}</p>
