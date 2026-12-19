@@ -17,6 +17,7 @@ export const ALTERNATIVE_BASES: { slug: string; need: NeedId; useCases: UseCase[
   { slug: "xero", need: "accounting", useCases: ["bookkeeping", "invoicing"], exclude: ["revolut-business"] },
   { slug: "deel", need: "hiring", useCases: ["eor", "contractors"] },
   { slug: "wise-business", need: "banking", useCases: ["multi-currency"], exclude: ["zoho-books", "joiin"] },
+  { slug: "airwallex", need: "banking", useCases: ["multi-currency"], also: ["multi-currency"], exclude: ["zoho-books", "joiin"] },
   { slug: "brevo", need: "marketing", useCases: ["email-marketing"], exclude: ["leadpages", "sintra"] },
   { slug: "activecampaign", need: "marketing", useCases: ["email-marketing"], exclude: ["leadpages", "sintra"] },
   { slug: "hootsuite", need: "marketing", useCases: ["social-media"] },
@@ -86,7 +87,7 @@ export function altFaqs(a: Alternatives) {
   for (const r of blocked) {
     const ok = a.alts.filter((m) => profileOf(m.tool).verification.countries === "verified" && !profileOf(m.tool).notForCompaniesIn?.includes(r)).map((m) => m.tool.name);
     const where = REGION_LABELS[r];
-    faqs.push({ q: `Is there a ${X} alternative for companies registered in ${where}?`, a: ok.length ? `${X} doesn't accept companies registered in ${where}. ${names(ok)} ${ok.length > 1 ? "do" : "does"}, based on the country rules on their official sites.` : `${X} doesn't accept companies registered in ${where}, and none of the alternatives listed here has verified that it does. Check each provider's terms.` });
+    faqs.push({ q: `Is there ${/^[aeiou]/i.test(X) ? "an" : "a"} ${X} alternative for companies registered in ${where}?`, a: ok.length ? `${X} doesn't accept companies registered in ${where}. ${names(ok)} ${ok.length > 1 ? "do" : "does"}, based on the country rules on their official sites.` : `${X} doesn't accept companies registered in ${where}, and none of the alternatives listed here has verified that it does. Check each provider's terms.` });
   }
   return faqs;
 }

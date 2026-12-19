@@ -15,6 +15,7 @@ import { site } from "@/lib/site";
 import { hasDe } from "@/lib/tool-de";
 import { comparisonsFor } from "@/data/comparisons";
 import { alternativePages } from "@/lib/alternatives";
+import { feeTableFor } from "@/data/fee-tables";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -37,6 +38,7 @@ export default async function ToolPage({ params }: Props) {
   const vp = verifiedPrice(tool);
   const faqs = toolFaqs(tool);
   const fit = toolFit(tool);
+  const fees = feeTableFor(tool.slug);
   const comps = comparisonsFor(tool.slug);
   const hasAlt = alternativePages().some((a) => a.base.slug === tool.slug);
   const firstOther = comps[0] && getTool(comps[0].a === tool.slug ? comps[0].b : comps[0].a);
@@ -75,6 +77,16 @@ export default async function ToolPage({ params }: Props) {
           </dl>
           <h2 className="mt-8 text-xl font-bold">{tool.name} pricing</h2>
           <p className="mt-3 text-slate-700">{vp ? <>{vp.text}. <span className="text-slate-500">Checked on the official website on {fmt(vp.checked)}. Prices can change, so confirm before you buy.</span></> : tool.pricingNote}</p>
+          {fees && <>
+            <h2 className="mt-8 text-xl font-bold">{tool.name} fees ({fees.region})</h2>
+            <div className="mt-3 overflow-x-auto rounded-2xl border border-slate-200">
+              <table className="w-full text-left text-sm">
+                <thead className="bg-slate-50 text-slate-600"><tr><th className="p-3 font-semibold">What you pay for</th><th className="p-3 font-semibold">Fee</th></tr></thead>
+                <tbody>{fees.rows.map((r) => <tr key={r.item} className="border-t border-slate-200"><td className="p-3 text-slate-700">{r.item}</td><td className="p-3 font-medium">{r.fee}</td></tr>)}</tbody>
+              </table>
+            </div>
+            <p className="mt-2 text-sm text-slate-500">From <a href={fees.source} target="_blank" rel="noopener nofollow" className="underline hover:text-ink">{tool.name}&apos;s official pricing page</a>, checked {fmt(fees.checkedAt)}. Fees differ by country and can change, so confirm before you sign up.</p>
+          </>}
           <h2 className="mt-10 text-xl font-bold">Is {tool.name} right for you?</h2>
           <div className="mt-3 grid gap-4 sm:grid-cols-2">
             <div className="rounded-2xl bg-emerald-50 p-5">

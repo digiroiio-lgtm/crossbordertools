@@ -1,3 +1,4 @@
+import { feeTableFor } from "@/data/fee-tables";
 import type { Tool } from "@/data/types";
 import type { Faq } from "@/data/seo";
 import { toolsInCategory } from "@/data/tools";
@@ -22,6 +23,7 @@ export function verifiedPrice(tool: Tool): { text: string; checked: string } | n
 export const alternativesOf = (tool: Tool) => toolsInCategory(tool.category).filter((t) => t.slug !== tool.slug);
 
 export function toolTitle(tool: Tool): string {
+  if (feeTableFor(tool.slug)) return `${tool.name} Fees, Pricing & Alternatives`;
   // Long names drop "Features" so the title stays within 70 characters with the site suffix.
   const full = `${tool.name} Pricing, Features & Alternatives`;
   return full.length > 52 ? `${tool.name} Pricing & Alternatives` : full;
@@ -75,7 +77,7 @@ export function toolFaqs(tool: Tool): Faq[] {
   if (alts.length) {
     faqs.push({ q: `What are the best ${tool.name} alternatives?`, a: alts.slice(0, 3).map((t) => `${t.name}: ${lowerFirst(t.tagline.replace(/\.$/, ""))}`).join("; ") + "." });
   }
-  return faqs;
+  return [...faqs, ...(feeTableFor(tool.slug)?.faqs ?? [])];
 }
 
 const NAMES: Record<string, string> = { quickbooks: "QuickBooks", xero: "Xero", netsuite: "NetSuite", woocommerce: "WooCommerce", bigcommerce: "BigCommerce", hubspot: "HubSpot", "zoho-books": "Zoho Books", freeagent: "FreeAgent", gocardless: "GoCardless", paypal: "PayPal", whatsapp: "WhatsApp", ebay: "eBay", "apollo": "Apollo.io", wordpress: "WordPress" };
