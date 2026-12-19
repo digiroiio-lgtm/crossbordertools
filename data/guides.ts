@@ -665,6 +665,31 @@ export const guides: Guide[] = [
     keyword: "receive international payments",
     reviewedAt: "2026-12-19",
   },
+  {
+    slug: "ecommerce-returns-management",
+    title: "Best Ecommerce Returns Management Software",
+    h1: "How to handle e-commerce returns: software and 3PLs",
+    description: "Return labels, returns portals or a warehouse that takes returns for you: Sendcloud, Shippo, ShipBob and LondraDepo compared, with prices and limits.",
+    need: "logistics",
+    useCases: ["returns"],
+    queryPattern: /returns? (management|software|portal|labels?|process|handling)|handl\w* returns|manag\w* returns|international returns|iade (yönetim|süreç|kargo|depo)|retourenmanagement|retouren/i,
+    tools: ["sendcloud", "shipbob", "shippo", "londradepo"],
+    intro: "There are two ways to handle returns: software that gives customers a return label or a returns portal while you process the parcels yourself, or a warehouse (3PL) that receives and checks returns for you. Shippo's return labels are paid only when the customer uses them, on US carriers, and its free plan covers up to 30 labels a month. Sendcloud covers 170+ carriers across the UK and Europe, from €28 a month billed yearly, with a branded returns portal from its Growth plan. ShipBob and LondraDepo store your stock and handle returns in their warehouses, priced by quote.",
+    query: "Returns management for my online store",
+    howToChoose: [
+      { title: "Labels only, or someone to handle the parcels?", text: "Shippo and Sendcloud create return labels and tracking, but you still receive, check and restock the goods. ShipBob and LondraDepo take returns into their warehouses for you." },
+      { title: "Where do your customers send returns?", text: "Shippo's return labels cover domestic USPS, UPS and FedEx shipments only. Sendcloud works with carriers across the UK and Europe. For UK customers of a store based abroad, LondraDepo gives you a UK warehouse, with Turkish-language service." },
+      { title: "Check which plan includes returns", text: "Sendcloud's branded tracking and returns portal start on the Growth plan, not the free or Lite plans. Shippo Pro starts at $17 a month billed annually ($19 month-to-month), with postage extra." },
+    ],
+    faqs: [
+      { q: "What is the cheapest way to offer return labels?", a: "Shippo has a free plan for up to 30 labels a month, and its return labels are only charged when the customer uses them (US carriers). Sendcloud has a free plan too, but its returns portal needs the Growth plan (checked December 2026)." },
+      { q: "How do I handle returns from UK customers if my store is abroad?", a: "Use a UK warehouse so customers return parcels within the UK instead of shipping them abroad. LondraDepo runs a UK warehouse in Essex with customs support and Turkish-language service; ShipBob has fulfilment centres in the UK, EU, US, Canada and Australia." },
+      { q: "Do 3PLs publish their returns prices?", a: "Mostly not. ShipBob prices by quote, and LondraDepo publishes only its pallet storage price (from £4.50 + VAT per pallet a week) with other services by quote. Ask for returns handling fees before you sign." },
+    ],
+    categories: ["logistics-fulfilment", "ecommerce"],
+    keyword: "returns management software",
+    reviewedAt: "2026-12-19",
+  },
 ];
 
 export const getGuide = (slug: string) => guides.find((g) => g.slug === slug);

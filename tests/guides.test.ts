@@ -56,6 +56,7 @@ describe("buyer's guides", () => {
     expect(q("free CRM for my small business")).toBe("free-crm-software");
     expect(q("CRM for my sales team")).toBeUndefined();
     expect(q("how to get paid by international clients")).toBe("receive-international-payments");
+    expect(q("returns management for my online store")).toBe("ecommerce-returns-management");
     expect(q("AI voice generator")).toBeUndefined();
   });
 

@@ -492,6 +492,24 @@ export const guidesDe: GuideDe[] = [
       { q: "Brauche ich einen Merchant of Record, um Software ins Ausland zu verkaufen?", a: "Nicht immer, aber er erspart Ihnen die Registrierung für Umsatzsteuer in jedem Land. Paddle zieht die Steuer als Merchant of Record für Sie ein und führt sie ab, für 5 % + 50¢ pro Transaktion ohne Monatsgebühr. Das gilt nur für Software und digitale Produkte." },
     ],
   },
+  {
+    slug: "retourenmanagement-software",
+    en: "ecommerce-returns-management",
+    title: "Die beste Retourenmanagement-Software",
+    h1: "So wickeln Sie Retouren im Onlinehandel ab: Software und 3PLs",
+    description: "Retourenlabels, Retourenportal oder ein Lager, das Retouren für Sie annimmt: Sendcloud, Shippo, ShipBob und LondraDepo im Vergleich, mit Preisen.",
+    intro: "Retouren lassen sich auf zwei Arten abwickeln: mit Software, die Kunden ein Retourenlabel oder ein Retourenportal gibt, während Sie die Pakete selbst bearbeiten, oder mit einem Lager (3PL), das Retouren für Sie annimmt und prüft. Die Retourenlabels von Shippo werden nur bezahlt, wenn der Kunde sie nutzt, bei US-Versanddienstleistern, und der kostenlose Tarif umfasst bis zu 30 Labels pro Monat. Sendcloud deckt über 170 Versanddienstleister in UK und Europa ab, ab 28 € pro Monat bei jährlicher Abrechnung, mit gebrandetem Retourenportal ab dem Growth-Tarif. ShipBob und LondraDepo lagern Ihre Ware und bearbeiten Retouren in ihren Lagern, Preise auf Anfrage.",
+    howToChoose: [
+      { title: "Nur Labels oder jemand, der die Pakete bearbeitet?", text: "Shippo und Sendcloud erstellen Retourenlabels und Sendungsverfolgung, aber Sie nehmen die Ware weiterhin selbst an, prüfen sie und lagern sie wieder ein. ShipBob und LondraDepo nehmen Retouren für Sie in ihren Lagern an." },
+      { title: "Wohin schicken Ihre Kunden Retouren?", text: "Die Retourenlabels von Shippo gelten nur für Inlandssendungen mit USPS, UPS und FedEx. Sendcloud arbeitet mit Versanddienstleistern in UK und Europa. Für britische Kunden eines Shops im Ausland bietet LondraDepo ein Lager in UK, mit türkischsprachigem Service." },
+      { title: "Prüfen Sie, welcher Tarif Retouren enthält", text: "Gebrandete Sendungsverfolgung und Retourenportal gibt es bei Sendcloud erst ab dem Growth-Tarif, nicht im kostenlosen oder Lite-Tarif. Shippo Pro startet bei 17 $ pro Monat bei jährlicher Abrechnung (19 $ monatlich), Porto extra." },
+    ],
+    faqs: [
+      { q: "Was ist der günstigste Weg, Retourenlabels anzubieten?", a: "Shippo hat einen kostenlosen Tarif für bis zu 30 Labels pro Monat, und Retourenlabels werden nur berechnet, wenn der Kunde sie nutzt (US-Versanddienstleister). Auch Sendcloud hat einen kostenlosen Tarif, das Retourenportal braucht aber den Growth-Tarif (geprüft im Dezember 2026)." },
+      { q: "Wie wickle ich Retouren britischer Kunden ab, wenn mein Shop im Ausland ist?", a: "Nutzen Sie ein Lager in UK, damit Kunden Pakete innerhalb von UK zurückschicken statt ins Ausland. LondraDepo betreibt ein Lager in Essex mit Zollunterstützung und türkischsprachigem Service; ShipBob hat Fulfillment-Center in UK, der EU, den USA, Kanada und Australien." },
+      { q: "Veröffentlichen 3PLs ihre Retourenpreise?", a: "Meist nicht. ShipBob nennt Preise auf Anfrage, und LondraDepo veröffentlicht nur die Palettenlagerung (ab 4,50 £ + MwSt. pro Palette und Woche), weitere Leistungen auf Anfrage. Fragen Sie vor der Unterschrift nach den Gebühren für Retouren." },
+    ],
+  },
 ];
 
 export const getGuideDe = (slug: string) => guidesDe.find((g) => g.slug === slug);
