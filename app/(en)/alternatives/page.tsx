@@ -6,7 +6,7 @@ import { breadcrumbLd, JsonLd } from "@/components/seo/JsonLd";
 export const metadata: Metadata = {
   title: "Software Alternatives: Compare Popular Tools",
   description: "Alternatives to Shopify, HubSpot, QuickBooks, Xero, Deel, Wise and more, ranked by Tool Match Score with verified prices and country limits.",
-  alternates: { canonical: "/alternatives" },
+  alternates: { canonical: "/alternatives", languages: { en: "/alternatives", de: "/de/alternativen", "x-default": "/alternatives" } },
 };
 
 export default function AlternativesIndex() {

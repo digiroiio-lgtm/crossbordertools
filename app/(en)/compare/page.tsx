@@ -6,7 +6,7 @@ import { getTool } from "@/data/tools";
 export const metadata: Metadata = {
   title: "Business Software Comparisons: Head-to-Head",
   description: "Side-by-side comparisons of business tools — Xero vs QuickBooks, Airwallex vs Wise and more — with prices and country rules checked on official sites.",
-  alternates: { canonical: "/compare" },
+  alternates: { canonical: "/compare", languages: { en: "/compare", de: "/de/vergleich", "x-default": "/compare" } },
 };
 
 export default function CompareIndex() {

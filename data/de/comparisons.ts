@@ -1,0 +1,395 @@
+/** German translations of the hand-written comparison reasons in data/comparisons.ts (same order, same facts). */
+export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }> = {
+  "leadpages-vs-framer": {
+    a: [
+      "Sie Landingpages zur Lead-Gewinnung mit unbegrenztem Traffic erstellen",
+      "Sie Leads an HubSpot, Salesforce, Mailchimp und 200+ weitere Tools senden möchten",
+    ],
+    b: [
+      "Sie eine designorientierte Website mit kostenlosem Tarif möchten",
+      "Sie integrierte Lokalisierung zum Übersetzen Ihrer Website benötigen",
+    ],
+  },
+  "oneflow-vs-signnow": {
+    a: [
+      "Sie Verträge durchgängig verwalten: Bearbeitung, Freigaben, Unterzeichnung und Verlängerungen",
+      "Sie EU-eIDs wie BankID, MitID oder Yes.com benötigen",
+    ],
+    b: [
+      "Sie nur einfache E-Signaturen zu einem niedrigen Preis brauchen (ab $8/Monat bei jährlicher Abrechnung)",
+      "Sie unbegrenzt viele Nutzer möchten",
+    ],
+  },
+  "hunter-vs-apollo": {
+    a: [
+      "Sie hauptsächlich E-Mail-Adressen bei Unternehmen finden und verifizieren müssen, die Sie bereits kennen",
+      "Sie einen günstigeren Einstieg (ab $34/Monat bei jährlicher Abrechnung) mit unbegrenzt vielen Teammitgliedern möchten",
+    ],
+    b: [
+      "Sie eine große B2B-Datenbank brauchen, die sich nach Branche, Land und Jobtitel durchsuchen lässt",
+      "Sie Prospecting und E-Mail-Sequenzen in einem kostenlosen Tarif möchten",
+    ],
+  },
+  "snov-io-vs-hunter": {
+    a: [
+      "Sie E-Mail-Suche plus Multichannel-Sequenzen per E-Mail und LinkedIn möchten",
+      "Sie in jedem Tarif unbegrenzt viele Seats, Absender und E-Mail-Warm-up möchten",
+    ],
+    b: [
+      "Sie den einfachsten E-Mail-Finder und -Verifizierer mit kostenlosem Tarif (50 Credits/Monat) möchten",
+      "Sie einen KI-Assistenten möchten, der Lead-Listen aus einer Beschreibung in einfacher Sprache erstellt",
+    ],
+  },
+  "snov-io-vs-apollo": {
+    a: [
+      "Sie integriertes E-Mail-Warm-up und ein einfaches Vertriebs-CRM möchten",
+      "Sie LinkedIn-Schritte neben E-Mails in derselben Sequenz möchten",
+    ],
+    b: [
+      "Sie eine große Datenbank nach Branche, Land und Jobtitel durchsuchen möchten",
+      "Sie einen kostenlosen Tarif ohne zeitliche Begrenzung möchten",
+    ],
+  },
+  "mailerlite-vs-brevo": {
+    a: [
+      "Sie einen kostenlosen Tarif nach Abonnentenzahl möchten (250 Abonnenten, 2,500 E-Mails pro Monat)",
+      "Sie im selben Tool auch eine einfache Website und Landingpages möchten",
+    ],
+    b: [
+      "Sie einen kostenlosen Tarif nach täglichem Versand (300 E-Mails pro Tag) und Platz für eine große Kontaktliste möchten",
+      "Sie auch SMS- und WhatsApp-Kampagnen möchten",
+    ],
+  },
+  "omnisend-vs-mailerlite": {
+    a: [
+      "Sie einen Onlineshop betreiben und integrierte Flows für Warenkorbabbrüche, Produkte und SMS möchten",
+      "Sie über Shopify, WooCommerce oder BigCommerce verkaufen",
+    ],
+    b: [
+      "Sie den günstigsten kostenpflichtigen Tarif möchten (ab $10.80/Monat bei jährlicher Abrechnung)",
+      "Sie Newsletter versenden und zusätzlich Landingpages und eine einfache Website brauchen",
+    ],
+  },
+  "omnisend-vs-brevo": {
+    a: [
+      "Ihr Unternehmen ein Onlineshop ist und Sie sofort einsatzbereite E-Commerce-Automatisierungen möchten",
+      "Sie E-Mail und SMS in einem auf Shops ausgerichteten Flow-Builder möchten",
+    ],
+    b: [
+      "Sie einen niedrigeren Einstiegspreis (ab $9/Monat) möchten",
+      "Sie neben E-Mail und SMS auch WhatsApp-Kampagnen möchten",
+    ],
+  },
+  "hubspot-vs-pipedrive": {
+    a: [
+      "Sie zum Start ein kostenloses CRM für bis zu 2 Nutzer möchten",
+      "Sie Live-Chat, Chatbots und Marketing-Tools auf derselben Plattform möchten",
+    ],
+    b: [
+      "Sie eine einfache, visuelle Vertriebspipeline möchten (ab $14 pro Nutzer/Monat bei jährlicher Abrechnung)",
+      "Ihr Team nur Deal-Tracking braucht, keine Marketing- oder Service-Tools",
+    ],
+  },
+  "hubspot-vs-close": {
+    a: [
+      "Sie kostenlos starten und Marketing- und Service-Hubs später hinzufügen möchten",
+      "Sie Website-Live-Chat und KI-Agenten mit Anbindung an das CRM möchten",
+    ],
+    b: [
+      "Ihr Vertriebsteam ständig telefoniert und integrierte Anruf- und SMS-Funktionen braucht",
+      "Sie allein verkaufen (Solo-Tarif ab $9/Monat bei jährlicher Abrechnung)",
+    ],
+  },
+  "copper-vs-pipedrive": {
+    a: [
+      "Ihr Team den ganzen Tag in Gmail und Google Workspace arbeitet",
+      "Sie nach dem Abschluss eines Deals Projekt-Tracking möchten",
+    ],
+    b: [
+      "Sie einen niedrigeren Einstiegspreis möchten (ab $14 pro Nutzer/Monat bei jährlicher Abrechnung)",
+      "Sie eine visuelle Pipeline mit automatischen Follow-up-Erinnerungen möchten",
+    ],
+  },
+  "wix-vs-squarespace": {
+    a: [
+      "Sie mit einem kostenlosen Tarif starten und später upgraden möchten",
+      "Sie flexibles Drag-and-drop-Design und Buchungen auf derselben Website möchten",
+    ],
+    b: [
+      "Sie ausgefeilte Designvorlagen und einen einfachen Editor möchten",
+      "Sie das vollständige Produkt vor dem Bezahlen 14 Tage kostenlos testen möchten (ab $19/Monat bei jährlicher Abrechnung)",
+    ],
+  },
+  "framer-vs-webflow": {
+    a: [
+      "Sie eine schnelle, designorientierte Website mit einem günstigen kostenpflichtigen Tarif (ab $10/Monat) möchten",
+      "Sie integrierte Lokalisierung zum Übersetzen Ihrer Website benötigen",
+    ],
+    b: [
+      "Sie ein leistungsstarkes CMS für eine inhaltsreiche Website brauchen (CMS ab $25/Monat bei jährlicher Abrechnung)",
+      "Sie genaue Kontrolle über Layout, Interaktionen und Code möchten",
+    ],
+  },
+  "shopify-vs-wix": {
+    a: [
+      "Online-Verkauf das Hauptziel ist und Sie aus einem Katalog heraus auf Amazon, eBay, TikTok und Google listen möchten",
+      "Sie mit dem Wachstum Ihres Shops rechnen und viele Verkaufs-Apps brauchen",
+    ],
+    b: [
+      "Sie hauptsächlich eine Unternehmenswebsite brauchen und nur wenige Produkte oder Buchungen verkaufen",
+      "Sie mit einem kostenlosen Tarif starten möchten",
+    ],
+  },
+  "sage-vs-xero": {
+    a: [
+      "Sie ein britisches Unternehmen sind und Buchhaltung und Lohnabrechnung vom selben Anbieter möchten",
+      "Sie Umsatzsteuererklärungen nach Making Tax Digital mit einem auf Großbritannien ausgerichteten Produkt möchten",
+    ],
+    b: [
+      "Ihr Unternehmen außerhalb Großbritanniens sitzt (die britische Edition von Sage akzeptiert nur britische Unternehmen)",
+      "Sie 1,000+ App-Integrationen und ein Tool möchten, das viele Steuerberater bereits nutzen",
+    ],
+  },
+  "kick-vs-quickbooks": {
+    a: [
+      "Sie ein US-Unternehmen sind und Transaktionen per KI kategorisieren lassen möchten",
+      "Sie mehrere Gesellschaften führen und eine konsolidierte Buchhaltung brauchen",
+    ],
+    b: [
+      "Ihr Steuerberater bereits mit QuickBooks arbeitet",
+      "Sie das vollständige Produkt 30 Tage kostenlos testen möchten",
+    ],
+  },
+  "remote-vs-deel": {
+    a: [
+      "Sie keine Einrichtungs-, Onboarding- oder Plattformgebühren und einen festen Wechselkurs pro Abrechnungszeitraum möchten",
+      "Sie Zahlungen an Auftragnehmer in 190+ Ländern benötigen und nur für Auftragnehmer zahlen möchten, die im jeweiligen Monat aktiv sind",
+    ],
+    b: [
+      "Sie monatlich kündbare Konditionen möchten (der EOR-Preis von $599 bei Remote gilt für einen Jahresvertrag)",
+      "Sie alles, einschließlich Auftragnehmern ab $49 pro Monat, auf einer HR-Plattform möchten",
+    ],
+  },
+  "remote-vs-oyster": {
+    a: [
+      "Sie auch globale Lohnabrechnung für Ihre eigenen Gesellschaften brauchen (ab $19 pro Mitarbeiter und Monat)",
+      "Sie Schutz vor Scheinselbstständigkeit bei Auftragnehmern möchten (Contractor Management Plus)",
+    ],
+    b: [
+      "Sie die Auftragnehmer-Verwaltung 30 Tage kostenlos testen möchten, danach $29 pro Monat und Person",
+      "Sie ein Start-up oder kleines Team sind, das seine ersten Mitarbeiter im Ausland einstellt",
+    ],
+  },
+  "gusto-vs-deel": {
+    a: [
+      "Ihr Unternehmen in den USA registriert ist und eine US-Lohnabrechnung durchführt (ab $49 pro Monat + $6 pro Person)",
+      "Sie US-Lohnsteuern auf Bundes- und Bundesstaatsebene für sich abführen lassen möchten",
+    ],
+    b: [
+      "Ihr Unternehmen außerhalb der USA sitzt oder Sie Mitarbeiter in anderen Ländern über einen EOR einstellen",
+      "Sie EOR und Auftragnehmer auf einer Plattform möchten",
+    ],
+  },
+  "revolut-business-vs-wise": {
+    a: [
+      "Sie Firmenkarten für ein unbegrenzt großes Team möchten und Kartenzahlungen online und vor Ort annehmen wollen",
+      "Sie eine Buchhaltungssynchronisierung mit Xero, QuickBooks und Sage plus eine Business-API möchten",
+    ],
+    b: [
+      "Sie keine Monatsgebühr zahlen möchten (Wise erhebt stattdessen eine einmalige Einrichtungsgebühr)",
+      "Sie hauptsächlich internationale Überweisungen in 40+ Währungen senden und empfangen",
+    ],
+  },
+  "revolut-business-vs-airwallex": {
+    a: [
+      "Sie neben Online-Zahlungen auch Zahlungen vor Ort annehmen möchten",
+      "Ihr Unternehmen in Großbritannien, im EWR, in der Schweiz, den USA, Australien oder Singapur registriert ist",
+    ],
+    b: [
+      "Sie kostenlos starten (Explore-Tarif) und Zahlungen in 20+ Währungen mit lokalen Kontodaten empfangen möchten",
+      "Sie auf mehreren Marktplätzen verkaufen und lokale Empfangskonten möchten",
+    ],
+  },
+  "soldo-vs-revolut-business": {
+    a: [
+      "Sie nur Prepaid-Firmenkarten mit Regeln pro Karte neben Ihrem bestehenden Bankkonto brauchen",
+      "Sie eigene Karten für Abonnements und Online-Werbung möchten",
+    ],
+    b: [
+      "Sie neben Karten ein vollwertiges Mehrwährungs-Geschäftskonto möchten",
+      "Ihr Unternehmen in den USA sitzt, wo Soldo nicht verfügbar ist",
+    ],
+  },
+  "zoho-books-vs-xero": {
+    a: [
+      "Sie zum Start einen kostenlosen Tarif möchten (1 Nutzer plus Ihr Steuerberater)",
+      "Sie in den VAE oder in Deutschland sind und eine lokale Edition für FTA-Steuern oder E-Rechnungen möchten",
+    ],
+    b: [
+      "Ihr Steuerberater bereits mit Xero arbeitet (beliebt in Großbritannien)",
+      "Sie den großen App-Marktplatz von Xero nutzen möchten",
+    ],
+  },
+  "zoho-books-vs-quickbooks": {
+    a: [
+      "Sie einen kostenlosen Tarif mit Rechnungen, Ausgaben und Bankabgleich möchten",
+      "Ihr Unternehmen außerhalb der USA sitzt und eine lokale Edition braucht",
+    ],
+    b: [
+      "Sie ein US-Unternehmen sind und Ihr Steuerberater QuickBooks nutzt",
+      "Sie das vollständige Produkt 30 Tage kostenlos testen möchten",
+    ],
+  },
+  "shopify-vs-square": {
+    a: [
+      "Sie hauptsächlich online verkaufen und aus einem Katalog heraus auf Amazon, eBay, TikTok und Google listen möchten",
+      "Ihr Unternehmen nicht in einem der 8 Länder sitzt, in denen Square Kartenzahlungen abwickelt",
+    ],
+    b: [
+      "Sie hauptsächlich vor Ort verkaufen und kostenlos starten möchten, wobei nur Transaktionsgebühren anfallen",
+      "Sie Kassensystem, Rechnungen und Buchungen in einer App möchten",
+    ],
+  },
+  "lovable-vs-webflow": {
+    a: [
+      "Sie eine Web-App oder ein Tool per Chat und ohne Code erstellen möchten",
+      "Sie unbegrenzt viele Mitwirkende in einem Credit-basierten Tarif möchten",
+    ],
+    b: [
+      "Sie eine Marketing-Website mit visuellem Designer und CMS möchten (Website-Tarife ab $15/Monat bei jährlicher Abrechnung)",
+      "Sie kostenlos auf einer webflow.io-Subdomain starten möchten",
+    ],
+  },
+  "miro-vs-clickup": {
+    a: [
+      "Sie visuell planen: Whiteboards, Diagramme und Workshops",
+      "Sie eine KI möchten, die Diagramme und Prototypen auf einem gemeinsamen Canvas erstellt",
+    ],
+    b: [
+      "Sie Aufgaben, Dokumente und Projekt-Tracking in einem Tool möchten (ab $9 pro Nutzer und Monat bei jährlicher Abrechnung)",
+      "Sie Projekte eher im Tagesgeschäft steuern als planen",
+    ],
+  },
+  "deel-vs-papaya-global": {
+    a: [
+      "Sie monatlich kündbare Konditionen ohne langfristigen Vertrag möchten",
+      "Sie ein kleines oder mittelgroßes Team sind, das seine ersten Mitarbeiter im Ausland einstellt",
+    ],
+    b: [
+      "Sie den niedrigeren veröffentlichten EOR-Einstiegspreis möchten ($499 vs. $599 pro Mitarbeiter und Monat)",
+      "Sie EOR in mehr Ländern benötigen (180+ vs. 130+)",
+      "Sie ein größeres Unternehmen sind, das Lohnabrechnungen in mehreren Ländern durchführt",
+    ],
+  },
+  "deel-vs-oyster": {
+    a: [
+      "Sie monatlich kündbare Konditionen möchten (der EOR-Preis von $599 bei Oyster gilt für einen Jahresvertrag)",
+      "Sie EOR in einigen Ländern mehr benötigen (130+ vs. 120+)",
+    ],
+    b: [
+      "Sie die Auftragnehmer-Verwaltung 30 Tage kostenlos testen möchten, danach $29 pro Monat und Person (Deel: ab $49)",
+      "Sie ein kostenloses Konto möchten, um sich vor der Einstellung umzusehen",
+    ],
+  },
+  "papaya-global-vs-oyster": {
+    a: [
+      "Sie den niedrigeren veröffentlichten EOR-Einstiegspreis möchten ($499 vs. $599 pro Mitarbeiter und Monat)",
+      "Sie EOR in mehr Ländern benötigen (180+ vs. 120+)",
+      "Sie ein größeres Unternehmen sind, das Lohnabrechnungen in mehreren Ländern durchführt",
+    ],
+    b: [
+      "Sie ein Start-up oder kleines Team sind",
+      "Sie die Auftragnehmer-Verwaltung 30 Tage kostenlos testen möchten, danach $29 pro Monat und Person",
+    ],
+  },
+  "doola-vs-firstbase": {
+    a: [
+      "Sie Gründung, EIN, Registered Agent und eine US-Adresse zu einem Jahrespreis möchten ($297/Jahr)",
+      "Sie Buchhaltung und Steuererklärungen vom selben Anbieter möchten",
+    ],
+    b: [
+      "Sie die niedrigsten Anfangskosten möchten ($99 einmalig für die Firmengründung)",
+      "Sie Jahresberichte und Franchise Tax für sich einreichen lassen möchten (Agent-Tarif)",
+    ],
+  },
+  "doola-vs-stripe-atlas": {
+    a: [
+      "Sie Gründung, EIN, Registered Agent und eine US-Adresse zu einem Jahrespreis möchten ($297/Jahr)",
+      "Sie Buchhaltung und Steuererklärungen vom selben Anbieter möchten",
+    ],
+    b: [
+      "Sie ein zahlungsbereites Stripe-Konto plus Stripe-Guthaben und Partnervorteile möchten",
+      "Sie Gründeranteile mit Vesting und die Abwicklung von 83(b)-Elections für sich möchten",
+    ],
+  },
+  "firstbase-vs-stripe-atlas": {
+    a: [
+      "Sie die niedrigeren Anfangskosten möchten ($99 vs. $500 einmalig)",
+      "Sie eine Gesellschaft in Wyoming möchten, nicht nur in Delaware",
+      "Sie Jahresberichte und Franchise Tax für sich einreichen lassen möchten (Agent-Tarif)",
+    ],
+    b: [
+      "Sie ein zahlungsbereites Stripe-Konto plus Stripe-Guthaben und Partnervorteile möchten",
+      "Sie Gründeranteile mit Vesting und die Abwicklung von 83(b)-Elections für sich möchten",
+    ],
+  },
+  "mercury-vs-wise": {
+    a: [
+      "Sie ein US-Unternehmen haben und ein kostenloses US-Geschäftsgirokonto mit kostenlosen ACH- und Inlandsüberweisungen möchten",
+      "Sie Debit- und Kreditkarten mit Ausgabenkontrollen benötigen",
+    ],
+  },
+  "airwallex-vs-mercury": {
+    b: [
+      "Sie ein US-Unternehmen haben und ein kostenloses US-Geschäftsgirokonto mit kostenlosen ACH- und Inlandsüberweisungen möchten",
+      "Sie Debit- und Kreditkarten mit Ausgabenkontrollen benötigen",
+    ],
+  },
+  "pipedrive-vs-close": {
+    a: [
+      "Sie eine visuelle Pipeline für jeden Deal und jedes Angebot möchten",
+      "Ihr Team hauptsächlich per E-Mail und in Meetings verkauft, nicht am Telefon",
+    ],
+    b: [
+      "Sie ein Ein-Personen-Vertriebsteam sind (Solo-Tarif ab $9 pro Monat, vs. $14 pro Nutzer bei Pipedrive)",
+    ],
+  },
+  "pipedrive-vs-monday": {
+    a: [
+      "Sie allein oder in einem Team von ein bis zwei Personen verkaufen (monday CRM erfordert mindestens 3 Seats)",
+      "Sie eine visuelle Pipeline für jeden Deal und jedes Angebot möchten",
+    ],
+    b: [
+      "Ihr Team bereits mit monday.com arbeitet",
+      "Sie die CRM-Boards an Ihren eigenen Prozess anpassen möchten",
+    ],
+  },
+  "close-vs-monday": {
+    a: [
+      "Sie ein Ein-Personen-Vertriebsteam sind (Solo-Tarif ab $9 pro Monat; monday CRM erfordert mindestens 3 Seats)",
+    ],
+    b: [
+      "Ihr Team bereits mit monday.com arbeitet",
+      "Sie die CRM-Boards an Ihren eigenen Prozess anpassen möchten",
+    ],
+  },
+  "shippo-vs-sendcloud": {
+    a: [
+      "Sie hauptsächlich innerhalb der USA versenden und vergünstigte Tarife bei USPS, UPS und FedEx möchten",
+      "Sie einen kostenlosen Tarif für bis zu 30 Versandetiketten pro Monat möchten",
+    ],
+    b: [
+      "Sie aus Großbritannien oder Europa versenden (170+ Versanddienstleister)",
+      "Sie Zolldokumente automatisch ausfüllen lassen möchten",
+    ],
+  },
+  "gorgias-vs-tidio": {
+    a: [
+      "Sie einen Shopify-, BigCommerce-, Magento- oder WooCommerce-Shop betreiben und Bestelldaten in jedem Ticket möchten",
+      "Sie lieber pro Ticket als pro Agenten-Seat bezahlen",
+    ],
+    b: [
+      "Sie ein Dienstleistungsunternehmen betreiben, nicht nur einen Onlineshop",
+    ],
+  },
+};

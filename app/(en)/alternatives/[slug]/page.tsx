@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!a) return {};
   const title = yearTitle(`Best ${a.base.name} Alternatives`, a.alts.length, a.reviewedAt ? listYear(a.reviewedAt) : undefined);
   const description = altDescription(a);
-  return { title, description, alternates: { canonical: `/alternatives/${a.base.slug}` }, openGraph: { title, description, url: `/alternatives/${a.base.slug}` } };
+  return { title, description, alternates: { canonical: `/alternatives/${a.base.slug}`, languages: { en: `/alternatives/${a.base.slug}`, de: `/de/alternativen/${a.base.slug}`, "x-default": `/alternatives/${a.base.slug}` } }, openGraph: { title, description, url: `/alternatives/${a.base.slug}` } };
 }
 
 export default async function AlternativesPage({ params }: Props) {

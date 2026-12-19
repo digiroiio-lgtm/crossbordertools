@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const v = view(slug);
   if (!v) return {};
-  return { title: v.title, description: v.description, alternates: { canonical: `/compare/${slug}` }, openGraph: { title: v.title, description: v.description, url: `/compare/${slug}` } };
+  return { title: v.title, description: v.description, alternates: { canonical: `/compare/${slug}`, languages: { en: `/compare/${slug}`, de: `/de/vergleich/${slug}`, "x-default": `/compare/${slug}` } }, openGraph: { title: v.title, description: v.description, url: `/compare/${slug}` } };
 }
 
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);

@@ -118,8 +118,8 @@ export default async function ToolDePage({ params }: Props) {
               </Link>
             )}
             {(hasAlt || comps[0]) && (
-              <Link href={hasAlt ? `/alternatives/${tool.slug}` : `/compare/${comps[0].slug}`} hrefLang="en" className="rounded-2xl border border-slate-200 p-4 hover:border-brand-500">
-                <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">Vergleichen (EN)</p>
+              <Link href={hasAlt ? `/de/alternativen/${tool.slug}` : `/de/vergleich/${comps[0].slug}`} className="rounded-2xl border border-slate-200 p-4 hover:border-brand-500">
+                <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">Vergleichen</p>
                 <p className="mt-1 font-semibold">{hasAlt ? `Alternativen zu ${tool.name}` : `${tool.name} im direkten Vergleich`} →</p>
               </Link>
             )}
