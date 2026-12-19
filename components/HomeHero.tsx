@@ -1,10 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
-import { BadgeCheck, Calculator, CircleCheck, Globe2, Landmark, Megaphone, Rocket, ShieldCheck, Sparkles, UsersRound } from "lucide-react";
+import { BadgeCheck, Calculator, Globe2, Landmark, Megaphone, Rocket, ShieldCheck, Sparkles, UsersRound } from "lucide-react";
 import { SearchBox } from "@/components/match/SearchBox";
 import { tools } from "@/data/tools";
 import { comparisons } from "@/data/comparisons";
-import { WEIGHTS } from "@/lib/match/score";
+import { MatchScoreCard } from "@/components/MatchScoreCard";
+import { scenariosFor } from "@/lib/home-scenarios";
 
 type Locale = "en" | "de";
 
@@ -32,9 +33,6 @@ const T = {
       { icon: ShieldCheck, text: "Commission never affects rankings" },
       { icon: Sparkles, text: "Free, no sign-up" },
     ],
-    scoreTitle: "Tool Match Score",
-    rows: { core: "Your core need", budget: "Your budget", market: "Your country & market", features: "Features you need", size: "Your team size", rest: "Integrations, setup, scale, support" },
-    commission: "Commission",
     toolsChip: (n: number) => `${n} tools checked`,
     countries: "Country rules checked",
     cmp: (n: number) => `${n} head-to-head comparisons`,
@@ -60,9 +58,6 @@ const T = {
       { icon: ShieldCheck, text: "Provisionen beeinflussen das Ranking nie" },
       { icon: Sparkles, text: "Kostenlos, ohne Anmeldung" },
     ],
-    scoreTitle: "Tool Match Score",
-    rows: { core: "Ihr Kernbedarf", budget: "Ihr Budget", market: "Ihr Land & Markt", features: "Benötigte Funktionen", size: "Ihre Teamgröße", rest: "Integrationen, Support u. a." },
-    commission: "Provision",
     toolsChip: (n: number) => `${n} Tools geprüft`,
     countries: "Länderregeln geprüft",
     cmp: (n: number) => `${n} direkte Vergleiche`,
@@ -72,12 +67,6 @@ const T = {
 
 export function HomeHero({ locale = "en" }: { locale?: Locale }) {
   const t = T[locale];
-  const rest = WEIGHTS.integrations + WEIGHTS.ease + WEIGHTS.scalability + WEIGHTS.reliability;
-  const rows: [string, number][] = [
-    [t.rows.core, WEIGHTS.core], [t.rows.budget, WEIGHTS.budget], [t.rows.market, WEIGHTS.market],
-    [t.rows.features, WEIGHTS.features], [t.rows.size, WEIGHTS.size], [t.rows.rest, rest],
-  ];
-  const total = rows.reduce((a, [, w]) => a + w, 0);
 
   return (
     <section className="bg-slate-50 px-3 pb-6 pt-3 sm:px-4 sm:pt-4">
@@ -87,7 +76,7 @@ export function HomeHero({ locale = "en" }: { locale?: Locale }) {
           <p className="text-xs font-bold uppercase tracking-widest text-lime-400 sm:text-sm">{t.eyebrow}</p>
           <h1 lang={locale} className="mt-4 max-w-2xl text-[2rem] font-extrabold leading-[1.05] tracking-tight sm:text-5xl xl:text-[3.4rem]">{t.h1}</h1>
           <p className="mt-5 max-w-xl text-base text-slate-200 sm:text-lg">{t.sub}</p>
-          <div className="mt-8 max-w-2xl"><SearchBox onDark showPopular={false} locale={locale} /></div>
+          <div className="mt-8 max-w-2xl"><SearchBox onDark showPopular={false} broadcast locale={locale} /></div>
 
           <p className="mt-8 text-lg font-bold">{t.ask}</p>
           <ul className="mt-4 grid max-w-2xl grid-cols-2 gap-2.5 sm:grid-cols-3 sm:gap-3">
@@ -114,31 +103,15 @@ export function HomeHero({ locale = "en" }: { locale?: Locale }) {
             Photo: Unsplash, images.unsplash.com/photo-1603575448878-868a20723f5d (Unsplash License, free to use). */}
         <div className="relative overflow-hidden rounded-3xl bg-navy-900 pb-3 lg:min-h-[560px] lg:pb-0">
           <div className="relative h-72 sm:h-96 lg:absolute lg:inset-0 lg:h-auto">
-            <Image src="/images/hero-founder.webp" alt={t.photoAlt} fill priority sizes="(min-width: 1024px) 45vw, 100vw" className="object-cover object-[70%_30%] lg:object-[70%_center]" />
+            <Image src="/images/hero-founder.webp" alt={t.photoAlt} fill priority sizes="(min-width: 1024px) 45vw, 100vw" className="object-cover object-[70%_30%] lg:object-[60%_center] xl:object-[20%_center]" />
             <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-navy-900 via-transparent to-transparent lg:from-navy-950/60 lg:to-navy-950/10" />
           </div>
 
-          <div className="relative z-10 mx-3 -mt-14 rounded-2xl bg-white/95 p-4 text-ink shadow-xl shadow-navy-950/20 backdrop-blur sm:mx-6 sm:p-5 lg:absolute lg:left-6 lg:top-6 lg:mx-0 lg:mt-0 lg:w-[19rem]">
-            <div className="flex items-center justify-between">
-              <p className="text-xs font-bold uppercase tracking-wider text-brand-700">{t.scoreTitle}</p>
-              <CircleCheck aria-hidden className="h-5 w-5 text-lime-500" strokeWidth={2.5} />
-            </div>
-            <ul className="mt-3 space-y-1.5 text-xs sm:text-[13px]">
-              {rows.map(([label, w]) => (
-                <li key={label} className="grid grid-cols-[1fr_auto] items-center gap-x-3">
-                  <span className="truncate text-slate-600">{label}</span>
-                  <span className="font-bold tabular-nums">{w}</span>
-                  <span className="col-span-2 h-1 rounded-full bg-slate-100"><span className="block h-1 rounded-full bg-brand-500" style={{ width: `${(w / WEIGHTS.core) * 100}%` }} /></span>
-                </li>
-              ))}
-            </ul>
-            <div className="mt-3 flex items-center justify-between border-t border-slate-200 pt-3">
-              <span className="text-sm font-semibold text-slate-500">{t.commission} <span className="ml-1 rounded-full bg-lime-300 px-2 py-0.5 text-xs font-extrabold text-navy-950">0</span></span>
-              <span className="text-2xl font-extrabold tabular-nums">{total}<span className="text-sm font-semibold text-slate-400">/100</span></span>
-            </div>
+          <div className="relative z-10 mx-3 -mt-14 sm:mx-6 lg:absolute lg:bottom-6 lg:left-6 lg:mx-0 lg:mt-0 lg:w-[23rem]">
+            <MatchScoreCard scenarios={scenariosFor(locale)} locale={locale} />
           </div>
 
-          <div className="relative z-10 mx-3 mt-3 flex flex-wrap gap-2 sm:mx-6 lg:absolute lg:bottom-6 lg:right-6 lg:mx-0 lg:mt-0 lg:max-w-[20rem] lg:flex-col lg:items-end">
+          <div className="relative z-10 mx-3 mt-3 flex flex-wrap gap-2 sm:mx-6 lg:absolute lg:right-6 lg:top-6 lg:mx-0 lg:mt-0 lg:max-w-[20rem] lg:flex-col lg:items-end">
             <span className="flex items-center gap-2 rounded-full bg-white px-3.5 py-2 text-sm font-semibold text-ink shadow-lg"><BadgeCheck aria-hidden className="h-4 w-4 text-brand-500" />{t.toolsChip(tools.length)}</span>
             <span className="flex items-center gap-2 rounded-full bg-white px-3.5 py-2 text-sm font-semibold text-ink shadow-lg"><span aria-hidden className="tracking-tighter">{FLAGS.join("")}</span>{t.countries}</span>
             <span className="hidden items-center gap-2 rounded-full bg-lime-400 px-3.5 py-2 text-sm font-bold text-navy-950 shadow-lg sm:flex">{t.cmp(comparisons.length)}</span>

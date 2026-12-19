@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Search } from "lucide-react";
 import { POPULAR_DE, UI, type Locale } from "@/lib/match/ui";
@@ -12,11 +12,19 @@ export const POPULAR = [
 ];
 
 
-export function SearchBox({ initial = "", compact = false, onDark = false, showPopular = true, locale = "en" }: { initial?: string; compact?: boolean; onDark?: boolean; showPopular?: boolean; locale?: Locale }) {
+/** Window event other components can listen to for the live (debounced) text of a search box. */
+export const TYPING_EVENT = "ygt:typing";
+
+export function SearchBox({ initial = "", compact = false, onDark = false, showPopular = true, broadcast = false, locale = "en" }: { initial?: string; compact?: boolean; onDark?: boolean; showPopular?: boolean; broadcast?: boolean; locale?: Locale }) {
   const t = UI[locale];
   const popular = locale === "de" ? POPULAR_DE : POPULAR;
   const [q, setQ] = useState(initial);
   const router = useRouter();
+  useEffect(() => {
+    if (!broadcast) return;
+    const id = setTimeout(() => window.dispatchEvent(new CustomEvent(TYPING_EVENT, { detail: q })), 400);
+    return () => clearTimeout(id);
+  }, [q, broadcast]);
   const go = (text: string) => { if (text.trim().length > 1) router.push(`${t.findPath}?q=${encodeURIComponent(text.trim())}`); };
 
   return (
