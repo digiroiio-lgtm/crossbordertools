@@ -3408,6 +3408,96 @@ export const partnerTools: Tool[] = [
   "GLOBAL"
  ],
  "businessTypes": "all"
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Other",
+ "slug": "northwest-registered-agent",
+ "name": "Northwest Registered Agent",
+ "category": "company-formation",
+ "tagline": "US registered agent with free mail scanning and privacy.",
+ "description": "Northwest Registered Agent acts as your registered agent in every US state, lets you use its address instead of your own, scans mail for free and can also form your LLC.",
+ "bestFor": [
+  "Non-US founders who need a registered agent after year one",
+  "LLC owners who want their home address off public records",
+  "Companies registered in several US states"
+ ],
+ "officialUrl": "https://www.northwestregisteredagent.com",
+ "regions": [
+  "US"
+ ],
+ "businessTypes": "all"
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Other",
+ "slug": "ipostal1",
+ "name": "iPostal1",
+ "category": "company-formation",
+ "tagline": "Virtual mailbox with real street addresses worldwide.",
+ "description": "iPostal1 gives you a real street address at 4,250+ locations, receives your post, scans it to an app and forwards, shreds or deposits it, with business and virtual office plans.",
+ "bestFor": [
+  "Founders running a US company from abroad",
+  "Remote businesses needing a mailing address",
+  "Companies wanting mail scanned and forwarded"
+ ],
+ "officialUrl": "https://ipostal1.com",
+ "regions": [
+  "US",
+  "GLOBAL"
+ ],
+ "businessTypes": "all"
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Other",
+ "slug": "anytime-mailbox",
+ "name": "Anytime Mailbox",
+ "category": "company-formation",
+ "tagline": "Digital mailboxes at 2,500+ locations.",
+ "description": "Anytime Mailbox offers virtual mailboxes with street addresses at 2,500+ locations in the US and abroad, with mail scanning, forwarding, check deposit and shredding.",
+ "bestFor": [
+  "Founders who want to pick a specific city address",
+  "Small businesses needing mail handling",
+  "Expats and digital nomads with a company"
+ ],
+ "officialUrl": "https://www.anytimemailbox.com",
+ "regions": [
+  "US",
+  "GLOBAL"
+ ],
+ "businessTypes": "all"
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Other",
+ "slug": "hoxton-mix",
+ "name": "Hoxton Mix",
+ "category": "company-formation",
+ "tagline": "London virtual office and registered office address.",
+ "description": "Hoxton Mix provides a London virtual office address (Paul Street, EC2A) you can use as your registered office and trading address, with mail handling and business tools.",
+ "bestFor": [
+  "Non-UK residents with a UK Ltd",
+  "UK companies wanting a London address",
+  "Founders keeping their home address off Companies House"
+ ],
+ "officialUrl": "https://www.hoxtonmix.com",
+ "regions": [
+  "UK"
+ ],
+ "businessTypes": "all"
 }
 ];
 
@@ -10015,6 +10105,182 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   "checkedAt": "2026-12-19",
   "sources": [
    "https://zadarma.com/en/"
+  ]
+ }
+},
+"northwest-registered-agent": {
+ "useCases": [
+  "registered-agent",
+  "virtual-address"
+ ],
+ "companySizes": [
+  "solo",
+  "small",
+  "mid"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "Registered agent service $125 per year per state ($100/year per state for five or more states); no hidden or per-document fees",
+  "fromMonthlyUsd": 10.42
+ },
+ "ease": 5,
+ "scalability": 4,
+ "support": 5,
+ "integrations": [],
+ "benefits": [
+  "Flat $125 a year with no per-document fees.",
+  "Free mail scanning and use of their address for privacy.",
+  "Covers all US states."
+ ],
+ "limitations": [
+  "Registered agent and formation only; no banking or tax.",
+  "State filing fees are extra.",
+  "US companies only."
+ ],
+ "ctaLabel": "See Northwest Plans",
+ "complements": [
+  "doola",
+  "mercury"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "partial",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://www.northwestregisteredagent.com/registered-agent"
+  ]
+ }
+},
+"ipostal1": {
+ "useCases": [
+  "virtual-address"
+ ],
+ "companySizes": [
+  "solo",
+  "small"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "Virtual Mailing Address from $9.99/month; Virtual Business Address from $14.99/month; Virtual Office (with phone and fax) from $39.99/month; prices vary by location",
+  "fromMonthlyUsd": 9.99
+ },
+ "ease": 5,
+ "scalability": 4,
+ "support": 4,
+ "integrations": [],
+ "benefits": [
+  "Real street addresses, not P.O. boxes.",
+  "4,250+ locations to choose from.",
+  "Mail scanned and managed in an app."
+ ],
+ "limitations": [
+  "Price depends on the location you pick.",
+  "Notarised USPS form needed to start.",
+  "Forwarding and shipping cost extra."
+ ],
+ "ctaLabel": "See iPostal1 Plans",
+ "complements": [
+  "northwest-registered-agent",
+  "mercury"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "partial",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://ipostal1.com/"
+  ]
+ }
+},
+"anytime-mailbox": {
+ "useCases": [
+  "virtual-address"
+ ],
+ "companySizes": [
+  "solo",
+  "small"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "Plans from $9.99/month on average; cheapest addresses from $4.99/month; premium locations up to $50/month",
+  "fromMonthlyUsd": 9.99
+ },
+ "ease": 5,
+ "scalability": 4,
+ "support": 3,
+ "integrations": [],
+ "benefits": [
+  "Wide choice of 2,500+ locations.",
+  "Low entry price.",
+  "Scan, forward, shred and deposit checks."
+ ],
+ "limitations": [
+  "Each location is run by an independent operator, so service varies.",
+  "Prestige addresses cost much more.",
+  "Extra fees for scans and forwarding beyond plan limits."
+ ],
+ "ctaLabel": "Find an Anytime Mailbox Address",
+ "complements": [
+  "ipostal1"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "partial",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://www.anytimemailbox.com/"
+  ]
+ }
+},
+"hoxton-mix": {
+ "useCases": [
+  "virtual-address",
+  "uk-ltd"
+ ],
+ "companySizes": [
+  "solo",
+  "small"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "London Virtual Office under £21/month + VAT billed yearly, or £24.99/month + VAT billed monthly",
+  "fromMonthlyUsd": 26
+ },
+ "ease": 5,
+ "scalability": 3,
+ "support": 4,
+ "integrations": [
+  "tide"
+ ],
+ "benefits": [
+  "Prestigious London address for your UK company.",
+  "Can be used as your registered office.",
+  "Partner offers such as a Tide business account."
+ ],
+ "limitations": [
+  "UK only.",
+  "Prices exclude VAT.",
+  "Mail forwarding may cost extra."
+ ],
+ "ctaLabel": "See Hoxton Mix Plans",
+ "complements": [
+  "1st-formations",
+  "rapid-formations"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "partial",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://www.hoxtonmix.com/"
   ]
  }
 }

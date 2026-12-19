@@ -3434,5 +3434,81 @@ export const toolTextDe: Record<string, ToolTextDe> = {
    "Preisseiten müssen genau geprüft werden."
   ],
   "ctaLabel": "Zadarma kostenlos testen"
+ },
+ "northwest-registered-agent": {
+  "tagline": "US-Registered-Agent mit kostenlosem Post-Scan und Datenschutz.",
+  "bestFor": [
+   "Gründer ohne US-Wohnsitz, die ab dem zweiten Jahr einen Registered Agent brauchen",
+   "LLC-Inhaber, die ihre Privatadresse aus öffentlichen Registern heraushalten wollen",
+   "Unternehmen, die in mehreren US-Bundesstaaten registriert sind"
+  ],
+  "benefits": [
+   "Pauschal 125 $ pro Jahr ohne Gebühren pro Dokument.",
+   "Kostenloser Post-Scan und Nutzung ihrer Adresse für mehr Privatsphäre.",
+   "Deckt alle US-Bundesstaaten ab."
+  ],
+  "limitations": [
+   "Nur Registered Agent und Gründung; kein Banking und keine Steuern.",
+   "Staatliche Anmeldegebühren kommen hinzu.",
+   "Nur für US-Unternehmen."
+  ],
+  "ctaLabel": "Northwest-Tarife ansehen"
+ },
+ "ipostal1": {
+  "tagline": "Virtuelles Postfach mit echten Straßenadressen weltweit.",
+  "bestFor": [
+   "Gründer, die eine US-Firma aus dem Ausland führen",
+   "Remote-Unternehmen, die eine Postadresse brauchen",
+   "Unternehmen, die Post scannen und weiterleiten lassen wollen"
+  ],
+  "benefits": [
+   "Echte Straßenadressen, keine Postfächer.",
+   "Über 4.250 Standorte zur Auswahl.",
+   "Post wird gescannt und in einer App verwaltet."
+  ],
+  "limitations": [
+   "Der Preis hängt vom gewählten Standort ab.",
+   "Zum Start ist ein notariell beglaubigtes USPS-Formular nötig.",
+   "Weiterleitung und Versand kosten extra."
+  ],
+  "ctaLabel": "iPostal1-Tarife ansehen"
+ },
+ "anytime-mailbox": {
+  "tagline": "Digitale Postfächer an über 2.500 Standorten.",
+  "bestFor": [
+   "Gründer, die eine Adresse in einer bestimmten Stadt wollen",
+   "Kleine Unternehmen, die Postbearbeitung brauchen",
+   "Expats und digitale Nomaden mit eigener Firma"
+  ],
+  "benefits": [
+   "Große Auswahl an über 2.500 Standorten.",
+   "Niedriger Einstiegspreis.",
+   "Scannen, weiterleiten, schreddern und Schecks einreichen."
+  ],
+  "limitations": [
+   "Jeder Standort wird von einem unabhängigen Betreiber geführt, daher variiert der Service.",
+   "Prestige-Adressen kosten deutlich mehr.",
+   "Zusatzgebühren für Scans und Weiterleitungen über die Tariflimits hinaus."
+  ],
+  "ctaLabel": "Anytime-Mailbox-Adresse finden"
+ },
+ "hoxton-mix": {
+  "tagline": "Virtuelles Büro und Geschäftsadresse in London.",
+  "bestFor": [
+   "Gründer ohne UK-Wohnsitz mit einer UK Ltd",
+   "UK-Unternehmen, die eine Londoner Adresse wollen",
+   "Gründer, die ihre Privatadresse aus Companies House heraushalten wollen"
+  ],
+  "benefits": [
+   "Angesehene Londoner Adresse für Ihre UK-Firma.",
+   "Als offizieller Firmensitz nutzbar.",
+   "Partnerangebote wie ein Tide-Geschäftskonto."
+  ],
+  "limitations": [
+   "Nur für das Vereinigte Königreich.",
+   "Preise ohne Mehrwertsteuer.",
+   "Postweiterleitung kann extra kosten."
+  ],
+  "ctaLabel": "Hoxton-Mix-Tarife ansehen"
  }
 };

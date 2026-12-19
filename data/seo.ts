@@ -26,6 +26,7 @@ export const categorySeo: Record<string, CategorySeo> = {
       { q: "Can a non-US resident open a US LLC?", a: "Yes. You don't need US citizenship or residency. A formation service files the paperwork with the state, acts as your registered agent and applies for your EIN, all online." },
       { q: "How much does it cost to form a US LLC as a non-resident?", a: "doola's Starter plan is $297 a year plus state filing fees (checked on doola.com, December 2026). Annual state reports and tax filings are extra; doola covers them in its $1,999-a-year Tax & Compliance plan." },
       { q: "Which LLC formation service should I choose?", a: "Choose doola if you want formation plus optional bookkeeping and tax plans. Firstbase ($99 one-time) is the cheapest way to just get the company set up; Stripe Atlas ($500 one-time) suits founders who want to take payments with Stripe from day one. Our free matcher scores each one against your situation." },
+      { q: "Do I need a virtual address or registered agent for my company?", a: "A US LLC must have a registered agent in its state; Northwest Registered Agent charges $125 a year. For a mailing address with scanned post, iPostal1 starts at $9.99 a month. A UK Ltd needs a UK registered office address: Hoxton Mix offers a London virtual office from under £21 a month plus VAT billed yearly (official sites, December 2026)." },
     ],
     keyword: { primary: "llc for non us residents", volume: 70, kd: 26, supporting: ["us llc for non residents"] },
   },

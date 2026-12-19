@@ -19,7 +19,7 @@ export const NEED_LABELS: Record<NeedId, string> = {
 
 /** Which use-cases count towards a need, and the default when the user was vague. */
 export const NEED_USECASES: Record<NeedId, { all: UseCase[]; default: UseCase }> = {
-  formation: { all: ["us-llc", "uk-ltd", "registered-agent", "compliance"], default: "us-llc" },
+  formation: { all: ["us-llc", "uk-ltd", "registered-agent", "compliance", "virtual-address"], default: "us-llc" },
   banking: { all: ["business-account", "multi-currency", "corporate-cards"], default: "business-account" },
   payments: { all: ["receive-payments", "payouts", "marketplace-payouts", "multi-currency"], default: "receive-payments" },
   hiring: { all: ["eor", "payroll", "contractors", "freelancers", "recruiting"], default: "eor" },
@@ -50,13 +50,14 @@ export const USECASE_LABELS: Record<UseCase, string> = {
   "live-chat": "Website live chat", helpdesk: "Support helpdesk",
   "print-on-demand": "Print-on-demand", "dropshipping-suppliers": "Dropshipping suppliers", "multichannel-inventory": "Multi-channel inventory", "price-monitoring": "Competitor price monitoring",
   website: "Build a website", "landing-pages": "Landing pages", localization: "Translate your website", scheduling: "Online scheduling", "e-signature": "E-signatures", "project-management": "Project management", "password-manager": "Password management", travel: "Business travel",
-  recruiting: "Recruiting & applicant tracking", abm: "Account-based marketing", "product-demos": "Interactive product demos", "ab-testing": "A/B testing & conversion optimisation", "time-tracking": "Time tracking & workforce analytics", "email-deliverability": "Email deliverability & list cleaning", "lead-quizzes": "Lead quizzes & assessments", "web-analytics": "Website analytics & heatmaps", "email-signatures": "Email signatures", "text-snippets": "Text snippets & templates", reviews: "Customer reviews", webinars: "Webinars", "uptime-monitoring": "Uptime monitoring", "referral-programs": "Affiliate & referral programs", hosting: "Domains & web hosting", "marketplace-selling": "Selling on Amazon & marketplaces", "virtual-numbers": "Business phone numbers",
+  recruiting: "Recruiting & applicant tracking", abm: "Account-based marketing", "product-demos": "Interactive product demos", "ab-testing": "A/B testing & conversion optimisation", "time-tracking": "Time tracking & workforce analytics", "email-deliverability": "Email deliverability & list cleaning", "lead-quizzes": "Lead quizzes & assessments", "web-analytics": "Website analytics & heatmaps", "email-signatures": "Email signatures", "text-snippets": "Text snippets & templates", reviews: "Customer reviews", webinars: "Webinars", "uptime-monitoring": "Uptime monitoring", "referral-programs": "Affiliate & referral programs", hosting: "Domains & web hosting", "virtual-address": "Virtual address & mailbox", "marketplace-selling": "Selling on Amazon & marketplaces", "virtual-numbers": "Business phone numbers",
 };
 
 /** Keyword rules (EN + TR). Order inside a need matters only for readability. */
 export const USECASE_PATTERNS: [RegExp, UseCase][] = [
   [/\b(us|usa|american|delaware|wyoming|abd)\b[^.]{0,30}\b(company|llc|corp|şirket)|\bllc\b|stripe atlas|incorporat/, "us-llc"],
   [/\b(uk|british|ingiltere|i̇ngiltere)\b[^.]{0,30}\b(company|ltd|limited|şirket)|\b(company|ltd|business)\b[^.]{0,12}\bin (the )?(uk|england|britain)\b|(ingiltere|i̇ngiltere)'de şirket|\bltd\b|companies house/, "uk-ltd"],
+  [/virtual (office|address|mailbox)|mail ?(forwarding|scanning)|registered office address|business address|mailing address|sanal ofis|sanal adres/, "virtual-address"],
   [/start (a |my )?(company|business)|company formation|form (a |an )?(company|business)|şirket kur|registered agent/, "registered-agent"],
   [/bank account|business account|banka|hesap aç|open an account/, "business-account"],
   [/multi[- ]?currency|currencies|çoklu döviz|döviz hesab|fx\b|exchange rate/, "multi-currency"],
@@ -138,6 +139,7 @@ export const USECASE_PATTERNS: [RegExp, UseCase][] = [
   // German
   [/us-(firma|unternehmen|gesellschaft)|amerikanische (firma|gesellschaft)|(firma|unternehmen|gesellschaft) in den usa/, "us-llc"],
   [/uk-(firma|ltd|gesellschaft)|britische (firma|ltd|gesellschaft)|englische ltd|\b(firma|ltd|gesellschaft|unternehmen)\b[^.]{0,12}\bin (uk|england|großbritannien|grossbritannien)\b/, "uk-ltd"],
+  [/virtuelles (büro|postfach)|geschäftsadresse|postweiterleitung/, "virtual-address"],
   [/(firma|unternehmen|gmbh|gesellschaft) gründen|firmengründung|unternehmensgründung|gründung einer/, "registered-agent"],
   [/geschäftskonto|firmenkonto|bankkonto|konto eröffnen/, "business-account"],
   [/mehrere währungen|mehrwährung|fremdwährung|währungskont|wechselkurs/, "multi-currency"],
