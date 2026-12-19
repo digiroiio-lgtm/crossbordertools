@@ -10,3 +10,18 @@ export const REGION_IN_DE: Record<Region, string> = { TR: "in der Türkei", UK: 
 const SUFFIX = " | YourGrowthTools";
 /** "Die besten Rechnungsprogramme für KMU 2027", without the year if it doesn't fit 70 characters. */
 export const yearTitleDe = (title: string, year?: number) => (year && `${title} ${year}${SUFFIX}`.length <= 70 ? `${title} ${year}` : title);
+
+/** German category names (data/categories.ts). */
+export const CATEGORY_DE: Record<string, string> = {
+  "company-formation": "Firmengründung", "business-banking": "Geschäftskonten", "international-payments": "Internationale Zahlungen",
+  "global-hiring": "Einstellen im Ausland & EOR", "accounting-tax": "Buchhaltung & Steuern", "logistics-fulfilment": "Logistik & Fulfillment",
+  "trade-intelligence": "Export- & Handelsdaten", "crm-sales": "CRM & Vertrieb", ecommerce: "E-Commerce", "marketing-automation": "Marketing-Automatisierung",
+  "seo-social": "SEO & Social Media", "ai-tools": "KI-Tools für Unternehmen", "website-no-code": "Website & No-Code", "customer-support": "Kundenservice",
+  productivity: "Produktivität", "security-compliance": "Sicherheit & Compliance", "business-travel": "Geschäftsreisen",
+};
+
+/** German date, e.g. "19. Dezember 2026". */
+export const datumDe = (iso: string) => `${Number(iso.slice(8, 10))}. ${MONATE[Number(iso.slice(5, 7)) - 1]} ${iso.slice(0, 4)}`;
+
+/** Link to a tool's page in the reader's language. */
+export const toolHref = (slug: string, locale: "en" | "de" = "en") => (locale === "de" ? `/de/tools/${slug}` : `/tools/${slug}`);

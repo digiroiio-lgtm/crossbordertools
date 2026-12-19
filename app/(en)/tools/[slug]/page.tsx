@@ -10,6 +10,7 @@ import { breadcrumbLd, FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd
 import { prettyIntegration, toolDescription, toolFaqs, toolTitle, verifiedPrice } from "@/lib/tool-seo";
 import { toolFit } from "@/lib/tool-fit";
 import { site } from "@/lib/site";
+import { hasDe } from "@/lib/tool-de";
 import { comparisonsFor } from "@/data/comparisons";
 import { alternativePages } from "@/lib/alternatives";
 
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const tool = getTool((await params).slug);
   if (!tool) return {};
   const title = toolTitle(tool), description = toolDescription(tool);
-  return { title, description, alternates: { canonical: `/tools/${tool.slug}` }, openGraph: { title, description, url: `/tools/${tool.slug}` } };
+  return { title, description, alternates: { canonical: `/tools/${tool.slug}`, ...(hasDe(tool.slug) ? { languages: { en: `/tools/${tool.slug}`, de: `/de/tools/${tool.slug}`, "x-default": `/tools/${tool.slug}` } } : {}) }, openGraph: { title, description, url: `/tools/${tool.slug}` } };
 }
 
 export default async function ToolPage({ params }: Props) {

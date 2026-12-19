@@ -1,0 +1,155 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { getTool, tools } from "@/data/tools";
+import { toolTextDe } from "@/data/de/tool-text";
+import { AffiliateButton } from "@/components/AffiliateButton";
+import { breadcrumbLd, FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd";
+import { alternativesOf } from "@/lib/tool-seo";
+import { hasDe, toolDescriptionDe, toolFaqsDe, toolPageDe, toolTitleDe } from "@/lib/tool-de";
+import { comparisonsFor } from "@/data/comparisons";
+import { alternativePages } from "@/lib/alternatives";
+import { CATEGORY_DE, datumDe } from "@/lib/de";
+import { profileOf } from "@/lib/match/score";
+
+type Props = { params: Promise<{ slug: string }> };
+export const dynamicParams = false;
+export const generateStaticParams = () => tools.filter((t) => hasDe(t.slug)).map((t) => ({ slug: t.slug }));
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const tool = getTool((await params).slug);
+  if (!tool || !hasDe(tool.slug)) return {};
+  const title = toolTitleDe(tool), description = toolDescriptionDe(tool);
+  return {
+    title, description,
+    alternates: { canonical: `/de/tools/${tool.slug}`, languages: { en: `/tools/${tool.slug}`, de: `/de/tools/${tool.slug}`, "x-default": `/tools/${tool.slug}` } },
+    openGraph: { title, description, url: `/de/tools/${tool.slug}`, locale: "de_DE" },
+  };
+}
+
+export default async function ToolDePage({ params }: Props) {
+  const tool = getTool((await params).slug);
+  if (!tool || !hasDe(tool.slug)) notFound();
+  const d = toolPageDe(tool);
+  const faqs = toolFaqsDe(tool);
+  const cat = CATEGORY_DE[tool.category] ?? tool.category;
+  const alternatives = alternativesOf(tool).filter((t) => hasDe(t.slug));
+  const comps = comparisonsFor(tool.slug);
+  const hasAlt = alternativePages().some((a) => a.base.slug === tool.slug);
+  const p = profileOf(tool);
+
+  return (
+    <div className="container-page py-12">
+      <JsonLd data={[
+        breadcrumbLd([{ name: "Tools", path: "/de/beste" }, { name: tool.name, path: `/de/tools/${tool.slug}` }]),
+        { "@context": "https://schema.org", "@type": "SoftwareApplication", name: tool.name, url: tool.officialUrl, applicationCategory: "BusinessApplication", operatingSystem: "Web", description: d.description, inLanguage: "de" },
+        faqLd(faqs),
+      ]} />
+      <nav className="text-sm text-slate-500"><Link href="/de/beste" className="hover:text-ink">Tools</Link> / {cat}</nav>
+      <div className="mt-6 grid gap-10 lg:grid-cols-[1fr_320px]">
+        <article>
+          <div className="flex items-center gap-4">
+            <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-brand-50 text-2xl font-bold text-brand-700">{tool.name[0]}</span>
+            <div>
+              <h1 className="text-3xl font-extrabold">{tool.name}: Preise, Funktionen &amp; Alternativen</h1>
+              <p className="text-slate-600">{d.tagline}</p>
+            </div>
+          </div>
+          <h2 className="mt-10 text-xl font-bold">Was ist {tool.name}?</h2>
+          <p className="mt-3 text-lg leading-relaxed text-slate-700">{d.description}</p>
+          <dl className="mt-6 grid gap-4 rounded-2xl border border-slate-200 p-5 text-sm sm:grid-cols-3">
+            <div><dt className="text-slate-500">Ideal für</dt><dd className="mt-1 font-medium">{d.bestFor.join(" · ")}</dd></div>
+            <div><dt className="text-slate-500">Einstiegspreis</dt><dd className="mt-1 font-medium">{d.price ?? "Siehe offizielle Website"}</dd></div>
+            <div><dt className="text-slate-500">Zuletzt geprüft</dt><dd className="mt-1 font-medium">{d.checkedAt ? datumDe(d.checkedAt) : "Noch nicht geprüft"}</dd></div>
+          </dl>
+          <h2 className="mt-8 text-xl font-bold">{tool.name} Preise</h2>
+          <p className="mt-3 text-slate-700">{d.price ? <>{d.price}. <span className="text-slate-500">Am {datumDe(d.checkedAt!)} auf der offiziellen Website geprüft. Preise können sich ändern, prüfen Sie sie vor dem Kauf.</span></> : <>{tool.name} {d.pricingModel}. Aktuelle Preise finden Sie auf der offiziellen Website.</>}</p>
+
+          <h2 className="mt-10 text-xl font-bold">Passt {tool.name} zu Ihnen?</h2>
+          <div className="mt-3 grid gap-4 sm:grid-cols-2">
+            <div className="rounded-2xl bg-emerald-50 p-5">
+              <h3 className="font-semibold text-emerald-800">Gut geeignet für</h3>
+              <ul className="mt-2 space-y-1 text-sm text-emerald-900">{d.bestFor.map((b) => <li key={b}>✓ {b}</li>)}</ul>
+              {d.jobs.length > 0 && <>
+                <p className="mt-4 text-xs font-semibold uppercase tracking-wide text-emerald-700">und Sie brauchen</p>
+                <div className="mt-2 flex flex-wrap gap-1.5">{d.jobs.map((j) => <span key={j} className="rounded-full bg-white px-2.5 py-1 text-xs font-medium text-emerald-900">{j}</span>)}</div>
+              </>}
+            </div>
+            <div className="rounded-2xl bg-amber-50 p-5">
+              <h3 className="font-semibold text-amber-800">Achten Sie auf</h3>
+              <ul className="mt-2 space-y-1 text-sm text-amber-900">{d.skipIf.map((b) => <li key={b}>⚠ {b}</li>)}</ul>
+            </div>
+          </div>
+
+          {d.benefits.length > 0 && <>
+            <h2 className="mt-8 text-xl font-bold">Was {tool.name} gut kann</h2>
+            <ul className="mt-3 space-y-1.5 text-slate-700">{d.benefits.map((b) => <li key={b}>✓ {b}</li>)}</ul>
+          </>}
+
+          {d.pairs.length > 0 && <>
+            <h2 className="mt-8 text-xl font-bold">Was nutzt man zusammen mit {tool.name}?</h2>
+            <p className="mt-2 text-slate-600">{tool.name} erledigt eine Aufgabe. Diese Tools füllen die Lücke daneben.</p>
+            <div className="mt-3 grid gap-3 sm:grid-cols-2">
+              {d.pairs.map(({ tool: t, purpose, tagline }) => (
+                <Link key={t.slug} href={hasDe(t.slug) ? `/de/tools/${t.slug}` : `/tools/${t.slug}`} className="rounded-2xl border border-slate-200 p-4 hover:border-brand-500">
+                  <p className="font-semibold">{t.name}{purpose && <span className="font-normal text-slate-500"> · für {purpose}</span>}</p>
+                  {tagline && <p className="mt-1 text-sm text-slate-600">{tagline}</p>}
+                </Link>
+              ))}
+            </div>
+          </>}
+
+          {d.integrations.length > 0 && <>
+            <h2 className="mt-8 text-xl font-bold">Funktioniert {tool.name} mit Ihren Tools?</h2>
+            <p className="mt-2 text-slate-600">{tool.name} verbindet sich mit diesen Tools, geprüft auf der offiziellen Website{p.verification.checkedAt ? ` (${datumDe(p.verification.checkedAt)})` : ""}:</p>
+            <div className="mt-3 flex flex-wrap gap-2">{d.integrations.map((i) => <span key={i} className="chip border-slate-200">{i}</span>)}</div>
+          </>}
+
+          <h2 className="mt-10 text-xl font-bold">Noch unsicher?</h2>
+          <div className="mt-3 grid gap-3 sm:grid-cols-3">
+            <Link href={d.finderQuery ? `/de/finder?q=${encodeURIComponent(d.finderQuery)}` : "/de/finder"} className="rounded-2xl border border-slate-200 p-4 hover:border-brand-500">
+              <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">Passendes Tool finden</p>
+              <p className="mt-1 font-semibold">Beschreiben Sie Ihre Situation, wir wählen das Tool →</p>
+            </Link>
+            {(d.guideDe ?? d.planDe) && (
+              <Link href={(d.guideDe ?? d.planDe)!.href} className="rounded-2xl border border-slate-200 p-4 hover:border-brand-500">
+                <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">{d.guideDe ? "Ratgeber lesen" : "Schritt-für-Schritt-Plan"}</p>
+                <p className="mt-1 font-semibold">{(d.guideDe ?? d.planDe)!.h1} →</p>
+              </Link>
+            )}
+            {(hasAlt || comps[0]) && (
+              <Link href={hasAlt ? `/alternatives/${tool.slug}` : `/compare/${comps[0].slug}`} hrefLang="en" className="rounded-2xl border border-slate-200 p-4 hover:border-brand-500">
+                <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">Vergleichen (EN)</p>
+                <p className="mt-1 font-semibold">{hasAlt ? `Alternativen zu ${tool.name}` : `${tool.name} im direkten Vergleich`} →</p>
+              </Link>
+            )}
+          </div>
+        </article>
+        <aside className="h-fit rounded-2xl border border-slate-200 p-6 lg:sticky lg:top-24">
+          <p className="text-sm text-slate-500">Kategorie</p>
+          <p className="font-semibold">{cat}</p>
+          <AffiliateButton tool={tool} source={`de-tool-${tool.slug}`} label={`${d.ctaLabel} ↗`} className="btn-primary mt-6 w-full" />
+          <Link href="/de/finder" className="btn-secondary mt-3 w-full">Meinen ganzen Plan erstellen</Link>
+          <p className="mt-4 text-xs text-slate-400">Wir erhalten eventuell eine Provision, wenn Sie sich über unsere Links anmelden. <Link href="/disclosure" className="underline">Mehr erfahren (EN)</Link>.</p>
+        </aside>
+      </div>
+
+      {alternatives.length > 0 && (
+        <section className="mt-16">
+          <h2 className="text-xl font-bold">Die besten Alternativen zu {tool.name}</h2>
+          <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {alternatives.map((t) => (
+              <Link key={t.slug} href={`/de/tools/${t.slug}`} className="card flex h-full flex-col gap-2">
+                <p className="font-bold">{t.name}</p>
+                <p className="text-sm text-slate-600">{toolTextDe[t.slug].tagline}</p>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <FaqSection title={`${tool.name}: häufige Fragen`} faqs={faqs} />
+      <p className="mt-10 text-xs text-slate-500"><Link href={`/tools/${tool.slug}`} hrefLang="en" className="underline">English version</Link></p>
+    </div>
+  );
+}

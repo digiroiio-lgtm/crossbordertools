@@ -10,6 +10,7 @@ import { breadcrumbLd, FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd
 import { profileOf } from "@/lib/match/score";
 import { monatLabel, REGION_DE, yearTitleDe } from "@/lib/de";
 import { site } from "@/lib/site";
+import { hasDe } from "@/lib/tool-de";
 
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
@@ -75,7 +76,7 @@ export default async function GuideDePage({ params }: Props) {
               {blocked.length > 0 && <p className="mt-1 text-sm text-rose-700"><b>Nicht verfügbar für Unternehmen aus:</b> {blocked.map((r) => REGION_DE[r]).join(", ")}</p>}
               <div className="mt-4 flex flex-wrap items-center gap-4">
                 <AffiliateButton tool={m.tool} source={`de-best-${d.slug}`} label={`${m.tool.name} besuchen →`} className="btn-primary !py-2" />
-                <Link href={`/tools/${m.tool.slug}`} className="text-sm text-slate-600 underline">Details (EN)</Link>
+                <Link href={hasDe(m.tool.slug) ? `/de/tools/${m.tool.slug}` : `/tools/${m.tool.slug}`} className="text-sm text-slate-600 underline">Details</Link>
               </div>
             </li>
           );

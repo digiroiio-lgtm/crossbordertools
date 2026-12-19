@@ -9,7 +9,8 @@ import { rankPlaybook } from "@/lib/playbooks";
 import { AffiliateButton } from "@/components/AffiliateButton";
 import { Helpful } from "@/components/Helpful";
 import { breadcrumbLd, FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd";
-import { monatLabel, REGION_DE } from "@/lib/de";
+import { monatLabel, REGION_DE, toolHref } from "@/lib/de";
+import { hasDe } from "@/lib/tool-de";
 import type { Match } from "@/lib/match/match";
 import { site } from "@/lib/site";
 
@@ -99,14 +100,14 @@ export default async function PlanDePage({ params }: Props) {
                   <p className="mt-2 text-sm text-slate-600"><span className="font-semibold text-ink">Preis: </span>{preis(pick)}</p>
                   <div className="mt-4 flex flex-wrap items-center gap-3">
                     <AffiliateButton tool={pick.tool} source={src} label={toolTextDe[pick.tool.slug]?.ctaLabel ?? `${pick.tool.name} besuchen`} className="btn-primary !py-2" />
-                    <Link href={`/tools/${pick.tool.slug}`} className="text-sm font-semibold text-brand-700 underline">Details zu {pick.tool.name} (EN)</Link>
+                    <Link href={toolHref(pick.tool.slug, hasDe(pick.tool.slug) ? "de" : "en")} className="text-sm font-semibold text-brand-700 underline">Passt {pick.tool.name} zu Ihnen?</Link>
                   </div>
                 </div>
               )}
               {rest.length > 0 && (
                 <p className="mt-4 text-sm text-slate-600">
                   <span className="font-semibold text-ink">Auch gut: </span>
-                  {rest.map((m, j) => <span key={m.tool.slug}>{j > 0 && ", "}<Link href={`/tools/${m.tool.slug}`} className="underline hover:text-ink">{m.tool.name}</Link> ({m.score.total})</span>)}
+                  {rest.map((m, j) => <span key={m.tool.slug}>{j > 0 && ", "}<Link href={toolHref(m.tool.slug, hasDe(m.tool.slug) ? "de" : "en")} className="underline hover:text-ink">{m.tool.name}</Link> ({m.score.total})</span>)}
                 </p>
               )}
               {s.turnedDown.length > 0 && s.step.origin && (

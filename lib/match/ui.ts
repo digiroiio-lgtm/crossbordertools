@@ -78,7 +78,7 @@ export const UI = {
     yourNeed: "Ihr Bedarf", fit: "Passung", whyRec: "Warum wir es empfehlen", benefits: "Wichtigste Vorteile", bestFor: "Ideal für:", pricing: "Preis:",
     checked: (d: string) => ` (geprüft am ${d})`, confirm: " – auf der Website des Anbieters prüfen", consider: "Zu beachten",
     checkedAgainst: "Abgeglichen mit offiziellen Seiten:", officialSite: "der offiziellen Website", on: "am", mayChange: "Preise und Funktionen können sich ändern.",
-    comparing: "✓ Im Vergleich", compare: "Vergleichen", savedBtn: "★ Gespeichert", save: "☆ Merken", whyScore: (n: number) => `Warum ${n} %?`, details: "Details (EN)",
+    comparing: "✓ Im Vergleich", compare: "Vergleichen", savedBtn: "★ Gespeichert", save: "☆ Merken", whyScore: (n: number) => `Warum ${n} %?`, details: "Details",
     howScored: (name: string) => `So haben wir ${name} für Sie bewertet`, total: "Gesamt",
     scoreNote: "Die Bewertung nutzt nur Ihren Bedarf sowie Funktionen, Märkte und Preise des Tools. Partnerprovisionen beeinflussen das Ranking nie.",
     dateLocale: "de-DE", match: "PASSUNG",

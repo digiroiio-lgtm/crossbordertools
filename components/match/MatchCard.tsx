@@ -5,6 +5,7 @@ import Link from "next/link";
 import type { SlimMatch } from "@/lib/match/slim";
 import { UI, useCaseLabels, type Locale } from "@/lib/match/ui";
 import { ScoreBadge } from "./ScoreBadge";
+import { toolHref } from "@/lib/de";
 
 const ICON = { good: "🟢", ok: "🟢", check: "🟡", poor: "🔴" } as const;
 
@@ -84,7 +85,7 @@ export function MatchCard({ m, rank, source, compared, onCompare, saved, onSave,
           <button onClick={onCompare} className={compared ? "text-brand-700" : "hover:text-ink"} aria-pressed={compared}>{compared ? t.comparing : t.compare}</button>
           <button onClick={onSave} className={saved ? "text-brand-700" : "hover:text-ink"} aria-pressed={saved}>{saved ? t.savedBtn : t.save}</button>
           <button onClick={() => setShowWhy((v) => !v)} className="hover:text-ink" aria-expanded={showWhy}>{t.whyScore(m.score.total)}</button>
-          <Link href={`/tools/${m.slug}`} className="hover:text-ink">{t.details}</Link>
+          <Link href={toolHref(m.slug, locale)} className="hover:text-ink">{t.details}</Link>
         </div>
       </div>
 

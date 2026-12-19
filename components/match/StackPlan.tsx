@@ -6,6 +6,7 @@ import type { SlimMatch } from "@/lib/match/slim";
 import { UI, needLabels, type Locale } from "@/lib/match/ui";
 import type { NeedId } from "@/data/types";
 import { ScoreBadge } from "./ScoreBadge";
+import { toolHref } from "@/lib/de";
 
 export interface StackRow { needs: NeedId[]; purpose: string; match: SlimMatch; /** Step name when the row comes from a goal plan. */ label?: string; optional?: boolean }
 
@@ -35,7 +36,7 @@ export function StackPlan({ rows, complements, title, source, summary, goal, loc
         {[...rows.map((r) => ({ m: r.match, purpose: r.label ?? r.needs.map((n) => NEED_LABELS[n]).join(" + "), extra: !!r.optional })), ...complements.map((m) => ({ m, purpose: `${m.needLabel} ${t.alongside}`, extra: true }))].map(({ m, purpose, extra }) => (
           <li key={m.slug} className="rounded-2xl bg-white/5 p-4">
             <div className="flex items-start justify-between gap-3">
-              <div className="min-w-0"><Link href={`/tools/${m.slug}`} className="font-semibold hover:underline">{m.name}</Link>{extra && <span className="ml-2 rounded-full bg-white/10 px-2 py-0.5 text-xs font-normal">{t.optional}</span>}<p className="mt-1 text-sm text-slate-300">{purpose}</p></div>
+              <div className="min-w-0"><Link href={toolHref(m.slug, locale)} className="font-semibold hover:underline">{m.name}</Link>{extra && <span className="ml-2 rounded-full bg-white/10 px-2 py-0.5 text-xs font-normal">{t.optional}</span>}<p className="mt-1 text-sm text-slate-300">{purpose}</p></div>
               <ScoreBadge score={m.score.total} size="sm" locale={locale} />
             </div>
             <a href={`/go/${m.slug}?src=${source}-stack`} target="_blank" rel="sponsored nofollow noopener" className="btn-primary mt-3 w-full !py-2 text-xs">{m.ctaLabel} ↗</a>
@@ -48,7 +49,7 @@ export function StackPlan({ rows, complements, title, source, summary, goal, loc
           <tbody>
             {[...rows.map((r) => ({ m: r.match, purpose: r.label ?? r.needs.map((n) => NEED_LABELS[n]).join(" + "), extra: !!r.optional })), ...complements.map((m) => ({ m, purpose: `${m.needLabel} ${t.alongside}`, extra: true }))].map(({ m, purpose, extra }) => (
               <tr key={m.slug} className="border-t border-white/10">
-                <td className="py-3 font-semibold"><Link href={`/tools/${m.slug}`} className="hover:underline">{m.name}</Link>{extra && <span className="ml-2 rounded-full bg-white/10 px-2 py-0.5 text-xs font-normal">{t.optional}</span>}</td>
+                <td className="py-3 font-semibold"><Link href={toolHref(m.slug, locale)} className="hover:underline">{m.name}</Link>{extra && <span className="ml-2 rounded-full bg-white/10 px-2 py-0.5 text-xs font-normal">{t.optional}</span>}</td>
                 <td className="py-3 text-slate-300">{purpose}</td>
                 <td className="py-3"><ScoreBadge score={m.score.total} size="sm" locale={locale} /></td>
                 <td className="py-3 text-right"><a href={`/go/${m.slug}?src=${source}-stack`} target="_blank" rel="sponsored nofollow noopener" className="btn-primary !px-3 !py-1.5 text-xs">{m.ctaLabel} ↗</a></td>

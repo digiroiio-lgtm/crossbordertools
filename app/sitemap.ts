@@ -12,6 +12,7 @@ import { questions } from "@/data/questions";
 import { alternativePages } from "@/lib/alternatives";
 import { profileOf } from "@/lib/match/score";
 import { guidesDe } from "@/data/de/guides";
+import { hasDe } from "@/lib/tool-de";
 
 /** Last significant content change of the site's static pages (update when they change). */
 const SITE_UPDATED = "2026-12-18";
@@ -41,6 +42,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ["/best", "/de/beste", SITE_UPDATED],
     ["/calculators/business-account-eligibility", "/de/rechner/geschaeftskonto-pruefen", SITE_UPDATED],
     ["/playbooks", "/de/plaene", SITE_UPDATED],
+    ...tools.filter((t) => hasDe(t.slug)).map((t): [string, string, string] => [`/tools/${t.slug}`, `/de/tools/${t.slug}`, profileOf(t).verification.checkedAt ?? SITE_UPDATED]),
     ...playbooks.filter((p) => PLAYBOOKS_DE[p.slug]).map((p): [string, string, string] => [`/playbooks/${p.slug}`, `/de/plaene/${PLAYBOOKS_DE[p.slug].slug}`, p.reviewedAt]),
     ...guidesDe.map((g): [string, string, string] => [`/best/${g.en}`, `/de/beste/${g.slug}`, guides.find((x) => x.slug === g.en)?.reviewedAt ?? SITE_UPDATED]),
   ];
