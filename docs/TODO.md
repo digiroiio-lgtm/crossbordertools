@@ -1,6 +1,6 @@
 # Yapılacaklar ve yol haritası
 
-Son güncelleme: 18 Aralık 2026. Sitede gösterilmez, iç notlar.
+Son güncelleme: 19 Aralık 2026. Sitede gösterilmez, iç notlar.
 
 ## Karar: önce katalog, sonra yeni diller
 
@@ -78,3 +78,28 @@ Yeni eklenen araçların Almanca metni eksik olabilir. Bu yayını engellemez: A
 - [ ] Oğuz: Upstash'i bağla (Vercel → Storage → Upstash Redis → Connect → Redeploy) — bağlanmadan oylar kaydedilmez
 - [ ] Ana sayfaya "Neden varız" bloğu (metin Oğuz'un onayıyla)
 - [ ] 5 kişiyle senaryo testi: "Seni anladı mı? Güvendin mi? Tıklar mıydın?"
+
+## Ödül platformları, rozetler ve backlink (affiliate linkler oturunca başla)
+
+Örnek: Post Affiliate Pro'nun ödül sayfası (postaffiliatepro.com/awards, incelendi 19 Aralık 2026). Ödüllerin çoğu yazılım listeleme sitelerinden geliyor ve oralardaki **gerçek kullanıcı yorumlarına** dayanıyor:
+
+| Platform | Post Affiliate Pro'nun aldığı rozetler | Sıklık |
+|---|---|---|
+| SourceForge (+ Slashdot, aynı şirket) | Kategori lideri: Winter, Spring, Summer ve Fall | Yılda 4 kez |
+| Capterra (Gartner; GetApp ve Software Advice da aynı aile) | En kolay kullanım (Best Ease of Use) | Yıllık |
+| Crozdesk | Quality Choice, Trusted Vendor, Happiest Users, User Experience Excellence | Yıllık |
+| Tekpon | Top 10 | Yıllık |
+| SaaSworthy | Top 3 / Top 5 (en popüler, en hızlı büyüyen, en yüksek puanlı) | Yıllık |
+
+Başlama koşulu: aktif affiliate link oranı oturmuş olmalı (hedef %90). Böylece platformlardan gelen ziyaretçi gelir getirir.
+
+### Adımlar
+- [ ] **Uygunluğu kontrol et.** Bu siteler yazılım ürünlerini listeliyor. Biz "ücretsiz araç bulucu / karşılaştırma aracı" olarak başvuracağız (Finder, Stack, hesaplayıcılar). Her platformun kategori ve kabul koşulunu başvurmadan önce oku; kabul etmeyen platformu atla.
+- [ ] **Ücretsiz profil aç veya talep et** (her biri profil sayfasından backlink verir). Sıra: SourceForge (Slashdot'a da düşer) → Crozdesk → SaaSworthy → Tekpon → Capterra (tek başvuru GetApp ve Software Advice'ı da kapsar) → G2.
+- [ ] Her profilde aynı bilgiler: ad, logo, kısa açıklama (docs/voice.md tonu), kategori, ekran görüntüleri, "ücretsiz" fiyat bilgisi ve site linki.
+- [ ] **Gerçek kullanıcı yorumu topla.** Finder'ı kullanan kişilerden ve partner firmalardan iste. Sahte yorum, karşılığında ödeme veya ödül ile yorum yok: hem platform kurallarına aykırı, hem de sitenin güvenilirliğine zarar verir.
+- [ ] Rozet takvimini takip et: SourceForge ödülleri yılda 4 kez veriliyor (Ocak, Nisan, Temmuz, Ekim). Her platformun rozet kriterini (en az yorum sayısı, ortalama puan) profili açınca not et.
+- [ ] Kazanılan rozetleri **yalnızca /about sayfasında** "Recognition" bölümüne koy; footer'a değil (E-E-A-T notu: karşılıklı footer linkleri bağımsızlık algısını zedeler).
+- [ ] Her yeni profil ve backlink'i Search Console'da (Bağlantılar raporu) 4–6 hafta sonra kontrol et.
+
+İlgili: kendi rozet sistemimiz `/badges` (araç üreticileri bize link veriyor). Backlink planı: `/tmp/claude-0/s/526471835211/scratchpad/backlink-plani.md` (geçici dosya, kalıcı kopyası bu bölüm).
