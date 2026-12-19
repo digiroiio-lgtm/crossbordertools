@@ -474,6 +474,24 @@ export const guidesDe: GuideDe[] = [
       { q: "Welches CRM ist nach dem Test am günstigsten?", a: "Close Solo kostet 9 $ pro Monat für einen Nutzer bei jährlicher Abrechnung (19 $ monatlich). Für Teams startet monday CRM bei 12 $ pro Platz (mindestens 3 Plätze) und Pipedrive bei 14 $ pro Nutzer, jeweils bei jährlicher Abrechnung." },
     ],
   },
+  {
+    slug: "zahlungen-aus-dem-ausland-empfangen",
+    en: "receive-international-payments",
+    title: "Zahlungen aus dem Ausland empfangen",
+    h1: "So empfangen Sie Zahlungen von Kunden aus dem Ausland",
+    description: "Zahlungen von Auslandskunden und Marktplätzen: Revolut Business, Airwallex, Wise, Payoneer, Paddle und Paysera im Vergleich. Gebühren und Länder.",
+    intro: "Damit Sie bei Zahlungen aus dem Ausland kein Geld an Auslandsüberweisungen und Wechselkurse verlieren, nutzen Sie ein Konto mit lokalen Kontodaten in anderen Währungen. Wise Business hat keine Monatsgebühr und rechnet ab 0,23 % um; Airwallex hat einen kostenlosen Explore-Tarif; Revolut Business startet in UK bei 10 £ pro Monat. Payoneer ist für Auszahlungen von Marktplätzen wie Amazon, Walmart und Upwork gebaut. Wenn Sie Software verkaufen, übernimmt Paddle die Zahlung als Merchant of Record für 5 % + 50¢ pro Transaktion. Unternehmen aus der Türkei können Payoneer und Paysera nutzen, da Wise, Airwallex und Revolut sie nicht akzeptieren.",
+    howToChoose: [
+      { title: "Wer bezahlt Sie?", text: "Für Kunden, die Rechnungen per Überweisung zahlen, eignen sich lokale Kontodaten von Wise, Airwallex oder Revolut Business am besten. Für Auszahlungen von Amazon, Walmart, eBay oder Upwork Payoneer. Für online verkaufte Software übernimmt Paddle Checkout, Steuern und Rückbuchungen." },
+      { title: "Wo ist Ihr Unternehmen registriert?", text: "Wise, Airwallex und Revolut Business akzeptieren keine Unternehmen aus der Türkei oder den VAE. Payoneer steht Unternehmen aus der Türkei, UK, der EU, den USA und den VAE offen, und Paysera führt die Türkei für Geschäftskonten." },
+      { title: "Zählen Sie alle Gebühren, nicht nur den Monatspreis", text: "Vergleichen Sie Umrechnungs-, Fix- und Transaktionsgebühren. Revolut Business berechnet 0,6 % für Umtausch über das Tarifkontingent hinaus, Payoneer 29,95 $ pro Jahr, wenn Sie weniger als 6.000 $ im Jahr empfangen, und Paysera berechnet Unternehmen außerhalb von SEPA 10 € für die Eröffnung plus 5 € pro Monat." },
+    ],
+    faqs: [
+      { q: "Was ist der günstigste Weg, Zahlungen aus dem Ausland zu empfangen?", a: "Für Überweisungen hat Wise Business keine Monatsgebühr und eine einmalige Einrichtungsgebühr (31 $ in den USA, 50 £ in UK) für Kontodaten, mit Umrechnung ab 0,23 %. Der Explore-Tarif von Airwallex ist kostenlos; Wechselkurs- und Überweisungsgebühren kommen hinzu (geprüft im Dezember 2026)." },
+      { q: "Wie empfängt ein Unternehmen aus der Türkei Zahlungen aus dem Ausland?", a: "Payoneer und Paysera akzeptieren in der Türkei registrierte Unternehmen. Paysera berechnet Unternehmen außerhalb von SEPA 10 € für die Kontoeröffnung und 5 € pro Monat und gibt Ihnen eine EUR-IBAN für europäische Kunden. Wise, Airwallex und Revolut Business akzeptieren keine türkischen Unternehmen." },
+      { q: "Brauche ich einen Merchant of Record, um Software ins Ausland zu verkaufen?", a: "Nicht immer, aber er erspart Ihnen die Registrierung für Umsatzsteuer in jedem Land. Paddle zieht die Steuer als Merchant of Record für Sie ein und führt sie ab, für 5 % + 50¢ pro Transaktion ohne Monatsgebühr. Das gilt nur für Software und digitale Produkte." },
+    ],
+  },
 ];
 
 export const getGuideDe = (slug: string) => guidesDe.find((g) => g.slug === slug);

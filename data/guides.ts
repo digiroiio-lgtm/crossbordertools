@@ -640,6 +640,31 @@ export const guides: Guide[] = [
     keyword: "free crm",
     reviewedAt: "2026-12-19",
   },
+  {
+    slug: "receive-international-payments",
+    title: "Best Ways to Receive International Payments",
+    h1: "How to receive payments from international clients",
+    description: "Get paid by foreign clients and marketplaces: Revolut Business, Airwallex, Wise, Payoneer, Paddle and Paysera compared. Fees and eligible countries.",
+    need: "payments",
+    useCases: ["receive-payments"],
+    queryPattern: /(receive|accept|collect|get paid)[^.]{0,30}(international|foreign|overseas|abroad|from clients abroad)|international clients|yurt ?dışından (ödeme|para)|zahlungen aus dem ausland/i,
+    tools: ["revolut-business", "airwallex", "wise-business", "payoneer", "paddle", "paysera"],
+    intro: "To get paid by clients abroad without losing money on bank wires and exchange rates, use an account that gives you local account details in other currencies. Wise Business has no monthly fee and converts from 0.23%; Airwallex has a free Explore plan; Revolut Business starts at £10 a month in the UK. Payoneer is built for marketplace payouts from Amazon, Walmart and Upwork. If you sell software, Paddle takes the payment as merchant of record for 5% + 50¢ per transaction. Companies in Türkiye can use Payoneer and Paysera, as Wise, Airwallex and Revolut don't accept them.",
+    query: "Get paid by international clients",
+    howToChoose: [
+      { title: "Who pays you?", text: "For clients paying invoices by bank transfer, local account details from Wise, Airwallex or Revolut Business work best. For marketplace payouts from Amazon, Walmart, eBay or Upwork, Payoneer. For software sold online, Paddle handles checkout, tax and chargebacks." },
+      { title: "Where is your company registered?", text: "Wise, Airwallex and Revolut Business don't accept companies registered in Türkiye or the UAE. Payoneer is open to companies in Türkiye, the UK, EU, US and UAE, and Paysera lists Türkiye for business accounts." },
+      { title: "Count every fee, not just the monthly price", text: "Compare conversion fees, fixed fees and transaction fees. Revolut Business charges 0.6% on FX over your plan allowance, Payoneer charges $29.95 a year if you receive less than $6,000 a year, and Paysera charges companies outside SEPA €10 to open plus €5 a month." },
+    ],
+    faqs: [
+      { q: "What is the cheapest way to receive international payments?", a: "For bank transfers, Wise Business has no monthly fee and a one-time set-up fee ($31 in the US, £50 in the UK) for account details, with conversion from 0.23%. Airwallex's Explore plan is free; FX and transfer fees are extra (checked December 2026)." },
+      { q: "How can a company in Türkiye receive payments from abroad?", a: "Payoneer and Paysera accept companies registered in Türkiye. Paysera charges companies outside SEPA €10 to open the account and €5 a month, and gives you a EUR IBAN for European clients. Wise, Airwallex and Revolut Business don't accept Turkish companies." },
+      { q: "Do I need a merchant of record to sell software abroad?", a: "Not always, but it saves you registering for VAT and sales tax in each country. Paddle collects and pays the tax for you as merchant of record for 5% + 50¢ per transaction, with no monthly fee. It only covers software and digital products." },
+    ],
+    categories: ["international-payments", "business-banking"],
+    keyword: "receive international payments",
+    reviewedAt: "2026-12-19",
+  },
 ];
 
 export const getGuide = (slug: string) => guides.find((g) => g.slug === slug);
