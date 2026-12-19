@@ -2691,7 +2691,7 @@ export const partnerTools: Tool[] = [
  "network": "Reditus",
  "slug": "webinargeek",
  "name": "WebinarGeek",
- "category": "marketing-automation",
+ "category": "creator-digital-products",
  "tagline": "European webinar platform for live and automated webinars.",
  "description": "WebinarGeek runs live, automated and on-demand webinars in the browser with registration pages, interaction tools, branding and marketing integrations.",
  "bestFor": [
@@ -2832,7 +2832,7 @@ export const partnerTools: Tool[] = [
  "network": "Reditus",
  "slug": "authoredup",
  "name": "AuthoredUp",
- "category": "seo-social",
+ "category": "creator-digital-products",
  "tagline": "LinkedIn post editor, AI writing and content analytics.",
  "description": "AuthoredUp is a LinkedIn writing tool with a formatting editor, previews, AI writing in your voice, saved posts, content analytics and API/MCP access.",
  "bestFor": [
@@ -2862,7 +2862,7 @@ export const partnerTools: Tool[] = [
  "network": "Reditus",
  "slug": "eurekaa",
  "name": "Eurekaa",
- "category": "ai-tools",
+ "category": "creator-digital-products",
  "tagline": "Validate and build online courses, books and content ideas.",
  "description": "Eurekaa helps creators, coaches and consultants research and score topics with demand data, then outline and draft courses, books and how-to content with AI.",
  "bestFor": [
@@ -3063,7 +3063,7 @@ export const partnerTools: Tool[] = [
  "network": "Reditus",
  "slug": "ahaslides",
  "name": "AhaSlides",
- "category": "ai-tools",
+ "category": "creator-digital-products",
  "tagline": "Interactive presentations with live polls, quizzes and Q&A.",
  "description": "AhaSlides adds live polls, quizzes, word clouds, Q&A and AI slide generation to presentations, webinars, trainings and team meetings.",
  "bestFor": [
@@ -3119,7 +3119,7 @@ export const partnerTools: Tool[] = [
  "network": "Reditus",
  "slug": "audiorista",
  "name": "Audiorista",
- "category": "website-no-code",
+ "category": "creator-digital-products",
  "tagline": "No-code branded apps for audio, video and text creators.",
  "description": "Audiorista lets coaches, publishers, educators and media businesses launch their own branded iOS, Android and web apps for audio, video and text content, with subscriptions and full control of user data.",
  "bestFor": [

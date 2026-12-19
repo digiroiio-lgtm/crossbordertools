@@ -155,6 +155,16 @@ export const categorySeo: Record<string, CategorySeo> = {
       { q: "Can an AI chatbot answer customers in other languages?", a: "Yes. Multilingual AI agents such as Algomo answer in the customer's language. Check each vendor's language list before you rely on it for a market." },
     ],
   },
+  "creator-digital-products": {
+    title: "Best Tools for Creators & Digital Products",
+    h1: "Best tools for creators and digital product sellers",
+    description: "Compare Audiorista, WebinarGeek, AhaSlides, Eurekaa and AuthoredUp: branded apps, webinars, interactive sessions, course research and LinkedIn content.",
+    intro: "Creators who sell courses, memberships or content usually need a place to deliver it, a way to run live sessions and a steady content engine. Audiorista builds branded iOS, Android and web apps (Demo $29 a month; Lite $240 a month with a 30-day free trial), WebinarGeek runs live and automated webinars (Premium €59 a month billed yearly) and AhaSlides adds polls and quizzes (free for up to 50 participants). Eurekaa checks demand before you build a course (from $14 a month billed annually) and AuthoredUp helps you write on LinkedIn (from $16.63 a month billed yearly). Prices checked December 2026.",
+    faqs: [
+      { q: "How can I launch my own app for my courses or podcast?", a: "Audiorista lets you publish a branded iOS, Android and web app without code and keep control of subscriptions and user data. Real branded apps start on the Lite plan at $240 a month, with a 30-day free trial (official site, December 2026)." },
+      { q: "Is there a free tool for interactive sessions?", a: "Yes. AhaSlides has a free plan for live sessions with up to 50 participants, with polls, quizzes and Q&A. Paid plans start at $7.95 a month billed yearly." },
+    ],
+  },
   productivity: {
     title: "Best Productivity & E-signature Tools",
     h1: "Best productivity, scheduling and e-signature tools",

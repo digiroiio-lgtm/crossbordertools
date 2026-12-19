@@ -189,6 +189,19 @@ export const categoriesDe: CategoryDe[] = [
     ],
   },
   {
+    slug: "creator-digitale-produkte",
+    en: "creator-digital-products",
+    name: "Creator & digitale Produkte",
+    title: "Tools für Creator & digitale Produkte",
+    h1: "Die besten Tools für Creator und digitale Produkte",
+    description: "Audiorista, WebinarGeek, AhaSlides, Eurekaa und AuthoredUp im Vergleich: Marken-Apps, Webinare, interaktive Sessions, Kursrecherche und LinkedIn-Content.",
+    intro: "Wer Kurse, Mitgliedschaften oder Inhalte verkauft, braucht einen Ort zur Auslieferung, ein Format für Live-Sessions und eine verlässliche Content-Routine. Audiorista erstellt eigene iOS-, Android- und Web-Apps (Demo 29 $ pro Monat; Lite 240 $ pro Monat mit 30 Tagen kostenloser Testphase), WebinarGeek bietet Live- und automatisierte Webinare (Premium 59 € pro Monat bei jährlicher Abrechnung) und AhaSlides ergänzt Umfragen und Quiz (kostenlos für bis zu 50 Teilnehmende). Eurekaa prüft die Nachfrage vor dem Kursaufbau (ab 14 $ pro Monat bei jährlicher Abrechnung) und AuthoredUp hilft beim Schreiben auf LinkedIn (ab 16,63 $ pro Monat bei jährlicher Abrechnung). Preise geprüft im Dezember 2026.",
+    faqs: [
+      { q: "Wie starte ich eine eigene App für meine Kurse oder meinen Podcast?", a: "Mit Audiorista veröffentlichen Sie ohne Programmierung eine eigene iOS-, Android- und Web-App und behalten die Kontrolle über Abos und Nutzerdaten. Echte Marken-Apps beginnen im Lite-Tarif bei 240 $ pro Monat, mit 30 Tagen kostenloser Testphase (offizielle Website, Dezember 2026)." },
+      { q: "Gibt es ein kostenloses Tool für interaktive Sessions?", a: "Ja. AhaSlides hat einen kostenlosen Tarif für Live-Sessions mit bis zu 50 Teilnehmenden, mit Umfragen, Quiz und Q&A. Bezahlte Tarife starten bei 7,95 $ pro Monat bei jährlicher Abrechnung." },
+    ],
+  },
+  {
     slug: "website-no-code",
     en: "website-no-code",
     name: "Website & No-Code",

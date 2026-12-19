@@ -10,4 +10,5 @@ export const featuredByCategory: Record<string, string> = {
   "customer-support": "algomo",
   productivity: "insightful",
   "crm-sales": "woodpecker",
+  "creator-digital-products": "audiorista",
 };
