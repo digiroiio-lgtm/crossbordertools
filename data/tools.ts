@@ -131,7 +131,7 @@ export const tools: Tool[] = [
     description: "Volza provides shipment-level trade data across 200+ countries so exporters can find active importers, competitors and price benchmarks.",
     bestFor: ["Exporters looking for buyers", "Manufacturers", "Sourcing teams"],
     officialUrl: "https://www.volza.com", regions: ["GLOBAL"], businessTypes: ["manufacturing", "import-export", "wholesale"], featured: true }),
-  t({ slug: "apollo", name: "Apollo.io", category: "trade-intelligence", network: "PartnerStack", commission: { type: "RevShare", offer: "Up to 20%" },
+  t({ slug: "apollo", name: "Apollo.io", category: "lead-data", network: "PartnerStack", commission: { type: "RevShare", offer: "Up to 20%" },
     tagline: "B2B contact database and sales engagement.",
     description: "Apollo.io combines a large B2B contact database with email sequences, so you can find decision-makers and reach out at scale.",
     bestFor: ["B2B outbound sales", "Exporters contacting distributors", "Agencies"],

@@ -430,7 +430,7 @@ export const partnerTools: Tool[] = [
  {
   "slug": "woodpecker",
   "name": "Woodpecker",
-  "category": "crm-sales",
+  "category": "cold-email-deliverability",
   "network": "Reditus",
   "tagline": "Cold email and LinkedIn outreach with built-in deliverability",
   "description": "Cold email platform with free warm-up, inbox rotation, email verification and Lead Finder, plus LinkedIn steps. AI features include an AI email writer and AI interest-level detection on replies.",
@@ -463,7 +463,7 @@ export const partnerTools: Tool[] = [
  {
   "slug": "salesflow",
   "name": "Salesflow",
-  "category": "crm-sales",
+  "category": "linkedin-automation",
   "network": "Reditus",
   "tagline": "LinkedIn and email outreach automation for sales teams",
   "description": "Cloud-based LinkedIn and email outreach tool with condition-based sequences, a unified inbox and HubSpot sync, for sales teams, startups, agencies and recruiters.",
@@ -553,7 +553,7 @@ export const partnerTools: Tool[] = [
  {
   "slug": "scaledmail",
   "name": "ScaledMail",
-  "category": "crm-sales",
+  "category": "cold-email-deliverability",
   "network": "Dub",
   "tagline": "Managed mailboxes and domains for cold email",
   "description": "Managed cold email infrastructure: sets up Google Workspace, Microsoft Outlook and SMTP mailboxes with domains, SPF/DKIM/DMARC and IP rotation within 48 hours, ready for your sequencer.",
@@ -583,7 +583,7 @@ export const partnerTools: Tool[] = [
  {
   "slug": "snitcher",
   "name": "Snitcher",
-  "category": "trade-intelligence",
+  "category": "lead-data",
   "network": "Reditus",
   "tagline": "See which companies visit your website",
   "description": "B2B website visitor identification that names visiting companies, reveals contacts, runs AI account research and pushes leads to your CRM or outreach tool.",
@@ -616,7 +616,7 @@ export const partnerTools: Tool[] = [
  {
   "slug": "hunter",
   "name": "Hunter",
-  "category": "trade-intelligence",
+  "category": "lead-data",
   "network": "Other",
   "tagline": "Find and verify professional email addresses",
   "description": "Email finder and verifier with a B2B lead database, AI Assistant for building lead lists, AI Writing Assistant and cold email sequences, for teams doing outreach.",
@@ -642,7 +642,7 @@ export const partnerTools: Tool[] = [
  {
   "slug": "snov-io",
   "name": "Snov.io",
-  "category": "trade-intelligence",
+  "category": "lead-data",
   "network": "Other",
   "tagline": "B2B email finder, verifier and cold outreach in one platform",
   "description": "Snov.io finds and verifies B2B emails, then runs multichannel email and LinkedIn sequences with warm-up, a sales CRM, an AI Assistant, AI email writer and AI reply analysis.",
@@ -1060,7 +1060,7 @@ export const partnerTools: Tool[] = [
  {
   "slug": "clonable",
   "name": "Clonable",
-  "category": "website-no-code",
+  "category": "website-translation",
   "network": "Reditus",
   "tagline": "AI website translation and multi-country site cloning",
   "description": "Clonable translates your website into 142+ languages with AI and keeps language clones synced, with hreflang, translated URLs and XML product feeds. Works with WordPress, Shopify, WooCommerce, Magento.",
@@ -1099,7 +1099,7 @@ export const partnerTools: Tool[] = [
  {
   "slug": "geo-targetly",
   "name": "Geo Targetly",
-  "category": "website-no-code",
+  "category": "website-translation",
   "network": "Reditus",
   "tagline": "Geo redirects, geo content and geo blocking for any website",
   "description": "Geo Targetly redirects visitors, swaps content and prices, blocks traffic (incl. VPN/proxy) and shows region-specific cookie banners by visitor country, state or city. One script, any CMS.",
@@ -1890,7 +1890,7 @@ export const partnerTools: Tool[] = [
   "network": "Reditus",
   "slug": "insightful",
   "name": "Insightful",
-  "category": "productivity",
+  "category": "employee-monitoring",
   "tagline": "Time tracking and workforce analytics for remote teams.",
   "description": "Insightful tracks time and attendance, app, website and AI-tool use, workload and project time across office, hybrid and remote teams, with process intelligence on higher tiers.",
   "bestFor": [
@@ -1949,7 +1949,7 @@ export const partnerTools: Tool[] = [
   "network": "Reditus",
   "slug": "buzz-ai",
   "name": "Buzz.ai",
-  "category": "crm-sales",
+  "category": "linkedin-automation",
   "tagline": "AI sales outreach across LinkedIn, email and phone.",
   "description": "Buzz.ai runs multichannel outbound — LinkedIn and email sequences, calling and voicemail drops — with AI targeting, an optional managed 'AI Employee' and a built-in pipeline CRM.",
   "bestFor": [
@@ -2008,7 +2008,7 @@ export const partnerTools: Tool[] = [
   "network": "Reditus",
   "slug": "alli-ai",
   "name": "Alli AI",
-  "category": "seo-social",
+  "category": "ai-search-visibility",
   "tagline": "Automated on-page SEO and AI-search optimisation.",
   "description": "Alli AI applies technical SEO, AEO and GEO fixes across your pages automatically, serves pre-rendered HTML to AI crawlers and installs on WordPress, Shopify, Webflow and other stacks.",
   "bestFor": [
@@ -2067,7 +2067,7 @@ export const partnerTools: Tool[] = [
   "network": "Reditus",
   "slug": "warmupinbox",
   "name": "Warmup Inbox",
-  "category": "crm-sales",
+  "category": "cold-email-deliverability",
   "tagline": "Email warm-up to keep cold email out of spam.",
   "description": "Warmup Inbox warms your sending inboxes through a network of 30K+ real inboxes, monitors spam placement and reputation, and adds outreach sequences and an API.",
   "bestFor": [
@@ -2093,7 +2093,7 @@ export const partnerTools: Tool[] = [
   "network": "Reditus",
   "slug": "emaillistverify",
   "name": "EmailListVerify",
-  "category": "crm-sales",
+  "category": "cold-email-deliverability",
   "tagline": "Email verification and list cleaning to cut bounces.",
   "description": "EmailListVerify cleans email lists in bulk or via API, finds emails, monitors blacklists and tests inbox placement, verifying 100K+ emails an hour.",
   "bestFor": [
@@ -2242,7 +2242,7 @@ export const partnerTools: Tool[] = [
  "network": "Reditus",
  "slug": "mera-work",
  "name": "Mera Work",
- "category": "productivity",
+ "category": "employee-monitoring",
  "tagline": "Low-cost time tracking and employee monitoring.",
  "description": "Mera Work (formerly Mera Monitor) tracks time, app and website use, takes interval screenshots and offers live screen views and productivity reports for remote and office teams.",
  "bestFor": [
@@ -2299,7 +2299,7 @@ export const partnerTools: Tool[] = [
  "network": "Reditus",
  "slug": "salestarget",
  "name": "SalesTarget.ai",
- "category": "crm-sales",
+ "category": "cold-email-deliverability",
  "tagline": "Lead data, cold email, LinkedIn automation and CRM in one.",
  "description": "SalesTarget.ai combines a B2B lead database, unlimited-mailbox cold email with warmup, LinkedIn automation, a unified inbox and an optional CRM and dialer.",
  "bestFor": [
@@ -2414,7 +2414,7 @@ export const partnerTools: Tool[] = [
  "network": "Reditus",
  "slug": "babylovegrowth",
  "name": "BabyLoveGrowth.ai",
- "category": "seo-social",
+ "category": "ai-search-visibility",
  "tagline": "Autopilot SEO and AI-search articles with backlinks.",
  "description": "BabyLoveGrowth writes and publishes branded SEO articles to your site, builds contextual backlinks, posts on Reddit and Quora and tracks visibility on Google, ChatGPT and Perplexity.",
  "bestFor": [
@@ -2471,7 +2471,7 @@ export const partnerTools: Tool[] = [
  "network": "Reditus",
  "slug": "team-pulse",
  "name": "Team Pulse",
- "category": "productivity",
+ "category": "employee-monitoring",
  "tagline": "Projects and sales pipelines in one simple workspace.",
  "description": "Team Pulse combines drag-and-drop project boards, tasks, chat and a lightweight sales pipeline with leaderboards and AI insights.",
  "bestFor": [
@@ -2609,7 +2609,7 @@ export const partnerTools: Tool[] = [
  "network": "Reditus",
  "slug": "expandi",
  "name": "Expandi",
- "category": "crm-sales",
+ "category": "linkedin-automation",
  "tagline": "Cloud LinkedIn and email outreach automation.",
  "description": "Expandi automates LinkedIn connection requests, messages and follow-ups alongside email in multichannel sequences, running from the cloud with dedicated IPs.",
  "bestFor": [
@@ -2806,7 +2806,7 @@ export const partnerTools: Tool[] = [
  "network": "Reditus",
  "slug": "seospace",
  "name": "SEOSpace",
- "category": "seo-social",
+ "category": "ai-search-visibility",
  "tagline": "SEO plugin and AI agents for Squarespace sites.",
  "description": "SEOSpace audits Squarespace pages, tracks keywords and AI visibility, and on higher plans uses AI agents to draft titles, blog posts and review replies for approval.",
  "bestFor": [
@@ -2832,7 +2832,7 @@ export const partnerTools: Tool[] = [
  "network": "Reditus",
  "slug": "authoredup",
  "name": "AuthoredUp",
- "category": "creator-digital-products",
+ "category": "linkedin-automation",
  "tagline": "LinkedIn post editor, AI writing and content analytics.",
  "description": "AuthoredUp is a LinkedIn writing tool with a formatting editor, previews, AI writing in your voice, saved posts, content analytics and API/MCP access.",
  "bestFor": [
@@ -2974,7 +2974,7 @@ export const partnerTools: Tool[] = [
  "network": "Reditus",
  "slug": "grape-leads",
  "name": "Grape Leads",
- "category": "crm-sales",
+ "category": "lead-data",
  "tagline": "Find local businesses that have no website.",
  "description": "Grape Leads searches a map area for small businesses without a website, giving web designers and agencies a ready list of prospects.",
  "bestFor": [
@@ -3498,6 +3498,254 @@ export const partnerTools: Tool[] = [
   "UK"
  ],
  "businessTypes": "all"
+},
+{
+ "slug": "lemlist",
+ "name": "lemlist",
+ "category": "cold-email-deliverability",
+ "network": "PartnerStack",
+ "tagline": "Multichannel outbound: email, LinkedIn and calls with a built-in lead database.",
+ "description": "lemlist is an outbound sales platform combining a 650M+ lead database, email and LinkedIn automation, calling, inbox warm-up and AI agents for multichannel prospecting campaigns.",
+ "bestFor": [
+  "Sales teams running email + LinkedIn sequences",
+  "SDR teams that want built-in lead data",
+  "Teams that sync outbound with their CRM"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://www.lemlist.com",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "lastVerified": "2026-12-19",
+ "commission": {
+  "type": "RevShare",
+  "offer": "25% recurring for 12 months"
+ }
+},
+{
+ "slug": "instantly",
+ "name": "Instantly",
+ "category": "cold-email-deliverability",
+ "network": "PartnerStack",
+ "tagline": "Cold email at scale with unlimited inboxes and unlimited warm-up.",
+ "description": "Instantly is a cold email platform with unlimited email accounts and warm-up, campaign automation and a unified inbox, plus a separate credits plan for a 450M+ B2B lead database.",
+ "bestFor": [
+  "Agencies sending high cold email volume",
+  "Founders starting outbound on a budget",
+  "Teams managing many sending inboxes"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://instantly.ai",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "lastVerified": "2026-12-19",
+ "commission": {
+  "type": "RevShare",
+  "offer": "20–40% recurring (tiered)"
+ }
+},
+{
+ "slug": "smartlead",
+ "name": "Smartlead",
+ "category": "cold-email-deliverability",
+ "network": "Other",
+ "tagline": "Cold email with unlimited mailboxes, auto-rotation and agency white-label.",
+ "description": "Smartlead is a cold email platform with unlimited email accounts and warm-up, automatic mailbox rotation, verified prospect emails and agency client workspaces with white-label.",
+ "bestFor": [
+  "Lead generation agencies",
+  "High-volume cold email senders",
+  "Teams needing white-label client workspaces"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://www.smartlead.ai",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "lastVerified": "2026-12-19",
+ "commission": {
+  "type": "RevShare",
+  "offer": "15–35% recurring (tiered, Rewardful)"
+ }
+},
+{
+ "slug": "hubstaff",
+ "name": "Hubstaff",
+ "category": "employee-monitoring",
+ "network": "PartnerStack",
+ "tagline": "Time tracking, productivity monitoring and team payments in one app.",
+ "description": "Hubstaff is a time tracking app with timesheets, activity levels, screenshots, app and URL tracking, scheduling, attendance and team payments for remote and distributed teams.",
+ "bestFor": [
+  "Remote and distributed teams",
+  "Agencies billing clients by the hour",
+  "Teams paying international contractors"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://hubstaff.com",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "lastVerified": "2026-12-19",
+ "commission": {
+  "type": "RevShare",
+  "offer": "Up to 30% for 12 months"
+ }
+},
+{
+ "slug": "time-doctor",
+ "name": "Time Doctor",
+ "category": "employee-monitoring",
+ "network": "PartnerStack",
+ "tagline": "One-plan time tracking and workforce analytics with AI included.",
+ "description": "Time Doctor tracks time and activity, attendance, payroll records, screenshots and workload in a single per-user plan, with Time Doctor AI included.",
+ "bestFor": [
+  "Distributed and BPO teams",
+  "Ops leaders who want every feature without tiers",
+  "Teams that bill or pay by tracked hours"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://www.timedoctor.com",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "lastVerified": "2026-12-19",
+ "commission": {
+  "type": "RevShare",
+  "offer": "30% year 1, 15% year 2, 10% year 3"
+ }
+},
+{
+ "slug": "activtrak",
+ "name": "ActivTrak",
+ "category": "employee-monitoring",
+ "network": "Other",
+ "tagline": "Workforce analytics for productivity, utilization and AI impact.",
+ "description": "ActivTrak is a workforce analytics platform that tracks time, schedule adherence, app and website use and productivity trends, with an optional add-on that measures AI adoption.",
+ "bestFor": [
+  "Mid-size and large companies",
+  "HR and operations analytics teams",
+  "IT and compliance teams"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://www.activtrak.com",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "lastVerified": "2026-12-19"
+},
+{
+ "slug": "desktime",
+ "name": "DeskTime",
+ "category": "employee-monitoring",
+ "network": "Direct",
+ "tagline": "Automatic time tracking with productivity reports and shift scheduling.",
+ "description": "DeskTime is an automatic time tracker that records app, URL and document use, calculates productivity, and adds screenshots, shift scheduling and absence calendars on higher plans.",
+ "bestFor": [
+  "Small teams and startups",
+  "Hybrid and growing teams",
+  "Teams needing shift scheduling on a budget"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://desktime.com",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "lastVerified": "2026-12-19",
+ "commission": {
+  "type": "RevShare",
+  "offer": "30% for 9 months"
+ }
+},
+{
+ "slug": "weglot",
+ "name": "Weglot",
+ "category": "website-translation",
+ "network": "Other",
+ "tagline": "AI website translation with multilingual SEO, live in minutes",
+ "description": "Weglot translates websites with AI plus human editing, connects natively to 70+ platforms, and handles multilingual SEO with subdomains or subdirectories, visitor language redirection and translated URLs.",
+ "bestFor": [
+  "Small businesses on no-code site builders",
+  "Shopify and WooCommerce stores",
+  "Agencies managing client sites"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://www.weglot.com",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "lastVerified": "2026-12-19",
+ "commission": {
+  "type": "RevShare",
+  "offer": "20% recurring (in-house); agency hub 10–25%"
+ }
+},
+{
+ "slug": "wpml",
+ "name": "WPML",
+ "category": "website-translation",
+ "network": "Other",
+ "tagline": "The most popular WordPress multilingual plugin.",
+ "description": "WPML is a WordPress plugin for multilingual sites, with AI or human translation, a side-by-side translation editor, WooCommerce and page-builder support, and per-language SEO controls.",
+ "bestFor": [
+  "WordPress site owners",
+  "WooCommerce stores",
+  "Agencies building many WordPress sites"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://wpml.org",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "lastVerified": "2026-12-19"
+},
+{
+ "slug": "localize",
+ "name": "Localize",
+ "category": "website-translation",
+ "network": "Other",
+ "tagline": "No-code localization platform for websites and web apps.",
+ "description": "Localize installs with one JavaScript tag, detects website and web-app content automatically, and handles AI translation, human review and real-time publishing with SOC 2 Type II, HIPAA and SAML SSO.",
+ "bestFor": [
+  "B2B SaaS companies localizing web apps",
+  "Enterprises with compliance needs",
+  "Teams localizing help centers and docs"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://localizejs.com",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "lastVerified": "2026-12-19"
 }
 ];
 
@@ -4487,11 +4735,12 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
+   "countries": "verified",
    "pricing": "verified",
    "integrations": "verified",
    "checkedAt": "2026-12-17",
    "sources": [
+    "https://woodpecker.co/terms-of-service/",
     "https://woodpecker.co/pricing/",
     "https://woodpecker.co/pricing.md",
     "https://woodpecker.co/help-center/en/articles/8592253-billing-metrics",
@@ -4545,11 +4794,12 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
+   "countries": "verified",
    "pricing": "verified",
    "integrations": "verified",
    "checkedAt": "2026-12-17",
    "sources": [
+    "https://salesflow.io/salesflow-ai-terms-of-service",
     "https://salesflow.io/pricing",
     "https://salesflow.io"
    ]
@@ -7473,11 +7723,12 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
+   "countries": "verified",
    "pricing": "verified",
    "integrations": "partial",
    "checkedAt": "2026-12-18",
    "sources": [
+    "https://www.insightful.io/tos-v2",
     "https://www.insightful.io/pricing"
    ]
   }
@@ -10283,5 +10534,557 @@ export const partnerProfiles: Record<string, ToolProfile> = {
    "https://www.hoxtonmix.com/"
   ]
  }
-}
+},
+ "lemlist": {
+  "useCases": [
+   "email-outreach",
+   "email-deliverability",
+   "contact-data",
+   "social-dm"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 55,
+   "note": "Email $69/month or $55/month billed yearly (unlimited users and senders, 50,000 emails/month); Multichannel $109 or $87/user/month yearly (LinkedIn and SMS automation); Enterprise custom. 14-day free trial"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "hubspot",
+   "salesforce",
+   "pipedrive",
+   "zapier",
+   "make",
+   "clay"
+  ],
+  "benefits": [
+   "Email plan includes unlimited users and senders plus lemwarm warm-up.",
+   "Multichannel plan adds LinkedIn, SMS and calls in the same sequence.",
+   "Built-in 650M+ lead database with email and phone finder."
+  ],
+  "limitations": [
+   "Multichannel is priced per user ($109/user/month billed monthly).",
+   "WhatsApp automation and power dialers are paid add-ons.",
+   "Lead enrichment and intent signals are extra credit add-ons."
+  ],
+  "ctaLabel": "Try lemlist Free",
+  "complements": [
+   "hubspot",
+   "pipedrive",
+   "warmupinbox"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-19",
+   "sources": [
+    "https://www.lemlist.com/pricing",
+    "https://www.lemlist.com/integrations"
+   ]
+  }
+ },
+ "instantly": {
+  "useCases": [
+   "email-outreach",
+   "email-deliverability",
+   "contact-data"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 47,
+   "note": "Outreach Growth $47/month (5,000 emails, 1,000 contacts, unlimited accounts and warm-up); Hypergrowth $107/month (125,000 emails); Light Speed $358/month (500,000 emails, dedicated IPs). Lead credits sold separately from $47/month"
+  },
+  "ease": 5,
+  "scalability": 5,
+  "support": 3,
+  "integrations": [
+   "highlevel",
+   "zoho crm",
+   "zendesk",
+   "zerobounce",
+   "rb2b",
+   "bettercontact"
+  ],
+  "benefits": [
+   "Unlimited email accounts and warm-up on every Outreach plan.",
+   "Light Speed adds dedicated IP pools (SISR).",
+   "Unified inbox, A/Z testing, API and webhooks included."
+  ],
+  "limitations": [
+   "The lead database needs a separate credits subscription (from $47/month).",
+   "Growth caps at 5,000 emails and 1,000 contacts per month.",
+   "Built-in CRM and premium support start at Hypergrowth ($107/month)."
+  ],
+  "ctaLabel": "Start Instantly Free",
+  "complements": [
+   "emaillistverify",
+   "apollo",
+   "pipedrive"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-19",
+   "sources": [
+    "https://instantly.ai/terms",
+    "https://instantly.ai/pricing",
+    "https://instantly.ai/integrations"
+   ]
+  }
+ },
+ "smartlead": {
+  "useCases": [
+   "email-outreach",
+   "email-deliverability"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 39,
+   "note": "Base $39/month (6,000 sends, 2,000 contacts); Pro $94/month; Unlimited Smart $174/month; Unlimited Prime $379/month. Annual billing saves 17%. Free trial, no card; white-label $29/month per client workspace"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 3,
+  "integrations": [
+   "hubspot",
+   "salesforce",
+   "pipedrive",
+   "clay",
+   "attio",
+   "zoho crm"
+  ],
+  "benefits": [
+   "Unlimited email accounts on every plan with automatic rotation.",
+   "Agency features: client workspaces from Pro and a white-label add-on.",
+   "Monthly or annual plans and a free trial with no card."
+  ],
+  "limitations": [
+   "Base caps at 2,000 contacts and 6,000 sends per month.",
+   "Deliverability testing and dedicated servers cost extra.",
+   "White-label costs $29/month per client workspace."
+  ],
+  "ctaLabel": "Try Smartlead Free",
+  "complements": [
+   "emaillistverify",
+   "apollo",
+   "hubspot"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-19",
+   "sources": [
+    "https://www.smartlead.ai/new-terms-and-conditions",
+    "https://www.smartlead.ai/pricing",
+    "https://www.smartlead.ai/integrations"
+   ]
+  }
+ },
+ "hubstaff": {
+  "useCases": [
+   "time-tracking",
+   "project-management",
+   "payroll",
+   "scheduling"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 4.99,
+   "note": "Starter $4.99/seat/month billed annually ($7 monthly); Grow $7.50 ($9); Team $10 ($12); Enterprise $25/seat. Minimum 2 paid seats; free plan for 1 seat. 14-day free trial, no card"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "asana",
+   "jira",
+   "quickbooks",
+   "paypal",
+   "gusto",
+   "zapier"
+  ],
+  "benefits": [
+   "Built-in team payments through PayPal, Payoneer, Wise and Bitwage.",
+   "30+ native integrations, an API and Zapier.",
+   "Enterprise plan includes SSO, SCIM and SOC 2 Type II."
+  ],
+  "limitations": [
+   "Starter caps screenshots and app/URL tracking at 500 per seat per month.",
+   "Owners and managers count as paid seats.",
+   "Screenshots and app/URL monitoring need employee notice or consent and a local-law check."
+  ],
+  "ctaLabel": "Try Hubstaff Free",
+  "complements": [
+   "clickup",
+   "deel",
+   "payoneer"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-19",
+   "sources": [
+    "https://support.hubstaff.com/countries-where-hubstaff-is-not-supported/",
+    "https://hubstaff.com/hubstaff-pricing-guide",
+    "https://support.hubstaff.com/new-pricing-and-plans/",
+    "https://hubstaff.com/integrations"
+   ]
+  }
+ },
+ "time-doctor": {
+  "useCases": [
+   "time-tracking",
+   "payroll",
+   "project-management"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 12,
+   "note": "One plan: $12/user/month billed annually or $14 billed monthly. Data & Security add-on $3/user/month (15-user minimum). 14-day free trial, no card"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "asana",
+   "jira",
+   "clickup",
+   "gusto",
+   "bamboohr",
+   "salesforce"
+  ],
+  "benefits": [
+   "Every feature in one plan, no tiers to compare.",
+   "Detects mouse jigglers and auto-clickers and can blur screenshots.",
+   "60+ integrations, with live chat and email support on every account."
+  ],
+  "limitations": [
+   "No free plan; managers and admins count as billed users.",
+   "SSO, API and data history beyond 6 months need a paid add-on with a 15-user minimum.",
+   "Screen recording and screenshots need employee consent and a local-law check."
+  ],
+  "ctaLabel": "Try Time Doctor Free",
+  "complements": [
+   "clickup",
+   "deel",
+   "monday"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-19",
+   "sources": [
+    "https://www.timedoctor.com/terms-of-service",
+    "https://www.timedoctor.com/pricing",
+    "https://www.timedoctor.com/integrations"
+   ]
+  }
+ },
+ "activtrak": {
+  "useCases": [
+   "time-tracking"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 10,
+   "note": "Free for up to 3 workers; Work Activity Tracking $10/worker/month; Workforce Management $15; Productivity Optimization $17; Workflow $21, all billed annually. 14-day free trial"
+  },
+  "ease": 3,
+  "scalability": 5,
+  "support": 3,
+  "integrations": [
+   "google calendar",
+   "microsoft outlook",
+   "microsoft teams",
+   "slack",
+   "workday",
+   "power bi"
+  ],
+  "benefits": [
+   "Free plan for up to 3 workers.",
+   "Detects mouse jigglers, false activity and USB file transfers.",
+   "Calendar and HRIS sync plus BI templates for Power BI, Tableau and Looker Studio."
+  ],
+  "limitations": [
+   "Annual contracts only, no monthly billing.",
+   "Screenshots and full URLs need the Screen Details add-on.",
+   "Monitoring needs employee consent and a local-law check."
+  ],
+  "ctaLabel": "Start ActivTrak Free",
+  "complements": [
+   "clickup",
+   "deel",
+   "monday"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-19",
+   "sources": [
+    "https://www.activtrak.com/msa-agreement/",
+    "https://www.activtrak.com/pricing/",
+    "https://www.activtrak.com/product/integrations/"
+   ]
+  }
+ },
+ "desktime": {
+  "useCases": [
+   "time-tracking",
+   "scheduling"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 6.42,
+   "note": "Pro $6.42/user/month billed annually ($7 monthly); Premium $9.17/user/month billed annually; Enterprise custom for 200+ users. Excl. VAT. 14-day free trial, no card"
+  },
+  "ease": 5,
+  "scalability": 3,
+  "support": 3,
+  "integrations": [
+   "google calendar",
+   "outlook",
+   "jira",
+   "asana",
+   "trello",
+   "zapier"
+  ],
+  "benefits": [
+   "Low entry price from $6.42 per user per month billed annually.",
+   "Fully automatic tracking with idle-time detection and private time.",
+   "Premium adds screenshots, AI summaries, shift scheduling and an absence calendar."
+  ],
+  "limitations": [
+   "Screenshots, API and project-tool integrations need Premium.",
+   "Account manager and training only on Enterprise (200+ users).",
+   "Screenshots and document tracking need employee consent and a local-law check."
+  ],
+  "ctaLabel": "Try DeskTime Free",
+  "complements": [
+   "clickup",
+   "monday"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-19",
+   "sources": [
+    "https://desktime.com/pricing"
+   ]
+  }
+ },
+ "weglot": {
+  "useCases": [
+   "localization",
+   "website",
+   "ecommerce-sync"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 17,
+   "note": "Free €0 (2,000 words, 1 language); Starter €15/month; Business €29/month; Pro €79/month; Advanced €299/month; Extended €699/month, billed in EUR excl. VAT. Annual billing gives 2 months free. 14-day free trial, no card"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 3,
+  "integrations": [
+   "wordpress",
+   "shopify",
+   "webflow",
+   "wix",
+   "squarespace",
+   "woocommerce"
+  ],
+  "benefits": [
+   "Native connections to 70+ platforms, plus a JavaScript snippet for any website.",
+   "Multilingual SEO: subdomain or subdirectory URLs, language redirection and translated URLs (Pro and up).",
+   "Free plan, and every plan is free for 14 days with no card."
+  ],
+  "limitations": [
+   "Word quotas are fixed totals across all languages; translation stops past the limit unless you upgrade.",
+   "Billed in EUR, VAT not included.",
+   "Translated URLs need Pro (€79/month); translation memory needs Extended (€699/month)."
+  ],
+  "ctaLabel": "Try Weglot Free",
+  "complements": [
+   "webflow",
+   "shopify",
+   "wix"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-19",
+   "sources": [
+    "https://www.weglot.com/pricing",
+    "https://www.weglot.com/integrations"
+   ]
+  }
+ },
+ "wpml": {
+  "useCases": [
+   "localization",
+   "website",
+   "ecommerce-sync"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "note": "Yearly in EUR: Multilingual Blog €39 (1 site, no WooCommerce); Multilingual CMS €99 (3 sites, all features, 15,000 free AI words per site); Multilingual Agency €199 (unlimited sites). 30-day money-back guarantee, no free plan"
+  },
+  "ease": 3,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "wordpress",
+   "woocommerce",
+   "elementor",
+   "gutenberg",
+   "deepl",
+   "google translate"
+  ],
+  "benefits": [
+   "Translates WooCommerce fully: products, checkout and emails, with multiple currencies.",
+   "Unlimited sites on the €199/year Agency plan.",
+   "24/7 support in 14 languages and a 30-day refund guarantee."
+  ],
+  "limitations": [
+   "WordPress only.",
+   "The €39 Blog plan has no WooCommerce, page-builder or string translation.",
+   "Yearly licence; without renewal you get no updates."
+  ],
+  "ctaLabel": "Get WPML",
+  "complements": [
+   "wix",
+   "shopify"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-19",
+   "sources": [
+    "https://wpml.org/purchase/",
+    "https://wpml.org/"
+   ]
+  }
+ },
+ "localize": {
+  "useCases": [
+   "localization",
+   "website"
+  ],
+  "companySizes": [
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "quote",
+   "note": "Custom plans; pricing starts at $25,000 per year. Professional human translation billed separately. 14-day trial of all features"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 5,
+  "integrations": [
+   "wordpress",
+   "shopify",
+   "hubspot",
+   "salesforce",
+   "github",
+   "react"
+  ],
+  "benefits": [
+   "One JavaScript tag with automatic content detection, no file workflow.",
+   "SOC 2 Type II, HIPAA, SAML SSO and GDPR compliance.",
+   "Covers websites, web apps and help docs in 115+ languages."
+  ],
+  "limitations": [
+   "Starts at $25,000 per year, too much for small sites.",
+   "No self-serve plans; you need a sales quote.",
+   "Professional human translation costs extra."
+  ],
+  "ctaLabel": "Request a Localize Demo",
+  "complements": [
+   "webflow",
+   "hubspot"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-19",
+   "sources": [
+    "https://localizejs.com/pricing",
+    "https://localizejs.com/integrations"
+   ]
+  }
+ }
 };

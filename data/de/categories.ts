@@ -112,13 +112,27 @@ export const categoriesDe: CategoryDe[] = [
     name: "Export- & Handelsdaten",
     title: "Exportdaten & Käufersuche: die besten Tools",
     h1: "Die besten Tools für Import-Export-Daten und Käufersuche",
-    description: "Importeure und B2B-Käufer im Ausland finden: Volza, Apollo.io, Hunter, Snov.io und Snitcher im Vergleich – Sendungsdaten, Kontakte und geprüfte Preise.",
+    description: "Importeure und B2B-Käufer im Ausland finden: Sendungsdaten von Volza, Marktanalysen von Similarweb und Entscheider-Kontakte mit Apollo.io, Hunter oder Snov.io.",
     intro: "Exporteure finden Käufer auf zwei Wegen. Sendungsdaten zeigen, welche Unternehmen Ihr Produkt tatsächlich importieren, und Kontakttools finden die Entscheider, denen Sie schreiben können. Volza deckt mehr als 200 Länder ab, mit einem kostenlosen Tarif und bezahlten Tarifen ab 1.500 $ pro Jahr. Apollo.io, Hunter (50 Credits pro Monat) und Snov.io haben kostenlose Tarife zum Finden von E-Mail-Adressen; Snitcher zeigt, welche Unternehmen Ihre Website besuchen (geprüft im Dezember 2026).",
     faqs: [
       { q: "Wie finde ich Importeure für mein Produkt?", a: "Durchsuchen Sie Import-Export-Sendungsdaten nach Produkt oder HS-Code, um zu sehen, welche Unternehmen es importieren und von wem. Finden Sie dann deren Entscheider und nehmen Sie Kontakt auf. Volza deckt beide Schritte ab, Apollo.io ergänzt E-Mail-Sequenzen." },
       { q: "Sind Exportdaten kostenlos?", a: "Der kostenlose Tarif von Volza zeigt vollständige Daten bis Dezember 2025 und enthält 10 Kontakte (Dezember 2026). Aktuelle Daten, Downloads und mehr Kontakte erfordern einen bezahlten Tarif." },
       { q: "Wie finde ich die E-Mail-Adresse eines Unternehmens?", a: "E-Mail-Finder wie Hunter und Snov.io suchen und verifizieren Adressen anhand der Domain eines Unternehmens. Der kostenlose Tarif von Hunter enthält 50 Credits pro Monat; bezahlte Tarife starten bei 34 $ pro Monat bei jährlicher Abrechnung." },
       { q: "Kann ich sehen, welche Unternehmen meine Website besuchen?", a: "Ja. Tools zur Besuchererkennung wie Snitcher ordnen Website-Traffic Unternehmen zu, sodass Sie bei interessierten Unternehmen nachfassen können. Snitcher startet bei 49 $ pro Monat bei jährlicher Abrechnung, mit 14 Tagen kostenloser Testphase." },
+    ],
+  },
+  {
+    slug: "lead-daten",
+    en: "lead-data",
+    name: "Lead-Daten & Anreicherung",
+    title: "B2B-Lead-Daten & Anreicherung: Top-Tools",
+    h1: "Die besten Tools für B2B-Lead-Daten und Anreicherung",
+    description: "Apollo.io, Hunter, Snov.io, Snitcher und Grape Leads im Vergleich: Entscheider finden, B2B-E-Mails prüfen und Firmen auf Ihrer Website erkennen.",
+    intro: "Lead-Daten-Tools finden die Entscheider in einem Unternehmen und prüfen deren E-Mail-Adressen, bevor Sie Kontakt aufnehmen. Apollo.io, Hunter und Snov.io haben kostenlose Tarife; bezahlte Tarife beginnen bei 34 $ pro Monat bei Hunter, 36,75 $ bei Snov.io und 49 $ pro Nutzer bei Apollo.io (jeweils bei jährlicher Abrechnung). Snitcher zeigt, welche Unternehmen Ihre Website besuchen, ab 49 $ pro Monat bei jährlicher Abrechnung, und Grape Leads findet lokale Unternehmen ohne Website (geprüft im Dezember 2026).",
+    faqs: [
+      { q: "Welche B2B-Lead-Daten-Tools haben einen kostenlosen Tarif?", a: "Apollo.io, Hunter und Snov.io. Der kostenlose Tarif von Hunter enthält 50 Credits pro Monat, der kostenlose Testtarif von Snov.io 50 Credits und 100 Empfänger (offizielle Websites, Dezember 2026)." },
+      { q: "Was ist der Unterschied zwischen E-Mail-Finder und Lead-Datenbank?", a: "Ein E-Mail-Finder wie Hunter sucht und prüft geschäftliche E-Mail-Adressen bei Unternehmen, die Sie bereits kennen. In einer Lead-Datenbank wie Apollo.io suchen Sie Personen nach Position, Branche und Unternehmensgröße und kontaktieren sie anschließend." },
+      { q: "Kann ich sehen, welche Unternehmen meine Website besuchen?", a: "Ja. Snitcher ordnet Website-Besuche Unternehmen zu, sodass Sie bei Interessenten nachfassen können. Snitcher startet bei 49 $ pro Monat bei jährlicher Abrechnung, mit 14 Tagen kostenloser Testphase ohne Karte." },
     ],
   },
   {
@@ -133,6 +147,34 @@ export const categoriesDe: CategoryDe[] = [
       { q: "Gibt es ein kostenloses CRM?", a: "Ja. Das kostenlose CRM von HubSpot deckt bis zu 2 Nutzer mit Kontakten, Deals und E-Mail-Tracking ab (hubspot.com, Dezember 2026). Das kostenpflichtige Sales Hub Starter kostet 20 $ pro Platz und Monat bei monatlicher Abrechnung." },
       { q: "Was ist das beste CRM für ein kleines Unternehmen?", a: "Eines, das Ihr Team tatsächlich nutzt. Für kleine B2B-Teams ist eine visuelle Pipeline mit automatischen Follow-up-Erinnerungen wie bei Pipedrive der übliche Einstieg. Wählen Sie Close, wenn Sie überwiegend per Telefon verkaufen." },
       { q: "Welches CRM eignet sich am besten für Exporteure?", a: "Eines, das Händler-Deals und Angebote durch die einzelnen Phasen verfolgt und Ihre E-Mails synchronisiert. Ein CRM findet keine neuen Käufer von selbst; kombinieren Sie es daher mit Apollo.io oder Volza." },
+    ],
+  },
+  {
+    slug: "cold-email-zustellbarkeit",
+    en: "cold-email-deliverability",
+    name: "Cold E-Mail & Zustellbarkeit",
+    title: "Cold-E-Mail-Zustellbarkeit: die besten Tools",
+    h1: "Die besten Tools für die Zustellbarkeit von Cold E-Mails",
+    description: "Instantly, Smartlead, lemlist, Woodpecker und Warmup Inbox im Vergleich: Cold E-Mails skalieren, Postfächer aufwärmen und Listen prüfen. Geprüfte Preise.",
+    intro: "Cold E-Mails wirken nur, wenn sie im Posteingang landen. Sie brauchen ein Versandtool, Postfach-Warm-up und eine saubere Liste. Smartlead startet bei 39 $ pro Monat, Woodpecker bei 39 $ pro Monat bei monatlicher Abrechnung, Instantly bei 47 $ pro Monat und lemlist bei 55 $ pro Monat bei jährlicher Abrechnung; Instantly und Smartlead enthalten unbegrenzt viele E-Mail-Konten und Warm-up. Warmup Inbox hat einen kostenlosen Tarif, Abos von EmailListVerify beginnen bei 24 € pro Monat und ScaledMail richtet Google-Workspace-Postfächer ab 3,50 $ pro Postfach und Monat ein (geprüft im Dezember 2026).",
+    faqs: [
+      { q: "Was ist E-Mail-Zustellbarkeit?", a: "Der Anteil Ihrer E-Mails, der im Posteingang statt im Spam landet. Sie hängt von der Einrichtung von Domain und Postfach (SPF, DKIM und DMARC), Ihrem Versandvolumen, der Qualität Ihrer Liste und den Reaktionen der Empfänger ab." },
+      { q: "Brauche ich E-Mail-Warm-up für Cold E-Mails?", a: "Neue Postfächer sollten ihre Versandreputation schrittweise aufbauen. Instantly, Smartlead und lemlist enthalten Warm-up; Warmup Inbox bietet es separat an, vom kostenlosen Tarif (15 E-Mails pro Woche) bis 15 $ pro Postfach und Monat im Basic-Tarif." },
+      { q: "Welches Cold-E-Mail-Tool ist am günstigsten?", a: "Der Base-Tarif von Smartlead kostet 39 $ pro Monat für 6.000 Sendungen, Woodpecker startet bei 39 $ pro Monat für 5.000 E-Mails bei monatlicher Abrechnung. Der Growth-Tarif von Instantly kostet 47 $ pro Monat mit unbegrenzt vielen E-Mail-Konten und Warm-up (offizielle Websites, Dezember 2026)." },
+    ],
+  },
+  {
+    slug: "linkedin-automatisierung",
+    en: "linkedin-automation",
+    name: "LinkedIn-Automatisierung & Social Selling",
+    title: "LinkedIn-Automatisierung: die besten Tools",
+    h1: "Die besten Tools für LinkedIn-Automatisierung und Social Selling",
+    description: "Expandi, Salesflow, Buzz.ai, Taplio und AuthoredUp im Vergleich: LinkedIn-Outreach automatisieren und Beiträge schreiben, die B2B-Leads bringen.",
+    intro: "LinkedIn-Tools erfüllen eine von zwei Aufgaben. Outreach-Tools versenden Kontaktanfragen und Nachrichtensequenzen für Sie: Expandi startet bei 79 $ pro Monat und LinkedIn-Konto bei jährlicher Abrechnung, Buzz.ai bei 59 $ pro Lizenz und Monat bei jährlicher Abrechnung und Salesflow bei 99 $ pro Lizenz und Monat. Content-Tools helfen beim Schreiben von Beiträgen, die Leads bringen: AuthoredUp startet bei 16,63 $ pro Monat bei jährlicher Abrechnung, und Taplio bietet 7 Tage kostenlose Testphase (geprüft im Dezember 2026).",
+    faqs: [
+      { q: "Ist LinkedIn-Automatisierung sicher für mein Konto?", a: "LinkedIn begrenzt, wie viele Einladungen und Nachrichten Sie senden können, und schränkt Automatisierung in seiner Nutzervereinbarung ein; ein Restrisiko bleibt also immer. Halten Sie das Tagesvolumen niedrig, personalisieren Sie Ihre Nachrichten und hören Sie auf, wenn LinkedIn eine Warnung anzeigt." },
+      { q: "Welche Tools für LinkedIn-Automatisierung haben eine kostenlose Testphase?", a: "Expandi und Salesflow bieten 7 Tage kostenlose Testphase, Salesflow ohne Karte. Buzz.ai können Sie kostenlos starten (offizielle Websites, Dezember 2026)." },
+      { q: "Brauche ich ein Outreach-Tool oder ein Content-Tool?", a: "Nutzen Sie ein Outreach-Tool wie Expandi oder Salesflow, um Gespräche mit Personen Ihrer Wahl zu beginnen. Nutzen Sie ein Content-Tool wie AuthoredUp oder Taplio, wenn Käufer über Ihre Beiträge zu Ihnen kommen sollen. Viele Gründer nutzen je eines." },
     ],
   },
   {
@@ -191,6 +233,20 @@ export const categoriesDe: CategoryDe[] = [
     ],
   },
   {
+    slug: "ki-sichtbarkeit",
+    en: "ai-search-visibility",
+    name: "KI-Sichtbarkeit (GEO & AEO)",
+    title: "KI-Sichtbarkeit (GEO & AEO): die besten Tools",
+    h1: "Die besten Tools für Sichtbarkeit in der KI-Suche (GEO und AEO)",
+    description: "Alli AI, BabyLoveGrowth und SEOSpace im Vergleich: von ChatGPT, Perplexity und Googles KI-Antworten gefunden und zitiert werden, KI-Sichtbarkeit messen.",
+    intro: "GEO (Generative Engine Optimisation) und AEO (Answer Engine Optimisation) helfen KI-Assistenten, Ihre Website zu finden, zu verstehen und zu zitieren. Alli AI setzt technische SEO-, AEO- und GEO-Korrekturen automatisch um und liefert KI-Crawlern vorgerenderte Seiten aus, mit 10 Tagen kostenloser Testphase. BabyLoveGrowth schreibt und veröffentlicht Artikel und misst die Sichtbarkeit in Google, ChatGPT und Perplexity, ab 59 $ pro Monat. SEOSpace misst die KI-Sichtbarkeit von Squarespace-Websites ab 19 $ pro Website und Monat (geprüft im Dezember 2026).",
+    faqs: [
+      { q: "Was ist der Unterschied zwischen SEO, GEO und AEO?", a: "SEO hilft Ihnen, in klassischen Suchergebnissen zu ranken. GEO und AEO helfen KI-Tools wie ChatGPT, Perplexity und Googles KI-Antworten, Ihre Inhalte aufzugreifen und zu zitieren. Die Grundlagen überschneiden sich: klare Antworten, gut strukturierte Seiten und Seiten, die Crawler lesen können." },
+      { q: "Kann ich messen, ob ChatGPT meine Marke erwähnt?", a: "Ja. BabyLoveGrowth misst die Sichtbarkeit in Google, ChatGPT und Perplexity, SEOSpace die KI-Sichtbarkeit von Squarespace-Websites." },
+      { q: "Was kosten Tools für KI-Sichtbarkeit?", a: "SEOSpace startet bei 19 $ pro Website und Monat, BabyLoveGrowth bei 59 $ pro Monat für 30 Artikel. Alli AI bietet 10 Tage kostenlose Testphase; die Tarifpreise waren bei unserer Prüfung nicht auf der Preisseite angegeben (offizielle Websites, Dezember 2026)." },
+    ],
+  },
+  {
     slug: "ki-tools",
     en: "ai-tools",
     name: "KI-Tools für Unternehmen",
@@ -209,7 +265,7 @@ export const categoriesDe: CategoryDe[] = [
     name: "Creator & digitale Produkte",
     title: "Tools für Creator & digitale Produkte",
     h1: "Die besten Tools für Creator und digitale Produkte",
-    description: "Audiorista, WebinarGeek, AhaSlides, Eurekaa und AuthoredUp im Vergleich: Marken-Apps, Webinare, interaktive Sessions, Kursrecherche und LinkedIn-Content.",
+    description: "Audiorista, WebinarGeek, AhaSlides und Eurekaa im Vergleich: Marken-Apps, Webinare, interaktive Sessions und Kursrecherche für Creator und digitale Produkte.",
     intro: "Wer Kurse, Mitgliedschaften oder Inhalte verkauft, braucht einen Ort zur Auslieferung, ein Format für Live-Sessions und eine verlässliche Content-Routine. Audiorista erstellt eigene iOS-, Android- und Web-Apps (Demo 29 $ pro Monat; Lite 240 $ pro Monat mit 30 Tagen kostenloser Testphase), WebinarGeek bietet Live- und automatisierte Webinare (Premium 59 € pro Monat bei jährlicher Abrechnung) und AhaSlides ergänzt Umfragen und Quiz (kostenlos für bis zu 50 Teilnehmende). Eurekaa prüft die Nachfrage vor dem Kursaufbau (ab 14 $ pro Monat bei jährlicher Abrechnung) und AuthoredUp hilft beim Schreiben auf LinkedIn (ab 16,63 $ pro Monat bei jährlicher Abrechnung). Preise geprüft im Dezember 2026.",
     faqs: [
       { q: "Wie starte ich eine eigene App für meine Kurse oder meinen Podcast?", a: "Mit Audiorista veröffentlichen Sie ohne Programmierung eine eigene iOS-, Android- und Web-App und behalten die Kontrolle über Abos und Nutzerdaten. Echte Marken-Apps beginnen im Lite-Tarif bei 240 $ pro Monat, mit 30 Tagen kostenloser Testphase (offizielle Website, Dezember 2026)." },
@@ -241,6 +297,20 @@ export const categoriesDe: CategoryDe[] = [
     faqs: [
       { q: "Was ist der günstigste Weg, eine Firmenwebsite zu hosten?", a: "Shared Hosting. Namecheap Stellar startet bei 2,11 $ pro Monat bei jährlicher Abrechnung und Hostinger Premium bei 2,99 $ pro Monat bei 48 Monaten Laufzeit. Prüfen Sie die Verlängerungspreise: Hostinger verlängert zu 10,99 $ pro Monat (offizielle Websites, Dezember 2026)." },
       { q: "Wann sollte ich zu Managed Hosting wechseln?", a: "Wenn Ihre Website Umsatz bringt oder stetigen Traffic hat. Mit Cloudways skalieren Sie Server stündlich ab 14 $ pro Monat, und Kinsta übernimmt WordPress für Sie mit Support 24/7." },
+    ],
+  },
+  {
+    slug: "website-uebersetzung",
+    en: "website-translation",
+    name: "Website-Übersetzung & Lokalisierung",
+    title: "Website-Lokalisierung: Software im Vergleich",
+    h1: "Software zur Website-Lokalisierung für internationales Wachstum",
+    description: "Weglot, WPML, Clonable, Localize und Geo Targetly im Vergleich: Website übersetzen, mehrsprachiges SEO umsetzen und jedem Land die richtige Version zeigen.",
+    intro: "Um in einem neuen Land zu verkaufen, braucht Ihre Website die Landessprache, und Suchmaschinen müssen jede Version finden. Weglot funktioniert auf über 70 Plattformen, mit kostenlosem Tarif und bezahlten Tarifen ab 15 € pro Monat; WPML ist die WordPress-Lösung ab 39 € pro Jahr; Clonable hat einen kostenlosen Tarif und bezahlte Tarife ab 49 € pro Monat. Localize passt zu größeren SaaS-Unternehmen, ab 25.000 $ pro Jahr. Geo Targetly zeigt jedem Besucher die passende Länderversion, ab 9 $ pro Monat bei jährlicher Abrechnung (geprüft im Dezember 2026).",
+    faqs: [
+      { q: "Wie übersetze ich meine Website am günstigsten?", a: "Weglot und Clonable haben beide kostenlose Tarife: Weglot deckt 2.000 Wörter in 1 Sprache ab, Clonable 20 übersetzte Seiten. Unter WordPress startet WPML bei 39 € pro Jahr (offizielle Websites, Dezember 2026)." },
+      { q: "Welches Übersetzungstool ist am besten für WordPress und WooCommerce?", a: "WPML läuft direkt in WordPress und übersetzt WooCommerce-Produkte, Checkout und E-Mails; der Tarif Multilingual CMS kostet 99 € pro Jahr für 3 Websites. Weglot verbindet sich ebenfalls mit WordPress und WooCommerce und ist schneller eingerichtet, rechnet aber nach Wortkontingent ab." },
+      { q: "Helfen übersetzte Seiten beim internationalen SEO?", a: "Ja, wenn Suchmaschinen jede Sprachversion finden. Weglot und Clonable legen eigene Sprach-URLs an, Clonable ergänzt hreflang-Tags und WPML bietet SEO-Einstellungen für jede Sprache." },
     ],
   },
   {
@@ -280,6 +350,20 @@ export const categoriesDe: CategoryDe[] = [
     faqs: [
       { q: "Was ist das günstigste E-Signatur-Tool?", a: "Signeasy Personal startet bei 7 $ pro Monat bei jährlicher Abrechnung (zeitlich begrenzter Rabatt; Listenpreis 10 $), signNow Business bei 8 $ pro Monat bei jährlicher Abrechnung mit unbegrenzten Nutzern und 100 Einladungen pro Jahr (offizielle Websites, Dezember 2026)." },
       { q: "Gibt es ein kostenloses Tool zur Terminplanung?", a: "Ja. Cal.com ist für Einzelpersonen kostenlos, mit unbegrenzten Buchungslinks und Kalendern. Team-Funktionen starten bei 12 $ pro Nutzer und Monat bei jährlicher Abrechnung." },
+    ],
+  },
+  {
+    slug: "mitarbeiter-monitoring",
+    en: "employee-monitoring",
+    name: "Mitarbeiter-Monitoring & Workforce Analytics",
+    title: "Mitarbeiter-Monitoring & Workforce Analytics",
+    h1: "Die besten Tools für Mitarbeiter-Monitoring und Workforce Analytics",
+    description: "Insightful, Hubstaff, Time Doctor, ActivTrak, DeskTime und Mera Work im Vergleich: Zeiterfassung, Aktivitätsdaten und Auslastungsanalysen für Remote-Teams.",
+    intro: "Tools für Mitarbeiter-Monitoring erfassen Zeit und Aktivität, damit Sie Arbeitslast, Kapazität und Zeitverwendung in Remote- oder Hybrid-Teams sehen. ActivTrak ist für bis zu 3 Mitarbeiter kostenlos; bezahlte Tarife beginnen bei 3 $ pro Nutzer und Monat bei Mera Work, 4,99 $ pro Lizenz bei Hubstaff, 6,42 $ pro Nutzer bei DeskTime, 8 $ pro Lizenz bei Insightful, 10 $ pro Mitarbeiter bei ActivTrak und 12 $ pro Nutzer bei Time Doctor (jeweils bei jährlicher Abrechnung). Sagen Sie Ihrem Team immer, was erfasst wird, und prüfen Sie vorher das lokale Recht (geprüft im Dezember 2026).",
+    faqs: [
+      { q: "Ist Mitarbeiter-Monitoring legal?", a: "Das hängt vom Land ab. In vielen Ländern, auch in der EU und im UK, müssen Sie Mitarbeitern sagen, was Sie erfassen und warum, und Funktionen wie Screenshots erfordern besondere Sorgfalt. Prüfen Sie lokales Recht und Ihre Arbeitsverträge, bevor Sie ein Tool einführen." },
+      { q: "Welches Tool für Mitarbeiter-Monitoring hat einen kostenlosen Tarif?", a: "ActivTrak ist für bis zu 3 Mitarbeiter kostenlos, Hubstaff hat einen kostenlosen Tarif für 1 Lizenz und Team Pulse einen kostenlosen Tarif für 2 Projekte. Die meisten anderen bieten 14 Tage kostenlose Testphase ohne Karte (offizielle Websites, Dezember 2026)." },
+      { q: "Zeiterfassung oder Workforce Analytics: was brauche ich?", a: "Zeiterfassung (Hubstaff, DeskTime, Time Doctor) zeichnet Stunden für Abrechnung, Lohn und Projekte auf. Workforce Analytics (ActivTrak, Insightful) betrachtet Muster im ganzen Team, etwa Arbeitslast, Fokuszeit und Kapazität." },
     ],
   },
   {

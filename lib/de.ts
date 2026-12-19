@@ -18,6 +18,7 @@ export const CATEGORY_DE: Record<string, string> = {
   "trade-intelligence": "Export- & Handelsdaten", "crm-sales": "CRM & Vertrieb", ecommerce: "E-Commerce", "marketing-automation": "Marketing-Automatisierung",
   "seo-social": "SEO & Social Media", "ai-tools": "KI-Tools für Unternehmen", "website-no-code": "Website & No-Code", "customer-support": "Kundenservice",
   productivity: "Produktivität", "security-compliance": "Sicherheit & Compliance", "business-travel": "Geschäftsreisen", "creator-digital-products": "Creator & digitale Produkte", "domains-hosting": "Domains & Hosting", "marketplace-seller-tools": "Amazon- & Marktplatz-Tools", "business-phone": "Business-Telefonie & virtuelle Nummern",
+  "lead-data": "Lead-Daten & Anreicherung", "cold-email-deliverability": "Cold E-Mail & Zustellbarkeit", "linkedin-automation": "LinkedIn-Automatisierung & Social Selling", "ai-search-visibility": "KI-Sichtbarkeit (GEO & AEO)", "website-translation": "Website-Übersetzung & Lokalisierung", "employee-monitoring": "Mitarbeiter-Monitoring & Workforce Analytics",
 };
 
 /** German date, e.g. "19. Dezember 2026". */

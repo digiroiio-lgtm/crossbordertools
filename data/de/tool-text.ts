@@ -3510,5 +3510,205 @@ export const toolTextDe: Record<string, ToolTextDe> = {
    "Postweiterleitung kann extra kosten."
   ],
   "ctaLabel": "Hoxton-Mix-Tarife ansehen"
+ },
+ "lemlist": {
+  "tagline": "Multichannel-Outbound: E-Mail, LinkedIn und Anrufe mit integrierter Lead-Datenbank.",
+  "bestFor": [
+   "Vertriebsteams mit E-Mail- und LinkedIn-Sequenzen",
+   "SDR-Teams, die integrierte Lead-Daten möchten",
+   "Teams, die Outbound mit ihrem CRM synchronisieren"
+  ],
+  "benefits": [
+   "Der Email-Tarif enthält unbegrenzt viele Nutzer und Absender plus lemwarm-Warm-up.",
+   "Der Multichannel-Tarif ergänzt LinkedIn, SMS und Anrufe in derselben Sequenz.",
+   "Integrierte Lead-Datenbank mit über 650 Mio. Kontakten sowie E-Mail- und Telefonnummernsuche."
+  ],
+  "limitations": [
+   "Multichannel wird pro Nutzer berechnet (109 $/Nutzer/Monat bei monatlicher Abrechnung).",
+   "WhatsApp-Automatisierung und Power-Dialer sind kostenpflichtige Add-ons.",
+   "Lead-Anreicherung und Kaufsignale sind zusätzliche Credit-Add-ons."
+  ],
+  "ctaLabel": "lemlist kostenlos testen",
+  "price": "Email 69 $/Monat oder 55 $/Monat bei jährlicher Abrechnung (unbegrenzt Nutzer und Absender, 50.000 E-Mails/Monat); Multichannel 109 $ oder 87 $/Nutzer/Monat jährlich (LinkedIn- und SMS-Automatisierung); Enterprise individuell. 14 Tage kostenlos testen"
+ },
+ "instantly": {
+  "tagline": "Cold E-Mail im großen Stil mit unbegrenzt vielen Postfächern und Warm-up.",
+  "bestFor": [
+   "Agenturen mit hohem Cold-E-Mail-Volumen",
+   "Gründer, die mit kleinem Budget Outbound starten",
+   "Teams, die viele Absender-Postfächer verwalten"
+  ],
+  "benefits": [
+   "Unbegrenzt viele E-Mail-Konten und Warm-up in jedem Outreach-Tarif.",
+   "Light Speed ergänzt dedizierte IP-Pools (SISR).",
+   "Gemeinsamer Posteingang, A/Z-Tests, API und Webhooks inklusive."
+  ],
+  "limitations": [
+   "Die Lead-Datenbank erfordert ein separates Credits-Abo (ab 47 $/Monat).",
+   "Growth ist auf 5.000 E-Mails und 1.000 Kontakte pro Monat begrenzt.",
+   "Integriertes CRM und Premium-Support erst ab Hypergrowth (107 $/Monat)."
+  ],
+  "ctaLabel": "Instantly kostenlos starten",
+  "price": "Outreach Growth 47 $/Monat (5.000 E-Mails, 1.000 Kontakte, unbegrenzt Konten und Warm-up); Hypergrowth 107 $/Monat (125.000 E-Mails); Light Speed 358 $/Monat (500.000 E-Mails, dedizierte IPs). Lead-Credits separat ab 47 $/Monat"
+ },
+ "smartlead": {
+  "tagline": "Cold E-Mail mit unbegrenzten Postfächern, Auto-Rotation und White-Label für Agenturen.",
+  "bestFor": [
+   "Lead-Generierungs-Agenturen",
+   "Versender mit hohem Cold-E-Mail-Volumen",
+   "Teams, die White-Label-Kundenbereiche brauchen"
+  ],
+  "benefits": [
+   "Unbegrenzt viele E-Mail-Konten in jedem Tarif mit automatischer Rotation.",
+   "Agentur-Funktionen: Kundenbereiche ab Pro und ein White-Label-Add-on.",
+   "Monatliche oder jährliche Tarife und kostenlose Testphase ohne Karte."
+  ],
+  "limitations": [
+   "Base ist auf 2.000 Kontakte und 6.000 Sendungen pro Monat begrenzt.",
+   "Zustellbarkeitstests und dedizierte Server kosten extra.",
+   "White-Label kostet 29 $/Monat pro Kundenbereich."
+  ],
+  "ctaLabel": "Smartlead kostenlos testen",
+  "price": "Base 39 $/Monat (6.000 Sendungen, 2.000 Kontakte); Pro 94 $/Monat; Unlimited Smart 174 $/Monat; Unlimited Prime 379 $/Monat. Jährliche Abrechnung spart 17 %. Kostenlose Testphase ohne Karte; White-Label 29 $/Monat pro Kundenbereich"
+ },
+ "hubstaff": {
+  "tagline": "Zeiterfassung, Produktivitäts-Monitoring und Team-Zahlungen in einer App.",
+  "bestFor": [
+   "Remote- und verteilte Teams",
+   "Agenturen, die Kunden stundenweise abrechnen",
+   "Teams, die internationale Contractors bezahlen"
+  ],
+  "benefits": [
+   "Integrierte Team-Zahlungen über PayPal, Payoneer, Wise und Bitwage.",
+   "Über 30 native Integrationen, eine API und Zapier.",
+   "Der Enterprise-Tarif enthält SSO, SCIM und SOC 2 Type II."
+  ],
+  "limitations": [
+   "Starter begrenzt Screenshots und App-/URL-Erfassung auf 500 pro Lizenz und Monat.",
+   "Inhaber und Manager zählen als bezahlte Lizenzen.",
+   "Screenshots und App-/URL-Monitoring erfordern Information oder Einwilligung der Mitarbeiter und eine Prüfung des lokalen Rechts."
+  ],
+  "ctaLabel": "Hubstaff kostenlos testen",
+  "price": "Starter 4,99 $/Lizenz/Monat bei jährlicher Abrechnung (7 $ monatlich); Grow 7,50 $ (9 $); Team 10 $ (12 $); Enterprise 25 $/Lizenz. Mindestens 2 bezahlte Lizenzen; kostenloser Tarif für 1 Lizenz. 14 Tage kostenlos testen, ohne Karte"
+ },
+ "time-doctor": {
+  "tagline": "Zeiterfassung und Workforce-Analysen in einem Tarif, KI inklusive.",
+  "bestFor": [
+   "Verteilte Teams und BPO-Teams",
+   "Operations-Verantwortliche, die alle Funktionen ohne Stufen möchten",
+   "Teams, die nach erfassten Stunden abrechnen oder bezahlen"
+  ],
+  "benefits": [
+   "Alle Funktionen in einem Tarif, keine Stufen zum Vergleichen.",
+   "Erkennt Mouse-Jiggler und Auto-Clicker und kann Screenshots verpixeln.",
+   "Über 60 Integrationen, mit Live-Chat- und E-Mail-Support für jedes Konto."
+  ],
+  "limitations": [
+   "Kein kostenloser Tarif; Manager und Admins zählen als abgerechnete Nutzer.",
+   "SSO, API und Datenhistorie über 6 Monate hinaus erfordern ein kostenpflichtiges Add-on mit mindestens 15 Nutzern.",
+   "Bildschirmaufnahmen und Screenshots erfordern die Einwilligung der Mitarbeiter und eine Prüfung des lokalen Rechts."
+  ],
+  "ctaLabel": "Time Doctor kostenlos testen",
+  "price": "Ein Tarif: 12 $/Nutzer/Monat bei jährlicher Abrechnung oder 14 $ monatlich. Add-on Data & Security 3 $/Nutzer/Monat (mindestens 15 Nutzer). 14 Tage kostenlos testen, ohne Karte"
+ },
+ "activtrak": {
+  "tagline": "Workforce-Analysen für Produktivität, Auslastung und KI-Wirkung.",
+  "bestFor": [
+   "Mittlere und große Unternehmen",
+   "HR- und Operations-Analyseteams",
+   "IT- und Compliance-Teams"
+  ],
+  "benefits": [
+   "Kostenloser Tarif für bis zu 3 Mitarbeiter.",
+   "Erkennt Mouse-Jiggler, vorgetäuschte Aktivität und Dateiübertragungen per USB.",
+   "Kalender- und HRIS-Synchronisierung plus BI-Vorlagen für Power BI, Tableau und Looker Studio."
+  ],
+  "limitations": [
+   "Nur Jahresverträge, keine monatliche Abrechnung.",
+   "Screenshots und vollständige URLs erfordern das Add-on Screen Details.",
+   "Monitoring erfordert die Einwilligung der Mitarbeiter und eine Prüfung des lokalen Rechts."
+  ],
+  "ctaLabel": "ActivTrak kostenlos starten",
+  "price": "Kostenlos für bis zu 3 Mitarbeiter; Work Activity Tracking 10 $/Mitarbeiter/Monat; Workforce Management 15 $; Productivity Optimization 17 $; Workflow 21 $, jeweils jährliche Abrechnung. 14 Tage kostenlos testen"
+ },
+ "desktime": {
+  "tagline": "Automatische Zeiterfassung mit Produktivitätsberichten und Schichtplanung.",
+  "bestFor": [
+   "Kleine Teams und Startups",
+   "Hybride und wachsende Teams",
+   "Teams, die günstig Schichten planen möchten"
+  ],
+  "benefits": [
+   "Niedriger Einstiegspreis ab 6,42 $ pro Nutzer und Monat bei jährlicher Abrechnung.",
+   "Vollautomatische Erfassung mit Leerlauferkennung und privater Zeit.",
+   "Premium ergänzt Screenshots, KI-Zusammenfassungen, Schichtplanung und einen Abwesenheitskalender."
+  ],
+  "limitations": [
+   "Screenshots, API und Integrationen mit Projekttools erfordern Premium.",
+   "Account Manager und Schulungen nur bei Enterprise (ab 200 Nutzern).",
+   "Screenshots und Dokumenterfassung erfordern die Einwilligung der Mitarbeiter und eine Prüfung des lokalen Rechts."
+  ],
+  "ctaLabel": "DeskTime kostenlos testen",
+  "price": "Pro 6,42 $/Nutzer/Monat bei jährlicher Abrechnung (7 $ monatlich); Premium 9,17 $/Nutzer/Monat bei jährlicher Abrechnung; Enterprise individuell ab 200 Nutzern. Ohne MwSt. 14 Tage kostenlos testen, ohne Karte"
+ },
+ "weglot": {
+  "tagline": "KI-Website-Übersetzung mit mehrsprachigem SEO, in Minuten live.",
+  "bestFor": [
+   "Kleine Unternehmen mit No-Code-Websitebaukasten",
+   "Shopify- und WooCommerce-Shops",
+   "Agenturen, die Kundenwebsites betreuen"
+  ],
+  "benefits": [
+   "Native Anbindung an über 70 Plattformen plus JavaScript-Snippet für jede Website.",
+   "Mehrsprachiges SEO: Subdomains oder Unterverzeichnisse, Sprachweiterleitung und übersetzte URLs (ab Pro).",
+   "Kostenloser Tarif, und jeder Tarif ist 14 Tage kostenlos, ohne Karte."
+  ],
+  "limitations": [
+   "Wortkontingente gelten insgesamt über alle Sprachen; ohne Upgrade stoppt die Übersetzung beim Limit.",
+   "Abrechnung in EUR, ohne MwSt.",
+   "Übersetzte URLs erfordern Pro (79 €/Monat); Translation Memory erfordert Extended (699 €/Monat)."
+  ],
+  "ctaLabel": "Weglot kostenlos testen",
+  "price": "Free 0 € (2.000 Wörter, 1 Sprache); Starter 15 €/Monat; Business 29 €/Monat; Pro 79 €/Monat; Advanced 299 €/Monat; Extended 699 €/Monat, Abrechnung in EUR ohne MwSt. Jährliche Abrechnung: 2 Monate gratis. 14 Tage kostenlos testen, ohne Karte"
+ },
+ "wpml": {
+  "tagline": "Das meistgenutzte Mehrsprachigkeits-Plugin für WordPress.",
+  "bestFor": [
+   "Betreiber von WordPress-Websites",
+   "WooCommerce-Shops",
+   "Agenturen, die viele WordPress-Websites bauen"
+  ],
+  "benefits": [
+   "Übersetzt WooCommerce vollständig: Produkte, Checkout und E-Mails, mit mehreren Währungen.",
+   "Unbegrenzt viele Websites im Agency-Tarif für 199 €/Jahr.",
+   "Support rund um die Uhr in 14 Sprachen und 30 Tage Geld-zurück-Garantie."
+  ],
+  "limitations": [
+   "Nur für WordPress.",
+   "Der Blog-Tarif für 39 € enthält kein WooCommerce, keine Page-Builder- und keine String-Übersetzung.",
+   "Jahreslizenz; ohne Verlängerung keine Updates mehr."
+  ],
+  "ctaLabel": "WPML holen",
+  "price": "Jährlich in EUR: Multilingual Blog 39 € (1 Website, ohne WooCommerce); Multilingual CMS 99 € (3 Websites, alle Funktionen, 15.000 kostenlose KI-Wörter pro Website); Multilingual Agency 199 € (unbegrenzt Websites). 30 Tage Geld-zurück-Garantie, kein kostenloser Tarif"
+ },
+ "localize": {
+  "tagline": "No-Code-Lokalisierungsplattform für Websites und Web-Apps.",
+  "bestFor": [
+   "B2B-SaaS-Unternehmen, die Web-Apps lokalisieren",
+   "Großunternehmen mit Compliance-Anforderungen",
+   "Teams, die Hilfecenter und Dokumentation lokalisieren"
+  ],
+  "benefits": [
+   "Ein JavaScript-Tag mit automatischer Inhaltserkennung, ohne Datei-Workflow.",
+   "Compliance mit SOC 2 Type II, HIPAA, SAML-SSO und DSGVO.",
+   "Deckt Websites, Web-Apps und Hilfe-Dokumente in über 115 Sprachen ab."
+  ],
+  "limitations": [
+   "Ab 25.000 $ pro Jahr, zu teuer für kleine Websites.",
+   "Keine Self-Service-Tarife; Sie brauchen ein Angebot vom Vertrieb.",
+   "Professionelle menschliche Übersetzung kostet extra."
+  ],
+  "ctaLabel": "Localize-Demo anfragen",
+  "price": "Individuelle Tarife; Preise ab 25.000 $ pro Jahr. Professionelle menschliche Übersetzung wird separat berechnet. 14 Tage alle Funktionen testen"
  }
 };

@@ -26,6 +26,11 @@ export const ALTERNATIVE_BASES: { slug: string; need: NeedId; useCases: UseCase[
   { slug: "gusto", need: "hiring", useCases: ["payroll"], exclude: ["sage"] },
   { slug: "payoneer", need: "payments", useCases: ["multi-currency", "payouts"] },
   { slug: "revolut-business", need: "banking", useCases: ["business-account"] },
+  { slug: "lemlist", need: "leads", useCases: ["email-outreach", "email-deliverability"] },
+  { slug: "instantly", need: "leads", useCases: ["email-outreach", "email-deliverability"] },
+  { slug: "hubstaff", need: "productivity", useCases: ["time-tracking"], exclude: ["leavo", "timetastic"] },
+  { slug: "activtrak", need: "productivity", useCases: ["time-tracking"], exclude: ["leavo", "timetastic"] },
+  { slug: "weglot", need: "website", useCases: ["localization"], exclude: ["edesk", "framer", "durable"] },
 ];
 export const MIN_ALTERNATIVES = 3;
 const MIN_SCORE = 75;

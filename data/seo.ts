@@ -92,7 +92,7 @@ export const categorySeo: Record<string, CategorySeo> = {
   "trade-intelligence": {
     title: "Best Export Data & Buyer-Finding Tools for Exporters",
     h1: "Best import-export data and buyer-finding tools",
-    description: "Find importers and B2B buyers abroad. Compare Volza, Apollo.io, Hunter, Snov.io and Snitcher: shipment data, contacts and verified pricing.",
+    description: "Find importers and B2B buyers abroad with Volza shipment data and Similarweb market research, then reach decision-makers with Apollo.io, Hunter or Snov.io.",
     intro: "Exporters find buyers in two ways. Shipment data shows which companies actually import your product, and contact tools find the decision-makers to email. Volza covers 200+ countries, with a free plan and paid plans from $1,500 a year. Apollo.io, Hunter (50 credits a month) and Snov.io have free plans for finding emails; Snitcher shows which companies visit your website (checked December 2026).",
     faqs: [
       { q: "How do I find importers for my product?", a: "Search import-export shipment data by product or HS code to see which companies import it and from whom. Then find their decision-makers and reach out. Volza covers both steps, and Apollo.io adds email sequences." },
@@ -160,7 +160,7 @@ export const categorySeo: Record<string, CategorySeo> = {
   "creator-digital-products": {
     title: "Best Tools for Creators & Digital Products",
     h1: "Best tools for creators and digital product sellers",
-    description: "Compare Audiorista, WebinarGeek, AhaSlides, Eurekaa and AuthoredUp: branded apps, webinars, interactive sessions, course research and LinkedIn content.",
+    description: "Compare Audiorista, WebinarGeek, AhaSlides and Eurekaa: branded apps, webinars, interactive sessions and course research for creators and digital products.",
     intro: "Creators who sell courses, memberships or content usually need a place to deliver it, a way to run live sessions and a steady content engine. Audiorista builds branded iOS, Android and web apps (Demo $29 a month; Lite $240 a month with a 30-day free trial), WebinarGeek runs live and automated webinars (Premium €59 a month billed yearly) and AhaSlides adds polls and quizzes (free for up to 50 participants). Eurekaa checks demand before you build a course (from $14 a month billed annually) and AuthoredUp helps you write on LinkedIn (from $16.63 a month billed yearly). Prices checked December 2026.",
     faqs: [
       { q: "How can I launch my own app for my courses or podcast?", a: "Audiorista lets you publish a branded iOS, Android and web app without code and keep control of subscriptions and user data. Real branded apps start on the Lite plan at $240 a month, with a 30-day free trial (official site, December 2026)." },
@@ -236,6 +236,72 @@ export const categorySeo: Record<string, CategorySeo> = {
     faqs: [
       { q: "What is an AI agent for business?", a: "Software that carries out multi-step tasks for you, such as answering emails, booking meetings or updating your CRM, instead of only answering questions. Lindy, Viktor and Sintra are examples." },
       { q: "Are there free AI tools for small businesses?", a: "Yes. Fyxer and Julius have free plans with monthly credits, and Superscale gives 3 free ad credits a day (official sites, December 2026). Paid plans add more credits and team features." },
+    ],
+  },
+  "lead-data": {
+    title: "Best B2B Lead Data & Enrichment Tools",
+    h1: "Best B2B lead data and enrichment tools",
+    description: "Compare Apollo.io, Hunter, Snov.io, Snitcher and Grape Leads: find decision-makers, verify B2B emails and see which companies visit your site.",
+    intro: "Lead data tools find the decision-makers at a company and check their emails before you reach out. Apollo.io, Hunter and Snov.io all have free plans; paid plans start at $34 a month at Hunter, $36.75 at Snov.io and $49 per user at Apollo.io (all billed annually). Snitcher shows which companies visit your website, from $49 a month billed annually, and Grape Leads finds local businesses without a website (checked December 2026).",
+    faqs: [
+      { q: "Which B2B lead data tools have a free plan?", a: "Apollo.io, Hunter and Snov.io. Hunter's free plan includes 50 credits a month, and Snov.io's free trial plan gives 50 credits and 100 recipients (official sites, December 2026)." },
+      { q: "What is the difference between an email finder and a lead database?", a: "An email finder such as Hunter looks up and verifies work emails for companies you already know. A lead database such as Apollo.io lets you search people by job title, industry and company size and then contact them." },
+      { q: "Can I see which companies visit my website?", a: "Yes. Snitcher matches website traffic to companies so you can follow up with the ones showing interest. It starts at $49 a month billed annually, with a 14-day free trial and no card needed." },
+    ],
+  },
+  "cold-email-deliverability": {
+    title: "Cold Email Deliverability Tools: Send & Warm Up",
+    h1: "Best tools for cold email deliverability",
+    description: "Compare Instantly, Smartlead, lemlist, Woodpecker and Warmup Inbox: send cold email at scale, warm up inboxes and verify lists. Prices checked.",
+    intro: "Cold email only works if it lands in the inbox. You need a sending tool, inbox warm-up and a clean list. Smartlead starts at $39 a month, Woodpecker at $39 a month billed monthly, Instantly at $47 a month and lemlist at $55 a month billed yearly; Instantly and Smartlead include unlimited email accounts and warm-up. Warmup Inbox has a free plan, EmailListVerify subscriptions start at €24 a month and ScaledMail sets up Google Workspace mailboxes from $3.50 each a month (checked December 2026).",
+    faqs: [
+      { q: "What is email deliverability?", a: "The share of your emails that reach the inbox instead of spam. It depends on your domain and mailbox setup (SPF, DKIM and DMARC), your sending volume, the quality of your list and how recipients react." },
+      { q: "Do I need email warm-up for cold email?", a: "New mailboxes should build a sending reputation step by step. Instantly, Smartlead and lemlist include warm-up; Warmup Inbox sells it on its own, from a free plan (15 emails a week) to $15 per inbox a month on Basic." },
+      { q: "Which cold email tool is cheapest?", a: "Smartlead's Base plan costs $39 a month for 6,000 sends, and Woodpecker starts at $39 a month for 5,000 emails billed monthly. Instantly's Growth plan costs $47 a month with unlimited email accounts and warm-up (official sites, December 2026)." },
+    ],
+  },
+  "linkedin-automation": {
+    title: "Best LinkedIn Automation Tools for B2B Sales",
+    h1: "Best LinkedIn automation and social selling tools",
+    description: "Compare Expandi, Salesflow, Buzz.ai, Taplio and AuthoredUp: automate LinkedIn outreach and write posts that bring in B2B leads. Verified prices.",
+    intro: "LinkedIn tools do one of two jobs. Outreach tools send connection requests and message sequences for you: Expandi starts at $79 a month per LinkedIn account billed annually, Buzz.ai at $59 per seat a month billed annually and Salesflow at $99 per seat a month. Content tools help you write posts that bring in leads: AuthoredUp starts at $16.63 a month billed yearly, and Taplio offers a 7-day free trial (checked December 2026).",
+    faqs: [
+      { q: "Is LinkedIn automation safe for my account?", a: "LinkedIn limits how many invitations and messages you can send, and its user agreement restricts automation, so there is always some risk. Keep daily volumes low, personalise your messages and stop if LinkedIn shows a warning." },
+      { q: "Which LinkedIn automation tools have a free trial?", a: "Expandi and Salesflow offer 7-day free trials, and Salesflow needs no card. Buzz.ai is free to start (official sites, December 2026)." },
+      { q: "Do I need an outreach tool or a content tool?", a: "Use an outreach tool such as Expandi or Salesflow to start conversations with people you choose. Use a content tool such as AuthoredUp or Taplio if you want buyers to come to you through your posts. Many founders use one of each." },
+    ],
+  },
+  "ai-search-visibility": {
+    title: "Best AI Search Visibility Tools for GEO & AEO",
+    h1: "Best AI search visibility tools for GEO and AEO",
+    description: "Compare Alli AI, BabyLoveGrowth and SEOSpace: get found and cited by ChatGPT, Perplexity and Google AI answers, and track your AI visibility.",
+    intro: "GEO (generative engine optimisation) and AEO (answer engine optimisation) help AI assistants find, understand and cite your website. Alli AI applies technical SEO, AEO and GEO fixes automatically and serves pre-rendered pages to AI crawlers, with a 10-day free trial. BabyLoveGrowth writes and publishes articles and tracks visibility on Google, ChatGPT and Perplexity, from $59 a month. SEOSpace tracks AI visibility for Squarespace sites from $19 per site a month (checked December 2026).",
+    faqs: [
+      { q: "What is the difference between SEO, GEO and AEO?", a: "SEO helps you rank in classic search results. GEO and AEO help AI tools such as ChatGPT, Perplexity and Google's AI answers pick up and cite your content. The basics overlap: clear answers, well-structured pages and pages that crawlers can read." },
+      { q: "Can I track whether ChatGPT mentions my brand?", a: "Yes. BabyLoveGrowth tracks visibility on Google, ChatGPT and Perplexity, and SEOSpace tracks AI visibility for Squarespace sites." },
+      { q: "How much do AI search visibility tools cost?", a: "SEOSpace starts at $19 per site a month and BabyLoveGrowth at $59 a month for 30 articles. Alli AI offers a 10-day free trial; its plan prices weren't shown on its pricing page when we checked (official sites, December 2026)." },
+    ],
+  },
+  "website-translation": {
+    title: "Website Localization Software for Going Global",
+    h1: "Website localization software for international growth",
+    description: "Compare Weglot, WPML, Clonable, Localize and Geo Targetly: translate your website, handle multilingual SEO and show each country the right version.",
+    intro: "To sell in a new country, your website needs the local language, and search engines need to find each version. Weglot works on 70+ platforms, with a free plan and paid plans from €15 a month; WPML is the WordPress option from €39 a year; Clonable has a free plan and paid plans from €49 a month. Localize suits larger SaaS companies, from $25,000 a year. Geo Targetly shows each visitor the right country version, from $9 a month billed yearly (checked December 2026).",
+    faqs: [
+      { q: "What is the cheapest way to translate my website?", a: "Weglot and Clonable both have free plans: Weglot's covers 2,000 words in 1 language and Clonable's 20 translated pages. On WordPress, WPML starts at €39 a year (official sites, December 2026)." },
+      { q: "Which translation tool is best for WordPress and WooCommerce?", a: "WPML runs inside WordPress and translates WooCommerce products, checkout and emails; its Multilingual CMS plan costs €99 a year for 3 sites. Weglot also connects to WordPress and WooCommerce and is quicker to set up, but it charges by word quota." },
+      { q: "Do translated pages help with international SEO?", a: "Yes, if search engines can find each language version. Weglot and Clonable create separate language URLs, Clonable adds hreflang tags, and WPML adds SEO settings for each language." },
+    ],
+  },
+  "employee-monitoring": {
+    title: "Employee Monitoring & Workforce Analytics Tools",
+    h1: "Best employee monitoring and workforce analytics tools",
+    description: "Compare Insightful, Hubstaff, Time Doctor, ActivTrak, DeskTime and Mera Work: time tracking, activity insights and workload analytics for remote teams.",
+    intro: "Employee monitoring tools track time and activity, so you can see workload, capacity and where time goes in remote or hybrid teams. ActivTrak is free for up to 3 workers; paid plans start at $3 per user a month at Mera Work, $4.99 per seat at Hubstaff, $6.42 per user at DeskTime, $8 per seat at Insightful, $10 per worker at ActivTrak and $12 per user at Time Doctor (all billed annually). Always tell your team what is tracked and check local law first (checked December 2026).",
+    faqs: [
+      { q: "Is employee monitoring legal?", a: "It depends on the country. Many places, including the EU and the UK, require you to tell employees what you track and why, and features such as screenshots need extra care. Check local law and your employment contracts before you roll out a tool." },
+      { q: "Which employee monitoring tool has a free plan?", a: "ActivTrak is free for up to 3 workers, Hubstaff has a free plan for 1 seat and Team Pulse has a free plan for 2 projects. Most of the others offer a 14-day free trial without a card (official sites, December 2026)." },
+      { q: "Time tracking or workforce analytics: which do I need?", a: "Time tracking (Hubstaff, DeskTime, Time Doctor) records hours for billing, payroll and projects. Workforce analytics (ActivTrak, Insightful) looks at patterns across the team, such as workload, focus time and capacity." },
     ],
   },
 };

@@ -110,7 +110,7 @@ export const competitorTools: Tool[] = [
  {
   "slug": "taplio",
   "name": "Taplio",
-  "category": "seo-social",
+  "category": "linkedin-automation",
   "network": "Other",
   "status": "not-applied",
   "tagline": "AI LinkedIn growth tool for posts, scheduling and outreach",

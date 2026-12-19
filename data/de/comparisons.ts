@@ -392,4 +392,28 @@ export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }>
       "Sie ein Dienstleistungsunternehmen betreiben, nicht nur einen Onlineshop",
     ],
   },
+  "instantly-vs-smartlead": {
+    a: ["Sie Lead-Daten vom selben Anbieter über einen separaten Credits-Tarif möchten (ab 47 $/Monat)", "Sie im Light-Speed-Tarif integrierte dedizierte IP-Pools möchten"],
+    b: ["Sie günstiger einsteigen möchten (Base 39 $/Monat)", "Sie eine Agentur führen und Kundenbereiche ab Pro sowie ein White-Label-Add-on brauchen"],
+  },
+  "woodpecker-vs-instantly": {
+    a: ["Sie in jedem Tarif unbegrenzt viele Teammitglieder und E-Mail-Verifizierung möchten", "Sie ein DSGVO-orientiertes EU-Unternehmen (Polen) bevorzugen"],
+    b: ["Sie viel versenden: Hypergrowth deckt 125.000 E-Mails pro Monat für 107 $ ab", "Sie API und Webhooks im Tarif inklusive statt als kostenpflichtiges Add-on möchten"],
+  },
+  "hubstaff-vs-time-doctor": {
+    a: ["Sie günstiger einsteigen möchten (Starter 4,99 $/Lizenz/Monat bei jährlicher Abrechnung) oder einen kostenlosen Tarif für 1 Lizenz suchen", "Sie Contractors bezahlen und integrierte Zahlungen über PayPal, Payoneer, Wise und Bitwage möchten"],
+    b: ["Sie alle Funktionen in einem Tarif möchten (12 $/Nutzer/Monat bei jährlicher Abrechnung), statt Stufen zu vergleichen", "Sie Mouse-Jiggler und Auto-Clicker erkennen müssen"],
+  },
+  "activtrak-vs-insightful": {
+    a: ["Sie einen kostenlosen Tarif für bis zu 3 Mitarbeiter möchten", "Sie BI-Vorlagen für Power BI, Tableau und Looker Studio brauchen"],
+    b: ["Sie monatlich zahlen möchten (10 $/Lizenz) statt einen Jahresvertrag zu unterschreiben", "Sie einen niedrigeren Jahrespreis für Analysen möchten (8 $/Lizenz/Monat)"],
+  },
+  "hubstaff-vs-activtrak": {
+    a: ["Sie Stunden für Projekte, Kundenabrechnung und Contractor-Zahlungen erfassen", "Sie monatliche Abrechnung möchten (Starter 7 $ monatlich) statt eines Jahresvertrags"],
+    b: ["Sie Workforce-Analysen für das ganze Team mit Kalender- und HRIS-Synchronisierung möchten", "Sie kostenlos mit bis zu 3 Mitarbeitern starten möchten"],
+  },
+  "expandi-vs-salesflow": {
+    a: ["Sie einen niedrigeren Preis pro LinkedIn-Konto möchten (79 $/Monat bei jährlicher Abrechnung im Solo-Tarif)", "Sie Kampagnen für mehrere Konten betreiben und den Studio-Mengenrabatt nutzen möchten"],
+    b: ["Sie native HubSpot-Synchronisierung und einen Posteingang für LinkedIn und Sales Navigator möchten", "Sie eine Agentur führen und White-Label sowie API-Zugang brauchen"],
+  },
 };

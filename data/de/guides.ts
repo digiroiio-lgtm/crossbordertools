@@ -125,7 +125,7 @@ export const guidesDe: GuideDe[] = [
     title: "Cold-E-Mail-Software für B2B: Top-Tools",
     h1: "Die beste Cold-E-Mail-Software für die B2B-Akquise",
     description: "Cold-E-Mail-Tools für die B2B-Akquise im Vergleich: Apollo, Woodpecker, Snov.io, Hunter, Salesflow und Buzz.ai. Geprüfte Preise, Limits, Zielgruppen.",
-    intro: "Cold-E-Mail-Software findet Interessenten, verschickt personalisierte Sequenzen und stoppt, sobald jemand antwortet. Apollo und Hunter haben kostenlose Tarife für den Einstieg; Woodpecker startet bei 39 $ pro Monat für 5.000 E-Mails; Snov.io enthält in jedem Tarif unbegrenzte Team-Plätze und E-Mail-Warm-up. Wenn Sie auch LinkedIn-Schritte wollen, kombinieren Salesflow und Buzz.ai beide Kanäle.",
+    intro: "Cold-E-Mail-Software findet Interessenten, verschickt personalisierte Sequenzen und stoppt, sobald jemand antwortet. Apollo und Hunter haben kostenlose Tarife für den Einstieg; Woodpecker startet bei 39 $ pro Monat für 5.000 E-Mails; Snov.io enthält in jedem Tarif unbegrenzte Team-Plätze und E-Mail-Warm-up. Wenn Sie auch LinkedIn-Schritte wollen, kombinieren Salesflow und Buzz.ai beide Kanäle. Instantly (47 $ pro Monat) und Smartlead (39 $ pro Monat) enthalten unbegrenzt viele E-Mail-Konten und Warm-up, und lemlist ergänzt LinkedIn und Anrufe ab 55 $ pro Monat bei jährlicher Abrechnung.",
     howToChoose: [
       { title: "Brauchen Sie Kontakte oder nur den Versand?", text: "Apollo, Hunter und Snov.io enthalten eine Kontaktdatenbank oder einen E-Mail-Finder, sodass Sie Listen in einem Tool aufbauen und versenden können. Woodpecker konzentriert sich auf Versand und Zustellbarkeit; kombinieren Sie es daher mit einer Listenquelle." },
       { title: "Schützen Sie Ihre Domain", text: "Versenden Sie von einer separaten Domain, wärmen Sie sie auf und halten Sie das tägliche Volumen anfangs niedrig. Woodpecker und Snov.io enthalten Warm-up in jedem Tarif." },
@@ -351,7 +351,7 @@ export const guidesDe: GuideDe[] = [
     title: "Website übersetzen: die besten Tools",
     h1: "Die besten Tools zum Übersetzen und Lokalisieren von Websites",
     description: "Website für neue Märkte übersetzen und lokalisieren: Clonable, Geo Targetly, Framer und Durable im Vergleich. Sprachen, internationales SEO und Preise.",
-    intro: "Der Verkauf in einem neuen Land beginnt mit einer Website in der Landessprache und der richtigen lokalen Version für jeden Besucher. Clonable übersetzt Ihre Website in 142+ Sprachen und kümmert sich um hreflang und übersetzte URLs für internationales SEO; Geo Targetly leitet jeden Besucher zur richtigen Länderseite und kann Preise und Sprache nach Standort anpassen; Framer und Durable übersetzen Websites, die auf ihren eigenen Plattformen gebaut sind.",
+    intro: "Der Verkauf in einem neuen Land beginnt mit einer Website in der Landessprache und der richtigen lokalen Version für jeden Besucher. Clonable übersetzt Ihre Website in 142+ Sprachen und kümmert sich um hreflang und übersetzte URLs für internationales SEO; Geo Targetly leitet jeden Besucher zur richtigen Länderseite und kann Preise und Sprache nach Standort anpassen; Framer und Durable übersetzen Websites, die auf ihren eigenen Plattformen gebaut sind. Weglot funktioniert auf über 70 Plattformen ab 15 € pro Monat, und WPML übersetzt WordPress- und WooCommerce-Websites ab 39 € pro Jahr.",
     howToChoose: [
       { title: "Ist Ihre Website mit Framer oder Durable gebaut?", text: "Dann nutzen Sie die integrierte Übersetzung: Die Lokalisierungs-Zusatzoption von Framer umfasst bis zu 20 Sprachversionen, und der Grow-Tarif von Durable übersetzt die ganze Website samt SEO-Metadaten." },
       { title: "Jede andere Plattform", text: "Clonable arbeitet auf Ihrer bestehenden Website und hält jede Sprachversion mit dem Original synchron. E-Commerce-Installationen auf WooCommerce, Magento oder Shopware können 2–8 Wochen dauern." },
@@ -400,6 +400,24 @@ export const guidesDe: GuideDe[] = [
       { q: "Was ist der beste KI-E-Mail-Assistent?", a: "Fyxer für Sortierung und Antwortentwürfe, die nach Ihnen klingen; Superhuman für die schnellste E-Mail-App auf Gmail oder Outlook; Lindy, wenn Sie einen Assistenten für E-Mail, Meetings und Slack wollen." },
       { q: "Gibt es einen kostenlosen KI-E-Mail-Assistenten?", a: "Fyxer hat einen kostenlosen Tarif mit 400 Credits pro Monat, aber Postfach-Sortierung und Antwortentwürfe brauchen einen kostenpflichtigen Tarif. Der kostenlose Tarif von Superhuman enthält Grammarly, nicht Superhuman Mail." },
       { q: "Verschickt ein KI-Assistent E-Mails, ohne mich zu fragen?", a: "Diese hier nicht. Fyxer verschickt nie selbstständig E-Mails, Eva von Marblism entwirft nur, und Lindy bittet um Freigabe, bevor etwas mit Außenwirkung verschickt wird." },
+    ],
+  },
+  {
+    slug: "zeiterfassung-software",
+    en: "time-tracking-software",
+    title: "Zeiterfassungssoftware für Remote-Teams",
+    h1: "Die beste Zeiterfassungssoftware für Remote-Teams",
+    description: "Hubstaff, Time Doctor, DeskTime, Insightful, Mera Work und ActivTrak im Vergleich: automatische Zeiterfassung, Stundenzettel und Aktivitätsberichte.",
+    intro: "Zeiterfassungssoftware zeichnet auf, wer woran wie lange gearbeitet hat, damit Sie Kunden abrechnen, Löhne zahlen und Überlastung im Remote-Team erkennen. Mera Work startet bei 3 $ pro Nutzer und Monat bei jährlicher Abrechnung, Hubstaff bei 4,99 $ pro Lizenz bei jährlicher Abrechnung und DeskTime bei 6,42 $ pro Nutzer bei jährlicher Abrechnung. Time Doctor bündelt alle Funktionen in einem Tarif für 12 $ pro Nutzer bei jährlicher Abrechnung, und ActivTrak ist für bis zu 3 Mitarbeiter kostenlos.",
+    howToChoose: [
+      { title: "Stunden abrechnen oder Auslastung verstehen?", text: "Hubstaff, DeskTime und Time Doctor konzentrieren sich auf Stunden, Stundenzettel und Lohn. ActivTrak und Insightful konzentrieren sich auf Analysen im ganzen Team wie Arbeitslast und Kapazität." },
+      { title: "Prüfen Sie, wer als bezahlte Lizenz zählt", text: "Hubstaff und Time Doctor berechnen Inhaber, Manager und Admins als Nutzer. Insightful zählt nur die Personen, deren Arbeit erfasst wird." },
+      { title: "Gehen Sie offen mit Ihrem Team um", text: "Screenshots sowie App- und URL-Erfassung erfordern eine klare Information oder Einwilligung der Mitarbeiter und eine Prüfung des lokalen Rechts. Starten Sie mit den Funktionen, die Sie wirklich brauchen." },
+    ],
+    faqs: [
+      { q: "Was ist die günstigste Zeiterfassungssoftware für ein Team?", a: "Mera Work startet bei 3 $ pro Nutzer und Monat bei jährlicher Abrechnung, Hubstaff bei 4,99 $ pro Lizenz bei jährlicher Abrechnung (mindestens 2 bezahlte Lizenzen). ActivTrak ist für bis zu 3 Mitarbeiter kostenlos (offizielle Websites, Dezember 2026)." },
+      { q: "Welche Zeiterfassung bezahlt auch Contractors?", a: "Hubstaff hat integrierte Team-Zahlungen über PayPal, Payoneer, Wise und Bitwage, sodass Sie Contractors für erfasste Stunden bezahlen können." },
+      { q: "Gibt es eine kostenlose Testphase?", a: "Hubstaff, Time Doctor und DeskTime bieten 14 Tage kostenlose Testphase ohne Karte, und Insightful bietet im Analytics-Tarif eine kostenlose Testphase ohne Karte." },
     ],
   },
 ];

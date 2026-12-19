@@ -311,6 +311,50 @@ export const comparisons: Comparison[] = [
   { slug: "billingnow-vs-zoho-books", a: "billingnow", b: "zoho-books" },
   { slug: "rankbolt-vs-semrush", a: "rankbolt", b: "semrush" },
   { slug: "team-pulse-vs-clickup", a: "team-pulse", b: "clickup" },
+  // ── New categories: cold email, employee monitoring, LinkedIn (checked 2026-12-19) ──
+  {
+    slug: "instantly-vs-smartlead", a: "instantly", b: "smartlead",
+    reasons: {
+      a: ["you want lead data from the same vendor through a separate credits plan (from $47/month)", "you want dedicated IP pools built in on the Light Speed plan"],
+      b: ["you want a cheaper start (Base $39/month)", "you run an agency and need client workspaces from Pro and a white-label add-on"],
+    },
+  },
+  {
+    slug: "woodpecker-vs-instantly", a: "woodpecker", b: "instantly",
+    reasons: {
+      a: ["you want unlimited team members and email verification on every plan", "you prefer a GDPR-focused EU company (Poland)"],
+      b: ["you send high volume: Hypergrowth covers 125,000 emails a month for $107", "you want API and webhooks included in the plan rather than as a paid add-on"],
+    },
+  },
+  {
+    slug: "hubstaff-vs-time-doctor", a: "hubstaff", b: "time-doctor",
+    reasons: {
+      a: ["you want a lower entry price (Starter $4.99/seat/month billed annually) or a free plan for 1 seat", "you pay contractors and want built-in payments through PayPal, Payoneer, Wise and Bitwage"],
+      b: ["you want every feature in one plan ($12/user/month billed annually) instead of comparing tiers", "you need to detect mouse jigglers and auto-clickers"],
+    },
+  },
+  {
+    slug: "activtrak-vs-insightful", a: "activtrak", b: "insightful",
+    reasons: {
+      a: ["you want a free plan for up to 3 workers", "you need BI templates for Power BI, Tableau and Looker Studio"],
+      b: ["you want to pay monthly ($10/seat) instead of signing an annual contract", "you want a lower annual price for analytics ($8/seat/month)"],
+    },
+  },
+  {
+    slug: "hubstaff-vs-activtrak", a: "hubstaff", b: "activtrak",
+    reasons: {
+      a: ["you track hours for projects, client billing and contractor payments", "you want monthly billing (Starter $7 monthly) instead of an annual contract"],
+      b: ["you want team-wide workforce analytics with calendar and HRIS sync", "you want to start free with up to 3 workers"],
+    },
+  },
+  {
+    slug: "expandi-vs-salesflow", a: "expandi", b: "salesflow",
+    reasons: {
+      a: ["you want a lower price per LinkedIn account ($79/month billed annually on Solo)", "you run campaigns for several accounts and want the Studio volume discount"],
+      b: ["you want native HubSpot sync and one inbox for LinkedIn and Sales Navigator", "you run an agency and need white-label and API access"],
+    },
+  },
+
 ];
 
 export const getComparison = (slug: string) => comparisons.find((c) => c.slug === slug);
