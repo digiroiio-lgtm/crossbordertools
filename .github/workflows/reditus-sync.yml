@@ -1,0 +1,36 @@
+name: Reditus sync
+
+on:
+  schedule:
+    - cron: "17 6 * * 1" # Mondays 09:17 Istanbul
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Sync partnership states
+        env:
+          REDITUS_API_KEY: ${{ secrets.REDITUS_API_KEY }}
+        run: npx tsx scripts/reditus-sync.ts | tee sync.log
+      - run: npx vitest run
+      - name: Commit changes
+        run: |
+          if git diff --quiet; then echo "No changes"; exit 0; fi
+          git config user.name "reditus-sync"
+          git config user.email "actions@github.com"
+          git add data/partner-tools.ts
+          git commit -m "Reditus sync: update partnership states" -m "$(cat sync.log)"
+          git push
+      - name: Summary
+        if: always()
+        run: '[ -f sync.log ] && { echo "### Reditus sync"; echo "\`\`\`"; cat sync.log; echo "\`\`\`"; } >> "$GITHUB_STEP_SUMMARY" || true'
