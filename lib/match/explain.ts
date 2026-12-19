@@ -1,3 +1,4 @@
+import { EU_MEMBERS } from "@/data/country-checks";
 import { getTool } from "@/data/tools";
 import type { Region, Tool } from "@/data/types";
 import type { Intent } from "./intent";
@@ -14,7 +15,7 @@ const list = (xs: string[]) => (xs.length <= 1 ? xs.join("") : `${xs.slice(0, -1
 /** "Why we recommend this" — built only from data we hold, so it never invents features. */
 export function whyFor(tool: Tool, intent: Intent, score: ScoreResult): string[] {
   const lines = score.covered.map((u) => `${USECASE_LABELS[u]} — exactly what you asked for`);
-  const markets = intent.targets.filter((t) => tool.regions.includes(t) || (t === "DE" && tool.regions.includes("EU")));
+  const markets = intent.targets.filter((t) => tool.regions.includes(t) || (EU_MEMBERS.includes(t) && tool.regions.includes("EU")));
   if (markets.length) lines.push(`Works for selling into ${list(markets.map((t: Region) => REGION_LABELS[t]))}`);
   else if (intent.targets.length && tool.regions.includes("GLOBAL")) lines.push("Works internationally, including your target markets");
   const bt = intent.businessType;

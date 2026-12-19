@@ -3,7 +3,7 @@ import type { Tool } from "@/data/types";
 import { getTool } from "@/data/tools";
 import { parseIntent } from "@/lib/match/intent";
 import { rankForNeed, type Match } from "@/lib/match/match";
-import { isBlockedFor, isIneligible, profileOf } from "@/lib/match/score";
+import { companyCountry, isBlockedFor, isIneligible, profileOf } from "@/lib/match/score";
 import { REGION_LABELS } from "@/lib/match/vocab";
 
 export interface RankedStep {
@@ -22,7 +22,7 @@ export function rankStep(pb: Playbook, step: PlaybookStep): RankedStep {
   const ranked = rankForNeed(intent, step.need, pool);
   const top = ranked[0]?.tool;
   return {
-    pickAcceptsOrigin: Boolean(step.origin && top && profileOf(top).verification.countries === "verified" && !isBlockedFor(top, intent)),
+    pickAcceptsOrigin: Boolean(step.origin && top && companyCountry(top, step.origin).status === "accepts"),
     step,
     ranked,
     turnedDown: pool.filter((t) => isIneligible(t, intent)),

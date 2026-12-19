@@ -38,10 +38,10 @@ export const USECASE_LABELS_DE: Record<UseCase, string> = {
 
 /** "Unternehmen aus …" */
 export const REGION_AUS_DE: Record<Region, string> = {
-  TR: "der Türkei", UK: "dem Vereinigten Königreich", US: "den USA", DE: "Deutschland", EU: "der EU", AE: "den VAE", GLOBAL: "aller Welt",
+  TR: "der Türkei", UK: "dem Vereinigten Königreich", US: "den USA", DE: "Deutschland", EU: "der EU", AE: "den VAE", GLOBAL: "aller Welt", ES: "Spanien", FR: "Frankreich", NL: "den Niederlande", PL: "Polen", BR: "Brasilien", IN: "Indien", SG: "Singapur", PK: "Pakistan", NG: "Nigeria", MX: "Mexiko",
 };
 /** Short place names for chips. */
-export const REGION_SHORT_DE: Record<Region, string> = { TR: "Türkei", UK: "UK", US: "USA", DE: "Deutschland", EU: "Europa", AE: "VAE", GLOBAL: "Weltweit" };
+export const REGION_SHORT_DE: Record<Region, string> = { TR: "Türkei", UK: "UK", US: "USA", DE: "Deutschland", EU: "Europa", AE: "VAE", GLOBAL: "Weltweit", ES: "Spanien", FR: "Frankreich", NL: "Niederlande", PL: "Polen", BR: "Brasilien", IN: "Indien", SG: "Singapur", PK: "Pakistan", NG: "Nigeria", MX: "Mexiko" };
 
 export const MATCH_LABEL_DE: Record<string, string> = {
   "Exceptional Match": "Außergewöhnliche Übereinstimmung", "Excellent Match": "Hervorragende Übereinstimmung", "Strong Match": "Starke Übereinstimmung",

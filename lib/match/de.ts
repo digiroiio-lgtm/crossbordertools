@@ -1,3 +1,4 @@
+import { EU_MEMBERS } from "@/data/country-checks";
 import type { NeedId } from "@/data/types";
 /**
  * German output of the matcher. The ranking is computed once, in one language-neutral way
@@ -100,7 +101,7 @@ export function toolDe(tool: Tool) {
 
 function whyDe(tool: Tool, intent: Intent, m: Match): string[] {
   const lines = m.score.covered.map((u) => `${USECASE_LABELS_DE[u]} – genau das, was Sie suchen`);
-  const markets = intent.targets.filter((t) => tool.regions.includes(t) || (t === "DE" && tool.regions.includes("EU")));
+  const markets = intent.targets.filter((t) => tool.regions.includes(t) || (EU_MEMBERS.includes(t) && tool.regions.includes("EU")));
   if (markets.length) lines.push(`Geeignet für Verkäufe nach ${list(markets.map((t: Region) => REGION_SHORT_DE[t]))}`);
   else if (intent.targets.length && tool.regions.includes("GLOBAL")) lines.push("International nutzbar, auch in Ihren Zielmärkten");
   const bt = intent.businessType;

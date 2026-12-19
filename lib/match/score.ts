@@ -1,3 +1,4 @@
+import { ADDED_COUNTRIES, COUNTRY_CHECKS, EU_MEMBERS } from "@/data/country-checks";
 import { profiles } from "@/data/profiles";
 import type { CompanySize, NeedId, Region, Tool, ToolProfile, UseCase, VerifyLevel } from "@/data/types";
 import type { Intent } from "./intent";
@@ -38,7 +39,7 @@ const SIZES: CompanySize[] = ["solo", "small", "mid", "large"];
 function marketFit(tool: Tool, t: Region): number {
   const r = tool.regions;
   if (r.includes(t)) return 1;
-  if (t === "DE" && r.includes("EU")) return 1;
+  if (EU_MEMBERS.includes(t) && r.includes("EU")) return 1;
   if (t === "EU" && r.includes("DE")) return 0.85;
   if (t === "GLOBAL") return r.length >= 3 ? 0.7 : 0.4;
   if (r.includes("GLOBAL")) return 0.8;
@@ -134,12 +135,39 @@ export function matchScore(tool: Tool, intent: Intent, need: NeedId): ScoreResul
 
 /** The user's company is registered somewhere this tool does not accept. */
 export function isBlockedFor(tool: Tool, intent: Intent): boolean {
-  return !!intent.origin && !!profileOf(tool).notForCompaniesIn?.includes(intent.origin);
+  return !!intent.origin && companyCountry(tool, intent.origin).status === "blocked";
 }
 
 /** Blocked AND the country restriction is verified: the company definitely can't sign up, so the tool is not recommended. */
 export function isIneligible(tool: Tool, intent: Intent): boolean {
-  return isBlockedFor(tool, intent) && profileOf(tool).verification.countries === "verified";
+  if (!intent.origin) return false;
+  const c = companyCountry(tool, intent.origin);
+  return c.status === "blocked" && c.verified;
+}
+
+export type CountryStatus = "accepts" | "blocked" | "unknown";
+
+/**
+ * Does this tool take companies registered in `region`? Uses the tool's verified country data, plus the
+ * per-country checks for the countries added later (data/country-checks.ts). Unknown is never treated as "accepts".
+ */
+export function companyCountry(tool: Tool, region: Region): { status: CountryStatus; verified: boolean } {
+  const p = profileOf(tool);
+  const verified = p.verification.countries === "verified";
+  const blockedList = p.notForCompaniesIn ?? [];
+  if (ADDED_COUNTRIES.includes(region)) {
+    const check = COUNTRY_CHECKS[tool.slug];
+    if (check?.accepts.includes(region)) return { status: "accepts", verified: true };
+    if (check?.rejects.includes(region)) return { status: "blocked", verified: true };
+    if (EU_MEMBERS.includes(region)) {
+      if (blockedList.includes("EU")) return { status: "blocked", verified };
+      if (verified && (tool.regions.includes("EU") || tool.regions.includes("GLOBAL"))) return { status: "accepts", verified };
+    }
+    return { status: "unknown", verified: false };
+  }
+  if (blockedList.includes(region)) return { status: "blocked", verified };
+  const listed = tool.regions.includes(region) || tool.regions.includes("GLOBAL") || (region === "DE" && tool.regions.includes("EU"));
+  return verified && listed ? { status: "accepts", verified } : { status: "unknown", verified: false };
 }
 
 /** The tool fits the need, ignoring company-country eligibility. */

@@ -210,7 +210,17 @@ export const COUNTRY_PATTERNS: [RegExp, Region][] = [
   [/\b(uk|u\.k\.|united kingdom|britain|great britain|england|london|i̇ngiltere|ingiltere|londra|birleşik krallık|großbritannien|vereinigten königreich|vereinigtes königreich)\b/, "UK"],
   [/\b(usa|u\.s\.a?\.?|united states|america|american|abd|amerika|vereinigten staaten)\b|\bthe us\b|\bus (market|company|llc|customers|entity)\b/, "US"],
   [/\b(germany|german|deutschland|almanya|deutsche[nrs]?)\b/, "DE"],
-  [/\b(europe|european|eu|avrupa|france|netherlands|holland|spain|italy|poland|belgium|fransa|hollanda|ispanya|italya|polonya|europa|frankreich|niederlande|spanien|italien|polen|belgien|österreich)\b/, "EU"],
+  [/\b(spain|spanish|ispanya|i̇spanya|spanien)\b/, "ES"],
+  [/\b(france|french|fransa|frankreich)\b/, "FR"],
+  [/\b(netherlands|holland|dutch|hollanda|niederlande)\b/, "NL"],
+  [/\b(poland|polish|polonya|polen)\b/, "PL"],
+  [/\b(europe|european|eu|avrupa|italy|belgium|italya|europa|italien|belgien|österreich)\b/, "EU"],
+  [/\b(brazil|brazilian|brezilya|brasilien)\b/, "BR"],
+  [/\b(india|indian|hindistan|indien)\b/, "IN"],
+  [/\b(singapore|singaporean|singapur)\b/, "SG"],
+  [/\b(pakistan|pakistani)\b/, "PK"],
+  [/\b(nigeria|nigerian|nijerya)\b/, "NG"],
+  [/\b(mexico|mexican|meksika|mexiko)\b/, "MX"],
   [/\b(uae|u\.a\.e|dubai|abu dhabi|emirates|bae|birleşik arap|vae|emiraten)\b/, "AE"],
   [/\b(turkey|türkiye|turkiye|turkish|istanbul|türk|türkei|türkische[nrs]?)\b/, "TR"],
   [/\b(global|worldwide|international(ly)?|globally|anywhere|dünya|weltweit|international)\b/, "GLOBAL"],
@@ -239,4 +249,4 @@ export const MARKET_DEPENDENT: NeedId[] = ["formation", "banking", "logistics", 
 /** Needs too broad to recommend without knowing the job to be done. */
 export const BROAD_NEEDS: NeedId[] = ["crm", "marketing", "ai", "hiring", "logistics", "accounting"];
 
-export const REGION_LABELS: Record<Region, string> = { TR: "Türkiye", UK: "the UK", US: "the US", DE: "Germany", EU: "Europe", AE: "the UAE", GLOBAL: "global markets" };
+export const REGION_LABELS: Record<Region, string> = { TR: "Türkiye", UK: "the UK", US: "the US", DE: "Germany", EU: "Europe", AE: "the UAE", GLOBAL: "global markets", ES: "Spain", FR: "France", NL: "the Netherlands", PL: "Poland", BR: "Brazil", IN: "India", SG: "Singapore", PK: "Pakistan", NG: "Nigeria", MX: "Mexico" };

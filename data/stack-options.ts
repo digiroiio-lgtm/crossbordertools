@@ -6,6 +6,16 @@ export const origins: { id: Region; label: string; flag: string }[] = [
   { id: "US", label: "United States", flag: "🇺🇸" },
   { id: "DE", label: "Germany", flag: "🇩🇪" },
   { id: "AE", label: "UAE", flag: "🇦🇪" },
+  { id: "ES", label: "Spain", flag: "🇪🇸" },
+  { id: "FR", label: "France", flag: "🇫🇷" },
+  { id: "NL", label: "Netherlands", flag: "🇳🇱" },
+  { id: "PL", label: "Poland", flag: "🇵🇱" },
+  { id: "BR", label: "Brazil", flag: "🇧🇷" },
+  { id: "IN", label: "India", flag: "🇮🇳" },
+  { id: "SG", label: "Singapore", flag: "🇸🇬" },
+  { id: "PK", label: "Pakistan", flag: "🇵🇰" },
+  { id: "NG", label: "Nigeria", flag: "🇳🇬" },
+  { id: "MX", label: "Mexico", flag: "🇲🇽" },
 ];
 
 export const targets: { id: Region; label: string; flag: string }[] = [

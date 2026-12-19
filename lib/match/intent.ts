@@ -37,9 +37,9 @@ const GENERIC: [RegExp, NeedId][] = [
 
 const SHARED_HOME: Partial<Record<UseCase, NeedId>> = { whatsapp: "marketing", chatbot: "support", "multi-currency": "banking", "email-outreach": "leads" };
 
-const OWN_COMPANY = /\b(uk|british|us|usa|american|german|turkish|uae|emirati|dubai)\s+(company|business|firm|ltd|llc|startup)\b(?!\s+formation)|\b(deutsche|britische|türkische|amerikanische)[nrs]?\s+(firma|gmbh|ug|unternehmen|gesellschaft|ltd|llc)\b(?!\s+gründen)/;
+const OWN_COMPANY = /\b(uk|british|us|usa|american|german|turkish|uae|emirati|dubai|spanish|french|dutch|polish|brazilian|indian|singaporean|singapore|pakistani|nigerian|mexican)\s+(company|business|firm|ltd|llc|startup)\b(?!\s+formation)|\b(deutsche|britische|türkische|amerikanische)[nrs]?\s+(firma|gmbh|ug|unternehmen|gesellschaft|ltd|llc)\b(?!\s+gründen)/;
 const FORM_VERB = /(gründen|gründung)|(set ?up|setting up|start|form|open|register|incorporat|launch|create|kur|açmak|aç)\w*\s+(a\s+|an\s+|my\s+|our\s+)?(new\s+)?(uk|us|usa|american|british|delaware|wyoming)?\s*(company|llc|ltd|corp|business|şirket)|company formation/;
-const OWN_REGION: Record<string, Region> = { uk: "UK", british: "UK", us: "US", usa: "US", american: "US", german: "DE", turkish: "TR", uae: "AE", emirati: "AE", dubai: "AE", deutsche: "DE", britische: "UK", "türkische": "TR", amerikanische: "US" };
+const OWN_REGION: Record<string, Region> = { uk: "UK", british: "UK", us: "US", usa: "US", american: "US", german: "DE", turkish: "TR", uae: "AE", emirati: "AE", dubai: "AE", deutsche: "DE", britische: "UK", "türkische": "TR", amerikanische: "US", spanish: "ES", french: "FR", dutch: "NL", polish: "PL", brazilian: "BR", indian: "IN", singaporean: "SG", singapore: "SG", pakistani: "PK", nigerian: "NG", mexican: "MX" };
 
 export function parseIntent(raw: string): Intent {
   const query = raw.trim().slice(0, 600);
@@ -173,7 +173,7 @@ export function applyAnswers(intent: Intent, a: Answers): Intent {
   return next;
 }
 
-const REGIONS: Region[] = ["TR", "UK", "US", "DE", "EU", "AE", "GLOBAL"];
+const REGIONS: Region[] = ["TR", "UK", "US", "DE", "EU", "AE", "GLOBAL", "ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"];
 const BTS: BusinessType[] = ["ecommerce", "saas", "manufacturing", "import-export", "agency", "consulting", "freelancing", "wholesale", "dropshipping", "digital-products"];
 
 /** Structured input from the step-by-step wizard (validated, unknown values dropped). */

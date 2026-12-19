@@ -1,3 +1,4 @@
+import { EU_MEMBERS } from "@/data/country-checks";
 import { playbooks, type Playbook, type PlaybookStep } from "@/data/playbooks";
 import { getTool } from "@/data/tools";
 import type { NeedId, Region, Tool } from "@/data/types";
@@ -9,7 +10,7 @@ export interface GoalRow { label: string; step: number; optional: boolean; match
 export interface GoalPlan { playbook: Playbook; rows: GoalRow[] }
 
 const FREELANCE = ["freelancing", "consulting", "agency"];
-const EUROPE: Region[] = ["EU", "DE"];
+const EUROPE: Region[] = ["EU", ...EU_MEMBERS];
 
 /** The concrete jobs the user named for a need (empty = they only named the need). */
 const askedJobs = (intent: Intent, need: NeedId) => intent.useCases.filter((u) => NEED_USECASES[need].all.includes(u));

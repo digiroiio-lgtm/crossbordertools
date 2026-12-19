@@ -6,7 +6,7 @@ import { REGION_DE } from "@/lib/de";
 import type { Region } from "@/data/types";
 
 const title = "Geschäftskonto-Check: Welche Anbieter nehmen Sie an?";
-const PHRASE: Record<Region, string> = { TR: "aus der Türkei", UK: "aus dem Vereinigten Königreich", US: "aus den USA", DE: "aus Deutschland", EU: "aus der EU", AE: "aus den VAE", GLOBAL: "weltweit" };
+const PHRASE: Record<Region, string> = { TR: "aus der Türkei", UK: "aus dem Vereinigten Königreich", US: "aus den USA", DE: "aus Deutschland", EU: "aus der EU", AE: "aus den VAE", GLOBAL: "weltweit", ES: "aus Spanien", FR: "aus Frankreich", NL: "aus den Niederlande", PL: "aus Polen", BR: "aus Brasilien", IN: "aus Indien", SG: "aus Singapur", PK: "aus Pakistan", NG: "aus Nigeria", MX: "aus Mexiko" };
 
 export const metadata: Metadata = {
   title,

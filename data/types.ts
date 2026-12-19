@@ -28,7 +28,8 @@ export type BusinessType =
   | "dropshipping"
   | "digital-products";
 
-export type Region = "TR" | "UK" | "US" | "EU" | "DE" | "AE" | "GLOBAL";
+export type Region = "TR" | "UK" | "US" | "EU" | "DE" | "AE" | "GLOBAL"
+  | "ES" | "FR" | "NL" | "PL" | "BR" | "IN" | "SG" | "PK" | "NG" | "MX";
 
 export interface Category {
   slug: string;
