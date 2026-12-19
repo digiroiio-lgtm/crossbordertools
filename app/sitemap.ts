@@ -28,7 +28,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const all = tools.map((t) => t.slug);
   const entries: [string, string][] = [
     ...["", "/tools", "/stack", "/calculators", "/compare", "/best", "/playbooks", "/alternatives", "/questions", "/resources", "/methodology"].map((p): [string, string] => [p, latest(all)]),
-    ...["/disclosure", "/about", "/contact", "/terms", "/privacy", "/cookies"].map((p): [string, string] => [p, SITE_UPDATED]),
+    ...["/disclosure", "/about", "/partners", "/contact", "/terms", "/privacy", "/cookies"].map((p): [string, string] => [p, SITE_UPDATED]),
     ...tools.map((t): [string, string] => [`/tools/${t.slug}`, profileOf(t).verification.checkedAt ?? SITE_UPDATED]),
     ...categories.filter((c) => toolsInCategory(c.slug).length >= MIN_TOOLS_TO_INDEX).map((c): [string, string] => [`/categories/${c.slug}`, latest(toolsInCategory(c.slug).map((t) => t.slug))]),
     ...calculators.map((c): [string, string] => [`/calculators/${c.slug}`, latest(c.partners)]),

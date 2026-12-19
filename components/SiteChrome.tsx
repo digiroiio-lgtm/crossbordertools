@@ -10,7 +10,7 @@ const T = {
     cols: [
       ["Explore", [["/playbooks", "Playbooks"], ["/tools", "All tools"], ["/best", "Best tools"], ["/compare", "Comparisons"], ["/alternatives", "Alternatives"]]],
       ["Resources", [["/resources", "Resources"], ["/questions", "Questions"], ["/calculators", "Calculators"]]],
-      ["Company", [["/about", "About"], ["/contact", "Contact"]]],
+      ["Company", [["/about", "About"], ["/partners", "For partners"], ["/contact", "Contact"]]],
     ],
     legal: [["/terms", "Terms of use"], ["/privacy", "Privacy policy"], ["/cookies", "Cookie policy"], ["/disclosure", "Affiliate disclosure"]],
     tagline: site.tagline, operated: "Operated by", other: ["/de", "Deutsch"],

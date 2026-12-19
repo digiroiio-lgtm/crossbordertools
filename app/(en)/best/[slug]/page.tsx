@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { NextStep } from "@/components/NextStep";
 import Link from "next/link";
+import { AffiliateNotice } from "@/components/AffiliateNotice";
 import { Trophy, Rocket, BadgeDollarSign, Globe2 } from "lucide-react";
 import { notFound } from "next/navigation";
 import { guides, getGuide } from "@/data/guides";
@@ -58,6 +59,7 @@ export default async function GuidePage({ params }: Props) {
       <nav className="text-sm text-slate-500"><Link href="/best" className="hover:text-ink">Best tools</Link> / {g.h1.replace(/^Best (.)/, (_, c: string) => c.toUpperCase())}</nav>
       <h1 className="mt-4 text-3xl font-extrabold">{g.h1}{year ? ` in ${year}` : ""}</h1>
       <p className="mt-4 max-w-3xl text-lg leading-relaxed text-slate-700">{g.intro}</p>
+      <AffiliateNotice />
       <p className="mt-2 text-sm text-slate-500">
         Last reviewed {monthLabel(g.reviewedAt)} · Prices, features and countries checked on official websites ·{" "}
         <Link href="/methodology" className="underline hover:text-ink">How we rank</Link>

@@ -34,7 +34,7 @@ export default function Cookies() {
       <p>Unbedingt erforderliche Speicherung bedarf nach den britischen und EU-Cookie-Vorschriften (PECR und ePrivacy-Richtlinie) keiner Einwilligung.</p>
 
       <H2>Cookies auf Partner-Websites</H2>
-      <p>Wenn Sie auf einen Link zu einem Software-Anbieter klicken, verlassen Sie unsere Website. Der Anbieter oder das von ihm genutzte Affiliate-Netzwerk (etwa PartnerStack) kann eigene Cookies setzen, um zu erfassen, dass Sie von uns kommen, damit er uns eine Provision zahlen kann. Diese Cookies werden auf deren Websites gesetzt, gemäß deren Cookie- und Datenschutzrichtlinien, und sie bitten um Ihre Einwilligung, soweit das Gesetz es verlangt.</p>
+      <p>Wenn Sie auf einen Link zu einem Software-Anbieter klicken, verlassen Sie unsere Website. Der Anbieter oder das von ihm genutzte Affiliate-Netzwerk (etwa Reditus, Dub, Impact oder PartnerStack) kann eigene Cookies setzen, um zu erfassen, dass Sie von uns kommen, damit er uns eine Provision zahlen kann. Diese Cookies werden auf deren Websites gesetzt, gemäß deren Cookie- und Datenschutzrichtlinien, und sie bitten um Ihre Einwilligung, soweit das Gesetz es verlangt.</p>
 
       <H2>So steuern Sie die Speicherung</H2>
       <p>Sie können Cookies und lokalen Speicher in Ihren Browsereinstellungen löschen oder blockieren. Das Blockieren beeinträchtigt die Funktion der Website nicht, außer dass Ihre gespeicherte Merkliste nicht erhalten bleibt.</p>

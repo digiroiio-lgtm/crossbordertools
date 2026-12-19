@@ -18,7 +18,7 @@ export default function Contact() {
       <H2>What to contact us about</H2>
       <ul className="list-disc space-y-1 pl-6">
         <li><strong>Corrections:</strong> a price, country rule or feature that has changed. Please include the page link.</li>
-        <li><strong>Software providers:</strong> listing requests, updated pricing or partnership and affiliate programmes. Listings and rankings can&apos;t be bought.</li>
+        <li><strong>Software providers:</strong> listing requests, updated pricing or partnership and affiliate programmes. Listings and rankings can&apos;t be bought. See <Link className="text-brand-500 underline" href="/partners">information for partners</Link>.</li>
         <li><strong>Your data:</strong> access or deletion requests under our <Link className="text-brand-500 underline" href="/privacy">privacy policy</Link>.</li>
       </ul>
 

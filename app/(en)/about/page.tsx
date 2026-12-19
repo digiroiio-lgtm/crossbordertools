@@ -29,7 +29,7 @@ export default function About() {
       <p>The score is out of 100: core need 30, budget 15, country and market 15, required features 10, company size 10, and 5 each for integrations, ease of use, scalability and support. An unverified price never gets full budget marks, and a tool that doesn&apos;t accept companies from your country is capped and flagged. Commission is not part of the score. See our <Link className="text-brand-500 underline" href="/disclosure">affiliate disclosure</Link>.</p>
 
       <H2>Contact</H2>
-      <p>Corrections, partnership enquiries or questions: <Mail />. More on the <Link className="text-brand-500 underline" href="/contact">contact page</Link>.</p>
+      <p>Corrections, partnership enquiries or questions: <Mail />. More on the <Link className="text-brand-500 underline" href="/contact">contact page</Link>. Software companies and affiliate managers: see <Link className="text-brand-500 underline" href="/partners">information for partners</Link>.</p>
     </LegalPage>
   );
 }

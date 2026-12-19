@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { getCategory } from "@/data/categories";
 import { NextStep } from "@/components/NextStep";
 import Link from "next/link";
+import { AffiliateNotice } from "@/components/AffiliateNotice";
 import { notFound } from "next/navigation";
 import { altDescription, altFaqs, alternativePages, alternativesFor, MIN_ALTERNATIVES } from "@/lib/alternatives";
 import { listYear, monthLabel, yearTitle } from "@/lib/guides";
@@ -57,6 +58,7 @@ export default async function AlternativesPage({ params }: Props) {
         Looking for an alternative to {X}? These {a.alts.length} tools also cover {a.needLabel.toLowerCase()}, ranked by our Tool Match Score.
         {" "}{a.alts[0].tool.name} ranks first. Below you&apos;ll see when each one is a better fit than {X}, its verified starting price and the countries it doesn&apos;t accept.
       </p>
+      <AffiliateNotice />
       {a.reviewedAt && <p className="mt-2 text-sm text-slate-500">Last reviewed {monthLabel(a.reviewedAt)} · <Link href="/methodology" className="underline hover:text-ink">How we rank</Link></p>}
 
       <section className="mt-8 grid gap-6 rounded-2xl border border-slate-200 p-6 sm:grid-cols-2">

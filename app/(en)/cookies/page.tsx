@@ -25,7 +25,7 @@ export default function Cookies() {
       <p>Strictly necessary storage doesn&apos;t need consent under the UK and EU cookie rules (PECR and the ePrivacy Directive).</p>
 
       <H2>Cookies on partner websites</H2>
-      <p>When you click a link to a software provider, you leave our site. The provider, or the affiliate network it uses (such as PartnerStack), may set its own cookies to record that you came from us, so it can pay us a commission. Those cookies are set on their websites, under their cookie and privacy policies, and they ask for your consent where the law requires it.</p>
+      <p>When you click a link to a software provider, you leave our site. The provider, or the affiliate network it uses (such as Reditus, Dub, Impact or PartnerStack), may set its own cookies to record that you came from us, so it can pay us a commission. Those cookies are set on their websites, under their cookie and privacy policies, and they ask for your consent where the law requires it.</p>
 
       <H2>How to control storage</H2>
       <p>You can delete cookies and local storage, or block them, in your browser settings. Blocking them doesn&apos;t stop the site working, except that your saved shortlist won&apos;t be remembered.</p>

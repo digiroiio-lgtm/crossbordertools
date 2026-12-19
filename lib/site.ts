@@ -9,7 +9,7 @@ export const site = {
     address: process.env.NEXT_PUBLIC_LEGAL_ADDRESS ?? "",
     email: "hello@yourgrowthtools.com",
     law: "England and Wales",
-    updated: "2026-12-17",
+    updated: "2026-12-19",
   },
   tagline: "Everything you need to grow your business.",
   description:
