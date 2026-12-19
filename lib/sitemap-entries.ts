@@ -24,7 +24,8 @@ const SITE_UPDATED = "2026-12-18";
 const latest = (slugs: string[]) =>
   slugs.map((s) => getTool(s)).filter((t) => !!t).map((t) => profileOf(t!).verification.checkedAt ?? "").sort().at(-1) || SITE_UPDATED;
 
-export default function sitemap(): MetadataRoute.Sitemap {
+/** Every indexable canonical URL of the site, all languages, with hreflang alternates and real change dates. */
+export function sitemapEntries(): MetadataRoute.Sitemap {
   const all = tools.map((t) => t.slug);
   const entries: [string, string][] = [
     ...["", "/tools", "/stack", "/calculators", "/compare", "/best", "/playbooks", "/alternatives", "/questions", "/resources", "/methodology"].map((p): [string, string] => [p, latest(all)]),
