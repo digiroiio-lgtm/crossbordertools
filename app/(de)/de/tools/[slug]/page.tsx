@@ -11,6 +11,7 @@ import { comparisonsFor } from "@/data/comparisons";
 import { alternativePages } from "@/lib/alternatives";
 import { CATEGORY_DE, datumDe } from "@/lib/de";
 import { profileOf } from "@/lib/match/score";
+import { categoryDeByEn } from "@/data/de/categories";
 
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
@@ -33,6 +34,7 @@ export default async function ToolDePage({ params }: Props) {
   const d = toolPageDe(tool);
   const faqs = toolFaqsDe(tool);
   const cat = CATEGORY_DE[tool.category] ?? tool.category;
+  const catDe = categoryDeByEn(tool.category);
   const alternatives = alternativesOf(tool).filter((t) => hasDe(t.slug));
   const comps = comparisonsFor(tool.slug);
   const hasAlt = alternativePages().some((a) => a.base.slug === tool.slug);
@@ -41,11 +43,11 @@ export default async function ToolDePage({ params }: Props) {
   return (
     <div className="container-page py-12">
       <JsonLd data={[
-        breadcrumbLd([{ name: "Tools", path: "/de/beste" }, { name: tool.name, path: `/de/tools/${tool.slug}` }]),
+        breadcrumbLd([{ name: "Tools", path: "/de/tools" }, ...(catDe ? [{ name: cat, path: `/de/kategorien/${catDe.slug}` }] : []), { name: tool.name, path: `/de/tools/${tool.slug}` }]),
         { "@context": "https://schema.org", "@type": "SoftwareApplication", name: tool.name, url: tool.officialUrl, applicationCategory: "BusinessApplication", operatingSystem: "Web", description: d.description, inLanguage: "de" },
         faqLd(faqs),
       ]} />
-      <nav className="text-sm text-slate-500"><Link href="/de/beste" className="hover:text-ink">Tools</Link> / {cat}</nav>
+      <nav className="text-sm text-slate-500"><Link href="/de/tools" className="hover:text-ink">Tools</Link> / {catDe ? <Link href={`/de/kategorien/${catDe.slug}`} className="hover:text-ink">{cat}</Link> : cat}</nav>
       <div className="mt-6 grid gap-10 lg:grid-cols-[1fr_320px]">
         <article>
           <div className="flex items-center gap-4">

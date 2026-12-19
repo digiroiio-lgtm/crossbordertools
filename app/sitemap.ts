@@ -13,6 +13,7 @@ import { alternativePages } from "@/lib/alternatives";
 import { profileOf } from "@/lib/match/score";
 import { guidesDe } from "@/data/de/guides";
 import { hasDe } from "@/lib/tool-de";
+import { categoriesDe } from "@/data/de/categories";
 
 /** Last significant content change of the site's static pages (update when they change). */
 const SITE_UPDATED = "2026-12-18";
@@ -43,6 +44,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ["/calculators/business-account-eligibility", "/de/rechner/geschaeftskonto-pruefen", SITE_UPDATED],
     ["/playbooks", "/de/plaene", SITE_UPDATED],
     ["/compare", "/de/vergleich", SITE_UPDATED],
+    ["/tools", "/de/tools", SITE_UPDATED],
+    ...categoriesDe.filter((c) => toolsInCategory(c.en).length >= MIN_TOOLS_TO_INDEX).map((c): [string, string, string] => [`/categories/${c.en}`, `/de/kategorien/${c.slug}`, latest(toolsInCategory(c.en).map((t) => t.slug))]),
     ["/alternatives", "/de/alternativen", SITE_UPDATED],
     ...comparisons.map((c): [string, string, string] => [`/compare/${c.slug}`, `/de/vergleich/${c.slug}`, latest([c.a, c.b])]),
     ...alternativePages().map((a): [string, string, string] => [`/alternatives/${a.base.slug}`, `/de/alternativen/${a.base.slug}`, latest([a.base.slug, ...a.alts.map((m) => m.tool.slug)])]),

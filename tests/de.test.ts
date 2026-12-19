@@ -11,6 +11,10 @@ import { tools } from "@/data/tools";
 import { parseIntent } from "@/lib/match/intent";
 import { findMatches } from "@/lib/match/match";
 import { noteDe, slimDe, summarizeDe } from "@/lib/match/de";
+import { categoriesDe } from "@/data/de/categories";
+import { categories } from "@/data/categories";
+import { seoForCategory } from "@/data/seo";
+import { toolsInCategory } from "@/data/tools";
 
 /** Money/percent amounts in German text ("29,95 $", "6.000 $", "0,23 %", "15 ¢", "50 £"), as plain numbers. */
 const deAmounts = (s: string) =>
@@ -81,6 +85,34 @@ describe("German pages", () => {
         else expect([d.tagline, ...d.benefits, ...d.bestFor].join(""), m.tool.slug).toBe("");
       }
       expect(summarizeDe(intent).join(" "), q).not.toMatch(/Budget \$|Just you|Based in/);
+    }
+  });
+
+  it("German category pages keep every amount of the English page and fit search results", () => {
+    /** Money/percent amounts in English text ("$29.95", "£4.50", "€24", "0.23%", "30¢"), as plain numbers. */
+    const enAmounts = (s: string) =>
+      [...s.matchAll(/[$£€](\d[\d,]*(?:\.\d+)?)|(\d[\d,]*(?:\.\d+)?)\s?(?:%|¢)/g)].map((m) => Number((m[1] ?? m[2]).replace(/,/g, "")));
+    /** Every number in German text ("1.999", "0,23"), as plain numbers. */
+    const deNumbers = (s: string) =>
+      new Set([...s.matchAll(/\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?/g)].map((m) => Number(m[0].replace(/\./g, "").replace(",", "."))));
+    expect(categoriesDe.map((c) => c.en)).toEqual(categories.map((c) => c.slug));
+    expect(new Set(categoriesDe.map((c) => c.slug)).size).toBe(categoriesDe.length);
+    for (const d of categoriesDe) {
+      const c = categories.find((x) => x.slug === d.en)!;
+      const en = seoForCategory(c.slug, c.name, c.description, toolsInCategory(c.slug).map((t) => t.name));
+      const { title: _title, ...enBody } = en;
+      const enText = JSON.stringify([enBody.h1, enBody.description, enBody.intro, enBody.faqs]);
+      const deText = JSON.stringify([d.h1, d.description, d.intro, d.faqs]);
+      expect(d.slug, d.en).toMatch(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+      expect(d.title.length, d.slug).toBeLessThanOrEqual(47);
+      expect(d.description.length, d.slug).toBeLessThanOrEqual(160);
+      expect(d.faqs.length, d.slug).toBe(en.faqs.length);
+      // Same amounts both ways, and every number of the English page (counts, dates) appears in German.
+      const de = deNumbers(deText);
+      for (const n of enAmounts(enText)) expect(de.has(n), `${d.slug}: ${n} missing`).toBe(true);
+      for (const n of enNumbers(enText)) expect(de.has(n), `${d.slug}: number ${n} missing`).toBe(true);
+      const enSet = new Set(enAmounts(enText));
+      for (const n of deAmounts(deText)) expect(enSet.has(n), `${d.slug}: ${n} not in English`).toBe(true);
     }
   });
 });

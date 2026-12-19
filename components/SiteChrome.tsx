@@ -17,10 +17,10 @@ const T = {
   },
   de: {
     home: "/de", find: "/de/finder", findShort: "Tool-Finder", findLong: "Tool-Finder",
-    nav: [["/de/plaene", "Pläne"], ["/de/beste", "Die besten Tools"], ["/de/rechner/geschaeftskonto-pruefen", "Konto-Check"]],
+    nav: [["/de/plaene", "Pläne"], ["/de/beste", "Die besten Tools"], ["/de/tools", "Alle Tools"], ["/de/rechner/geschaeftskonto-pruefen", "Konto-Check"]],
     cols: [
       ["Ratgeber", [["/de/plaene", "Pläne für Ihre Situation"], ["/de/beste", "Alle Ratgeber"], ["/de/vergleich", "Vergleiche"], ["/de/alternativen", "Alternativen"], ["/de/rechner/geschaeftskonto-pruefen", "Geschäftskonto-Check"]]],
-      ["Auf Englisch", [["/tools", "Alle Tools"], ["/compare", "Vergleiche"], ["/calculators", "Rechner"]]],
+      ["Tools", [["/de/tools", "Alle Tools"], ["/de/vergleich", "Vergleiche"], ["/de/alternativen", "Alternativen"], ["/calculators", "Rechner (EN)"]]],
       ["Unternehmen", [["/about", "Über uns (EN)"], ["/contact", "Kontakt (EN)"]]],
     ],
     legal: [["/terms", "Nutzungsbedingungen (EN)"], ["/privacy", "Datenschutz (EN)"], ["/cookies", "Cookies (EN)"], ["/disclosure", "Affiliate-Hinweis (EN)"]],

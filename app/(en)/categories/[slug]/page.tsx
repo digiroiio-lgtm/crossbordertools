@@ -14,6 +14,7 @@ import { site } from "@/lib/site";
 import { comparisons } from "@/data/comparisons";
 import { getTool } from "@/data/tools";
 import { guides } from "@/data/guides";
+import { categoryDeByEn } from "@/data/de/categories";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -32,7 +33,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: s.title,
     description: s.description,
-    alternates: { canonical: `/categories/${slug}` },
+    alternates: { canonical: `/categories/${slug}`, ...(categoryDeByEn(slug) ? { languages: { en: `/categories/${slug}`, de: `/de/kategorien/${categoryDeByEn(slug)!.slug}`, "x-default": `/categories/${slug}` } } : {}) },
     openGraph: { title: s.title, description: s.description, url: `/categories/${slug}` },
     robots: toolsInCategory(slug).length < MIN_TOOLS_TO_INDEX ? { index: false, follow: true } : undefined,
   };

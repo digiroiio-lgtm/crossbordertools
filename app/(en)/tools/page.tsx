@@ -7,7 +7,7 @@ import { ToolCard } from "@/components/ToolCard";
 export const metadata: Metadata = {
   title: `Business Software Directory: Compare ${tools.length} Tools`,
   description: "Compare business software for company formation, banking, payments, hiring, accounting, logistics, sales and marketing — with prices checked on official sites.",
-  alternates: { canonical: "/tools" },
+  alternates: { canonical: "/tools", languages: { en: "/tools", de: "/de/tools", "x-default": "/tools" } },
 };
 
 export default function ToolsPage() {
