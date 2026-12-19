@@ -10,6 +10,8 @@ import { breadcrumbLd, FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd
 import { profileOf } from "@/lib/match/score";
 import { monatLabel, REGION_DE, yearTitleDe } from "@/lib/de";
 import { site } from "@/lib/site";
+import { StepShowcase } from "@/components/StepShowcase";
+import { guideShowcase } from "@/lib/guide-showcase";
 import { hasDe } from "@/lib/tool-de";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -83,14 +85,9 @@ export default async function GuideDePage({ params }: Props) {
         })}
       </ol>
 
-      <section className="mt-16">
-        <h2 className="text-2xl font-bold">So wählen Sie das richtige Tool</h2>
-        <div className="mt-4 grid gap-4 md:grid-cols-2">
-          {d.howToChoose.map((h) => (
-            <div key={h.title} className="card"><h3 className="font-semibold">{h.title}</h3><p className="mt-2 text-sm text-slate-700">{h.text}</p></div>
-          ))}
-        </div>
-      </section>
+      <div className="mt-12">
+        <StepShowcase id="auswahl" locale="de" heading="So wählen Sie das richtige Tool" intro="Worauf Sie vor der Wahl achten sollten, mit unserer aktuellen Nr. 1 dieser Liste." items={guideShowcase(en, d.howToChoose, "de")} />
+      </div>
 
       <div className="mt-12 rounded-2xl border border-brand-100 bg-brand-50 p-5">
         <p className="font-semibold">Persönliche Empfehlung gewünscht?</p>

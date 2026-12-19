@@ -3,6 +3,7 @@ import { SiteFooter, SiteHeader } from "@/components/SiteChrome";
 import { Manrope } from "next/font/google";
 import "../globals.css";
 import { site } from "@/lib/site";
+import { Consent } from "@/components/Consent";
 
 const manrope = Manrope({ subsets: ["latin", "latin-ext"], variable: "--font-manrope", display: "swap" });
 
@@ -20,6 +21,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteHeader locale="en" />
         <main>{children}</main>
         <SiteFooter locale="en" />
+        <Consent locale="en" />
       </body>
     </html>
   );

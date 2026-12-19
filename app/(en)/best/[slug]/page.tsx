@@ -16,6 +16,8 @@ import { breadcrumbLd, FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd
 import { profileOf } from "@/lib/match/score";
 import { REGION_LABELS } from "@/lib/match/vocab";
 import { site } from "@/lib/site";
+import { StepShowcase } from "@/components/StepShowcase";
+import { guideShowcase } from "@/lib/guide-showcase";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -140,15 +142,9 @@ export default async function GuidePage({ params }: Props) {
         })}
       </section>
 
-      <section className="mt-12 max-w-3xl">
-        <h2 className="text-2xl font-bold">How to choose</h2>
-        {g.howToChoose.map((h) => (
-          <div key={h.title} className="mt-5">
-            <h3 className="text-lg font-semibold">{h.title}</h3>
-            <p className="mt-1 text-slate-700">{h.text}</p>
-          </div>
-        ))}
-      </section>
+      <div className="mt-12">
+        <StepShowcase id="how-to-choose" locale="en" heading="How to choose" intro="What to check before you pick, with our current #1 for this list." items={guideShowcase(g, g.howToChoose, "en")} />
+      </div>
 
       {related.length > 0 && (
         <section className="mt-12">

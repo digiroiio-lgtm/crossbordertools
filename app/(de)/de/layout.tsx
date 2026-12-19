@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Manrope } from "next/font/google";
 import "../../globals.css";
 import { site } from "@/lib/site";
+import { Consent } from "@/components/Consent";
 import { SiteFooter, SiteHeader } from "@/components/SiteChrome";
 
 const manrope = Manrope({ subsets: ["latin", "latin-ext"], variable: "--font-manrope", display: "swap" });
@@ -20,6 +21,7 @@ export default function GermanLayout({ children }: { children: React.ReactNode }
         <SiteHeader locale="de" />
         <main>{children}</main>
         <SiteFooter locale="de" />
+        <Consent locale="de" />
       </body>
     </html>
   );

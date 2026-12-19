@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { site } from "@/lib/site";
 import { H2, LegalPage, Mail } from "@/components/legal/LegalPage";
+import { ConsentSettingsButton } from "@/components/Consent";
 
 export const metadata: Metadata = {
   title: "Cookie-Richtlinie",
-  description: "YourGrowthTools setzt keine Werbe- oder Analyse-Cookies. Was wir in Ihrem Browser speichern und was Partnerseiten nach einem Klick setzen können.",
+  description: "YourGrowthTools setzt Analyse-Cookies nur mit Ihrer Einwilligung und keine Werbe-Cookies. Was wir speichern und wie Sie Ihre Auswahl ändern.",
   alternates: { canonical: "/de/cookies", languages: { en: "/cookies", de: "/de/cookies", "x-default": "/cookies" } },
 };
 
@@ -16,7 +17,7 @@ export default function Cookies() {
       title="Cookie-Richtlinie"
       intro={
         <>
-          <p>{site.name} setzt keine Werbe- oder Analyse-Cookies, deshalb zeigen wir kein Cookie-Banner an.</p>
+          <p>{site.name} setzt keine Werbe-Cookies. Analyse-Cookies (über den Google Tag Manager) werden nur verwendet, wenn Sie sie in unserem Cookie-Hinweis akzeptieren.</p>
           <p className="mt-3 text-base text-slate-500">Diese Übersetzung dient der Information; bei Abweichungen ist die <Link className="text-brand-500 underline" href="/cookies" hrefLang="en">englische Fassung</Link> maßgeblich.</p>
         </>
       }
@@ -27,11 +28,15 @@ export default function Cookies() {
           <thead><tr className="border-b border-slate-200"><th className="py-2 pr-4">Name</th><th className="py-2 pr-4">Art</th><th className="py-2 pr-4">Zweck</th><th className="py-2">Dauer</th></tr></thead>
           <tbody className="align-top">
             <tr className="border-b border-slate-100"><td className="py-2 pr-4">Gespeicherte Merkliste</td><td className="py-2 pr-4">Lokaler Speicher (Local Storage, kein Cookie)</td><td className="py-2 pr-4">Merkt sich die Tools, die Sie gespeichert haben. Sie bleibt auf Ihrem Gerät und wird nie an uns gesendet.</td><td className="py-2">Bis Sie sie löschen</td></tr>
+            <tr className="border-b border-slate-100"><td className="py-2 pr-4">Cookie-Auswahl</td><td className="py-2 pr-4">Lokaler Speicher (kein Cookie)</td><td className="py-2 pr-4">Merkt sich, ob Sie Analyse-Cookies akzeptiert oder abgelehnt haben, damit wir nicht auf jeder Seite erneut fragen.</td><td className="py-2">Bis Sie sie löschen</td></tr>
+            <tr className="border-b border-slate-100"><td className="py-2 pr-4">Analyse (Google Tag Manager)</td><td className="py-2 pr-4">Analyse-Cookies, nur mit Ihrer Einwilligung</td><td className="py-2 pr-4">Wird erst geladen, wenn Sie auf „Akzeptieren“ klicken. Zeigt uns zusammengefasst, welche Seiten nützlich sind. Anbieter ist Google; siehe die Datenschutzerklärung von Google.</td><td className="py-2">Wie von Google festgelegt, bis zu 2 Jahre</td></tr>
             <tr><td className="py-2 pr-4">Sicherheitsprüfung</td><td className="py-2 pr-4">Unbedingt erforderliches Cookie, gesetzt von unserem Hoster Vercel</td><td className="py-2 pr-4">Wird nur gesetzt, wenn unser Hoster prüfen muss, dass ein Besucher kein automatisierter Bot ist. Schützt die Website vor Missbrauch.</td><td className="py-2">Kurzlebig</td></tr>
           </tbody>
         </table>
       </div>
       <p>Unbedingt erforderliche Speicherung bedarf nach den britischen und EU-Cookie-Vorschriften (PECR und ePrivacy-Richtlinie) keiner Einwilligung.</p>
+
+      <p>Analyse-Cookies erfordern Ihre Einwilligung und bleiben deshalb aus, bis Sie zustimmen. Sie können Ihre Auswahl jederzeit ändern: <ConsentSettingsButton locale="de" className="font-semibold text-brand-500 underline" />.</p>
 
       <H2>Cookies auf Partner-Websites</H2>
       <p>Wenn Sie auf einen Link zu einem Software-Anbieter klicken, verlassen Sie unsere Website. Der Anbieter oder das von ihm genutzte Affiliate-Netzwerk (etwa Reditus, Dub, Impact oder PartnerStack) kann eigene Cookies setzen, um zu erfassen, dass Sie von uns kommen, damit er uns eine Provision zahlen kann. Diese Cookies werden auf deren Websites gesetzt, gemäß deren Cookie- und Datenschutzrichtlinien, und sie bitten um Ihre Einwilligung, soweit das Gesetz es verlangt.</p>
@@ -40,7 +45,7 @@ export default function Cookies() {
       <p>Sie können Cookies und lokalen Speicher in Ihren Browsereinstellungen löschen oder blockieren. Das Blockieren beeinträchtigt die Funktion der Website nicht, außer dass Ihre gespeicherte Merkliste nicht erhalten bleibt.</p>
 
       <H2>Änderungen und Kontakt</H2>
-      <p>Sollten wir jemals Analyse- oder Werbe-Cookies einführen, aktualisieren wir zuerst diese Seite und bitten um Ihre Einwilligung, soweit erforderlich. Fragen: <Mail />. Siehe auch unsere <Link className="text-brand-500 underline" href="/de/datenschutz">Datenschutzerklärung</Link>.</p>
+      <p>Sollten wir weitere Analyse- oder Werbe-Cookies einführen, aktualisieren wir zuerst diese Seite und bitten um Ihre Einwilligung, soweit erforderlich. Fragen: <Mail />. Siehe auch unsere <Link className="text-brand-500 underline" href="/de/datenschutz">Datenschutzerklärung</Link>.</p>
     </LegalPage>
   );
 }
