@@ -1,3 +1,4 @@
+import { RelatedQuestions } from "@/components/RelatedQuestions";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -160,6 +161,7 @@ export default async function ToolPage({ params }: Props) {
           </div>
         </section>
       )}
+      <RelatedQuestions tools={[tool.slug]} />
       <FaqSection title={`${tool.name} FAQs`} faqs={faqs} />
     </div>
   );

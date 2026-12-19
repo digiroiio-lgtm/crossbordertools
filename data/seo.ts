@@ -38,6 +38,7 @@ export const categorySeo: Record<string, CategorySeo> = {
     faqs: [
       { q: "What is a multi-currency business account?", a: "An account that holds several currencies at once and gives you local account details, such as a UK sort code or a US routing number, so customers abroad can pay you like a local business." },
       { q: "Can a Turkish company open an Airwallex or Wise Business account?", a: "No. As of December 2026 neither lists Türkiye as an eligible country for company sign-ups. Payoneer accepts Türkiye-registered companies. The other route is to set up a UK Ltd and apply with that company." },
+      { q: "Can a UAE company open an Airwallex account?", a: "No. As of December 2026 the UAE isn't on Airwallex's list of eligible countries for company sign-ups. Payoneer accepts UAE-registered companies, and a company registered in a supported country, such as a UK Ltd, can apply to Airwallex." },
       { q: "Is Wise Business free?", a: "There's no monthly fee, but there's a one-time set-up fee for account details ($31 in the US, £50 in the UK). Currency conversions cost from 0.23% (wise.com, December 2026)." },
     ],
     keyword: { primary: "multi currency business account", volume: 260, kd: 30 },

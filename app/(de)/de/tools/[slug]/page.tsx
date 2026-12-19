@@ -1,3 +1,4 @@
+import { RelatedQuestions } from "@/components/RelatedQuestions";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -150,6 +151,7 @@ export default async function ToolDePage({ params }: Props) {
         </section>
       )}
 
+      <RelatedQuestions tools={[tool.slug]} locale="de" />
       <FaqSection title={`${tool.name}: häufige Fragen`} faqs={faqs} />
       <p className="mt-10 text-xs text-slate-500"><Link href={`/tools/${tool.slug}`} hrefLang="en" className="underline">English version</Link></p>
     </div>

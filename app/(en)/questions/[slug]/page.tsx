@@ -15,7 +15,7 @@ import { profileOf } from "@/lib/match/score";
 import { REGION_LABELS } from "@/lib/match/vocab";
 import { verifiedPrice } from "@/lib/tool-seo";
 
-const ELIGIBILITY_QS = ["business-account-for-turkish-company", "business-account-for-uae-company", "can-i-open-a-mercury-account-without-a-us-company", "is-wise-business-a-bank"];
+const ELIGIBILITY_QS = ["business-account-for-turkish-company", "business-account-for-uae-company", "can-a-uae-company-use-airwallex", "can-i-open-a-mercury-account-without-a-us-company", "is-wise-business-a-bank"];
 type Props = { params: Promise<{ slug: string }> };
 
 export const dynamicParams = false;

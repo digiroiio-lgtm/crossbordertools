@@ -163,6 +163,27 @@ export const questions: Question[] = [
     reviewedAt: R,
   },
   {
+    slug: "can-a-uae-company-use-airwallex",
+    question: "Can a UAE company open an Airwallex account?",
+    title: "Airwallex in the UAE: Can UAE Companies Sign Up?",
+    description: "No. As of December 2026 the UAE isn't on Airwallex's list of eligible countries. What UAE-registered companies can use instead, and what it costs.",
+    answer: "No. As of December 2026, the UAE isn't on Airwallex's list of countries where a business must be registered to apply. A UAE-registered company can use Payoneer instead. A company registered in a supported country, such as the UK, the US or Singapore, can apply to Airwallex.",
+    sections: [
+      { h: "What Airwallex requires", p: "To apply for an Airwallex business account, your business must be registered in a supported country or territory. Airwallex's list has more than 70 locations, including the UK, the US, EU countries, Singapore, Hong Kong, Australia and India, but not the UAE. Being registered in a supported country doesn't guarantee approval: other checks still apply." },
+      { h: "What a UAE-registered company can use", p: "Payoneer is open to companies in the UAE, Türkiye, the UK, EU and US. It receives payouts from Amazon, Walmart, eBay, Upwork and more, and pays suppliers abroad. There's no monthly subscription: you pay transaction fees, plus a $29.95 annual account fee if you receive less than $6,000 a year." },
+      { h: "If you also have a company in a supported country", p: "A company registered in a supported country, for example a UK Ltd or a US LLC, can apply to Airwallex with that company, subject to the usual checks. Airwallex has a free Explore plan; Grow costs from $12 per user a month plus a platform fee, with FX and transfer fees extra." },
+    ],
+    tools: ["airwallex", "payoneer"],
+    compare: ["airwallex-vs-payoneer"],
+    best: ["business-bank-account-non-residents"],
+    query: "business account for a company registered in the UAE",
+    faqs: [
+      { q: "Which countries can open an Airwallex business account?", a: "Businesses registered in Airwallex's supported countries and territories, such as the UK, the US, EU countries, Singapore, Hong Kong and Australia. The UAE and Türkiye aren't on the list (checked December 2026)." },
+      { q: "Can a UAE company use Payoneer?", a: "Yes. Payoneer is open to companies registered in the UAE. It has no monthly subscription; it charges transaction fees and a $29.95 annual account fee if you receive less than $6,000 a year." },
+    ],
+    reviewedAt: "2026-12-19",
+  },
+  {
     slug: "can-i-open-a-mercury-account-without-a-us-company",
     question: "Can I open a Mercury account without a US company?",
     title: "Can I Open a Mercury Account Without a US Company?",

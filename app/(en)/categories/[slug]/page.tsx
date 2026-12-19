@@ -1,3 +1,4 @@
+import { RelatedQuestions } from "@/components/RelatedQuestions";
 import type { Metadata } from "next";
 import { NextStep } from "@/components/NextStep";
 import Link from "next/link";
@@ -132,6 +133,7 @@ export default async function CategoryPage({ params }: Props) {
         </p>
       </section>
 
+      <RelatedQuestions tools={list.map((t) => t.slug)} />
       <FaqSection title="Frequently asked questions" faqs={s.faqs} />
       <NextStep tools={list.map((t) => t.slug)} need={category.need} current={`/categories/${category.slug}`} />
     </div>

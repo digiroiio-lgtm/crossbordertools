@@ -129,6 +129,23 @@ export const questionsDe: QuestionDe[] = [
     ],
   },
   {
+    slug: "airwallex-fuer-unternehmen-in-den-vae",
+    en: "can-a-uae-company-use-airwallex",
+    question: "Kann ein Unternehmen aus den VAE ein Airwallex-Konto eröffnen?",
+    title: "Airwallex in den VAE: Geht das für VAE-Firmen?",
+    description: "Nein. Stand Dezember 2026 stehen die VAE nicht auf der Länderliste von Airwallex. Was in den VAE registrierte Firmen stattdessen nutzen und was es kostet.",
+    answer: "Nein. Stand Dezember 2026 stehen die VAE nicht auf der Liste der Länder, in denen ein Unternehmen registriert sein muss, um sich bei Airwallex zu bewerben. Ein in den VAE registriertes Unternehmen kann stattdessen Payoneer nutzen. Ein Unternehmen mit Sitz in einem unterstützten Land, etwa Großbritannien, den USA oder Singapur, kann sich bei Airwallex bewerben.",
+    sections: [
+      { h: "Was Airwallex verlangt", p: "Für ein Airwallex-Geschäftskonto muss Ihr Unternehmen in einem unterstützten Land oder Gebiet registriert sein. Die Liste von Airwallex umfasst mehr als 70 Standorte, darunter Großbritannien, die USA, EU-Länder, Singapur, Hongkong, Australien und Indien, aber nicht die VAE. Eine Registrierung in einem unterstützten Land garantiert keine Zulassung: Es gelten weitere Prüfungen." },
+      { h: "Was ein in den VAE registriertes Unternehmen nutzen kann", p: "Payoneer steht Unternehmen aus den VAE, der Türkei, Großbritannien, der EU und den USA offen. Es empfängt Auszahlungen von Amazon, Walmart, eBay, Upwork und weiteren Plattformen und bezahlt Lieferanten im Ausland. Es gibt kein Monatsabo: Sie zahlen Transaktionsgebühren sowie eine jährliche Kontogebühr von 29,95 $, wenn Sie weniger als 6.000 $ pro Jahr empfangen." },
+      { h: "Wenn Sie auch ein Unternehmen in einem unterstützten Land haben", p: "Ein Unternehmen mit Sitz in einem unterstützten Land, zum Beispiel eine UK Ltd oder eine US-LLC, kann sich mit diesem Unternehmen bei Airwallex bewerben; die üblichen Prüfungen gelten. Airwallex hat einen kostenlosen Explore-Tarif; Grow kostet ab 12 $ pro Nutzer und Monat plus eine Plattformgebühr, Wechselkurs- und Überweisungsgebühren kommen hinzu." },
+    ],
+    faqs: [
+      { q: "Welche Länder können ein Airwallex-Geschäftskonto eröffnen?", a: "Unternehmen, die in den unterstützten Ländern und Gebieten von Airwallex registriert sind, etwa Großbritannien, die USA, EU-Länder, Singapur, Hongkong und Australien. Die VAE und die Türkei stehen nicht auf der Liste (geprüft im Dezember 2026)." },
+      { q: "Kann ein Unternehmen aus den VAE Payoneer nutzen?", a: "Ja. Payoneer steht in den VAE registrierten Unternehmen offen. Es gibt kein Monatsabo; Payoneer berechnet Transaktionsgebühren und eine jährliche Kontogebühr von 29,95 $, wenn Sie weniger als 6.000 $ pro Jahr empfangen." },
+    ],
+  },
+  {
     slug: "mercury-konto-ohne-us-unternehmen",
     en: "can-i-open-a-mercury-account-without-a-us-company",
     question: "Kann ich ein Mercury-Konto ohne US-Unternehmen eröffnen?",

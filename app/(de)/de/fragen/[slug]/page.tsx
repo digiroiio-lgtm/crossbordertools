@@ -14,7 +14,7 @@ import { priceDe, taglineDe, oder } from "@/lib/compare-de";
 import { hasDe } from "@/lib/tool-de";
 import { monatLabel, REGION_DE } from "@/lib/de";
 
-const ELIGIBILITY_QS = ["business-account-for-turkish-company", "business-account-for-uae-company", "can-i-open-a-mercury-account-without-a-us-company", "is-wise-business-a-bank"];
+const ELIGIBILITY_QS = ["business-account-for-turkish-company", "business-account-for-uae-company", "can-a-uae-company-use-airwallex", "can-i-open-a-mercury-account-without-a-us-company", "is-wise-business-a-bank"];
 type Props = { params: Promise<{ slug: string }> };
 
 export const dynamicParams = false;

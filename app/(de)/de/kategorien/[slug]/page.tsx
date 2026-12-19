@@ -1,3 +1,4 @@
+import { RelatedQuestions } from "@/components/RelatedQuestions";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -99,6 +100,7 @@ export default async function KategoriePage({ params }: Props) {
         </p>
       </section>
 
+      <RelatedQuestions tools={list.map((t) => t.slug)} locale="de" />
       <FaqSection title="Häufige Fragen" faqs={c.faqs} />
       <p className="mt-10 text-xs text-slate-500"><Link href={`/categories/${c.en}`} hrefLang="en" className="underline">English version</Link></p>
     </div>
