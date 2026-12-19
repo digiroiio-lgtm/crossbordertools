@@ -94,3 +94,36 @@ Columns: commission · cookie · avg revenue per account (as shown by Reditus).
 
 Adding a new tool to the site means researching it from official pages first (pricing, countries, features), like every other entry —
 the commission never affects the Tool Match Score.
+
+## Where the core tools' programs live (researched 2026-12-19, official pages)
+
+PartnerStack network application was rejected, so PartnerStack-only programs are blocked for now
+(unverified: whether a brand's own PartnerStack link still accepts us — test with one brand first).
+
+| Network | Tools |
+|---|---|
+| PartnerStack (blocked) | doola (direct invite after a call), Firstbase, Deel, Oyster, Xero, Dext, Synder, Brevo, Sendcloud, Shippo, Pipedrive, Apollo, Volza, ElevenLabs, Gamma, monday.com, ClickUp, Webflow, QuickBooks (US) |
+| Impact | Airwallex, Revolut Business, Remote, Omnisend, HubSpot · later (traffic minimums): Semrush 1k+/mo, Lovable 10k+, Shopify (established audience) |
+| In-house / own portal (no network) | Zoho Books (in-house), MailerLite (Trackdesk), Hunter (Rewardful), Payoneer (partner portal), Mercury (partner portal) |
+| Partnerize | Wise Business |
+| CJ | QuickBooks UK (rate not confirmed) |
+| No program | Stripe Atlas (none found), 1Password (official page shows reseller programme only) |
+
+## Plan (Dec 2026)
+
+**Phase 1 – this week (no new network):**
+1. Add payment details on Reditus.
+2. Apply: Zoho Books, MailerLite, Hunter, Payoneer, Mercury.
+3. Test one PartnerStack brand link (Synder or Volza); book doola's partner call.
+4. Reditus to-apply list (fitting ones): Superside, SalesTarget.ai, Expandi, Leavo, Billing Now, Simplybook.me, WebinarGeek, TrueReview, UptimeRobot.
+
+**Phase 2 – open Impact:** Airwallex, Remote, HubSpot, Omnisend, Revolut Business. Then Partnerize (Wise) and CJ (QuickBooks UK).
+
+**Phase 3 – catalogue gaps (new tools, verified from official pages before listing):**
+- UK company formation (0 tools; UK Ltd playbook step 1 has no pick).
+- Money tools that accept companies registered in Türkiye (only Payoneer today).
+- Second tool for thin jobs: trade data, recruiting, print-on-demand, dropshipping, password manager.
+
+**Phase 4 – after traffic (~1k visitors/month, Upstash data):** re-apply to PartnerStack; Semrush, Shopify, Lovable.
+
+Rule unchanged: commission never affects the score; a tool with no programme can still be the pick.
