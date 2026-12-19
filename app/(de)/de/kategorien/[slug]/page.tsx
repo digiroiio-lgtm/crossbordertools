@@ -1,5 +1,7 @@
+import { localizedToolUrl } from "@/lib/seo/schema";
 import { RelatedQuestions } from "@/components/RelatedQuestions";
 import type { Metadata } from "next";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CategoryIcon } from "@/components/Icon";
@@ -28,12 +30,12 @@ const NOT_CHECKED = "Siehe offizielle Website";
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const c = load((await params).slug);
   if (!c) return {};
-  return {
+  return seo("de", {
     title: c.title, description: c.description,
     alternates: { canonical: `/de/kategorien/${c.slug}`, languages: { en: `/categories/${c.en}`, de: `/de/kategorien/${c.slug}`, "x-default": `/categories/${c.en}` } },
     openGraph: { title: c.title, description: c.description, url: `/de/kategorien/${c.slug}`, locale: "de_DE" },
     robots: toolsInCategory(c.en).length < MIN_TOOLS_TO_INDEX ? { index: false, follow: true } : undefined,
-  };
+  });
 }
 
 export default async function KategoriePage({ params }: Props) {
@@ -47,9 +49,9 @@ export default async function KategoriePage({ params }: Props) {
 
   return (
     <div className="container-page py-12">
-      <JsonLd data={[
+      <JsonLd locale="de" data={[
         breadcrumbLd([{ name: "Tools", path: "/de/tools" }, { name: c.name, path: `/de/kategorien/${c.slug}` }]),
-        { "@context": "https://schema.org", "@type": "ItemList", name: c.h1, itemListElement: list.map((t, i) => ({ "@type": "ListItem", position: i + 1, name: t.name, url: `${site.url}/de/tools/${t.slug}` })) },
+        { "@context": "https://schema.org", "@type": "ItemList", name: c.h1, itemListElement: list.map((t, i) => ({ "@type": "ListItem", position: i + 1, name: t.name, url: localizedToolUrl(t.slug, "de") })) },
         ...(c.faqs.length ? [faqLd(c.faqs)] : []),
       ]} />
       <nav className="text-sm text-slate-500"><Link href="/de/tools" className="hover:text-ink">Tools</Link> / {c.name}</nav>

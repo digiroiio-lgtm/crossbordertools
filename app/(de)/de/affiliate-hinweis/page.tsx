@@ -1,16 +1,20 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { site } from "@/lib/site";
 import { H2, LegalPage, Mail } from "@/components/legal/LegalPage";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = seo("de", {
   title: "Affiliate-Hinweis",
   description: "Wie YourGrowthTools mit Affiliate-Links Geld verdient und warum Provisionen nie den Tool Match Score oder die Reihenfolge der Empfehlungen beeinflussen.",
   alternates: { canonical: "/de/affiliate-hinweis", languages: { en: "/disclosure", de: "/de/affiliate-hinweis", "x-default": "/disclosure" } },
-};
+});
 
 export default function AffiliateHinweis() {
   return (
+    <>
+    <JsonLd locale="de" crumbs={[{ name: "Affiliate-Hinweis", path: "/de/affiliate-hinweis" }]} />
     <LegalPage
       locale="de"
       title="Affiliate-Hinweis"
@@ -41,5 +45,6 @@ export default function AffiliateHinweis() {
       <H2>Fragen</H2>
       <p>Wenn Sie glauben, dass etwas auf der Website falsch oder unklar ist, schreiben Sie an <Mail />. Dieser Hinweis folgt den Endorsement Guides der US-amerikanischen FTC sowie den Leitlinien der britischen CMA und ASA zur klaren Kennzeichnung von Affiliate-Beziehungen.</p>
     </LegalPage>
+    </>
   );
 }

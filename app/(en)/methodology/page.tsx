@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { WEIGHTS } from "@/lib/match/score";
 import { breadcrumbLd, JsonLd } from "@/components/seo/JsonLd";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = seo("en", {
   title: "How We Rank Business Tools: Our Methodology",
   description: "How the 100-point Tool Match Score works, how we verify prices and country rules on official sites, and why affiliate commissions never affect rankings.",
   alternates: { canonical: "/methodology", languages: { en: "/methodology", de: "/de/methodik", "x-default": "/methodology" } },
-};
+});
 
 const CRITERIA: { key: keyof typeof WEIGHTS; name: string; text: string }[] = [
   { key: "core", name: "Core need", text: "Does the tool do the job you described? Tools that cover only part of it score lower, and tools built for a different business type lose a quarter of these points." },
@@ -24,7 +25,7 @@ const CRITERIA: { key: keyof typeof WEIGHTS; name: string; text: string }[] = [
 export default function MethodologyPage() {
   return (
     <div className="container-page max-w-3xl py-12">
-      <JsonLd data={breadcrumbLd([{ name: "Methodology", path: "/methodology" }])} />
+      <JsonLd locale="en" data={breadcrumbLd([{ name: "Methodology", path: "/methodology" }])} />
       <h1 className="text-3xl font-extrabold">How we rank business tools</h1>
       <p className="mt-4 text-lg leading-relaxed text-slate-700">
         Every ranking on YourGrowthTools comes from one 100-point Tool Match Score. It measures fit only. Affiliate commissions are not an input,

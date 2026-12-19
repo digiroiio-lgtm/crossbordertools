@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { categories } from "@/data/categories";
 import { tools, toolsInCategory } from "@/data/tools";
@@ -6,16 +8,18 @@ import { categoryDeByEn } from "@/data/de/categories";
 import { taglineDe } from "@/lib/compare-de";
 import { CATEGORY_DE } from "@/lib/de";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = seo("de", {
   title: `Business-Software: ${tools.length} Tools im Vergleich`,
   description: "Business-Software für Firmengründung, Geschäftskonten, Zahlungen, Einstellen im Ausland, Buchhaltung, Logistik, Vertrieb und Marketing – mit geprüften Preisen.",
   alternates: { canonical: "/de/tools", languages: { en: "/tools", de: "/de/tools", "x-default": "/tools" } },
   openGraph: { url: "/de/tools", locale: "de_DE" },
-};
+});
 
 export default function ToolsDePage() {
   const withTools = categories.filter((c) => toolsInCategory(c.slug).length);
   return (
+    <>
+    <JsonLd locale="de" crumbs={[{ name: "Tools", path: "/de/tools" }]} pageType="CollectionPage" />
     <div className="container-page py-12">
       <h1 className="text-3xl font-extrabold">Business-Software im Überblick</h1>
       <p className="mt-3 max-w-2xl text-slate-600">{tools.length} Tools, um ein Unternehmen zu gründen, zu führen und international wachsen zu lassen – sortiert nach Aufgabe.</p>
@@ -42,5 +46,6 @@ export default function ToolsDePage() {
         );
       })}
     </div>
+    </>
   );
 }

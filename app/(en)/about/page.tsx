@@ -1,17 +1,21 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { site } from "@/lib/site";
 import { tools } from "@/data/tools";
 import { H2, LegalPage, Mail, Operator } from "@/components/legal/LegalPage";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = seo("en", {
   title: "About Us & How We Work",
   description: "Who runs YourGrowthTools, how we check every price and country rule on official sites, and how the Tool Match Score ranks business software.",
   alternates: { canonical: "/about", languages: { en: "/about", de: "/de/ueber-uns", "x-default": "/about" } },
-};
+});
 
 export default function About() {
   return (
+    <>
+    <JsonLd locale="en" crumbs={[{ name: "About us", path: "/about" }]} pageType="AboutPage" />
     <LegalPage title="About YourGrowthTools" intro={<p>{site.name} helps small and growing businesses find the right software to launch, sell, get paid, hire and ship, at home and across borders. {site.tagline}</p>}>
       <H2>Who we are</H2>
       <Operator />
@@ -31,5 +35,6 @@ export default function About() {
       <H2>Contact</H2>
       <p>Corrections, partnership enquiries or questions: <Mail />. More on the <Link className="text-brand-500 underline" href="/contact">contact page</Link>. Software companies and affiliate managers: see <Link className="text-brand-500 underline" href="/partners">information for partners</Link>.</p>
     </LegalPage>
+    </>
   );
 }

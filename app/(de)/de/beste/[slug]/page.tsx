@@ -1,4 +1,6 @@
+import { localizedToolUrl } from "@/lib/seo/schema";
 import type { Metadata } from "next";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { guidesDe, getGuideDe } from "@/data/de/guides";
@@ -23,11 +25,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const en = d && getGuide(d.en);
   if (!d || !en) return {};
   const title = yearTitleDe(d.title, listYear(en.reviewedAt));
-  return {
+  return seo("de", {
     title, description: d.description,
     alternates: { canonical: `/de/beste/${d.slug}`, languages: { en: `/best/${en.slug}`, de: `/de/beste/${d.slug}`, "x-default": `/best/${en.slug}` } },
     openGraph: { title, description: d.description, url: `/de/beste/${d.slug}`, locale: "de_DE" },
-  };
+  });
 }
 
 export default async function GuideDePage({ params }: Props) {
@@ -39,10 +41,10 @@ export default async function GuideDePage({ params }: Props) {
 
   return (
     <div className="container-page py-12">
-      <JsonLd data={[
+      <JsonLd locale="de" data={[
         breadcrumbLd([{ name: "Die besten Tools", path: "/de/beste" }, { name: d.h1, path: `/de/beste/${d.slug}` }]),
         { "@context": "https://schema.org", "@type": "ItemList", name: d.h1, inLanguage: "de",
-          itemListElement: ranked.map((m, i) => ({ "@type": "ListItem", position: i + 1, name: m.tool.name, url: `${site.url}/tools/${m.tool.slug}` })) },
+          itemListElement: ranked.map((m, i) => ({ "@type": "ListItem", position: i + 1, name: m.tool.name, url: localizedToolUrl(m.tool.slug, "de") })) },
         faqLd(d.faqs),
       ]} />
       <nav className="text-sm text-slate-500"><Link href="/de/beste" className="hover:text-ink">Die besten Tools</Link> / {d.title.split(":")[0]}</nav>

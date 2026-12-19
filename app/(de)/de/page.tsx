@@ -1,5 +1,6 @@
 import { siteLastUpdated } from "@/lib/freshness";
 import type { Metadata } from "next";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { ArrowRight, AtSign, Bot, Calculator, CalendarCheck, CalendarClock, CreditCard, Globe, Landmark, Languages, LayoutTemplate, Mail, MessageCircle, MessageSquare, NotebookPen, PenLine, Receipt, Send, Sparkles, Target, Truck, UsersRound } from "lucide-react";
 import { guidesDe } from "@/data/de/guides";
@@ -16,11 +17,11 @@ import { tools } from "@/data/tools";
 import { comparisons } from "@/data/comparisons";
 import { profileOf } from "@/lib/match/score";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = seo("de", {
   title: { absolute: "Business-Software im Vergleich, passend für Sie | YourGrowthTools" },
   description: "Unabhängige Vergleiche von Geschäftskonten, Zahlungsplattformen, Rechnungsprogrammen, E-Mail-Marketing und E-Signaturen, mit geprüften Preisen. Kostenlos.",
   alternates: { canonical: "/de", languages: { en: "/", de: "/de", "x-default": "/" } },
-};
+});
 
 const faqs: Faq[] = [
   { q: "Wie wählt YourGrowthTools die empfohlenen Tools aus?", a: "Jedes Tool erhält einen Tool Match Score von 100 Punkten: Kernbedarf (30), Budget (15), Land und Markt (15), Funktionen (10), Unternehmensgröße (10), Integrationen (5), einfache Einrichtung (5), Skalierbarkeit (5) und Support (5). Tools, die Unternehmen aus Ihrem Land nachweislich nicht annehmen, empfehlen wir nicht." },
@@ -47,13 +48,7 @@ export default function StartseiteDe() {
   const plans = Object.values(PLAYBOOKS_DE).length;
   return (
     <>
-      <JsonLd data={[
-        { "@context": "https://schema.org", "@type": "Organization", name: site.name, legalName: site.legal.entity, url: site.url, logo: `${site.url}/icon-512.png`, email: site.legal.email },
-        { "@context": "https://schema.org", "@type": "WebSite", name: site.name, url: `${site.url}/de`, inLanguage: "de",
-          potentialAction: { "@type": "SearchAction", target: `${site.url}/de/finder?q={search_term_string}`, "query-input": "required name=search_term_string" } },
-        faqLd(faqs),
-        { "@context": "https://schema.org", "@type": "WebPage", name: "Business-Software verglichen und passend ausgewählt", url: `${site.url}/de`, inLanguage: "de", datePublished: "2026-12-16", dateModified: updated, isPartOf: { "@type": "WebSite", name: site.name, url: site.url } },
-      ]} />
+      <JsonLd locale="de" path={"/de"} home title="Business-Software im Vergleich, passend für Sie" datePublished="2026-12-16" data={[faqLd(faqs)]} />
       <HomeHero locale="de" updated={updated} />
 
       <div className="mx-auto mt-10 w-full max-w-6xl px-3 sm:mt-14 sm:px-5">

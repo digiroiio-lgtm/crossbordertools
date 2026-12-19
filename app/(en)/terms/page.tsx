@@ -1,16 +1,20 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { site } from "@/lib/site";
 import { H2, LegalPage, Mail, Operator } from "@/components/legal/LegalPage";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = seo("en", {
   title: "Terms of Use",
   description: "The terms that apply when you use YourGrowthTools: our comparisons, matcher, calculators and links to third-party business software.",
   alternates: { canonical: "/terms", languages: { en: "/terms", de: "/de/nutzungsbedingungen", "x-default": "/terms" } },
-};
+});
 
 export default function Terms() {
   return (
+    <>
+    <JsonLd locale="en" crumbs={[{ name: "Terms of use", path: "/terms" }]} />
     <LegalPage title="Terms of use" intro={<p>These terms apply when you use {site.name}. By using the site you agree to them. If you don&apos;t agree, please don&apos;t use the site.</p>}>
       <H2>1. Who we are</H2>
       <Operator />
@@ -55,5 +59,6 @@ export default function Terms() {
       <H2>12. Contact</H2>
       <p>Questions about these terms: <Mail />.</p>
     </LegalPage>
+    </>
   );
 }

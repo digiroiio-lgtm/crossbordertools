@@ -1,5 +1,6 @@
 import { RelatedQuestions } from "@/components/RelatedQuestions";
 import type { Metadata } from "next";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getTool, tools, toolsInCategory } from "@/data/tools";
@@ -24,7 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const tool = getTool((await params).slug);
   if (!tool) return {};
   const title = toolTitle(tool), description = toolDescription(tool);
-  return { title, description, alternates: { canonical: `/tools/${tool.slug}`, ...(hasDe(tool.slug) ? { languages: { en: `/tools/${tool.slug}`, de: `/de/tools/${tool.slug}`, "x-default": `/tools/${tool.slug}` } } : {}) }, openGraph: { title, description, url: `/tools/${tool.slug}` } };
+  return seo("en", { title, description, alternates: { canonical: `/tools/${tool.slug}`, ...(hasDe(tool.slug) ? { languages: { en: `/tools/${tool.slug}`, de: `/de/tools/${tool.slug}`, "x-default": `/tools/${tool.slug}` } } : {}) }, openGraph: { title, description, url: `/tools/${tool.slug}` } });
 }
 
 export default async function ToolPage({ params }: Props) {
@@ -44,7 +45,7 @@ export default async function ToolPage({ params }: Props) {
 
   return (
     <div className="container-page py-12">
-      <JsonLd data={[
+      <JsonLd locale="en" data={[
         breadcrumbLd([{ name: "Tools", path: "/tools" }, { name: category.name, path: `/categories/${category.slug}` }, { name: tool.name, path: `/tools/${tool.slug}` }]),
         {
           "@context": "https://schema.org", "@type": "SoftwareApplication", name: tool.name, url: tool.officialUrl,

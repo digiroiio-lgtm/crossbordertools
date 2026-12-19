@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { COUNTRY_PAGES, andList, cap, countryByEnSlug, countryData, type CountryRow } from "@/lib/country-pages";
@@ -22,11 +23,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const d = countryData(c);
   const path = `/business-accounts/${c.enSlug}`;
   const description = `${d.accepts.length} of ${d.total} business account and payment providers we track accept companies registered in ${c.en}. Checked on each provider's official page.`;
-  return {
+  return seo("en", {
     title: titleOf(c.en), description,
     alternates: { canonical: path, languages: { en: path, de: `/de/geschaeftskonten/${c.deSlug}`, "x-default": path } },
     openGraph: { title: titleOf(c.en), description, url: path },
-  };
+  });
 }
 
 function SourceLink({ r }: { r: CountryRow }) {
@@ -56,7 +57,7 @@ export default async function CountryPage({ params }: Props) {
 
   return (
     <div className="container-page py-12">
-      <JsonLd data={[
+      <JsonLd locale="en" data={[
         breadcrumbLd([{ name: "Business accounts by country", path: "/business-accounts" }, { name: cap(c.en), path }]),
         faqLd(faqs),
         { "@context": "https://schema.org", "@type": "ItemList", name: `Business accounts that accept companies in ${c.en}`, itemListElement: d.accepts.map((r, i) => ({ "@type": "ListItem", position: i + 1, name: r.tool.name, url: `${site.url}/tools/${r.tool.slug}` })) },

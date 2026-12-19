@@ -1,5 +1,6 @@
 import { RelatedQuestions } from "@/components/RelatedQuestions";
 import type { Metadata } from "next";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getTool, tools } from "@/data/tools";
@@ -22,11 +23,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const tool = getTool((await params).slug);
   if (!tool || !hasDe(tool.slug)) return {};
   const title = toolTitleDe(tool), description = toolDescriptionDe(tool);
-  return {
+  return seo("de", {
     title, description,
     alternates: { canonical: `/de/tools/${tool.slug}`, languages: { en: `/tools/${tool.slug}`, de: `/de/tools/${tool.slug}`, "x-default": `/tools/${tool.slug}` } },
     openGraph: { title, description, url: `/de/tools/${tool.slug}`, locale: "de_DE" },
-  };
+  });
 }
 
 export default async function ToolDePage({ params }: Props) {
@@ -43,7 +44,7 @@ export default async function ToolDePage({ params }: Props) {
 
   return (
     <div className="container-page py-12">
-      <JsonLd data={[
+      <JsonLd locale="de" data={[
         breadcrumbLd([{ name: "Tools", path: "/de/tools" }, ...(catDe ? [{ name: cat, path: `/de/kategorien/${catDe.slug}` }] : []), { name: tool.name, path: `/de/tools/${tool.slug}` }]),
         { "@context": "https://schema.org", "@type": "SoftwareApplication", name: tool.name, url: tool.officialUrl, applicationCategory: "BusinessApplication", operatingSystem: "Web", description: d.description, inLanguage: "de" },
         faqLd(faqs),

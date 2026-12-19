@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { Award, Calculator, Columns2, FolderOpen, HelpCircle, Repeat, Scale } from "lucide-react";
 import { guidesDe } from "@/data/de/guides";
@@ -10,11 +11,11 @@ import { alternativePages } from "@/lib/alternatives";
 import { calculatorsDe } from "@/lib/calculators-de";
 import { breadcrumbLd, JsonLd } from "@/components/seo/JsonLd";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = seo("de", {
   title: "Ressourcen: Ratgeber, Vergleiche und Antworten",
   description: "Alle unsere Kaufratgeber, direkten Vergleiche, Alternativen, Antworten und Rechner an einem Ort, bewertet nach dem Tool Match Score.",
   alternates: { canonical: "/de/ressourcen", languages: { en: "/resources", de: "/de/ressourcen", "x-default": "/resources" } },
-};
+});
 
 export default function Ressourcen() {
   const alts = alternativePages();
@@ -29,7 +30,7 @@ export default function Ressourcen() {
   ];
   return (
     <div className="container-page py-12">
-      <JsonLd data={breadcrumbLd([{ name: "Ressourcen", path: "/de/ressourcen" }])} />
+      <JsonLd locale="de" data={breadcrumbLd([{ name: "Ressourcen", path: "/de/ressourcen" }])} />
       <h1 className="text-3xl font-extrabold">Ressourcen</h1>
       <p className="mt-4 max-w-3xl text-lg text-slate-700">Alles, was wir veröffentlichen, um Ihnen bei der Wahl von Business-Tools zu helfen, an einem Ort. Die Fakten stammen von den offiziellen Websites der Anbieter, und Rankings hängen nie von Provisionen ab.</p>
       <div className="mt-8 grid gap-6 md:grid-cols-2">

@@ -1,18 +1,22 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { site } from "@/lib/site";
 import { tools } from "@/data/tools";
 import { categories } from "@/data/categories";
 import { H2, LegalPage, Mail, Operator } from "@/components/legal/LegalPage";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = seo("en", {
   title: "For Software Partners & Affiliate Managers",
   description: "How YourGrowthTools promotes partner software, the traffic sources we use and never use, and our compliance commitments for affiliate programmes.",
   alternates: { canonical: "/partners" },
-};
+});
 
 export default function Partners() {
   return (
+    <>
+    <JsonLd locale="en" crumbs={[{ name: "For software partners", path: "/partners" }]} />
     <LegalPage
       title="For software partners and affiliate managers"
       intro={<p>This page is for software companies and affiliate programme managers reviewing {site.name} as a partner. It explains who we are, how we promote products and the rules we follow.</p>}
@@ -59,5 +63,6 @@ export default function Partners() {
       <H2>Contact</H2>
       <p>Partnership and affiliate enquiries: <Mail />. You can also use our <Link className="text-brand-500 underline" href="/contact">contact form</Link>.</p>
     </LegalPage>
+    </>
   );
 }

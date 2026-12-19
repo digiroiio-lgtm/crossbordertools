@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { Award, Calculator, Columns2, FolderOpen, HelpCircle, Repeat, Scale } from "lucide-react";
 import { guides } from "@/data/guides";
@@ -9,11 +10,11 @@ import { getTool } from "@/data/tools";
 import { alternativePages } from "@/lib/alternatives";
 import { breadcrumbLd, JsonLd } from "@/components/seo/JsonLd";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = seo("en", {
   title: "Resources: Guides, Comparisons and Answers",
   description: "All our buyer's guides, head-to-head comparisons, alternatives, answers and calculators in one place, ranked by Tool Match Score.",
   alternates: { canonical: "/resources", languages: { en: "/resources", de: "/de/ressourcen", "x-default": "/resources" } },
-};
+});
 
 export default function Resources() {
   const alts = alternativePages();
@@ -28,7 +29,7 @@ export default function Resources() {
   ];
   return (
     <div className="container-page py-12">
-      <JsonLd data={breadcrumbLd([{ name: "Resources", path: "/resources" }])} />
+      <JsonLd locale="en" data={breadcrumbLd([{ name: "Resources", path: "/resources" }])} />
       <h1 className="text-3xl font-extrabold">Resources</h1>
       <p className="mt-4 max-w-3xl text-lg text-slate-700">Everything we publish to help you choose business tools, in one place. Facts come from each provider&apos;s official site, and rankings never depend on commission.</p>
       <div className="mt-8 grid gap-6 md:grid-cols-2">

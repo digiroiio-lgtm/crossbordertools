@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { seo } from "@/lib/seo/meta";
+import { JsonLd } from "@/components/seo/JsonLd";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { calculators, getCalculator } from "@/lib/calculators";
@@ -16,7 +18,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!c) return {};
   const de = calculatorDeByEn(c.slug);
   const path = `/calculators/${c.slug}`;
-  return { title: c.seoTitle ?? c.title, description: c.seoDescription ?? c.intro, alternates: { canonical: path, ...(de ? { languages: { en: path, de: `/de/rechner/${de.slug}`, "x-default": path } } : {}) } };
+  return seo("en", { title: c.seoTitle ?? c.title, description: c.seoDescription ?? c.intro, alternates: { canonical: path, ...(de ? { languages: { en: path, de: `/de/rechner/${de.slug}`, "x-default": path } } : {}) } });
 }
 
 export default async function CalculatorPage({ params }: Props) {
@@ -24,6 +26,8 @@ export default async function CalculatorPage({ params }: Props) {
   if (!def) notFound();
   const partners = def.partners.map(getTool).filter((t) => !!t);
   return (
+    <>
+    <JsonLd locale="en" crumbs={[{ name: "Calculators", path: "/calculators" }, { name: def.title, path: `/calculators/${def.slug}` }]} />
     <div className="container-page py-12">
       <nav className="text-sm text-slate-500"><Link href="/calculators" className="hover:text-ink">Calculators</Link> / {def.title}</nav>
       <h1 className="mt-4 text-3xl font-extrabold">{def.title}</h1>
@@ -36,5 +40,6 @@ export default async function CalculatorPage({ params }: Props) {
         </div>
       </section>
     </div>
+    </>
   );
 }

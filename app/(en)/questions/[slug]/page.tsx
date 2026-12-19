@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { seo } from "@/lib/seo/meta";
 import { NextStep } from "@/components/NextStep";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -26,7 +27,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!q) return {};
   const de = questionDeByEn(q.slug);
   const path = `/questions/${q.slug}`;
-  return { title: q.title, description: q.description, alternates: { canonical: path, ...(de ? { languages: { en: path, de: `/de/fragen/${de.slug}`, "x-default": path } } : {}) }, openGraph: { title: q.title, description: q.description, url: `/questions/${q.slug}` } };
+  return seo("en", { title: q.title, description: q.description, alternates: { canonical: path, ...(de ? { languages: { en: path, de: `/de/fragen/${de.slug}`, "x-default": path } } : {}) }, openGraph: { title: q.title, description: q.description, url: `/questions/${q.slug}` } });
 }
 
 const orList = (xs: string[]) => (xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} or ${xs.at(-1)}`);
@@ -43,7 +44,7 @@ export default async function QuestionPage({ params }: Props) {
 
   return (
     <div className="container-page py-12">
-      <JsonLd data={[breadcrumbLd([{ name: "Questions", path: "/questions" }, { name: q.question, path: `/questions/${q.slug}` }]), faqLd(faqs)]} />
+      <JsonLd locale="en" data={[breadcrumbLd([{ name: "Questions", path: "/questions" }, { name: q.question, path: `/questions/${q.slug}` }]), faqLd(faqs)]} />
       <nav className="text-sm text-slate-500"><Link href="/questions" className="hover:text-ink">Questions</Link> / {q.title}</nav>
       <h1 className="mt-4 max-w-3xl text-3xl font-extrabold">{q.question}</h1>
       <p className="mt-2 text-sm text-slate-500">Last reviewed {monthLabel(q.reviewedAt)} · Based on the providers&apos; official sites · <Link href="/methodology" className="underline hover:text-ink">How we check facts</Link></p>

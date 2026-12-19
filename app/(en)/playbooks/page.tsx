@@ -1,18 +1,19 @@
 import type { Metadata } from "next";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { playbooks } from "@/data/playbooks";
 import { breadcrumbLd, JsonLd } from "@/components/seo/JsonLd";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = seo("en", {
   title: "Playbooks: The Exact Tools for Your Situation",
   description: "Step-by-step tool plans for real situations: running a UK Ltd from abroad, selling to the US, hiring abroad, finding foreign buyers and more.",
   alternates: { canonical: "/playbooks", languages: { en: "/playbooks", de: "/de/plaene", "x-default": "/playbooks" } },
-};
+});
 
 export default function PlaybooksPage() {
   return (
     <div className="container-page py-12">
-      <JsonLd data={breadcrumbLd([{ name: "Playbooks", path: "/playbooks" }])} />
+      <JsonLd locale="en" data={breadcrumbLd([{ name: "Playbooks", path: "/playbooks" }])} />
       <h1 className="text-3xl font-extrabold">Playbooks: the exact tools for your situation</h1>
       <p className="mt-4 max-w-3xl text-lg text-slate-700">
         Start from what you&apos;re trying to do, not from a software category. Each playbook walks through the jobs in order and

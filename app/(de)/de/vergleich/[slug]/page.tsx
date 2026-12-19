@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { comparisons, getComparison } from "@/data/comparisons";
@@ -19,11 +20,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const v = view(slug);
   if (!v) return {};
-  return {
+  return seo("de", {
     title: v.title, description: v.description,
     alternates: { canonical: `/de/vergleich/${slug}`, languages: { en: `/compare/${slug}`, de: `/de/vergleich/${slug}`, "x-default": `/compare/${slug}` } },
     openGraph: { title: v.title, description: v.description, url: `/de/vergleich/${slug}`, locale: "de_DE" },
-  };
+  });
 }
 
 function ChooseCard({ s, slug }: { s: SideDe; slug: string }) {
@@ -49,7 +50,7 @@ export default async function VergleichPage({ params }: Props) {
 
   return (
     <div className="container-page py-12">
-      <JsonLd data={[
+      <JsonLd locale="de" data={[
         breadcrumbLd([{ name: "Vergleiche", path: "/de/vergleich" }, { name: `${a.tool.name} vs ${b.tool.name}`, path: `/de/vergleich/${slug}` }]),
         faqLd(v.faqs),
       ]} />

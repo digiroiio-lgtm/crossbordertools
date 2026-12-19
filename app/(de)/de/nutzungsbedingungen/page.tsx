@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { site } from "@/lib/site";
 import { H2, LegalPage, Mail, Operator } from "@/components/legal/LegalPage";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = seo("de", {
   title: "Nutzungsbedingungen",
   description: "Die Bedingungen für die Nutzung von YourGrowthTools: unsere Vergleiche, der Tool-Finder, die Rechner und Links zu Business-Software von Drittanbietern.",
   alternates: { canonical: "/de/nutzungsbedingungen", languages: { en: "/terms", de: "/de/nutzungsbedingungen", "x-default": "/terms" } },
-};
+});
 
 /** German name of the governing-law jurisdiction in site.legal.law. */
 const RECHT: Record<string, string> = { "England and Wales": "England und Wales" };
@@ -15,6 +17,8 @@ const RECHT: Record<string, string> = { "England and Wales": "England und Wales"
 export default function Nutzungsbedingungen() {
   const recht = RECHT[site.legal.law] ?? site.legal.law;
   return (
+    <>
+    <JsonLd locale="de" crumbs={[{ name: "Nutzungsbedingungen", path: "/de/nutzungsbedingungen" }]} />
     <LegalPage
       locale="de"
       title="Nutzungsbedingungen"
@@ -68,5 +72,6 @@ export default function Nutzungsbedingungen() {
       <H2>12. Kontakt</H2>
       <p>Fragen zu diesen Bedingungen: <Mail />.</p>
     </LegalPage>
+    </>
   );
 }

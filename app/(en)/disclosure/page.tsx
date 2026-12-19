@@ -1,16 +1,20 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { site } from "@/lib/site";
 import { H2, LegalPage, Mail } from "@/components/legal/LegalPage";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = seo("en", {
   title: "Affiliate Disclosure",
   description: "How YourGrowthTools earns money from affiliate links, and why commissions never affect our Tool Match Score or the order of recommendations.",
   alternates: { canonical: "/disclosure", languages: { en: "/disclosure", de: "/de/affiliate-hinweis", "x-default": "/disclosure" } },
-};
+});
 
 export default function Disclosure() {
   return (
+    <>
+    <JsonLd locale="en" crumbs={[{ name: "Affiliate disclosure", path: "/disclosure" }]} />
     <LegalPage title="Affiliate disclosure" intro={<p>{site.name} is free to use. We earn money when some readers sign up for a tool through our links. Here is exactly how that works.</p>}>
       <H2>How we earn money</H2>
       <p>Some links on this site are affiliate or referral links. If you click one and then sign up or buy, the provider may pay us a commission or a fixed fee. You pay the same price as you would going to the provider directly. We take part in affiliate programmes run by providers themselves and through affiliate networks such as Reditus, Dub, Impact and PartnerStack.</p>
@@ -33,5 +37,6 @@ export default function Disclosure() {
       <H2>Questions</H2>
       <p>If you think something on the site is wrong or unclear, email <Mail />. This disclosure follows the US FTC Endorsement Guides and UK CMA and ASA guidance on clearly identifying affiliate relationships.</p>
     </LegalPage>
+    </>
   );
 }

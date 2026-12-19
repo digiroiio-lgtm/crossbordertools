@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { seo } from "@/lib/seo/meta";
 import { NextStep } from "@/components/NextStep";
 import Link from "next/link";
 import { AffiliateNotice } from "@/components/AffiliateNotice";
@@ -28,12 +29,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const g = getGuide((await params).slug);
   if (!g) return {};
   const title = yearTitle(g.title, g.tools.length, listYear(g.reviewedAt));
-  return {
+  return seo("en", {
     title,
     description: g.description,
     alternates: { canonical: `/best/${g.slug}`, ...(() => { const de = deGuideForEn(g.slug); return de ? { languages: { en: `/best/${g.slug}`, de: `/de/beste/${de.slug}`, "x-default": `/best/${g.slug}` } } : {}; })() },
     openGraph: { title, description: g.description, url: `/best/${g.slug}` },
-  };
+  });
 }
 
 const list = (xs: string[]) => (xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} or ${xs.at(-1)}`);
@@ -50,7 +51,7 @@ export default async function GuidePage({ params }: Props) {
 
   return (
     <div className="container-page py-12">
-      <JsonLd data={[
+      <JsonLd locale="en" data={[
         breadcrumbLd([{ name: "Best tools", path: "/best" }, { name: g.h1, path: `/best/${g.slug}` }]),
         {
           "@context": "https://schema.org", "@type": "ItemList", name: g.h1,

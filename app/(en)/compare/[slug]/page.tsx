@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { seo } from "@/lib/seo/meta";
 import { NextStep } from "@/components/NextStep";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -18,7 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const v = view(slug);
   if (!v) return {};
-  return { title: v.title, description: v.description, alternates: { canonical: `/compare/${slug}`, languages: { en: `/compare/${slug}`, de: `/de/vergleich/${slug}`, "x-default": `/compare/${slug}` } }, openGraph: { title: v.title, description: v.description, url: `/compare/${slug}` } };
+  return seo("en", { title: v.title, description: v.description, alternates: { canonical: `/compare/${slug}`, languages: { en: `/compare/${slug}`, de: `/de/vergleich/${slug}`, "x-default": `/compare/${slug}` } }, openGraph: { title: v.title, description: v.description, url: `/compare/${slug}` } });
 }
 
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
@@ -47,7 +48,7 @@ export default async function ComparePage({ params }: Props) {
 
   return (
     <div className="container-page py-12">
-      <JsonLd data={[
+      <JsonLd locale="en" data={[
         breadcrumbLd([{ name: "Compare", path: "/compare" }, { name: `${a.tool.name} vs ${b.tool.name}`, path: `/compare/${slug}` }]),
         faqLd(v.faqs),
       ]} />

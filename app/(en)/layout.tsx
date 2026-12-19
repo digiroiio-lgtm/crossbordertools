@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { siteMeta } from "@/lib/seo/meta";
 import { SiteFooter, SiteHeader } from "@/components/SiteChrome";
 import { Manrope } from "next/font/google";
 import "../globals.css";
@@ -8,12 +9,7 @@ import { GOOGLE_TAG_HEAD, GTM_ID } from "@/lib/google-tag";
 
 const manrope = Manrope({ subsets: ["latin", "latin-ext"], variable: "--font-manrope", display: "swap" });
 
-export const metadata: Metadata = {
-  metadataBase: new URL(site.url),
-  title: { default: `Business Tools Compared & Matched to You | ${site.name}`, template: `%s | ${site.name}` },
-  description: site.description,
-  openGraph: { siteName: site.name, type: "website" },
-};
+export const metadata: Metadata = siteMeta("en");
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

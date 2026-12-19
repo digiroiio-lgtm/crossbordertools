@@ -1,16 +1,20 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { site } from "@/lib/site";
 import { H2, LegalPage, Mail, Operator } from "@/components/legal/LegalPage";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = seo("de", {
   title: "Datenschutzerklärung",
   description: "Welche personenbezogenen Daten YourGrowthTools erhebt, warum, wie lange wir sie speichern und welche Rechte Sie nach britischem und EU-Recht haben.",
   alternates: { canonical: "/de/datenschutz", languages: { en: "/privacy", de: "/de/datenschutz", "x-default": "/privacy" } },
-};
+});
 
 export default function Datenschutz() {
   return (
+    <>
+    <JsonLd locale="de" crumbs={[{ name: "Datenschutz", path: "/de/datenschutz" }]} />
     <LegalPage
       locale="de"
       title="Datenschutzerklärung"
@@ -78,5 +82,6 @@ export default function Datenschutz() {
       <H2>10. Kontakt</H2>
       <p>Fragen zum Datenschutz: <Mail />. Website: {site.url}.</p>
     </LegalPage>
+    </>
   );
 }

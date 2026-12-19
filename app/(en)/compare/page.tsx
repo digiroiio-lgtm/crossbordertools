@@ -1,16 +1,20 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { comparisons } from "@/data/comparisons";
 import { getTool } from "@/data/tools";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = seo("en", {
   title: "Business Software Comparisons: Head-to-Head",
   description: "Side-by-side comparisons of business tools — Xero vs QuickBooks, Airwallex vs Wise and more — with prices and country rules checked on official sites.",
   alternates: { canonical: "/compare", languages: { en: "/compare", de: "/de/vergleich", "x-default": "/compare" } },
-};
+});
 
 export default function CompareIndex() {
   return (
+    <>
+    <JsonLd locale="en" crumbs={[{ name: "Compare", path: "/compare" }]} pageType="CollectionPage" />
     <div className="container-page py-12">
       <h1 className="text-3xl font-extrabold">Business software comparisons</h1>
       <p className="mt-3 max-w-2xl text-slate-600">Head-to-head comparisons built only from facts we checked on each provider&apos;s official website.</p>
@@ -26,5 +30,6 @@ export default function CompareIndex() {
         })}
       </div>
     </div>
+    </>
   );
 }

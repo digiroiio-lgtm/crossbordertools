@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { WEIGHTS } from "@/lib/match/score";
 import { breadcrumbLd, JsonLd } from "@/components/seo/JsonLd";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = seo("de", {
   title: "Wie wir Business-Tools bewerten: unsere Methodik",
   description: "Wie der 100-Punkte-Tool-Match-Score funktioniert, wie wir Preise und Länderregeln auf offiziellen Seiten prüfen und warum Provisionen nie Rankings ändern.",
   alternates: { canonical: "/de/methodik", languages: { en: "/methodology", de: "/de/methodik", "x-default": "/methodology" } },
-};
+});
 
 const CRITERIA: { key: keyof typeof WEIGHTS; name: string; text: string }[] = [
   { key: "core", name: "Kernbedarf", text: "Erledigt das Tool die Aufgabe, die Sie beschrieben haben? Tools, die nur einen Teil davon abdecken, erhalten weniger Punkte, und Tools, die für eine andere Art von Unternehmen gebaut sind, verlieren ein Viertel dieser Punkte." },
@@ -24,7 +25,7 @@ const CRITERIA: { key: keyof typeof WEIGHTS; name: string; text: string }[] = [
 export default function MethodikPage() {
   return (
     <div className="container-page max-w-3xl py-12">
-      <JsonLd data={breadcrumbLd([{ name: "Methodik", path: "/de/methodik" }])} />
+      <JsonLd locale="de" data={breadcrumbLd([{ name: "Methodik", path: "/de/methodik" }])} />
       <h1 className="text-3xl font-extrabold">Wie wir Business-Tools bewerten</h1>
       <p className="mt-4 text-lg leading-relaxed text-slate-700">
         Jedes Ranking auf YourGrowthTools beruht auf einem einzigen Tool Match Score mit 100 Punkten. Er misst ausschließlich die Passung. Affiliate-Provisionen fließen nicht ein,

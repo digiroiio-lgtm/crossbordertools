@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
+import { seo } from "@/lib/seo/meta";
 import { analyticsEnabled, totals, type Dim } from "@/lib/analytics";
 import { tools } from "@/data/tools";
 import { NEED_LABELS } from "@/lib/match/vocab";
 
 export const dynamic = "force-dynamic";
-export const metadata: Metadata = { title: "Admin", robots: { index: false, follow: false } };
+export const metadata: Metadata = seo("en", { title: "Admin", robots: { index: false, follow: false } });
 
 const byslug = new Map(tools.map((t) => [t.slug, t]));
 const name = (s: string) => byslug.get(s)?.name ?? s;

@@ -1,17 +1,21 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { site } from "@/lib/site";
 import { H2, LegalPage, Mail } from "@/components/legal/LegalPage";
 import { ConsentSettingsButton } from "@/components/Consent";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = seo("de", {
   title: "Cookie-Richtlinie",
   description: "YourGrowthTools setzt Analyse-Cookies nur mit Ihrer Einwilligung und keine Werbe-Cookies. Was wir speichern und wie Sie Ihre Auswahl ändern.",
   alternates: { canonical: "/de/cookies", languages: { en: "/cookies", de: "/de/cookies", "x-default": "/cookies" } },
-};
+});
 
 export default function Cookies() {
   return (
+    <>
+    <JsonLd locale="de" crumbs={[{ name: "Cookie-Richtlinie", path: "/de/cookies" }]} />
     <LegalPage
       locale="de"
       title="Cookie-Richtlinie"
@@ -47,5 +51,6 @@ export default function Cookies() {
       <H2>Änderungen und Kontakt</H2>
       <p>Sollten wir weitere Analyse- oder Werbe-Cookies einführen, aktualisieren wir zuerst diese Seite und bitten um Ihre Einwilligung, soweit erforderlich. Fragen: <Mail />. Siehe auch unsere <Link className="text-brand-500 underline" href="/de/datenschutz">Datenschutzerklärung</Link>.</p>
     </LegalPage>
+    </>
   );
 }

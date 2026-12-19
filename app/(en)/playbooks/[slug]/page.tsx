@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { playbooks, getPlaybook } from "@/data/playbooks";
@@ -21,7 +22,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const pb = getPlaybook((await params).slug);
   if (!pb) return {};
   const de = PLAYBOOKS_DE[pb.slug];
-  return { title: pb.title, description: pb.description, alternates: { canonical: `/playbooks/${pb.slug}`, ...(de ? { languages: { en: `/playbooks/${pb.slug}`, de: `/de/plaene/${de.slug}`, "x-default": `/playbooks/${pb.slug}` } } : {}) }, openGraph: { title: pb.title, description: pb.description, url: `/playbooks/${pb.slug}` } };
+  return seo("en", { title: pb.title, description: pb.description, alternates: { canonical: `/playbooks/${pb.slug}`, ...(de ? { languages: { en: `/playbooks/${pb.slug}`, de: `/de/plaene/${de.slug}`, "x-default": `/playbooks/${pb.slug}` } } : {}) }, openGraph: { title: pb.title, description: pb.description, url: `/playbooks/${pb.slug}` } });
 }
 
 const list = (xs: string[]) => (xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} and ${xs.at(-1)}`);
@@ -35,7 +36,7 @@ export default async function PlaybookPage({ params }: Props) {
 
   return (
     <div className="container-page py-12">
-      <JsonLd data={[
+      <JsonLd locale="en" data={[
         breadcrumbLd([{ name: "Playbooks", path: "/playbooks" }, { name: pb.h1, path: `/playbooks/${pb.slug}` }]),
         {
           "@context": "https://schema.org", "@type": "ItemList", name: pb.h1,

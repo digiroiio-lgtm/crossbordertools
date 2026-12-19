@@ -1,20 +1,21 @@
 import type { Metadata } from "next";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { COUNTRY_PAGES, countryData } from "@/lib/country-pages";
 import { breadcrumbLd, JsonLd } from "@/components/seo/JsonLd";
 
 const title = "Geschäftskonten nach Land: Wer nimmt Ihre Firma an?";
-export const metadata: Metadata = {
+export const metadata: Metadata = seo("de", {
   title,
   description: "Welche Geschäftskonten und Zahlungsanbieter Unternehmen aus Ihrem Land annehmen. Land für Land auf den offiziellen Seiten der Anbieter geprüft.",
   alternates: { canonical: "/de/geschaeftskonten", languages: { en: "/business-accounts", de: "/de/geschaeftskonten", "x-default": "/business-accounts" } },
-};
+});
 
 export default function GeschaeftskontenIndex() {
   const rows = COUNTRY_PAGES.map((c) => ({ c, d: countryData(c, "de") }));
   return (
     <div className="container-page py-12">
-      <JsonLd data={breadcrumbLd([{ name: "Geschäftskonten nach Land", path: "/de/geschaeftskonten" }])} />
+      <JsonLd locale="de" data={breadcrumbLd([{ name: "Geschäftskonten nach Land", path: "/de/geschaeftskonten" }])} />
       <h1 className="text-3xl font-extrabold">Geschäftskonten nach Land</h1>
       <p className="mt-3 max-w-3xl text-slate-700">Die meisten Anbieter für Geschäftskonten und Zahlungen nehmen nur Unternehmen aus bestimmten Ländern an. Wählen Sie das Land, in dem Ihre Firma registriert ist, und sehen Sie, welche Anbieter sie annehmen, welche nicht und welche wir nicht bestätigen konnten. Jede Angabe stammt von der offiziellen Seite des Anbieters, mit Prüfdatum.</p>
       <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">

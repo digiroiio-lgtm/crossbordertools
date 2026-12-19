@@ -1,4 +1,6 @@
+import { localizedToolUrl } from "@/lib/seo/schema";
 import type { Metadata } from "next";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { alternativePages, alternativesFor, MIN_ALTERNATIVES } from "@/lib/alternatives";
@@ -29,11 +31,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const title = yearTitleDe(`Die besten ${a.base.name}-Alternativen`, a.reviewedAt ? listYear(a.reviewedAt) : undefined);
   const description = altDescriptionDe(a);
   const s = a.base.slug;
-  return {
+  return seo("de", {
     title, description,
     alternates: { canonical: `/de/alternativen/${s}`, languages: { en: `/alternatives/${s}`, de: `/de/alternativen/${s}`, "x-default": `/alternatives/${s}` } },
     openGraph: { title, description, url: `/de/alternativen/${s}`, locale: "de_DE" },
-  };
+  });
 }
 
 export default async function AlternativenPage({ params }: Props) {
@@ -50,9 +52,9 @@ export default async function AlternativenPage({ params }: Props) {
 
   return (
     <div className="container-page py-12">
-      <JsonLd data={[
+      <JsonLd locale="de" data={[
         breadcrumbLd([{ name: "Vergleiche", path: "/de/vergleich" }, { name: `${X}-Alternativen`, path: `/de/alternativen/${a.base.slug}` }]),
-        { "@context": "https://schema.org", "@type": "ItemList", name: `Alternativen zu ${X}`, itemListElement: a.alts.map((m, i) => ({ "@type": "ListItem", position: i + 1, name: m.tool.name, url: `${site.url}/de/tools/${m.tool.slug}` })) },
+        { "@context": "https://schema.org", "@type": "ItemList", name: `Alternativen zu ${X}`, itemListElement: a.alts.map((m, i) => ({ "@type": "ListItem", position: i + 1, name: m.tool.name, url: localizedToolUrl(m.tool.slug, "de") })) },
         faqLd(faqs),
       ]} />
       <nav className="text-sm text-slate-500"><Link href="/de/vergleich" className="hover:text-ink">Vergleiche</Link> / {X}</nav>

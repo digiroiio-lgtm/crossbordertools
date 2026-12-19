@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { seo } from "@/lib/seo/meta";
 import { getCategory } from "@/data/categories";
 import { NextStep } from "@/components/NextStep";
 import Link from "next/link";
@@ -30,7 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!a) return {};
   const title = yearTitle(`Best ${a.base.name} Alternatives`, a.alts.length, a.reviewedAt ? listYear(a.reviewedAt) : undefined);
   const description = altDescription(a);
-  return { title, description, alternates: { canonical: `/alternatives/${a.base.slug}`, languages: { en: `/alternatives/${a.base.slug}`, de: `/de/alternativen/${a.base.slug}`, "x-default": `/alternatives/${a.base.slug}` } }, openGraph: { title, description, url: `/alternatives/${a.base.slug}` } };
+  return seo("en", { title, description, alternates: { canonical: `/alternatives/${a.base.slug}`, languages: { en: `/alternatives/${a.base.slug}`, de: `/de/alternativen/${a.base.slug}`, "x-default": `/alternatives/${a.base.slug}` } }, openGraph: { title, description, url: `/alternatives/${a.base.slug}` } });
 }
 
 export default async function AlternativesPage({ params }: Props) {
@@ -47,7 +48,7 @@ export default async function AlternativesPage({ params }: Props) {
 
   return (
     <div className="container-page py-12">
-      <JsonLd data={[
+      <JsonLd locale="en" data={[
         breadcrumbLd([{ name: "Alternatives", path: "/alternatives" }, { name: `${X} alternatives`, path: `/alternatives/${a.base.slug}` }]),
         { "@context": "https://schema.org", "@type": "ItemList", name: `${X} alternatives`, itemListElement: a.alts.map((m, i) => ({ "@type": "ListItem", position: i + 1, name: m.tool.name, url: `${site.url}/tools/${m.tool.slug}` })) },
         faqLd(faqs),

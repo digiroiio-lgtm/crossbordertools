@@ -1,17 +1,21 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { site } from "@/lib/site";
 import { tools } from "@/data/tools";
 import { H2, LegalPage, Mail, Operator } from "@/components/legal/LegalPage";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = seo("de", {
   title: "Über uns & wie wir arbeiten",
   description: "Wer hinter YourGrowthTools steht, wie wir jeden Preis und jede Länderregel auf offiziellen Seiten prüfen und wie der Tool Match Score Software bewertet.",
   alternates: { canonical: "/de/ueber-uns", languages: { en: "/about", de: "/de/ueber-uns", "x-default": "/about" } },
-};
+});
 
 export default function UeberUns() {
   return (
+    <>
+    <JsonLd locale="de" crumbs={[{ name: "Über uns", path: "/de/ueber-uns" }]} pageType="AboutPage" />
     <LegalPage locale="de" title="Über YourGrowthTools" intro={<p>{site.name} hilft kleinen und wachsenden Unternehmen, die passende Software zu finden, um zu gründen, zu verkaufen, Zahlungen zu erhalten, Personal einzustellen und Waren zu versenden, im eigenen Land und grenzüberschreitend. Alles, was Sie brauchen, um Ihr Unternehmen wachsen zu lassen.</p>}>
       <H2>Wer wir sind</H2>
       <Operator locale="de" />
@@ -31,5 +35,6 @@ export default function UeberUns() {
       <H2>Kontakt</H2>
       <p>Korrekturen, Partnerschaftsanfragen oder Fragen: <Mail />. Mehr auf der <Link className="text-brand-500 underline" href="/de/kontakt">Kontaktseite</Link>.</p>
     </LegalPage>
+    </>
   );
 }

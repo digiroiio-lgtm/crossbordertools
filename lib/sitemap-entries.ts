@@ -47,7 +47,22 @@ export function sitemapEntries(): MetadataRoute.Sitemap {
     ["/business-accounts", COUNTRY_CHECKED],
     ...COUNTRY_PAGES.map((c): [string, string] => [`/business-accounts/${c.enSlug}`, COUNTRY_CHECKED]),
   ];
-  // English ↔ German page pairs, announced to search engines as language alternates.
+  const pairs = languagePairs();
+  const alt = new Map<string, Record<string, string>>();
+  for (const [en, de] of pairs) {
+    const languages = { en: `${site.url}${en}`, de: `${site.url}${de}`, "x-default": `${site.url}${en}` };
+    alt.set(en, languages);
+    alt.set(de, languages);
+  }
+  const all2: [string, string][] = [...entries, ...pairs.map(([, de, d]): [string, string] => [de, d])];
+  return all2.map(([p, d]) => ({ url: `${site.url}${p}`, lastModified: d, ...(alt.has(p) ? { alternates: { languages: alt.get(p)! } } : {}) }));
+}
+
+let pairCache: [string, string, string][] | undefined;
+/** English ↔ German page pairs (EN path, DE path, last change), announced to search engines as language alternates. One source for the sitemap and every page's hreflang. */
+export function languagePairs(): [string, string, string][] {
+  if (pairCache) return pairCache;
+  const all = tools.map((t) => t.slug);
   const pairs: [string, string, string][] = [
     ["", "/de", latest(all)],
     ["/best", "/de/beste", SITE_UPDATED],
@@ -78,12 +93,13 @@ export function sitemapEntries(): MetadataRoute.Sitemap {
     ...playbooks.filter((p) => PLAYBOOKS_DE[p.slug]).map((p): [string, string, string] => [`/playbooks/${p.slug}`, `/de/plaene/${PLAYBOOKS_DE[p.slug].slug}`, p.reviewedAt]),
     ...guidesDe.map((g): [string, string, string] => [`/best/${g.en}`, `/de/beste/${g.slug}`, guides.find((x) => x.slug === g.en)?.reviewedAt ?? SITE_UPDATED]),
   ];
-  const alt = new Map<string, Record<string, string>>();
-  for (const [en, de] of pairs) {
-    const languages = { en: `${site.url}${en}`, de: `${site.url}${de}`, "x-default": `${site.url}${en}` };
-    alt.set(en, languages);
-    alt.set(de, languages);
-  }
-  const all2: [string, string][] = [...entries, ...pairs.map(([, de, d]): [string, string] => [de, d])];
-  return all2.map(([p, d]) => ({ url: `${site.url}${p}`, lastModified: d, ...(alt.has(p) ? { alternates: { languages: alt.get(p)! } } : {}) }));
+  return (pairCache = pairs);
 }
+
+let modCache: Map<string, string> | undefined;
+/** Last real content change of an indexable page (the sitemap's lastmod), or undefined. */
+export function lastModified(path: string): string | undefined {
+  modCache ??= new Map(sitemapEntries().map((e) => [e.url.replace(site.url, ""), String(e.lastModified)]));
+  return modCache.get(path);
+}
+

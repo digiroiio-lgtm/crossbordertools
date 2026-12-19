@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getQuestion } from "@/data/questions";
@@ -24,7 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const q = getQuestionDe((await params).slug);
   if (!q) return {};
   const path = `/de/fragen/${q.slug}`, en = `/questions/${q.en}`;
-  return { title: q.title, description: q.description, alternates: { canonical: path, languages: { en, de: path, "x-default": en } }, openGraph: { title: q.title, description: q.description, url: path, locale: "de_DE" } };
+  return seo("de", { title: q.title, description: q.description, alternates: { canonical: path, languages: { en, de: path, "x-default": en } }, openGraph: { title: q.title, description: q.description, url: path, locale: "de_DE" } });
 }
 
 export default async function FragePage({ params }: Props) {
@@ -40,7 +41,7 @@ export default async function FragePage({ params }: Props) {
 
   return (
     <div className="container-page py-12">
-      <JsonLd data={[breadcrumbLd([{ name: "Fragen", path: "/de/fragen" }, { name: q.question, path: `/de/fragen/${q.slug}` }]), faqLd(faqs)]} />
+      <JsonLd locale="de" data={[breadcrumbLd([{ name: "Fragen", path: "/de/fragen" }, { name: q.question, path: `/de/fragen/${q.slug}` }]), faqLd(faqs)]} />
       <nav className="text-sm text-slate-500"><Link href="/de/fragen" className="hover:text-ink">Fragen</Link> / {q.title}</nav>
       <h1 className="mt-4 min-w-0 max-w-3xl hyphens-auto break-words text-3xl font-extrabold" lang="de">{q.question}</h1>
       <p className="mt-2 text-sm text-slate-500">Zuletzt geprüft im {monatLabel(base.reviewedAt)} · Auf Basis der offiziellen Websites der Anbieter · <Link href="/de/methodik" className="underline hover:text-ink">So prüfen wir Fakten</Link></p>

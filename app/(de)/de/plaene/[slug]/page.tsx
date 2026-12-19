@@ -1,4 +1,6 @@
+import { localizedToolUrl } from "@/lib/seo/schema";
 import type { Metadata } from "next";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getPlaybook } from "@/data/playbooks";
@@ -30,11 +32,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const x = load((await params).slug);
   if (!x) return {};
   const { d, pb } = x;
-  return {
+  return seo("de", {
     title: d.title, description: d.description,
     alternates: { canonical: `/de/plaene/${d.slug}`, languages: { en: `/playbooks/${pb.slug}`, de: `/de/plaene/${d.slug}`, "x-default": `/playbooks/${pb.slug}` } },
     openGraph: { title: d.title, description: d.description, url: `/de/plaene/${d.slug}`, locale: "de_DE" },
-  };
+  });
 }
 
 const liste = (xs: string[]) => (xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} und ${xs.at(-1)}`);
@@ -53,11 +55,11 @@ export default async function PlanDePage({ params }: Props) {
 
   return (
     <div className="container-page py-12">
-      <JsonLd data={[
+      <JsonLd locale="de" data={[
         breadcrumbLd([{ name: "Pläne", path: "/de/plaene" }, { name: d.h1, path: `/de/plaene/${d.slug}` }]),
         {
           "@context": "https://schema.org", "@type": "ItemList", name: d.h1, inLanguage: "de",
-          itemListElement: steps.map((s, i) => ({ "@type": "ListItem", position: i + 1, name: titel(i), ...(s.ranked[0] ? { url: `${site.url}/tools/${s.ranked[0].tool.slug}` } : {}) })),
+          itemListElement: steps.map((s, i) => ({ "@type": "ListItem", position: i + 1, name: titel(i), ...(s.ranked[0] ? { url: localizedToolUrl(s.ranked[0].tool.slug, "de") } : {}) })),
         },
         faqLd(d.faqs),
       ]} />

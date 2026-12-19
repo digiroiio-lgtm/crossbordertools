@@ -1,18 +1,22 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { site } from "@/lib/site";
 import { H2, LegalPage, Mail } from "@/components/legal/LegalPage";
 import { ContactForm } from "@/components/contact/ContactForm";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = seo("de", {
   title: "Kontakt",
   description: "Kontaktieren Sie YourGrowthTools zu Korrekturen, Software-Einträgen, Partnerschaften oder Ihren personenbezogenen Daten. Antwort binnen zwei Werktagen.",
   alternates: { canonical: "/de/kontakt", languages: { en: "/contact", de: "/de/kontakt", "x-default": "/contact" } },
-};
+});
 
 export default function Kontakt() {
   const { entity, address } = site.legal;
   return (
+    <>
+    <JsonLd locale="de" crumbs={[{ name: "Kontakt", path: "/de/kontakt" }]} pageType="ContactPage" />
     <LegalPage locale="de" title="Kontakt" intro={<p>Senden Sie uns unten eine Nachricht oder schreiben Sie an <Mail />. Wir antworten innerhalb von zwei Werktagen.</p>}>
       <ContactForm locale="de" />
       <H2>Worum es gehen kann</H2>
@@ -25,5 +29,6 @@ export default function Kontakt() {
       <H2>Angaben zum Unternehmen</H2>
       <p>{entity ? <>{site.name} wird betrieben von {entity}{address ? <>, {address}</> : null}.<br /></> : null}E-Mail: <Mail /><br />Website: {site.url}</p>
     </LegalPage>
+    </>
   );
 }

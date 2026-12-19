@@ -1,20 +1,21 @@
 import type { Metadata } from "next";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { COUNTRY_PAGES, cap, countryData } from "@/lib/country-pages";
 import { breadcrumbLd, JsonLd } from "@/components/seo/JsonLd";
 
 const title = "Business Accounts by Country: Who Accepts You";
-export const metadata: Metadata = {
+export const metadata: Metadata = seo("en", {
   title,
   description: "Which business accounts and payment providers accept companies registered in your country. Checked country by country on official provider pages.",
   alternates: { canonical: "/business-accounts", languages: { en: "/business-accounts", de: "/de/geschaeftskonten", "x-default": "/business-accounts" } },
-};
+});
 
 export default function BusinessAccountsIndex() {
   const rows = COUNTRY_PAGES.map((c) => ({ c, d: countryData(c) }));
   return (
     <div className="container-page py-12">
-      <JsonLd data={breadcrumbLd([{ name: "Business accounts by country", path: "/business-accounts" }])} />
+      <JsonLd locale="en" data={breadcrumbLd([{ name: "Business accounts by country", path: "/business-accounts" }])} />
       <h1 className="text-3xl font-extrabold">Business accounts by country</h1>
       <p className="mt-3 max-w-3xl text-slate-700">Most business account and payment providers only accept companies registered in certain countries. Pick the country where your company is registered to see which providers accept it, which don&apos;t, and which we couldn&apos;t confirm. Every answer comes from the provider&apos;s official eligibility page, with the date we checked it.</p>
       <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">

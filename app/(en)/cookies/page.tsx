@@ -1,17 +1,21 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { site } from "@/lib/site";
 import { H2, LegalPage, Mail } from "@/components/legal/LegalPage";
 import { ConsentSettingsButton } from "@/components/Consent";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = seo("en", {
   title: "Cookie Policy",
   description: "YourGrowthTools sets analytics cookies only if you accept them, and never advertising cookies. What we store in your browser and how to change your choice.",
   alternates: { canonical: "/cookies", languages: { en: "/cookies", de: "/de/cookies", "x-default": "/cookies" } },
-};
+});
 
 export default function Cookies() {
   return (
+    <>
+    <JsonLd locale="en" crumbs={[{ name: "Cookie policy", path: "/cookies" }]} />
     <LegalPage title="Cookie policy" intro={<p>{site.name} sets no advertising cookies. We use Google Analytics through Google Tag Manager with Google Consent Mode: analytics cookies are set only if you accept them in our cookie box. Without consent, Google receives only cookieless, anonymous signals (for example that a page was viewed), with no cookies and no advertising use.</p>}>
       <H2>What we store in your browser</H2>
       <div className="overflow-x-auto">
@@ -38,5 +42,6 @@ export default function Cookies() {
       <H2>Changes and contact</H2>
       <p>If we add other analytics or advertising cookies, we will update this page first and ask for your consent where required. Questions: <Mail />. See also our <Link className="text-brand-500 underline" href="/privacy">privacy policy</Link>.</p>
     </LegalPage>
+    </>
   );
 }

@@ -1,5 +1,6 @@
 import { RelatedQuestions } from "@/components/RelatedQuestions";
 import type { Metadata } from "next";
+import { seo } from "@/lib/seo/meta";
 import { NextStep } from "@/components/NextStep";
 import Link from "next/link";
 import { AffiliateNotice } from "@/components/AffiliateNotice";
@@ -34,13 +35,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   if (!getCategory(slug)) return {};
   const s = seoOf(slug);
-  return {
+  return seo("en", {
     title: s.title,
     description: s.description,
     alternates: { canonical: `/categories/${slug}`, ...(categoryDeByEn(slug) ? { languages: { en: `/categories/${slug}`, de: `/de/kategorien/${categoryDeByEn(slug)!.slug}`, "x-default": `/categories/${slug}` } } : {}) },
     openGraph: { title: s.title, description: s.description, url: `/categories/${slug}` },
     robots: toolsInCategory(slug).length < MIN_TOOLS_TO_INDEX ? { index: false, follow: true } : undefined,
-  };
+  });
 }
 
 const latest = (dates: (string | undefined)[]) => dates.filter(Boolean).sort().at(-1);
@@ -56,7 +57,7 @@ export default async function CategoryPage({ params }: Props) {
 
   return (
     <div className="container-page py-12">
-      <JsonLd data={[
+      <JsonLd locale="en" data={[
         breadcrumbLd([{ name: "Tools", path: "/tools" }, { name: category.name, path: `/categories/${category.slug}` }]),
         {
           "@context": "https://schema.org", "@type": "ItemList", name: s.h1,

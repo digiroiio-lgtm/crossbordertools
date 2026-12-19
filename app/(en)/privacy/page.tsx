@@ -1,16 +1,20 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { site } from "@/lib/site";
 import { H2, LegalPage, Mail, Operator } from "@/components/legal/LegalPage";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = seo("en", {
   title: "Privacy Policy",
   description: "What personal data YourGrowthTools collects, why, how long we keep it and your rights under UK and EU data protection law.",
   alternates: { canonical: "/privacy", languages: { en: "/privacy", de: "/de/datenschutz", "x-default": "/privacy" } },
-};
+});
 
 export default function Privacy() {
   return (
+    <>
+    <JsonLd locale="en" crumbs={[{ name: "Privacy policy", path: "/privacy" }]} />
     <LegalPage title="Privacy policy" intro={<p>We collect as little personal data as we can. You can use every comparison, the matcher and the calculators without an account and without giving us your name or email.</p>}>
       <H2>1. Who is responsible for your data</H2>
       <Operator />
@@ -69,5 +73,6 @@ export default function Privacy() {
       <H2>10. Contact</H2>
       <p>Privacy questions: <Mail />. Site: {site.url}.</p>
     </LegalPage>
+    </>
   );
 }

@@ -9,6 +9,7 @@ import { howItWorks } from "@/lib/how-it-works";
 import { FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd";
 import type { Faq } from "@/data/seo";
 import type { Metadata } from "next";
+import { seo } from "@/lib/seo/meta";
 import { StackCards } from "@/components/StackCards";
 import { stackCards } from "@/lib/stacks";
 import { CategoryIcon } from "@/components/Icon";
@@ -19,11 +20,11 @@ import { guides } from "@/data/guides";
 import { profileOf } from "@/lib/match/score";
 import { siteLastUpdated } from "@/lib/freshness";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = seo("en", {
   title: { absolute: `Business Tools Compared & Matched to You | ${site.name}` },
   description: "Find the best business tools for your company. Describe your goal and get scored matches for banking, hiring, accounting, logistics, CRM and more. Free.",
   alternates: { canonical: "/", languages: { en: "/", de: "/de", "x-default": "/" } },
-};
+});
 
 const homeFaqs: Faq[] = [
   { q: "How does YourGrowthTools choose which tools to recommend?", a: "You describe your business in your own words. Each tool then gets a 100-point Tool Match Score for your core need (30), budget (15), country and market (15), features (10), company size (10), integrations (5), ease of setup (5), scalability (5) and support (5). Tools that can't serve your market or your company's country are flagged or excluded." },
@@ -85,13 +86,7 @@ export default function Home() {
       </section>
 
       <section className="container-page pb-16">
-        <JsonLd data={[
-          { "@context": "https://schema.org", "@type": "Organization", name: site.name, legalName: site.legal.entity, url: site.url, logo: `${site.url}/icon-512.png`, slogan: site.tagline, email: site.legal.email },
-          { "@context": "https://schema.org", "@type": "WebSite", name: site.name, url: site.url,
-            potentialAction: { "@type": "SearchAction", target: `${site.url}/find?q={search_term_string}`, "query-input": "required name=search_term_string" } },
-          faqLd(homeFaqs),
-          { "@context": "https://schema.org", "@type": "WebPage", name: "Business Tools Compared & Matched to You", url: site.url, inLanguage: "en", datePublished: "2026-12-16", dateModified: updated, isPartOf: { "@type": "WebSite", name: site.name, url: site.url }, publisher: { "@type": "Organization", name: site.name, url: site.url } },
-        ]} />
+        <JsonLd locale="en" path={""} home title="Business Tools Compared & Matched to You" datePublished="2026-12-16" data={[faqLd(homeFaqs)]} />
         <FaqSection title="How we match business tools to you" faqs={homeFaqs} intro="We match tools to you with a 100-point Tool Match Score built from your own description: your core need, budget, country, features and team size. Prices and country rules are checked on each provider's official website, and affiliate commission is never an input to the score or the order of results." />
       </section>
 
