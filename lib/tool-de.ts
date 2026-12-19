@@ -66,7 +66,8 @@ export function toolPageDe(tool: Tool) {
 }
 
 export function toolTitleDe(tool: Tool) {
-  return `${tool.name}: Preise, Funktionen & Alternativen`;
+  const full = `${tool.name}: Preise, Funktionen & Alternativen`;
+  return full.length > 52 ? `${tool.name}: Preise & Alternativen` : full;
 }
 
 export function toolDescriptionDe(tool: Tool): string {

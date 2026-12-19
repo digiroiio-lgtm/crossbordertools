@@ -22,7 +22,9 @@ export function verifiedPrice(tool: Tool): { text: string; checked: string } | n
 export const alternativesOf = (tool: Tool) => toolsInCategory(tool.category).filter((t) => t.slug !== tool.slug);
 
 export function toolTitle(tool: Tool): string {
-  return `${tool.name} Pricing, Features & Alternatives`;
+  // Long names drop "Features" so the title stays within 70 characters with the site suffix.
+  const full = `${tool.name} Pricing, Features & Alternatives`;
+  return full.length > 52 ? `${tool.name} Pricing & Alternatives` : full;
 }
 
 export function toolDescription(tool: Tool): string {
