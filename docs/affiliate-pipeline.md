@@ -166,3 +166,10 @@ Ranked by expected earnings per conversion × audience fit × ease of approval. 
 | — | Hoxton Mix | no affiliate programme found | — | — |
 
 Networks still to open: Impact (Helium 10, Namecheap + Phase 2 list), Partnerize (Wise), Awin (Anytime Mailbox; Northwest/Cloudways alternative).
+
+### Step 1 application status (2026-12-19)
+- Approved: Firstbase (PartnerStack, instant) → https://get.firstbase.io/9y52fa57s2ps
+- Submitted / pending: Deel (already held on PartnerStack), Quo (PartnerStack), doola (own form), Mercury (Formstack), Payoneer (partner form), Northwest (own form), SellerApp, sellerboard
+- Declined: Webflow (auto: audience < 1,000)
+- Needs the user (account + password): Hostinger, Kinsta (also PayPal email), Cloudways, Zoho (form creates a Zoho account)
+- PartnerStack note: marketplace-locked brand forms (e.g. doola via PartnerStack) open only after the first commission is earned. Applicant name on forms: Oguz Yumuk / DigiROI Digital Operations.

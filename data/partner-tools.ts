@@ -3269,7 +3269,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "not-applied",
+ "status": "pending",
  "lastVerified": "2026-12-19",
  "network": "Other",
  "slug": "sellerapp",
@@ -3295,7 +3295,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "not-applied",
+ "status": "pending",
  "lastVerified": "2026-12-19",
  "network": "Other",
  "slug": "sellerboard",
@@ -3343,7 +3343,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "not-applied",
+ "status": "pending",
  "lastVerified": "2026-12-19",
  "network": "Other",
  "slug": "quo",
@@ -3412,7 +3412,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "not-applied",
+ "status": "pending",
  "lastVerified": "2026-12-19",
  "network": "Other",
  "slug": "northwest-registered-agent",

@@ -19,12 +19,12 @@ const t = (x: T): Tool => ({ pricingNote: PRICING, affiliateUrl: "", status: "no
 
 export const tools: Tool[] = [
   // ── Company Formation ────────────────────────────────────────────
-  t({ slug: "doola", name: "doola", category: "company-formation", network: "Direct", commission: { type: "Custom", offer: "Private deal" },
+  t({ status: "pending", slug: "doola", name: "doola", category: "company-formation", network: "Direct", commission: { type: "Custom", offer: "Private deal" },
     tagline: "US LLC formation and compliance for non-US founders.",
     description: "doola helps founders anywhere in the world form a US LLC or C-Corp with an EIN and registered agent, and offers bookkeeping and tax compliance plans on top.",
     bestFor: ["Non-US founders opening a US company", "E-commerce sellers needing a US entity", "SaaS founders"],
     officialUrl: "https://www.doola.com", regions: ["US"], businessTypes: "all", featured: true }),
-  t({ slug: "firstbase", name: "Firstbase", category: "company-formation", network: "Direct",
+  t({ slug: "firstbase", name: "Firstbase", category: "company-formation", network: "PartnerStack", status: "approved", affiliateUrl: "https://get.firstbase.io/9y52fa57s2ps", commission: { type: "CPA", offer: "One-time per new customer" },
     tagline: "Start and run a US company from anywhere.",
     description: "Firstbase forms a Delaware or Wyoming LLC or C-Corp for founders anywhere, with registered agent, US mail address, bookkeeping and tax filing add-ons.",
     bestFor: ["Startup founders", "Remote-first companies"],
@@ -46,21 +46,21 @@ export const tools: Tool[] = [
     description: "Wise Business lets you hold 40+ currencies, get local account details and pay invoices abroad with transparent fees.",
     bestFor: ["Freelancers and agencies", "Small exporters", "Paying international contractors"],
     officialUrl: "https://wise.com/business", regions: ["UK", "EU", "US", "GLOBAL"], businessTypes: "all" }),
-  t({ slug: "mercury", name: "Mercury", category: "business-banking", network: "Other",
+  t({ status: "pending", slug: "mercury", name: "Mercury", category: "business-banking", network: "Other",
     tagline: "Banking for US startups and LLCs.",
     description: "Mercury offers US business checking and treasury for startups, including many companies owned by non-US founders.",
     bestFor: ["US LLC owners", "Startups"],
     officialUrl: "https://mercury.com", regions: ["US"], businessTypes: ["saas", "ecommerce", "agency", "digital-products", "consulting"] }),
 
   // ── International Payments ───────────────────────────────────────
-  t({ slug: "payoneer", name: "Payoneer", category: "international-payments", network: "PartnerStack", commission: { type: "CPL", offer: "$1,000 + $1,500 (Workforce Mgmt)" },
+  t({ status: "pending", slug: "payoneer", name: "Payoneer", category: "international-payments", network: "PartnerStack", commission: { type: "CPL", offer: "$1,000 + $1,500 (Workforce Mgmt)" },
     tagline: "Get paid by marketplaces and clients worldwide.",
     description: "Payoneer collects payouts from Amazon, Etsy and other marketplaces, receives client payments and pays suppliers and freelancers globally.",
     bestFor: ["Marketplace sellers", "Freelancers", "Companies with global contractors"],
     officialUrl: "https://www.payoneer.com", regions: ["TR", "UK", "US", "EU", "DE", "AE", "GLOBAL"], businessTypes: "all" }),
 
   // ── Global Hiring & EOR ──────────────────────────────────────────
-  t({ slug: "deel", name: "Deel", category: "global-hiring", network: "PartnerStack", commission: { type: "CPA", offer: "$1,500" },
+  t({ status: "pending", slug: "deel", name: "Deel", category: "global-hiring", network: "PartnerStack", commission: { type: "CPA", offer: "$1,500" },
     tagline: "Hire, pay and manage anyone, anywhere.",
     description: "Deel provides Employer of Record, contractor management and global payroll so you can employ staff in 130+ countries (EOR) and pay contractors worldwide without opening local entities.",
     bestFor: ["Remote teams", "Companies hiring their first employee abroad", "Contractor payments"],
