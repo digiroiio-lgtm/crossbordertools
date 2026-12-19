@@ -6,7 +6,7 @@ import { H2, LegalPage, Mail, Operator } from "@/components/legal/LegalPage";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description: "What personal data YourGrowthTools collects, why, how long we keep it and your rights under UK and EU data protection law.",
-  alternates: { canonical: "/privacy" },
+  alternates: { canonical: "/privacy", languages: { en: "/privacy", de: "/de/datenschutz", "x-default": "/privacy" } },
 };
 
 export default function Privacy() {

@@ -6,7 +6,7 @@ import { breadcrumbLd, JsonLd } from "@/components/seo/JsonLd";
 export const metadata: Metadata = {
   title: "Business Tool Questions, Answered",
   description: "Short, sourced answers to common questions about US LLCs, EOR, international business accounts, payouts, e-signatures and more.",
-  alternates: { canonical: "/questions" },
+  alternates: { canonical: "/questions", languages: { en: "/questions", de: "/de/fragen", "x-default": "/questions" } },
 };
 
 export default function QuestionsIndex() {

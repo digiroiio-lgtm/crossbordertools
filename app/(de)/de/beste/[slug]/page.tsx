@@ -48,7 +48,7 @@ export default async function GuideDePage({ params }: Props) {
       <p className="mt-4 max-w-3xl text-lg leading-relaxed text-slate-700">{d.intro}</p>
       <p className="mt-2 text-sm text-slate-500">
         Zuletzt geprüft: {monatLabel(en.reviewedAt)} · Preise, Funktionen und Länder auf den offiziellen Websites geprüft ·{" "}
-        <Link href="/methodology" className="underline hover:text-ink">So bewerten wir (EN)</Link>
+        <Link href="/de/methodik" className="underline hover:text-ink">So bewerten wir</Link>
       </p>
 
       {d.eligibilityCta && (
@@ -99,7 +99,7 @@ export default async function GuideDePage({ params }: Props) {
       </div>
 
       <FaqSection title="Häufige Fragen" faqs={d.faqs} />
-      <p className="mt-10 text-xs text-slate-500">Einige Links sind Affiliate-Links: Wir erhalten eventuell eine Provision, ohne Mehrkosten für Sie. <Link href="/disclosure" className="underline">Hinweis (EN)</Link> · <Link href={`/best/${en.slug}`} hrefLang="en" className="underline">English version</Link></p>
+      <p className="mt-10 text-xs text-slate-500">Einige Links sind Affiliate-Links: Wir erhalten eventuell eine Provision, ohne Mehrkosten für Sie. <Link href="/de/affiliate-hinweis" className="underline">Hinweis</Link> · <Link href={`/best/${en.slug}`} hrefLang="en" className="underline">English version</Link></p>
     </div>
   );
 }

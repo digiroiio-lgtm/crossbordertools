@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { calculators } from "@/lib/calculators";
 
-export const metadata: Metadata = { title: "Free Business Calculators & Eligibility Checker", description: "Free calculators for Employer of Record, UK limited company and 3PL costs, plus a checker for which business accounts accept your company's country.", alternates: { canonical: "/calculators" } };
+export const metadata: Metadata = { title: "Free Business Calculators & Eligibility Checker", description: "Free calculators for Employer of Record, UK limited company and 3PL costs, plus a checker for which business accounts accept your company's country.", alternates: { canonical: "/calculators", languages: { en: "/calculators", de: "/de/rechner", "x-default": "/calculators" } } };
 
 export default function CalculatorsPage() {
   return (

@@ -5,6 +5,7 @@ import { calculators, getCalculator } from "@/lib/calculators";
 import { getTool } from "@/data/tools";
 import { Calculator } from "@/components/Calculator";
 import { ToolCard } from "@/components/ToolCard";
+import { calculatorDeByEn } from "@/lib/calculators-de";
 
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
@@ -12,7 +13,10 @@ export const generateStaticParams = () => calculators.map((c) => ({ slug: c.slug
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const c = getCalculator((await params).slug);
-  return c ? { title: c.seoTitle ?? c.title, description: c.seoDescription ?? c.intro, alternates: { canonical: `/calculators/${c.slug}` } } : {};
+  if (!c) return {};
+  const de = calculatorDeByEn(c.slug);
+  const path = `/calculators/${c.slug}`;
+  return { title: c.seoTitle ?? c.title, description: c.seoDescription ?? c.intro, alternates: { canonical: path, ...(de ? { languages: { en: path, de: `/de/rechner/${de.slug}`, "x-default": path } } : {}) } };
 }
 
 export default async function CalculatorPage({ params }: Props) {

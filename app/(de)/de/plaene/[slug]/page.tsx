@@ -66,7 +66,7 @@ export default async function PlanDePage({ params }: Props) {
       <p className="mt-2 text-sm text-slate-500">
         {(pb.teamSize || pb.budgetUsd) && <>Ausgewählt für {pb.teamSize ? (pb.teamSize === 1 ? "ein Ein-Personen-Unternehmen" : `ein Team von etwa ${pb.teamSize} Personen`) : "ein kleines Unternehmen"}{pb.budgetUsd ? ` mit einem Budget von bis zu ${pb.budgetUsd} $ pro Monat und Tool` : ""} · </>}
         Zuletzt geprüft: {monatLabel(pb.reviewedAt)} · Sortiert nach Tool Match Score, nie nach Provision ·{" "}
-        <Link href="/methodology" className="underline hover:text-ink">So bewerten wir (EN)</Link>
+        <Link href="/de/methodik" className="underline hover:text-ink">So bewerten wir</Link>
       </p>
 
       <section className="mt-8 rounded-2xl bg-ink p-6 text-white">
@@ -152,7 +152,7 @@ export default async function PlanDePage({ params }: Props) {
           {Object.entries(PLAYBOOKS_DE).filter(([en]) => en !== pb.slug).map(([, o]) => <Link key={o.slug} href={`/de/plaene/${o.slug}`} className="chip border-slate-200 hover:border-brand-500">{o.h1} →</Link>)}
         </div>
       </section>
-      <p className="mt-10 text-xs text-slate-500">Einige Links sind Affiliate-Links: Wir erhalten eventuell eine Provision, ohne Mehrkosten für Sie. <Link href="/disclosure" className="underline">Hinweis (EN)</Link> · <Link href={`/playbooks/${pb.slug}`} hrefLang="en" className="underline">English version</Link></p>
+      <p className="mt-10 text-xs text-slate-500">Einige Links sind Affiliate-Links: Wir erhalten eventuell eine Provision, ohne Mehrkosten für Sie. <Link href="/de/affiliate-hinweis" className="underline">Hinweis</Link> · <Link href={`/playbooks/${pb.slug}`} hrefLang="en" className="underline">English version</Link></p>
     </div>
   );
 }

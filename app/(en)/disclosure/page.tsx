@@ -6,7 +6,7 @@ import { H2, LegalPage, Mail } from "@/components/legal/LegalPage";
 export const metadata: Metadata = {
   title: "Affiliate Disclosure",
   description: "How YourGrowthTools earns money from affiliate links, and why commissions never affect our Tool Match Score or the order of recommendations.",
-  alternates: { canonical: "/disclosure" },
+  alternates: { canonical: "/disclosure", languages: { en: "/disclosure", de: "/de/affiliate-hinweis", "x-default": "/disclosure" } },
 };
 
 export default function Disclosure() {

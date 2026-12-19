@@ -132,7 +132,7 @@ export default async function ToolDePage({ params }: Props) {
           <p className="font-semibold">{cat}</p>
           <AffiliateButton tool={tool} source={`de-tool-${tool.slug}`} label={`${d.ctaLabel} ↗`} className="btn-primary mt-6 w-full" />
           <Link href="/de/finder" className="btn-secondary mt-3 w-full">Meinen ganzen Plan erstellen</Link>
-          <p className="mt-4 text-xs text-slate-400">Wir erhalten eventuell eine Provision, wenn Sie sich über unsere Links anmelden. <Link href="/disclosure" className="underline">Mehr erfahren (EN)</Link>.</p>
+          <p className="mt-4 text-xs text-slate-400">Wir erhalten eventuell eine Provision, wenn Sie sich über unsere Links anmelden. <Link href="/de/affiliate-hinweis" className="underline">Mehr erfahren</Link>.</p>
         </aside>
       </div>
 

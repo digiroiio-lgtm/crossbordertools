@@ -7,7 +7,7 @@ import { ContactForm } from "@/components/contact/ContactForm";
 export const metadata: Metadata = {
   title: "Contact",
   description: "Contact YourGrowthTools about corrections, software listings, partnerships or your personal data.",
-  alternates: { canonical: "/contact" },
+  alternates: { canonical: "/contact", languages: { en: "/contact", de: "/de/kontakt", "x-default": "/contact" } },
 };
 
 export default function Contact() {

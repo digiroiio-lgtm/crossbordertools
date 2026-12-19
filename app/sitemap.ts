@@ -9,6 +9,8 @@ import { guides } from "@/data/guides";
 import { playbooks } from "@/data/playbooks";
 import { PLAYBOOKS_DE } from "@/data/de/playbooks";
 import { questions } from "@/data/questions";
+import { questionsDe } from "@/data/de/questions";
+import { calculatorsDe } from "@/lib/calculators-de";
 import { alternativePages } from "@/lib/alternatives";
 import { profileOf } from "@/lib/match/score";
 import { guidesDe } from "@/data/de/guides";
@@ -45,6 +47,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ["/playbooks", "/de/plaene", SITE_UPDATED],
     ["/compare", "/de/vergleich", SITE_UPDATED],
     ["/tools", "/de/tools", SITE_UPDATED],
+    ["/stack", "/de/tool-stack", latest(all)],
+    ["/calculators", "/de/rechner", SITE_UPDATED],
+    ...calculatorsDe.map((c): [string, string, string] => [`/calculators/${c.en}`, `/de/rechner/${c.slug}`, SITE_UPDATED]),
+    ["/questions", "/de/fragen", SITE_UPDATED],
+    ...questionsDe.map((q): [string, string, string] => [`/questions/${q.en}`, `/de/fragen/${q.slug}`, questions.find((x) => x.slug === q.en)?.reviewedAt ?? SITE_UPDATED]),
+    ["/resources", "/de/ressourcen", SITE_UPDATED],
+    ["/methodology", "/de/methodik", SITE_UPDATED],
+    ["/about", "/de/ueber-uns", SITE_UPDATED],
+    ["/contact", "/de/kontakt", SITE_UPDATED],
+    ["/disclosure", "/de/affiliate-hinweis", SITE_UPDATED],
+    ["/terms", "/de/nutzungsbedingungen", SITE_UPDATED],
+    ["/privacy", "/de/datenschutz", SITE_UPDATED],
+    ["/cookies", "/de/cookies", SITE_UPDATED],
     ...categoriesDe.filter((c) => toolsInCategory(c.en).length >= MIN_TOOLS_TO_INDEX).map((c): [string, string, string] => [`/categories/${c.en}`, `/de/kategorien/${c.slug}`, latest(toolsInCategory(c.en).map((t) => t.slug))]),
     ["/alternatives", "/de/alternativen", SITE_UPDATED],
     ...comparisons.map((c): [string, string, string] => [`/compare/${c.slug}`, `/de/vergleich/${c.slug}`, latest([c.a, c.b])]),

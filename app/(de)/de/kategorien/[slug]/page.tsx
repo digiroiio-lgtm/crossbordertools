@@ -95,7 +95,7 @@ export default async function KategoriePage({ params }: Props) {
         <p className="mt-3 text-slate-700">
           Preise, unterstützte Länder und Integrationen prüfen wir auf der offiziellen Website jedes Anbieters und nennen das Prüfdatum.
           Wenn Sie <Link href={category.need ? `/de/finder?needs=${category.need}` : "/de/finder"} className="font-semibold text-brand-700 underline">Ihr Unternehmen beschreiben</Link>, erhält jedes Tool einen Tool Match Score von 100 Punkten – passend zu Bedarf, Budget, Markt und Unternehmensgröße. Affiliate-Provisionen ändern weder den Score noch die Reihenfolge.
-          {" "}<Link href="/methodology" className="font-semibold text-brand-700 underline">So bewerten wir (EN)</Link>
+          {" "}<Link href="/de/methodik" className="font-semibold text-brand-700 underline">So bewerten wir</Link>
         </p>
       </section>
 

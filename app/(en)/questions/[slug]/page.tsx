@@ -3,6 +3,7 @@ import { NextStep } from "@/components/NextStep";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getQuestion, questions } from "@/data/questions";
+import { questionDeByEn } from "@/data/de/questions";
 import { getGuide } from "@/data/guides";
 import { comparisons } from "@/data/comparisons";
 import { getTool } from "@/data/tools";
@@ -23,7 +24,9 @@ export const generateStaticParams = () => questions.map((q) => ({ slug: q.slug }
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const q = getQuestion((await params).slug);
   if (!q) return {};
-  return { title: q.title, description: q.description, alternates: { canonical: `/questions/${q.slug}` }, openGraph: { title: q.title, description: q.description, url: `/questions/${q.slug}` } };
+  const de = questionDeByEn(q.slug);
+  const path = `/questions/${q.slug}`;
+  return { title: q.title, description: q.description, alternates: { canonical: path, ...(de ? { languages: { en: path, de: `/de/fragen/${de.slug}`, "x-default": path } } : {}) }, openGraph: { title: q.title, description: q.description, url: `/questions/${q.slug}` } };
 }
 
 const orList = (xs: string[]) => (xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} or ${xs.at(-1)}`);

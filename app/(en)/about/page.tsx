@@ -7,7 +7,7 @@ import { H2, LegalPage, Mail, Operator } from "@/components/legal/LegalPage";
 export const metadata: Metadata = {
   title: "About Us & How We Work",
   description: "Who runs YourGrowthTools, how we check every price and country rule on official sites, and how the Tool Match Score ranks business software.",
-  alternates: { canonical: "/about" },
+  alternates: { canonical: "/about", languages: { en: "/about", de: "/de/ueber-uns", "x-default": "/about" } },
 };
 
 export default function About() {

@@ -100,7 +100,7 @@ export default async function VergleichPage({ params }: Props) {
 
       <p className="mt-10 text-xs text-slate-500">
         Quellen: {[...a.sources, ...b.sources].map((u, i) => <span key={u}>{i ? ", " : ""}<a href={u} target="_blank" rel="nofollow noopener" title={u} className="underline">{new URL(u).hostname.replace(/^www\./, "")} ({i + 1})</a></span>)}.
-        Wir erhalten eventuell eine Provision, wenn Sie sich über unsere Links anmelden; unsere Vergleiche ändert das nie. <Link href="/disclosure" className="underline">Offenlegung (EN)</Link> · <Link href={`/compare/${slug}`} hrefLang="en" className="underline">English version</Link>.
+        Wir erhalten eventuell eine Provision, wenn Sie sich über unsere Links anmelden; unsere Vergleiche ändert das nie. <Link href="/de/affiliate-hinweis" className="underline">Offenlegung</Link> · <Link href={`/compare/${slug}`} hrefLang="en" className="underline">English version</Link>.
       </p>
     </div>
   );

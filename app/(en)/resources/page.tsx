@@ -12,7 +12,7 @@ import { breadcrumbLd, JsonLd } from "@/components/seo/JsonLd";
 export const metadata: Metadata = {
   title: "Resources: Guides, Comparisons and Answers",
   description: "All our buyer's guides, head-to-head comparisons, alternatives, answers and calculators in one place, ranked by Tool Match Score.",
-  alternates: { canonical: "/resources" },
+  alternates: { canonical: "/resources", languages: { en: "/resources", de: "/de/ressourcen", "x-default": "/resources" } },
 };
 
 export default function Resources() {

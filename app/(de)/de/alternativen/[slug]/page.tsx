@@ -61,7 +61,7 @@ export default async function AlternativenPage({ params }: Props) {
         Sie suchen eine Alternative zu {X}? Diese {a.alts.length} Tools decken ebenfalls {need} ab, sortiert nach unserem Tool Match Score.
         {" "}{a.alts[0].tool.name} liegt vorn. Unten sehen Sie, wann welches Tool besser passt als {X}, den geprüften Einstiegspreis und die Länder, die nicht angenommen werden.
       </p>
-      {a.reviewedAt && <p className="mt-2 text-sm text-slate-500">Zuletzt geprüft im {monatLabel(a.reviewedAt)} · <Link href="/methodology" className="underline hover:text-ink">So bewerten wir (EN)</Link></p>}
+      {a.reviewedAt && <p className="mt-2 text-sm text-slate-500">Zuletzt geprüft im {monatLabel(a.reviewedAt)} · <Link href="/de/methodik" className="underline hover:text-ink">So bewerten wir</Link></p>}
 
       <section className="mt-8 grid gap-6 rounded-2xl border border-slate-200 p-6 sm:grid-cols-2">
         <div>

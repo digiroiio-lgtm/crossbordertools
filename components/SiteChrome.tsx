@@ -19,11 +19,11 @@ const T = {
     home: "/de", find: "/de/finder", findShort: "Tool-Finder", findLong: "Tool-Finder",
     nav: [["/de/plaene", "Pläne"], ["/de/beste", "Die besten Tools"], ["/de/tools", "Alle Tools"], ["/de/rechner/geschaeftskonto-pruefen", "Konto-Check"]],
     cols: [
-      ["Ratgeber", [["/de/plaene", "Pläne für Ihre Situation"], ["/de/beste", "Alle Ratgeber"], ["/de/vergleich", "Vergleiche"], ["/de/alternativen", "Alternativen"], ["/de/rechner/geschaeftskonto-pruefen", "Geschäftskonto-Check"]]],
-      ["Tools", [["/de/tools", "Alle Tools"], ["/de/vergleich", "Vergleiche"], ["/de/alternativen", "Alternativen"], ["/calculators", "Rechner (EN)"]]],
-      ["Unternehmen", [["/about", "Über uns (EN)"], ["/contact", "Kontakt (EN)"]]],
+      ["Ratgeber", [["/de/plaene", "Pläne für Ihre Situation"], ["/de/beste", "Alle Ratgeber"], ["/de/vergleich", "Vergleiche"], ["/de/alternativen", "Alternativen"], ["/de/fragen", "Fragen"]]],
+      ["Tools", [["/de/tools", "Alle Tools"], ["/de/tool-stack", "Tool-Stack finden"], ["/de/rechner", "Rechner"], ["/de/rechner/geschaeftskonto-pruefen", "Geschäftskonto-Check"], ["/de/ressourcen", "Ressourcen"]]],
+      ["Unternehmen", [["/de/ueber-uns", "Über uns"], ["/de/kontakt", "Kontakt"], ["/de/methodik", "So bewerten wir"]]],
     ],
-    legal: [["/terms", "Nutzungsbedingungen (EN)"], ["/privacy", "Datenschutz (EN)"], ["/cookies", "Cookies (EN)"], ["/disclosure", "Affiliate-Hinweis (EN)"]],
+    legal: [["/de/nutzungsbedingungen", "Nutzungsbedingungen"], ["/de/datenschutz", "Datenschutz"], ["/de/cookies", "Cookies"], ["/de/affiliate-hinweis", "Affiliate-Hinweis"]],
     tagline: "Business-Software verglichen und passend für Sie ausgewählt.", operated: "Betrieben von", other: ["/", "English"],
   },
 } as const;

@@ -6,7 +6,7 @@ import { H2, LegalPage, Mail } from "@/components/legal/LegalPage";
 export const metadata: Metadata = {
   title: "Cookie Policy",
   description: "YourGrowthTools sets no advertising or analytics cookies. What we store in your browser, and what partner sites may set after you click a link.",
-  alternates: { canonical: "/cookies" },
+  alternates: { canonical: "/cookies", languages: { en: "/cookies", de: "/de/cookies", "x-default": "/cookies" } },
 };
 
 export default function Cookies() {

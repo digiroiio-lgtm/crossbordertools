@@ -6,7 +6,7 @@ import { H2, LegalPage, Mail, Operator } from "@/components/legal/LegalPage";
 export const metadata: Metadata = {
   title: "Terms of Use",
   description: "The terms that apply when you use YourGrowthTools: our comparisons, matcher, calculators and links to third-party business software.",
-  alternates: { canonical: "/terms" },
+  alternates: { canonical: "/terms", languages: { en: "/terms", de: "/de/nutzungsbedingungen", "x-default": "/terms" } },
 };
 
 export default function Terms() {

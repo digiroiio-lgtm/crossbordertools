@@ -6,7 +6,7 @@ import { breadcrumbLd, JsonLd } from "@/components/seo/JsonLd";
 export const metadata: Metadata = {
   title: "How We Rank Business Tools: Our Methodology",
   description: "How the 100-point Tool Match Score works, how we verify prices and country rules on official sites, and why affiliate commissions never affect rankings.",
-  alternates: { canonical: "/methodology" },
+  alternates: { canonical: "/methodology", languages: { en: "/methodology", de: "/de/methodik", "x-default": "/methodology" } },
 };
 
 const CRITERIA: { key: keyof typeof WEIGHTS; name: string; text: string }[] = [

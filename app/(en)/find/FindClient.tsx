@@ -4,6 +4,7 @@ import { useCallback, useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { Helpful } from "@/components/Helpful";
 import Link from "next/link";
+import { toolHref } from "@/lib/de";
 import type { SlimMatch } from "@/lib/match/slim";
 import type { Question } from "@/lib/match/questions";
 import { UI, needLabels, type Locale } from "@/lib/match/ui";
@@ -152,7 +153,7 @@ export function FindClient({ locale = "en" }: { locale?: Locale }) {
                 {r.verdict.next && (
                   <div className="px-1">
                     <dt className="text-xs font-semibold uppercase tracking-wider text-slate-400">{t.thenAdd}</dt>
-                    <dd className="mt-1"><Link href={`/tools/${r.verdict.next.slug}`} className="font-semibold underline underline-offset-4">{r.verdict.next.name}</Link> <span className="text-slate-300">— {r.verdict.next.reason}</span></dd>
+                    <dd className="mt-1"><Link href={toolHref(r.verdict.next.slug, locale)} className="font-semibold underline underline-offset-4">{r.verdict.next.name}</Link> <span className="text-slate-300">— {r.verdict.next.reason}</span></dd>
                   </div>
                 )}
                 {r.verdict.avoid && (
@@ -179,7 +180,7 @@ export function FindClient({ locale = "en" }: { locale?: Locale }) {
             {r.unavailable && (
               <details className="mt-6 rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">
                 <summary className="cursor-pointer font-semibold">{t.notShown(r.unavailable.tools.length, r.unavailable.country)}</summary>
-                <p className="mt-2">{r.unavailable.tools.map((t, i) => (<span key={t.slug}>{i > 0 && ", "}<Link href={`/tools/${t.slug}`} className="underline">{t.name}</Link></span>))}. {t.notShownWhy}</p>
+                <p className="mt-2">{r.unavailable.tools.map((t, i) => (<span key={t.slug}>{i > 0 && ", "}<Link href={toolHref(t.slug, locale)} className="underline">{t.name}</Link></span>))}. {t.notShownWhy}</p>
               </details>
             )}
             {unmet.length > 0 && <p className="mt-6 rounded-2xl bg-slate-50 p-4 text-sm text-slate-600">{unmetText[0]}<b>{unmetText[1]}</b>{unmetText[2]}</p>}
@@ -193,7 +194,7 @@ export function FindClient({ locale = "en" }: { locale?: Locale }) {
           <CompareTable items={compared} source={source} locale={locale} />
 
           {saved.length > 0 && <p className="text-center text-sm text-slate-500">{t.saved(saved.length)}</p>}
-          <p className="text-center text-xs text-slate-400">{t.affiliate} <Link href="/disclosure" className="underline">{t.disclosure}</Link>.</p>
+          <p className="text-center text-xs text-slate-400">{t.affiliate} <Link href={t.disclosurePath} className="underline">{t.disclosure}</Link>.</p>
         </div>
       )}
     </>
