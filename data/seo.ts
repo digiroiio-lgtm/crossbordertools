@@ -165,6 +165,36 @@ export const categorySeo: Record<string, CategorySeo> = {
       { q: "Is there a free tool for interactive sessions?", a: "Yes. AhaSlides has a free plan for live sessions with up to 50 participants, with polls, quizzes and Q&A. Paid plans start at $7.95 a month billed yearly." },
     ],
   },
+  "domains-hosting": {
+    title: "Best Web Hosting & Domains for Small Business",
+    h1: "Best domains and web hosting for small businesses",
+    description: "Compare Hostinger, Namecheap, Cloudways and Kinsta: domain names, shared and WordPress hosting and managed cloud servers, with verified prices.",
+    intro: "Most new companies need a domain, business email and a simple site first. Hostinger starts at $2.99 a month on a 48-month term (renews at $10.99) and Namecheap shared hosting at $2.11 a month billed yearly. Growing stores and agencies move to managed hosting: Cloudways servers start at $14 a month billed hourly, and Kinsta runs premium managed WordPress from $70 a month for two sites. Prices checked December 2026.",
+    faqs: [
+      { q: "What is the cheapest way to host a small business website?", a: "Shared hosting. Namecheap Stellar starts at $2.11 a month billed yearly and Hostinger Premium at $2.99 a month on a 48-month term. Check renewal prices: Hostinger renews at $10.99 a month (official sites, December 2026)." },
+      { q: "When should I move to managed hosting?", a: "When your site makes money or gets steady traffic. Cloudways lets you scale servers hourly from $14 a month, and Kinsta handles WordPress for you with 24/7 support." },
+    ],
+  },
+  "marketplace-seller-tools": {
+    title: "Best Amazon Seller Tools Compared",
+    h1: "Best Amazon and marketplace seller tools",
+    description: "Compare Helium 10, SellerApp and sellerboard: product and keyword research, listings, PPC automation and true profit analytics for Amazon sellers.",
+    intro: "Selling on Amazon from abroad takes three things: finding products and keywords, running ads, and knowing your real profit after fees. Helium 10 covers research, listings and ads from $129 a month, SellerApp has a free plan and PPC automation from $149 a month, and sellerboard tracks true profit from $15 a month with a 1-month free trial. Prices checked December 2026.",
+    faqs: [
+      { q: "Is there a free Amazon seller tool?", a: "Yes. SellerApp has a freemium plan with no card required, and sellerboard offers a 1-month free trial (official sites, December 2026)." },
+      { q: "Do I need Helium 10 to start selling on Amazon?", a: "No. It is the most complete suite, but at $129 a month it pays off once you sell regularly. Many new sellers start with a free plan and a profit tracker." },
+    ],
+  },
+  "business-phone": {
+    title: "Best Business Phone Systems & Virtual Numbers",
+    h1: "Best business phone systems and virtual numbers",
+    description: "Compare Aircall, Quo (OpenPhone), RingCentral and Zadarma: cloud phone systems, local virtual numbers and AI call features for small teams.",
+    intro: "A local phone number builds trust when you sell abroad, and a cloud phone system lets your team answer from anywhere. Quo starts at $15 per user a month billed annually, RingCentral at $20 per user a month paid annually, and Aircall at $30 per license a month with 250+ integrations. Zadarma offers a free cloud PBX and virtual numbers priced per country. Prices checked December 2026.",
+    faqs: [
+      { q: "How can I get a US or UK phone number from abroad?", a: "Use a cloud phone provider with virtual numbers. Quo gives a US or Canadian number from $15 per user a month billed annually, and Aircall and Zadarma offer local numbers in many countries (official sites, December 2026)." },
+      { q: "Which business phone works with my CRM?", a: "Aircall has 250+ integrations, including HubSpot, Salesforce and Pipedrive, so calls and notes sync automatically." },
+    ],
+  },
   productivity: {
     title: "Best Productivity & E-signature Tools",
     h1: "Best productivity, scheduling and e-signature tools",

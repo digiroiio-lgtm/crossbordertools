@@ -26,12 +26,12 @@ export const NEED_USECASES: Record<NeedId, { all: UseCase[]; default: UseCase }>
   accounting: { all: ["bookkeeping", "invoicing", "receipts", "ecommerce-sync", "vat-tax", "consolidation"], default: "bookkeeping" },
   logistics: { all: ["warehousing", "fulfilment", "b2b-pallets", "shipping-labels", "returns"], default: "warehousing" },
   leads: { all: ["find-buyers", "trade-data", "contact-data", "email-outreach", "market-research", "competitor-intel", "visitor-id", "abm", "email-deliverability"], default: "find-buyers" },
-  crm: { all: ["sales-crm", "pipeline-automation", "calling", "whatsapp"], default: "sales-crm" },
+  crm: { all: ["sales-crm", "pipeline-automation", "calling", "whatsapp", "virtual-numbers"], default: "sales-crm" },
   marketing: { all: ["email-marketing", "sms", "whatsapp", "social-dm", "chatbot", "seo", "social-media", "lead-quizzes", "product-demos", "email-signatures", "reviews", "webinars", "referral-programs"], default: "email-marketing" },
   ai: { all: ["ai-voice", "ai-dubbing", "ai-presentations", "ai-ads", "ai-general", "ai-agents", "meeting-notes"], default: "ai-general" },
   support: { all: ["live-chat", "helpdesk", "chatbot"], default: "live-chat" },
-  ecommerce: { all: ["print-on-demand", "dropshipping-suppliers", "multichannel-inventory", "price-monitoring"], default: "multichannel-inventory" },
-  website: { all: ["website", "landing-pages", "localization", "ab-testing", "web-analytics", "uptime-monitoring"], default: "website" },
+  ecommerce: { all: ["print-on-demand", "dropshipping-suppliers", "multichannel-inventory", "price-monitoring", "marketplace-selling"], default: "multichannel-inventory" },
+  website: { all: ["website", "landing-pages", "localization", "ab-testing", "web-analytics", "uptime-monitoring", "hosting"], default: "website" },
   productivity: { all: ["project-management", "scheduling", "e-signature", "password-manager", "travel", "time-tracking", "text-snippets"], default: "project-management" },
 };
 
@@ -50,7 +50,7 @@ export const USECASE_LABELS: Record<UseCase, string> = {
   "live-chat": "Website live chat", helpdesk: "Support helpdesk",
   "print-on-demand": "Print-on-demand", "dropshipping-suppliers": "Dropshipping suppliers", "multichannel-inventory": "Multi-channel inventory", "price-monitoring": "Competitor price monitoring",
   website: "Build a website", "landing-pages": "Landing pages", localization: "Translate your website", scheduling: "Online scheduling", "e-signature": "E-signatures", "project-management": "Project management", "password-manager": "Password management", travel: "Business travel",
-  recruiting: "Recruiting & applicant tracking", abm: "Account-based marketing", "product-demos": "Interactive product demos", "ab-testing": "A/B testing & conversion optimisation", "time-tracking": "Time tracking & workforce analytics", "email-deliverability": "Email deliverability & list cleaning", "lead-quizzes": "Lead quizzes & assessments", "web-analytics": "Website analytics & heatmaps", "email-signatures": "Email signatures", "text-snippets": "Text snippets & templates", reviews: "Customer reviews", webinars: "Webinars", "uptime-monitoring": "Uptime monitoring", "referral-programs": "Affiliate & referral programs",
+  recruiting: "Recruiting & applicant tracking", abm: "Account-based marketing", "product-demos": "Interactive product demos", "ab-testing": "A/B testing & conversion optimisation", "time-tracking": "Time tracking & workforce analytics", "email-deliverability": "Email deliverability & list cleaning", "lead-quizzes": "Lead quizzes & assessments", "web-analytics": "Website analytics & heatmaps", "email-signatures": "Email signatures", "text-snippets": "Text snippets & templates", reviews: "Customer reviews", webinars: "Webinars", "uptime-monitoring": "Uptime monitoring", "referral-programs": "Affiliate & referral programs", hosting: "Domains & web hosting", "marketplace-selling": "Selling on Amazon & marketplaces", "virtual-numbers": "Business phone numbers",
 };
 
 /** Keyword rules (EN + TR). Order inside a need matters only for readability. */
@@ -92,6 +92,7 @@ export const USECASE_PATTERNS: [RegExp, UseCase][] = [
   [/(who|which compan(y|ies)) (is |are )?visit|website visitors?|ziyaretçi/, "visitor-id"],
   [/\bcrm\b|sales pipeline|manage (my )?(deals|sales|leads|customers)|satış takibi|müşteri yönetimi|quotations?|teklif takibi/, "sales-crm"],
   [/follow[- ]?ups?|automate (my )?sales|sales automation|satış otomasyonu/, "pipeline-automation"],
+  [/virtual (phone )?numbers?|business (phone )?number|(us|uk|local|second|foreign|american|british) (phone )?number|local number|phone system|cloud pbx|voip|sanal numara|santral/, "virtual-numbers"],
   [/cold call|calling|dialer|phone sales/, "calling"],
   [/email marketing|newsletter|e-?posta pazarlama|email campaign|automate (my )?marketing|marketing automation|pazarlama otomasyonu/, "email-marketing"],
   [/\bsms\b/, "sms"],
@@ -116,6 +117,8 @@ export const USECASE_PATTERNS: [RegExp, UseCase][] = [
   [/a\/b test|split test|conversion rate|\bcro\b|dönüşüm oran/, "ab-testing"],
   [/(interactive|product) (demos?|tours?)|demo center|ürün demosu/, "product-demos"],
   [/website analytics|web analytics|heatmaps?|ga4 alternative|site analytics|ziyaretçi analiz|ısı harita/, "web-analytics"],
+  [/web ?hosting|hosting|domain names?|register a domain|wordpress host|alan adı|barındırma/, "hosting"],
+  [/amazon (seller|fba|listing|ppc|product research|keyword)|\bfba\b|seller (tools?|software)|amazon satıcı|helium 10|jungle scout/, "marketplace-selling"],
   [/uptime|downtime|site monitoring|website monitoring|status page|site (is )?down|kesinti izleme/, "uptime-monitoring"],
   [/email signatures?|e-?posta imza/, "email-signatures"],
   [/text expander|snippets?|canned (replies|responses)|hazır yanıt/, "text-snippets"],
@@ -167,6 +170,9 @@ export const USECASE_PATTERNS: [RegExp, UseCase][] = [
   [/website-besucher|besucher (der|meiner) website/, "visitor-id"],
   [/vertriebspipeline|kunden verwalten|kundenverwaltung|deals verwalten|angebote verfolgen/, "sales-crm"],
   [/nachfassen|vertriebsautomatisierung|vertrieb automatisieren/, "pipeline-automation"],
+  [/webhosting|domain registrieren/, "hosting"],
+  [/amazon-händler|auf amazon verkaufen/, "marketplace-selling"],
+  [/telefonanlage|virtuelle (telefon)?nummer|geschäftsnummer/, "virtual-numbers"],
   [/telefonvertrieb|kaltanruf|anrufe/, "calling"],
   [/e-?mail-marketing|e-?mail-kampagne|marketing automatisieren|marketing-automatisierung/, "email-marketing"],
   [/sozialen medien|social-media|beiträge planen|posts planen/, "social-media"],

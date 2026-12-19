@@ -147,6 +147,19 @@ export const categoriesDe: CategoryDe[] = [
     ],
   },
   {
+    slug: "amazon-marktplatz-tools",
+    en: "marketplace-seller-tools",
+    name: "Amazon- & Marktplatz-Tools",
+    title: "Die besten Tools für Amazon-Seller",
+    h1: "Die besten Tools für Amazon- und Marktplatz-Seller",
+    description: "Helium 10, SellerApp und sellerboard im Vergleich: Produkt- und Keyword-Recherche, Listings, PPC-Automatisierung und echte Gewinnanalyse für Amazon-Seller.",
+    intro: "Wer aus dem Ausland auf Amazon verkauft, braucht drei Dinge: Produkte und Keywords finden, Werbung schalten und den echten Gewinn nach Gebühren kennen. Helium 10 deckt Recherche, Listings und Werbung ab 129 $ pro Monat ab, SellerApp hat einen kostenlosen Tarif und PPC-Automatisierung ab 149 $ pro Monat, und sellerboard misst den echten Gewinn ab 15 $ pro Monat mit 1 Monat kostenloser Testphase. Preise geprüft im Dezember 2026.",
+    faqs: [
+      { q: "Gibt es ein kostenloses Tool für Amazon-Seller?", a: "Ja. SellerApp hat einen Freemium-Tarif ohne Kreditkarte, und sellerboard bietet 1 Monat kostenlose Testphase (offizielle Websites, Dezember 2026)." },
+      { q: "Brauche ich Helium 10, um auf Amazon zu starten?", a: "Nein. Es ist die umfassendste Suite, lohnt sich mit 129 $ pro Monat aber erst bei regelmäßigen Verkäufen. Viele neue Seller starten mit einem kostenlosen Tarif und einem Gewinn-Tracker." },
+    ],
+  },
+  {
     slug: "marketing-automatisierung",
     en: "marketing-automation",
     name: "Marketing-Automatisierung",
@@ -216,6 +229,19 @@ export const categoriesDe: CategoryDe[] = [
     ],
   },
   {
+    slug: "domains-hosting",
+    en: "domains-hosting",
+    name: "Domains & Hosting",
+    title: "Webhosting & Domains für kleine Unternehmen",
+    h1: "Die besten Domains und Webhosting-Anbieter für kleine Unternehmen",
+    description: "Hostinger, Namecheap, Cloudways und Kinsta im Vergleich: Domains, Shared- und WordPress-Hosting sowie Managed Cloud Server mit geprüften Preisen.",
+    intro: "Die meisten neuen Unternehmen brauchen zuerst eine Domain, geschäftliche E-Mail und eine einfache Website. Hostinger startet bei 2,99 $ pro Monat bei 48 Monaten Laufzeit (Verlängerung 10,99 $) und Namecheap Shared Hosting bei 2,11 $ pro Monat bei jährlicher Abrechnung. Wachsende Shops und Agenturen wechseln zu Managed Hosting: Cloudways-Server starten bei 14 $ pro Monat mit stündlicher Abrechnung, und Kinsta bietet Premium-Managed-WordPress ab 70 $ pro Monat für zwei Websites. Preise geprüft im Dezember 2026.",
+    faqs: [
+      { q: "Was ist der günstigste Weg, eine Firmenwebsite zu hosten?", a: "Shared Hosting. Namecheap Stellar startet bei 2,11 $ pro Monat bei jährlicher Abrechnung und Hostinger Premium bei 2,99 $ pro Monat bei 48 Monaten Laufzeit. Prüfen Sie die Verlängerungspreise: Hostinger verlängert zu 10,99 $ pro Monat (offizielle Websites, Dezember 2026)." },
+      { q: "Wann sollte ich zu Managed Hosting wechseln?", a: "Wenn Ihre Website Umsatz bringt oder stetigen Traffic hat. Mit Cloudways skalieren Sie Server stündlich ab 14 $ pro Monat, und Kinsta übernimmt WordPress für Sie mit Support 24/7." },
+    ],
+  },
+  {
     slug: "kundenservice",
     en: "customer-support",
     name: "Kundenservice",
@@ -226,6 +252,19 @@ export const categoriesDe: CategoryDe[] = [
     faqs: [
       { q: "Welche Kundenservice-Software ist am besten für E-Commerce?", a: "Wenn Sie auf mehreren Marktplätzen verkaufen, spart ein Helpdesk, der Bestelldaten von Amazon, eBay und Ihrem Shop zusammenführt, etwa eDesk, die meiste Zeit. Kleine Shops können mit Live-Chat plus einem KI-Agenten wie Tidio starten." },
       { q: "Kann ein KI-Chatbot Kunden in anderen Sprachen antworten?", a: "Ja. Mehrsprachige KI-Agenten wie Algomo antworten in der Sprache des Kunden. Prüfen Sie die Sprachliste jedes Anbieters, bevor Sie sich für einen Markt darauf verlassen." },
+    ],
+  },
+  {
+    slug: "business-telefonie",
+    en: "business-phone",
+    name: "Business-Telefonie & virtuelle Nummern",
+    title: "Business-Telefonie & virtuelle Nummern",
+    h1: "Die besten Telefonanlagen und virtuellen Nummern für Unternehmen",
+    description: "Aircall, Quo (OpenPhone), RingCentral und Zadarma im Vergleich: Cloud-Telefonanlagen, lokale virtuelle Nummern und KI-Anruffunktionen für kleine Teams.",
+    intro: "Eine lokale Telefonnummer schafft Vertrauen, wenn Sie im Ausland verkaufen, und eine Cloud-Telefonanlage lässt Ihr Team von überall annehmen. Quo startet bei 15 $ pro Nutzer und Monat bei jährlicher Abrechnung, RingCentral bei 20 $ pro Nutzer und Monat bei jährlicher Zahlung und Aircall bei 30 $ pro Lizenz und Monat mit über 250 Integrationen. Zadarma bietet eine kostenlose Cloud-Telefonanlage und virtuelle Nummern mit Preisen je Land. Preise geprüft im Dezember 2026.",
+    faqs: [
+      { q: "Wie bekomme ich aus dem Ausland eine US- oder UK-Telefonnummer?", a: "Nutzen Sie einen Cloud-Telefonanbieter mit virtuellen Nummern. Quo bietet eine US- oder kanadische Nummer ab 15 $ pro Nutzer und Monat bei jährlicher Abrechnung, und Aircall und Zadarma bieten lokale Nummern in vielen Ländern (offizielle Websites, Dezember 2026)." },
+      { q: "Welches Business-Telefon funktioniert mit meinem CRM?", a: "Aircall hat über 250 Integrationen, darunter HubSpot, Salesforce und Pipedrive, sodass Anrufe und Notizen automatisch synchronisiert werden." },
     ],
   },
   {

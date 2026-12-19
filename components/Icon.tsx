@@ -1,6 +1,6 @@
 import {
   Building2, Landmark, Globe2, Users, Calculator, Truck, LineChart, Handshake, ShoppingCart, Mail, Search,
-  Sparkles, LayoutTemplate, Headphones, ListChecks, ShieldCheck, Plane, Boxes, Mic, type LucideIcon,
+  Sparkles, LayoutTemplate, Headphones, ListChecks, ShieldCheck, Plane, Boxes, Mic, Server, Store, Phone, type LucideIcon,
 } from "lucide-react";
 
 /** Line icons for categories; one blue stroke style everywhere. */
@@ -9,7 +9,7 @@ const CATEGORY_ICONS: Record<string, LucideIcon> = {
   "global-hiring": Users, "accounting-tax": Calculator, "logistics-fulfilment": Truck,
   "trade-intelligence": LineChart, "crm-sales": Handshake, ecommerce: ShoppingCart,
   "marketing-automation": Mail, "seo-social": Search, "ai-tools": Sparkles, "website-no-code": LayoutTemplate,
-  "customer-support": Headphones, productivity: ListChecks, "security-compliance": ShieldCheck, "business-travel": Plane, "creator-digital-products": Mic,
+  "customer-support": Headphones, productivity: ListChecks, "security-compliance": ShieldCheck, "business-travel": Plane, "creator-digital-products": Mic, "domains-hosting": Server, "marketplace-seller-tools": Store, "business-phone": Phone,
 };
 
 export function CategoryIcon({ slug, className = "h-5 w-5" }: { slug: string; className?: string }) {

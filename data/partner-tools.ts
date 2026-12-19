@@ -3140,6 +3140,274 @@ export const partnerTools: Tool[] = [
   "type": "RevShare",
   "offer": "35% for 12 months"
  }
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Other",
+ "slug": "hostinger",
+ "name": "Hostinger",
+ "category": "domains-hosting",
+ "tagline": "Low-cost web hosting with a free domain and AI site builder.",
+ "description": "Hostinger offers shared web, WordPress and cloud hosting with a free domain on longer plans, business email, an AI website builder and a 30-day money-back guarantee.",
+ "bestFor": [
+  "First website for a new company",
+  "Small businesses and creators on a tight budget",
+  "Freelancers hosting several client sites"
+ ],
+ "officialUrl": "https://www.hostinger.com",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all"
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Other",
+ "slug": "namecheap",
+ "name": "Namecheap",
+ "category": "domains-hosting",
+ "tagline": "Domains, hosting and business email at budget prices.",
+ "description": "Namecheap sells domain names with free WHOIS privacy, plus shared and WordPress hosting, business email and SSL, with a free trial on shared hosting.",
+ "bestFor": [
+  "Registering a company domain",
+  "Small sites that need cheap hosting",
+  "Founders who want domain, email and hosting in one account"
+ ],
+ "officialUrl": "https://www.namecheap.com",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all"
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Other",
+ "slug": "cloudways",
+ "name": "Cloudways",
+ "category": "domains-hosting",
+ "tagline": "Managed cloud hosting with pay-as-you-go servers.",
+ "description": "Cloudways runs managed cloud servers for WordPress, WooCommerce and PHP apps with hourly billing, built-in caching, staging, backups and a firewall.",
+ "bestFor": [
+  "Growing WordPress and WooCommerce stores",
+  "Agencies hosting many client sites",
+  "Teams outgrowing shared hosting"
+ ],
+ "officialUrl": "https://www.cloudways.com",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": [
+  "ecommerce",
+  "agency",
+  "saas",
+  "digital-products"
+ ]
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Other",
+ "slug": "kinsta",
+ "name": "Kinsta",
+ "category": "domains-hosting",
+ "tagline": "Premium managed WordPress hosting.",
+ "description": "Kinsta provides managed WordPress hosting on Google Cloud with a CDN, staging, daily backups, security and 24/7 expert support in 8 languages.",
+ "bestFor": [
+  "Business-critical WordPress sites",
+  "Agencies managing client sites",
+  "Content sites with steady traffic"
+ ],
+ "officialUrl": "https://kinsta.com",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": [
+  "agency",
+  "saas",
+  "digital-products",
+  "ecommerce"
+ ]
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Other",
+ "slug": "helium-10",
+ "name": "Helium 10",
+ "category": "marketplace-seller-tools",
+ "tagline": "All-in-one Amazon seller software for research, listings and ads.",
+ "description": "Helium 10 helps Amazon (and TikTok Shop and Walmart) sellers research products and keywords, optimise listings, manage ads and track profits, with training included.",
+ "bestFor": [
+  "Exporters launching on Amazon",
+  "Brands growing on Amazon and TikTok Shop",
+  "Sellers managing PPC campaigns"
+ ],
+ "officialUrl": "https://www.helium10.com",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": [
+  "ecommerce",
+  "manufacturing",
+  "import-export",
+  "wholesale"
+ ]
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Other",
+ "slug": "sellerapp",
+ "name": "SellerApp",
+ "category": "marketplace-seller-tools",
+ "tagline": "Amazon seller analytics and ad automation with a free plan.",
+ "description": "SellerApp gives Amazon sellers product and keyword research, listing optimisation and PPC automation, with a freemium plan and plans for agencies.",
+ "bestFor": [
+  "New Amazon sellers wanting a free start",
+  "Sellers automating PPC",
+  "Agencies managing Amazon brands"
+ ],
+ "officialUrl": "https://www.sellerapp.com",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": [
+  "ecommerce",
+  "agency",
+  "import-export"
+ ]
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Other",
+ "slug": "sellerboard",
+ "name": "sellerboard",
+ "category": "marketplace-seller-tools",
+ "tagline": "Accurate profit analytics for Amazon sellers.",
+ "description": "sellerboard calculates real Amazon profit after fees, ads, refunds and costs, and adds inventory management, a repricer, PPC tools and reimbursement tracking.",
+ "bestFor": [
+  "Amazon sellers who want true profit numbers",
+  "Sellers managing inventory and reorders",
+  "Brands tracking lifetime value"
+ ],
+ "officialUrl": "https://sellerboard.com",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": [
+  "ecommerce",
+  "import-export",
+  "wholesale"
+ ]
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Other",
+ "slug": "aircall",
+ "name": "Aircall",
+ "category": "business-phone",
+ "tagline": "Cloud phone system for sales and support teams with AI.",
+ "description": "Aircall is a cloud phone system with local and toll-free numbers in many countries, call routing, AI call summaries and voice agents, and 250+ integrations with CRMs and helpdesks.",
+ "bestFor": [
+  "Sales and support teams calling customers",
+  "Companies needing local numbers abroad",
+  "Teams wanting calls synced to their CRM"
+ ],
+ "officialUrl": "https://aircall.io",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all"
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Other",
+ "slug": "quo",
+ "name": "Quo (OpenPhone)",
+ "category": "business-phone",
+ "tagline": "Business phone app with shared numbers and AI.",
+ "description": "Quo (formerly OpenPhone) gives small teams business phone numbers that work on mobile and desktop, with shared inboxes, texting, AI call summaries and CRM sync.",
+ "bestFor": [
+  "Founders wanting a business number on their mobile",
+  "Small teams sharing one line",
+  "Companies needing a US or Canadian number"
+ ],
+ "officialUrl": "https://www.quo.com",
+ "regions": [
+  "US",
+  "GLOBAL"
+ ],
+ "businessTypes": "all"
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Other",
+ "slug": "ringcentral",
+ "name": "RingCentral",
+ "category": "business-phone",
+ "tagline": "Phone, video and messaging for businesses.",
+ "description": "RingCentral combines business phone, video meetings and team chat with AI receptionist and call analytics add-ons, for companies across many countries.",
+ "bestFor": [
+  "Growing companies replacing a desk phone system",
+  "Multi-location businesses",
+  "Teams wanting phone, video and chat in one"
+ ],
+ "officialUrl": "https://www.ringcentral.com",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all"
+},
+{
+ "pricingNote": "See current plans and pricing on the official website.",
+ "affiliateUrl": "",
+ "status": "not-applied",
+ "lastVerified": "2026-12-19",
+ "network": "Other",
+ "slug": "zadarma",
+ "name": "Zadarma",
+ "category": "business-phone",
+ "tagline": "Cloud PBX and virtual phone numbers worldwide.",
+ "description": "Zadarma provides a cloud phone system (PBX), virtual phone numbers, call recording, CRM and an AI voice agent, set up online without hardware.",
+ "bestFor": [
+  "Small businesses abroad needing local numbers",
+  "Startups setting up a cheap phone system",
+  "Remote teams sharing a PBX"
+ ],
+ "officialUrl": "https://zadarma.com",
+ "regions": [
+  "EU",
+  "UK",
+  "GLOBAL"
+ ],
+ "businessTypes": "all"
 }
 ];
 
@@ -9233,6 +9501,520 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   "checkedAt": "2026-12-19",
   "sources": [
    "https://www.audiorista.com/pricing"
+  ]
+ }
+},
+"hostinger": {
+ "useCases": [
+  "hosting",
+  "website"
+ ],
+ "companySizes": [
+  "solo",
+  "small"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "Premium $2.99/month on a 48-month term ($143.52 upfront), renews at $10.99/month; Business $3.99/month; Cloud Startup $7.99/month; 30-day money-back guarantee",
+  "fromMonthlyUsd": 2.99
+ },
+ "ease": 5,
+ "scalability": 3,
+ "support": 4,
+ "integrations": [
+  "wordpress"
+ ],
+ "benefits": [
+  "Very low entry price with a free domain on longer plans.",
+  "AI website builder and WordPress in one place.",
+  "30-day money-back guarantee."
+ ],
+ "limitations": [
+  "Lowest prices need a 48-month upfront payment.",
+  "Renewal prices are much higher than the first term.",
+  "Shared hosting isn't built for high-traffic apps."
+ ],
+ "ctaLabel": "See Hostinger Plans",
+ "complements": [
+  "namecheap",
+  "wix"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "partial",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://www.hostinger.com/web-hosting"
+  ]
+ }
+},
+"namecheap": {
+ "useCases": [
+  "hosting"
+ ],
+ "companySizes": [
+  "solo",
+  "small"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "Shared hosting: Stellar $2.11/month billed yearly, Stellar Plus $2.71/month, Stellar Business $4.81/month; free trial on shared plans",
+  "fromMonthlyUsd": 2.11
+ },
+ "ease": 5,
+ "scalability": 3,
+ "support": 4,
+ "integrations": [
+  "wordpress"
+ ],
+ "benefits": [
+  "Cheap shared hosting with a free trial.",
+  "Domains, email and hosting under one account.",
+  "Free WHOIS privacy on domains."
+ ],
+ "limitations": [
+  "Shared plans suit small sites, not heavy apps.",
+  "First-year discounts; check renewal prices.",
+  "Fewer managed features than premium WordPress hosts."
+ ],
+ "ctaLabel": "See Namecheap Plans",
+ "complements": [
+  "hostinger",
+  "cloudways"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "partial",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://www.namecheap.com/hosting/shared/"
+  ]
+ }
+},
+"cloudways": {
+ "useCases": [
+  "hosting"
+ ],
+ "companySizes": [
+  "small",
+  "mid"
+ ],
+ "pricing": {
+  "model": "usage",
+  "note": "Servers from $14/month (1GB RAM), $28/month (2GB), $54/month (4GB), $99/month (8GB), billed hourly; free trial",
+  "fromMonthlyUsd": 14
+ },
+ "ease": 4,
+ "scalability": 5,
+ "support": 4,
+ "integrations": [
+  "wordpress",
+  "woocommerce"
+ ],
+ "benefits": [
+  "Billed hourly, so you can scale up or down any time.",
+  "Unlimited websites per server.",
+  "Staging, backups and caching included."
+ ],
+ "limitations": [
+  "Costs more than shared hosting.",
+  "Email hosting is not included.",
+  "Some server knowledge helps."
+ ],
+ "ctaLabel": "Try Cloudways Free",
+ "complements": [
+  "kinsta",
+  "shopify"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "partial",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://www.cloudways.com/en/pricing.php"
+  ]
+ }
+},
+"kinsta": {
+ "useCases": [
+  "hosting"
+ ],
+ "companySizes": [
+  "small",
+  "mid",
+  "large"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "Business plans priced by number of sites, with the first month free on single-site plans; WP 2 from $70/month; agency plans from $340/month; Enterprise from $500/month"
+ },
+ "ease": 4,
+ "scalability": 5,
+ "support": 5,
+ "integrations": [
+  "wordpress"
+ ],
+ "benefits": [
+  "Fast, fully managed WordPress hosting.",
+  "Human support 24/7 in 8 languages.",
+  "First month free on single-site plans."
+ ],
+ "limitations": [
+  "More expensive than shared hosting.",
+  "WordPress only.",
+  "Visits and disk space are capped per plan."
+ ],
+ "ctaLabel": "See Kinsta Plans",
+ "complements": [
+  "cloudways"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "partial",
+  "integrations": "partial",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://kinsta.com/pricing/"
+  ]
+ }
+},
+"helium-10": {
+ "useCases": [
+  "marketplace-selling"
+ ],
+ "companySizes": [
+  "solo",
+  "small",
+  "mid"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "Platinum $129/month billed monthly ($0–$100K yearly sales); Diamond $359/month; Enterprise from $1,499/month billed annually; up to 20% off yearly",
+  "fromMonthlyUsd": 129
+ },
+ "ease": 3,
+ "scalability": 5,
+ "support": 4,
+ "integrations": [
+  "amazon",
+  "tiktok-shop",
+  "walmart"
+ ],
+ "benefits": [
+  "Product, keyword and competitor research in one tool.",
+  "Ads, listing and profit tools for scaling brands.",
+  "Training and an Amazon ads academy included."
+ ],
+ "limitations": [
+  "Expensive for first-time sellers.",
+  "Many features to learn.",
+  "Best value only once you sell consistently."
+ ],
+ "ctaLabel": "See Helium 10 Plans",
+ "complements": [
+  "sellerboard",
+  "shopify"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "partial",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://www.helium10.com/pricing/"
+  ]
+ }
+},
+"sellerapp": {
+ "useCases": [
+  "marketplace-selling"
+ ],
+ "companySizes": [
+  "solo",
+  "small",
+  "mid"
+ ],
+ "pricing": {
+  "model": "free-plan",
+  "note": "Freemium $0 (no card); Pro from $99/month; Smart Plan with automation from $149/month; custom plans",
+  "fromMonthlyUsd": 0
+ },
+ "ease": 4,
+ "scalability": 4,
+ "support": 3,
+ "integrations": [
+  "amazon"
+ ],
+ "benefits": [
+  "Free plan to start without a card.",
+  "PPC automation on higher plans.",
+  "Agency-friendly plans."
+ ],
+ "limitations": [
+  "Advanced automation needs the Smart Plan.",
+  "Mostly focused on Amazon.",
+  "Pricing depends on revenue and ad spend."
+ ],
+ "ctaLabel": "Try SellerApp Free",
+ "complements": [
+  "helium-10",
+  "sellerboard"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "partial",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://www.sellerapp.com/pricing.html"
+  ]
+ }
+},
+"sellerboard": {
+ "useCases": [
+  "marketplace-selling",
+  "multichannel-inventory"
+ ],
+ "companySizes": [
+  "solo",
+  "small",
+  "mid"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "Standard $15/month ($179 billed annually); Professional $23/month; Business $31/month; Enterprise $63/month; 1-month free trial, no card",
+  "fromMonthlyUsd": 15
+ },
+ "ease": 5,
+ "scalability": 4,
+ "support": 4,
+ "integrations": [
+  "amazon"
+ ],
+ "benefits": [
+  "Low price for accurate profit tracking.",
+  "1-month free trial without a card.",
+  "Inventory, repricer and refund tools included."
+ ],
+ "limitations": [
+  "Amazon-focused.",
+  "Order limits by plan.",
+  "Not a product research tool."
+ ],
+ "ctaLabel": "Try sellerboard Free",
+ "complements": [
+  "helium-10",
+  "sellerapp"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "partial",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://sellerboard.com/en/"
+  ]
+ }
+},
+"aircall": {
+ "useCases": [
+  "calling",
+  "virtual-numbers",
+  "ai-voice"
+ ],
+ "companySizes": [
+  "small",
+  "mid",
+  "large"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "Essentials $30 per license/month; Professional $50 per license/month; extra numbers $6/month; AI Voice Agent from $99/month minimum",
+  "fromMonthlyUsd": 30
+ },
+ "ease": 5,
+ "scalability": 5,
+ "support": 4,
+ "integrations": [
+  "hubspot",
+  "salesforce",
+  "pipedrive",
+  "zendesk",
+  "intercom",
+  "slack"
+ ],
+ "benefits": [
+  "250+ integrations including major CRMs and helpdesks.",
+  "Local numbers in many countries.",
+  "AI call summaries and voice agents."
+ ],
+ "limitations": [
+  "Priced per license, adds up for big teams.",
+  "AI features cost extra.",
+  "Minimum license counts may apply."
+ ],
+ "ctaLabel": "Try Aircall",
+ "complements": [
+  "hubspot",
+  "pipedrive"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "partial",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://aircall.io/pricing/"
+  ]
+ }
+},
+"quo": {
+ "useCases": [
+  "calling",
+  "virtual-numbers"
+ ],
+ "companySizes": [
+  "solo",
+  "small"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "Starter $15 per user/month billed annually; Business $23; Scale $35; one number per user included; free trial",
+  "fromMonthlyUsd": 15
+ },
+ "ease": 5,
+ "scalability": 4,
+ "support": 4,
+ "integrations": [
+  "hubspot",
+  "salesforce",
+  "slack"
+ ],
+ "benefits": [
+  "Simple app on mobile and desktop.",
+  "Shared numbers and inbox for teams.",
+  "Free trial."
+ ],
+ "limitations": [
+  "Numbers focus on the US and Canada.",
+  "AI features on higher plans.",
+  "Calls and texts use credits."
+ ],
+ "ctaLabel": "Try Quo Free",
+ "complements": [
+  "aircall",
+  "hubspot"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "partial",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://www.quo.com/pricing"
+  ]
+ }
+},
+"ringcentral": {
+ "useCases": [
+  "calling",
+  "virtual-numbers"
+ ],
+ "companySizes": [
+  "small",
+  "mid",
+  "large"
+ ],
+ "pricing": {
+  "model": "subscription",
+  "note": "Core $20/user/month paid annually ($30 monthly); Advanced $25; Ultra $35; AI Receptionist from $39",
+  "fromMonthlyUsd": 20
+ },
+ "ease": 4,
+ "scalability": 5,
+ "support": 4,
+ "integrations": [
+  "microsoft-teams",
+  "salesforce",
+  "google-workspace"
+ ],
+ "benefits": [
+  "Phone, video and chat in one platform.",
+  "Scales to large and multi-site teams.",
+  "AI receptionist add-on."
+ ],
+ "limitations": [
+  "More complex than simple phone apps.",
+  "Best prices need annual billing.",
+  "Add-ons raise the cost."
+ ],
+ "ctaLabel": "See RingCentral Plans",
+ "complements": [
+  "aircall"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "partial",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://www.ringcentral.com/office/plansandpricing.html"
+  ]
+ }
+},
+"zadarma": {
+ "useCases": [
+  "virtual-numbers",
+  "calling"
+ ],
+ "companySizes": [
+  "solo",
+  "small"
+ ],
+ "pricing": {
+  "model": "usage",
+  "note": "Free sign-up; numbers and calls priced per country on the official tariff pages"
+ },
+ "ease": 4,
+ "scalability": 4,
+ "support": 3,
+ "integrations": [],
+ "benefits": [
+  "No hardware needed.",
+  "Virtual numbers and PBX in one account.",
+  "Free to start."
+ ],
+ "limitations": [
+  "Prices vary by country and number type.",
+  "Interface less polished than US competitors.",
+  "Pricing pages need careful checking."
+ ],
+ "ctaLabel": "Try Zadarma Free",
+ "complements": [
+  "quo",
+  "aircall"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "partial",
+  "integrations": "pending",
+  "checkedAt": "2026-12-19",
+  "sources": [
+   "https://zadarma.com/en/"
   ]
  }
 }

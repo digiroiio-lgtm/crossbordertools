@@ -3225,5 +3225,214 @@ export const toolTextDe: Record<string, ToolTextDe> = {
    "Business- und Enterprise-Tarife erfordern ein Vertriebsgespräch."
   ],
   "ctaLabel": "Audiorista kostenlos testen"
+ },
+ "hostinger": {
+  "tagline": "Günstiges Webhosting mit kostenloser Domain und KI-Website-Baukasten.",
+  "bestFor": [
+   "Erste Website für ein neues Unternehmen",
+   "Kleine Unternehmen und Creator mit kleinem Budget",
+   "Freelancer mit mehreren Kundenseiten"
+  ],
+  "benefits": [
+   "Sehr niedriger Einstiegspreis mit kostenloser Domain bei längeren Laufzeiten.",
+   "KI-Website-Baukasten und WordPress an einem Ort.",
+   "30 Tage Geld-zurück-Garantie."
+  ],
+  "limitations": [
+   "Die niedrigsten Preise erfordern eine Vorauszahlung für 48 Monate.",
+   "Verlängerungspreise liegen deutlich über der ersten Laufzeit.",
+   "Shared Hosting ist nicht für Apps mit viel Traffic gebaut."
+  ],
+  "ctaLabel": "Hostinger-Tarife ansehen"
+ },
+ "namecheap": {
+  "tagline": "Domains, Hosting und geschäftliche E-Mail zu günstigen Preisen.",
+  "bestFor": [
+   "Registrierung einer Firmen-Domain",
+   "Kleine Websites, die günstiges Hosting brauchen",
+   "Gründer, die Domain, E-Mail und Hosting in einem Konto wollen"
+  ],
+  "benefits": [
+   "Günstiges Shared Hosting mit kostenloser Testphase.",
+   "Domains, E-Mail und Hosting in einem Konto.",
+   "Kostenloser WHOIS-Datenschutz für Domains."
+  ],
+  "limitations": [
+   "Shared-Tarife passen zu kleinen Websites, nicht zu großen Apps.",
+   "Rabatte im ersten Jahr; Verlängerungspreise prüfen.",
+   "Weniger Managed-Funktionen als Premium-WordPress-Hoster."
+  ],
+  "ctaLabel": "Namecheap-Tarife ansehen"
+ },
+ "cloudways": {
+  "tagline": "Managed Cloud Hosting mit Servern nach Verbrauch.",
+  "bestFor": [
+   "Wachsende WordPress- und WooCommerce-Shops",
+   "Agenturen mit vielen Kundenseiten",
+   "Teams, denen Shared Hosting nicht mehr reicht"
+  ],
+  "benefits": [
+   "Stündliche Abrechnung, jederzeit hoch- oder herunterskalierbar.",
+   "Unbegrenzte Websites pro Server.",
+   "Staging, Backups und Caching inklusive."
+  ],
+  "limitations": [
+   "Teurer als Shared Hosting.",
+   "E-Mail-Hosting ist nicht enthalten.",
+   "Etwas Serverwissen ist hilfreich."
+  ],
+  "ctaLabel": "Cloudways kostenlos testen"
+ },
+ "kinsta": {
+  "tagline": "Premium-Managed-WordPress-Hosting.",
+  "bestFor": [
+   "Geschäftskritische WordPress-Websites",
+   "Agenturen, die Kundenseiten verwalten",
+   "Content-Websites mit stetigem Traffic"
+  ],
+  "benefits": [
+   "Schnelles, vollständig verwaltetes WordPress-Hosting.",
+   "Menschlicher Support rund um die Uhr in 8 Sprachen.",
+   "Erster Monat kostenlos bei Einzelseiten-Tarifen."
+  ],
+  "limitations": [
+   "Teurer als Shared Hosting.",
+   "Nur WordPress.",
+   "Besuche und Speicherplatz sind je Tarif begrenzt."
+  ],
+  "ctaLabel": "Kinsta-Tarife ansehen"
+ },
+ "helium-10": {
+  "tagline": "All-in-one-Software für Amazon-Seller: Recherche, Listings und Werbung.",
+  "bestFor": [
+   "Exporteure, die auf Amazon starten",
+   "Marken, die auf Amazon und TikTok Shop wachsen",
+   "Seller, die PPC-Kampagnen steuern"
+  ],
+  "benefits": [
+   "Produkt-, Keyword- und Wettbewerbsrecherche in einem Tool.",
+   "Werbe-, Listing- und Gewinn-Tools für wachsende Marken.",
+   "Schulungen und eine Amazon-Ads-Akademie inklusive."
+  ],
+  "limitations": [
+   "Teuer für Erst-Seller.",
+   "Viele Funktionen zum Lernen.",
+   "Lohnt sich erst bei regelmäßigen Verkäufen."
+  ],
+  "ctaLabel": "Helium-10-Tarife ansehen"
+ },
+ "sellerapp": {
+  "tagline": "Amazon-Seller-Analysen und Werbeautomatisierung mit kostenlosem Tarif.",
+  "bestFor": [
+   "Neue Amazon-Seller, die kostenlos starten wollen",
+   "Seller, die PPC automatisieren",
+   "Agenturen, die Amazon-Marken betreuen"
+  ],
+  "benefits": [
+   "Kostenloser Tarif ohne Karte.",
+   "PPC-Automatisierung in höheren Tarifen.",
+   "Tarife für Agenturen."
+  ],
+  "limitations": [
+   "Erweiterte Automatisierung erfordert den Smart Plan.",
+   "Vor allem auf Amazon ausgerichtet.",
+   "Preise hängen von Umsatz und Werbebudget ab."
+  ],
+  "ctaLabel": "SellerApp kostenlos testen"
+ },
+ "sellerboard": {
+  "tagline": "Genaue Gewinnanalysen für Amazon-Seller.",
+  "bestFor": [
+   "Amazon-Seller, die echte Gewinnzahlen wollen",
+   "Seller, die Lagerbestand und Nachbestellungen verwalten",
+   "Marken, die den Kundenwert verfolgen"
+  ],
+  "benefits": [
+   "Niedriger Preis für genaue Gewinnanalyse.",
+   "1 Monat kostenlos testen ohne Karte.",
+   "Lager-, Repricer- und Erstattungs-Tools inklusive."
+  ],
+  "limitations": [
+   "Auf Amazon ausgerichtet.",
+   "Bestelllimits je Tarif.",
+   "Kein Tool für Produktrecherche."
+  ],
+  "ctaLabel": "sellerboard kostenlos testen"
+ },
+ "aircall": {
+  "tagline": "Cloud-Telefonanlage für Vertrieb und Support mit KI.",
+  "bestFor": [
+   "Vertriebs- und Supportteams, die Kunden anrufen",
+   "Unternehmen, die lokale Nummern im Ausland brauchen",
+   "Teams, die Anrufe mit dem CRM synchronisieren wollen"
+  ],
+  "benefits": [
+   "Über 250 Integrationen, darunter große CRMs und Helpdesks.",
+   "Lokale Nummern in vielen Ländern.",
+   "KI-Anrufzusammenfassungen und Sprachagenten."
+  ],
+  "limitations": [
+   "Preis pro Lizenz, bei großen Teams teuer.",
+   "KI-Funktionen kosten extra.",
+   "Es können Mindestlizenzzahlen gelten."
+  ],
+  "ctaLabel": "Aircall testen"
+ },
+ "quo": {
+  "tagline": "Business-Telefon-App mit geteilten Nummern und KI.",
+  "bestFor": [
+   "Gründer, die eine Geschäftsnummer auf dem Handy wollen",
+   "Kleine Teams mit einer gemeinsamen Leitung",
+   "Unternehmen, die eine US- oder kanadische Nummer brauchen"
+  ],
+  "benefits": [
+   "Einfache App für Handy und Desktop.",
+   "Geteilte Nummern und Posteingang für Teams.",
+   "Kostenlose Testphase."
+  ],
+  "limitations": [
+   "Nummern vor allem für die USA und Kanada.",
+   "KI-Funktionen in höheren Tarifen.",
+   "Anrufe und SMS verbrauchen Credits."
+  ],
+  "ctaLabel": "Quo kostenlos testen"
+ },
+ "ringcentral": {
+  "tagline": "Telefon, Video und Messaging für Unternehmen.",
+  "bestFor": [
+   "Wachsende Unternehmen, die eine Telefonanlage ersetzen",
+   "Unternehmen mit mehreren Standorten",
+   "Teams, die Telefon, Video und Chat in einem wollen"
+  ],
+  "benefits": [
+   "Telefon, Video und Chat auf einer Plattform.",
+   "Skaliert auf große Teams und mehrere Standorte.",
+   "KI-Rezeption als Zusatzoption."
+  ],
+  "limitations": [
+   "Komplexer als einfache Telefon-Apps.",
+   "Die besten Preise nur bei jährlicher Abrechnung.",
+   "Zusatzoptionen erhöhen die Kosten."
+  ],
+  "ctaLabel": "RingCentral-Tarife ansehen"
+ },
+ "zadarma": {
+  "tagline": "Cloud-Telefonanlage und virtuelle Telefonnummern weltweit.",
+  "bestFor": [
+   "Kleine Unternehmen im Ausland, die lokale Nummern brauchen",
+   "Startups, die eine günstige Telefonanlage einrichten",
+   "Remote-Teams mit gemeinsamer Telefonanlage"
+  ],
+  "benefits": [
+   "Keine Hardware nötig.",
+   "Virtuelle Nummern und Telefonanlage in einem Konto.",
+   "Kostenlos starten."
+  ],
+  "limitations": [
+   "Preise variieren je Land und Nummerntyp.",
+   "Oberfläche weniger ausgereift als bei US-Anbietern.",
+   "Preisseiten müssen genau geprüft werden."
+  ],
+  "ctaLabel": "Zadarma kostenlos testen"
  }
 };
