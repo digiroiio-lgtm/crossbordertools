@@ -200,6 +200,28 @@ export const competitorTools: Tool[] = [
   "businessTypes": "all",
   "lastVerified": "2026-12-19"
  }
+ ,{
+  "slug": "melio",
+  "name": "Melio",
+  "category": "spend-management",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Bill pay and invoicing for US small businesses",
+  "description": "Melio lets US small businesses pay vendors and contractors by ACH, card, wire or check, including international payments in USD or local currencies, and get paid through invoices and payment links. It has a free plan and paid plans with accounting sync.",
+  "bestFor": [
+   "US small businesses paying bills",
+   "Paying vendors by card where cards aren't accepted",
+   "Teams syncing payables with QuickBooks or Xero"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://meliopayments.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "US"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-19"
+ }
 ];
 
 export const competitorProfiles: Record<string, ToolProfile> = {
@@ -616,6 +638,41 @@ export const competitorProfiles: Record<string, ToolProfile> = {
     "https://timetastic.co.uk/terms/"
    ],
    "checkedAt": "2026-12-19"
+  }
+ }
+ ,"melio": {
+  "useCases": ["payouts", "invoicing", "receive-payments"],
+  "companySizes": ["solo", "small", "mid"],
+  "pricing": { "model": "free-plan", "note": "Free Go plan (1 user, 5 free ACH payments a month); Core $25/month, Boost $55/month, Unlimited $80/month (lower when billed annually); paid plans free for the first 90 days; transaction fees extra" },
+  "ease": 5,
+  "scalability": 3,
+  "support": 4,
+  "integrations": ["quickbooks", "xero", "netsuite"],
+  "benefits": [
+   "Free Go plan includes 5 free ACH payments a month, then $0.50 per ACH payment.",
+   "Pay any bill by credit or debit card, even where the vendor doesn't accept cards (2.9% fee).",
+   "International payments in USD or local currencies.",
+   "Free invoicing and payment links; bank payments to you are free."
+  ],
+  "limitations": [
+   "Built for US small businesses; both payer and payee must be businesses.",
+   "Card payments cost 2.9%, and fast or international payouts add fees.",
+   "Free plan is limited to one user."
+  ],
+  "ctaLabel": "Try Melio Free",
+  "complements": ["quickbooks", "xero"],
+  "notForCompaniesIn": ["TR", "UK", "EU", "DE", "AE"],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-19",
+   "sources": [
+    "https://meliopayments.com/pricing",
+    "https://help.melio.com/hc/en-us/articles/4418706496796-Can-my-business-use-Melio",
+    "https://help.melio.com/hc/en-us/articles/4415984007708-What-can-you-pay-with-Melio"
+   ]
   }
  }
 };

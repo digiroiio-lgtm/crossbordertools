@@ -85,6 +85,13 @@ export const comparisons: Comparison[] = [
     },
   },
   {
+    slug: "copper-vs-hubspot", a: "copper", b: "hubspot",
+    reasons: {
+      a: ["your team works in Gmail and Google Calendar all day: Copper's Chrome extension puts the CRM inside them", "you want to track sales pipelines and client projects in one place (from $23 per seat a month billed annually)"],
+      b: ["you want to start free: HubSpot's free CRM covers up to 2 users", "you plan to add marketing and service tools from the same company later"],
+    },
+  },
+  {
     slug: "copper-vs-pipedrive", a: "copper", b: "pipedrive",
     reasons: {
       a: ["your team works in Gmail and Google Workspace all day", "you want project tracking after the deal is won"],
@@ -207,6 +214,13 @@ export const comparisons: Comparison[] = [
   { slug: "airwallex-vs-wise", a: "airwallex", b: "wise-business", keyword: { phrase: "airwallex vs wise", volume: 90, kd: 21 } },
   { slug: "wise-vs-payoneer", a: "wise-business", b: "payoneer" },
   { slug: "airwallex-vs-payoneer", a: "airwallex", b: "payoneer" },
+  {
+    slug: "melio-vs-airwallex", a: "melio", b: "airwallex",
+    reasons: {
+      a: ["you're a US small business paying bills and want to pay vendors by card even where cards aren't accepted (2.9% fee)", "you want a free plan with 5 free ACH payments a month, and QuickBooks or Xero sync on paid plans from $25 a month"],
+      b: ["you hold and convert many currencies: FX costs 0.5% above interbank rates for major currencies", "you want multi-currency corporate cards with zero international fees, or your company is registered outside the US in a country Airwallex supports"],
+    },
+  },
   { slug: "volza-vs-apollo", a: "volza", b: "apollo" },
   { slug: "brevo-vs-activecampaign", a: "brevo", b: "activecampaign" },
   { slug: "shipbob-vs-londradepo", a: "shipbob", b: "londradepo" },

@@ -3983,5 +3983,25 @@ export const toolTextDe: Record<string, ToolTextDe> = {
   ],
   "ctaLabel": "HiBob-Preise anfragen",
   "price": "Individuelles Angebot, Preis pro Mitarbeiter; jeder Tarif enthält Core HR"
+ },
+ "melio": {
+  "tagline": "Rechnungszahlung und Rechnungsstellung für kleine US-Unternehmen",
+  "bestFor": [
+   "Kleine US-Unternehmen, die Rechnungen bezahlen",
+   "Lieferanten per Karte bezahlen, auch wenn sie keine Karten annehmen",
+   "Teams, die Verbindlichkeiten mit QuickBooks oder Xero synchronisieren"
+  ],
+  "benefits": [
+   "Der Gratis-Tarif Go enthält 5 kostenlose ACH-Zahlungen pro Monat, danach 0,50 $ pro ACH-Zahlung",
+   "Jede Rechnung per Kredit- oder Debitkarte bezahlen, auch wenn der Lieferant keine Karten annimmt (2,9 % Gebühr)",
+   "Internationale Zahlungen in USD oder Landeswährung",
+   "Kostenlose Rechnungen und Zahlungslinks; Bankzahlungen an Sie sind kostenlos"
+  ],
+  "limitations": [
+   "Für kleine US-Unternehmen gebaut; Zahler und Empfänger müssen Unternehmen sein",
+   "Kartenzahlungen kosten 2,9 %, schnelle oder internationale Auszahlungen kosten extra",
+   "Der Gratis-Tarif ist auf einen Nutzer begrenzt"
+  ],
+  "ctaLabel": "Melio kostenlos testen"
  }
 };

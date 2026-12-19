@@ -339,6 +339,26 @@ export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }>
       "Sie Debit- und Kreditkarten mit Ausgabenkontrollen benötigen",
     ],
   },
+  "copper-vs-hubspot": {
+    a: [
+      "Ihr Team den ganzen Tag in Gmail und Google Kalender arbeitet: Die Chrome-Erweiterung von Copper bringt das CRM direkt dorthin",
+      "Sie Vertriebspipelines und Kundenprojekte an einem Ort verfolgen möchten (ab 23 $ pro Platz und Monat bei jährlicher Zahlung)",
+    ],
+    b: [
+      "Sie kostenlos starten möchten: Das kostenlose CRM von HubSpot deckt bis zu 2 Nutzer ab",
+      "Sie später Marketing- und Service-Tools desselben Anbieters ergänzen möchten",
+    ],
+  },
+  "melio-vs-airwallex": {
+    a: [
+      "Sie ein kleines US-Unternehmen sind, das Rechnungen bezahlt, und Lieferanten per Karte bezahlen möchten, auch wenn diese keine Karten annehmen (2,9 % Gebühr)",
+      "Sie einen Gratis-Tarif mit 5 kostenlosen ACH-Zahlungen pro Monat möchten und QuickBooks- oder Xero-Sync in kostenpflichtigen Tarifen ab 25 $ pro Monat",
+    ],
+    b: [
+      "Sie viele Währungen halten und umtauschen: Der Umtausch kostet 0,5 % über dem Interbankenkurs für Hauptwährungen",
+      "Sie Multiwährungs-Firmenkarten ohne Auslandsgebühren möchten oder Ihr Unternehmen außerhalb der USA in einem von Airwallex unterstützten Land registriert ist",
+    ],
+  },
   "airwallex-vs-mercury": {
     b: [
       "Sie ein US-Unternehmen haben und ein kostenloses US-Geschäftsgirokonto mit kostenlosen ACH- und Inlandsüberweisungen möchten",

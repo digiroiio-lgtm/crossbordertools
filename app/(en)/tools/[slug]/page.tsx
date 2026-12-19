@@ -78,7 +78,7 @@ export default async function ToolPage({ params }: Props) {
           <h2 className="mt-8 text-xl font-bold">{tool.name} pricing</h2>
           <p className="mt-3 text-slate-700">{vp ? <>{vp.text}. <span className="text-slate-500">Checked on the official website on {fmt(vp.checked)}. Prices can change, so confirm before you buy.</span></> : tool.pricingNote}</p>
           {fees && <>
-            <h2 className="mt-8 text-xl font-bold">{tool.name} fees ({fees.region})</h2>
+            <h2 className="mt-8 text-xl font-bold">{tool.name} {fees.kind === "fees" ? "fees" : "plans and prices"} ({fees.region})</h2>
             <div className="mt-3 overflow-x-auto rounded-2xl border border-slate-200">
               <table className="w-full text-left text-sm">
                 <thead className="bg-slate-50 text-slate-600"><tr><th className="p-3 font-semibold">What you pay for</th><th className="p-3 font-semibold">Fee</th></tr></thead>
