@@ -354,7 +354,7 @@ export const partnerTools: Tool[] = [
   "pricingNote": "See current plans and pricing on the official website.",
   "officialUrl": "https://www.pricefy.io",
   "affiliateUrl": "",
-  "status": "not-applied",
+  "status": "pending",
   "regions": [
    "GLOBAL"
   ],
@@ -506,7 +506,7 @@ export const partnerTools: Tool[] = [
   "pricingNote": "See current plans and pricing on the official website.",
   "officialUrl": "https://www.nocrm.io",
   "affiliateUrl": "",
-  "status": "not-applied",
+  "status": "pending",
   "regions": [
    "EU",
    "UK",
@@ -595,7 +595,7 @@ export const partnerTools: Tool[] = [
   "pricingNote": "See current plans and pricing on the official website.",
   "officialUrl": "https://snitcher.com",
   "affiliateUrl": "",
-  "status": "not-applied",
+  "status": "pending",
   "regions": [
    "GLOBAL"
   ],
@@ -1072,7 +1072,7 @@ export const partnerTools: Tool[] = [
   "pricingNote": "See current plans and pricing on the official website.",
   "officialUrl": "https://www.clonable.net",
   "affiliateUrl": "",
-  "status": "not-applied",
+  "status": "pending",
   "regions": [
    "EU",
    "DE",
@@ -1283,7 +1283,7 @@ export const partnerTools: Tool[] = [
   "pricingNote": "See current plans and pricing on the official website.",
   "officialUrl": "https://www.edesk.com",
   "affiliateUrl": "",
-  "status": "not-applied",
+  "status": "pending",
   "regions": [
    "GLOBAL"
   ],
@@ -1821,7 +1821,7 @@ export const partnerTools: Tool[] = [
  {
   "pricingNote": "See current plans and pricing on the official website.",
   "affiliateUrl": "",
-  "status": "not-applied",
+  "status": "pending",
   "lastVerified": "2026-12-18",
   "network": "Reditus",
   "slug": "n-rich",
@@ -1911,7 +1911,7 @@ export const partnerTools: Tool[] = [
  {
   "pricingNote": "See current plans and pricing on the official website.",
   "affiliateUrl": "",
-  "status": "not-applied",
+  "status": "pending",
   "lastVerified": "2026-12-18",
   "network": "Reditus",
   "slug": "convert",
@@ -1944,7 +1944,7 @@ export const partnerTools: Tool[] = [
  {
   "pricingNote": "See current plans and pricing on the official website.",
   "affiliateUrl": "",
-  "status": "not-applied",
+  "status": "pending",
   "lastVerified": "2026-12-18",
   "network": "Reditus",
   "slug": "buzz-ai",
@@ -1976,7 +1976,7 @@ export const partnerTools: Tool[] = [
  {
   "pricingNote": "See current plans and pricing on the official website.",
   "affiliateUrl": "",
-  "status": "not-applied",
+  "status": "pending",
   "lastVerified": "2026-12-18",
   "network": "Reditus",
   "slug": "recruiterpm",
@@ -2003,7 +2003,7 @@ export const partnerTools: Tool[] = [
  {
   "pricingNote": "See current plans and pricing on the official website.",
   "affiliateUrl": "",
-  "status": "not-applied",
+  "status": "pending",
   "lastVerified": "2026-12-18",
   "network": "Reditus",
   "slug": "alli-ai",
@@ -2029,7 +2029,7 @@ export const partnerTools: Tool[] = [
  {
   "pricingNote": "See current plans and pricing on the official website.",
   "affiliateUrl": "",
-  "status": "not-applied",
+  "status": "pending",
   "lastVerified": "2026-12-18",
   "network": "Reditus",
   "slug": "pointerpro",

@@ -68,7 +68,8 @@ function blockBounds(s: string, slug: string, end: number): [number, number] | n
 }
 
 async function main() {
-  if (!KEY) throw new Error("REDITUS_API_KEY is not set");
+  const fromIdx = process.argv.indexOf("--from");
+  if (!KEY && fromIdx === -1) throw new Error("REDITUS_API_KEY is not set (or pass --from states.json)");
   let s = readFileSync(FILE, "utf8");
   const end = s.indexOf("export const partnerProfiles");
   const slugs = [...s.slice(0, end).matchAll(/"slug": "([^"]+)"/g)].map((m) => m[1]);
@@ -80,7 +81,8 @@ async function main() {
     names.set(norm(slug), slug);
   }
 
-  const programs = await fetchPrograms();
+  // --from states.json: [{ "name": "Compass", "state": "accepted" }, ...] read from Reditus > My Partnerships
+  const programs: Program[] = fromIdx !== -1 ? JSON.parse(readFileSync(process.argv[fromIdx + 1], "utf8")) : await fetchPrograms();
   const report: string[] = [];
   const unmatched: string[] = [];
 
