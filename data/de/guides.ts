@@ -456,6 +456,24 @@ export const guidesDe: GuideDe[] = [
       { q: "Gibt es HR-Software mit öffentlichen Preisen?", a: "Ja. BambooHR veröffentlicht Core für 10 $, Pro für 17 $ und Elite für 25 $ pro Mitarbeiter und Monat, und Gusto startet bei 49 $ pro Monat + 6 $ pro Person. Personio und HiBob nennen Preise nur auf Angebot (geprüft im Dezember 2026)." },
     ],
   },
+  {
+    slug: "kostenlose-crm-software",
+    en: "free-crm-software",
+    title: "Die beste kostenlose CRM-Software",
+    h1: "Die beste kostenlose CRM-Software für kleine Teams",
+    description: "Welche CRMs sind wirklich kostenlos? HubSpot, Apollo und Snov.io haben Gratis-Tarife; Pipedrive, Close, Copper und monday CRM 14 Tage Test.",
+    intro: "Nur wenige CRMs sind ohne Zeitlimit kostenlos. Das kostenlose CRM von HubSpot umfasst bis zu 2 Nutzer und 1.000 Kontakte, ohne Kreditkarte. Apollo hat einen kostenlosen Tarif rund um die Akquise, und der kostenlose Testtarif von Snov.io enthält 50 Credits und 100 Empfänger. Pipedrive, Close, Copper und monday CRM haben keinen kostenlosen CRM-Tarif, bieten aber jeweils 14 Tage kostenlosen Test; danach startet Close bei 9 $ pro Monat für einen Nutzer und Pipedrive bei 14 $ pro Nutzer, jeweils bei jährlicher Abrechnung.",
+    howToChoose: [
+      { title: "Gratis-Tarif oder kostenloser Test?", text: "Ein Gratis-Tarif läuft unbegrenzt, hat aber enge Limits bei Nutzern, Kontakten oder Credits. Ein 14-tägiger Test gibt Ihnen das volle Produkt, danach zahlen Sie. HubSpot, Apollo und Snov.io haben Gratis-Tarife; Pipedrive, Close, Copper und monday CRM nur Tests." },
+      { title: "Prüfen Sie die Limits, die für Sie zählen", text: "Das kostenlose CRM von HubSpot endet bei 2 Nutzern und 1.000 Kontakten. Der Gratis-Tarif von Snov.io ist durch Credits und Empfänger begrenzt. Der Gratis-Tarif von monday gilt für Work Management, nicht für monday CRM." },
+      { title: "Wissen, was Sie später zahlen", text: "Vergleichen Sie den ersten bezahlten Tarif, bevor Sie Ihre Kontakte importieren: HubSpot Starter ab 7 $ pro Platz und Monat bei jährlicher Abrechnung als Neukundenrabatt (20 $ monatlich), Copper ab 23 $ pro Platz und monday CRM ab 12 $ pro Platz bei mindestens 3 Plätzen, jeweils bei jährlicher Abrechnung." },
+    ],
+    faqs: [
+      { q: "Gibt es ein komplett kostenloses CRM?", a: "Ja. Das kostenlose CRM von HubSpot hat kein Zeitlimit und umfasst bis zu 2 Nutzer und 1.000 Kontakte. Auch Apollo hat einen kostenlosen Tarif, ausgerichtet auf das Finden von Interessenten und Outreach (geprüft im Dezember 2026)." },
+      { q: "Hat Pipedrive einen kostenlosen Tarif?", a: "Nein. Pipedrive bietet 14 Tage kostenlosen Test und startet danach bei 14 $ pro Nutzer und Monat bei jährlicher Abrechnung. Auch Close, Copper und monday CRM bieten 14-tägige Tests statt eines kostenlosen CRM-Tarifs." },
+      { q: "Welches CRM ist nach dem Test am günstigsten?", a: "Close Solo kostet 9 $ pro Monat für einen Nutzer bei jährlicher Abrechnung (19 $ monatlich). Für Teams startet monday CRM bei 12 $ pro Platz (mindestens 3 Plätze) und Pipedrive bei 14 $ pro Nutzer, jeweils bei jährlicher Abrechnung." },
+    ],
+  },
 ];
 
 export const getGuideDe = (slug: string) => guidesDe.find((g) => g.slug === slug);

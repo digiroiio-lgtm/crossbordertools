@@ -53,6 +53,8 @@ describe("buyer's guides", () => {
     expect(q("AI assistant for my inbox")).toBe("ai-email-assistants");
     expect(q("AI meeting note taker")).toBe("ai-meeting-note-takers");
     expect(q("e-signature for contracts")).toBe("e-signature-software");
+    expect(q("free CRM for my small business")).toBe("free-crm-software");
+    expect(q("CRM for my sales team")).toBeUndefined();
     expect(q("AI voice generator")).toBeUndefined();
   });
 

@@ -615,6 +615,31 @@ export const guides: Guide[] = [
     keyword: "hr software",
     reviewedAt: "2026-12-19",
   },
+  {
+    slug: "free-crm-software",
+    title: "Best Free CRM Software (and Free Trials)",
+    h1: "Best free CRM software for small teams",
+    description: "Which CRMs are really free? HubSpot, Apollo and Snov.io have free plans; Pipedrive, Close, Copper and monday CRM offer 14-day trials. Verified limits.",
+    need: "crm",
+    useCases: ["sales-crm"],
+    queryPattern: /free crm|crm (for )?free|kostenlose?s? crm|crm kostenlos|ücretsiz crm|bedava crm/i,
+    tools: ["hubspot", "pipedrive", "apollo", "monday", "close", "copper", "snov-io"],
+    intro: "Only a few CRMs are free to use with no time limit. HubSpot's free CRM covers up to 2 users and 1,000 contacts with no credit card needed. Apollo has a free plan built around prospecting, and Snov.io's free trial plan includes 50 credits and 100 recipients. Pipedrive, Close, Copper and monday CRM have no free CRM plan, but each offers a 14-day free trial; after that Close starts at $9 a month for one user and Pipedrive at $14 per user, both billed annually.",
+    query: "Free CRM for my small business",
+    howToChoose: [
+      { title: "Free plan or free trial?", text: "A free plan has no end date but tight limits on users, contacts or credits. A 14-day trial gives you the full product, then you pay. HubSpot, Apollo and Snov.io have free plans; Pipedrive, Close, Copper and monday CRM have trials only." },
+      { title: "Check the limits that matter to you", text: "HubSpot's free CRM stops at 2 users and 1,000 contacts. Snov.io's free plan is limited by credits and recipients. monday's free plan is for Work Management, not monday CRM." },
+      { title: "Know what you'll pay later", text: "Compare the first paid plan before you import your contacts: HubSpot Starter from $7 per seat a month billed annually as a new-customer discount ($20 monthly), Copper from $23 per seat and monday CRM from $12 per seat with a minimum of 3 seats, both billed annually." },
+    ],
+    faqs: [
+      { q: "Is there a completely free CRM?", a: "Yes. HubSpot's free CRM has no time limit and covers up to 2 users and 1,000 contacts. Apollo also has a free plan, focused on finding prospects and sending outreach (checked December 2026)." },
+      { q: "Does Pipedrive have a free plan?", a: "No. Pipedrive offers a 14-day free trial, then starts at $14 per user a month billed annually. Close, Copper and monday CRM also offer 14-day trials instead of a free CRM plan." },
+      { q: "What is the cheapest CRM after the free trial?", a: "Close Solo costs $9 a month for one user billed annually ($19 monthly). For teams, monday CRM starts at $12 per seat (minimum 3 seats) and Pipedrive at $14 per user, both billed annually." },
+    ],
+    categories: ["crm-sales"],
+    keyword: "free crm",
+    reviewedAt: "2026-12-19",
+  },
 ];
 
 export const getGuide = (slug: string) => guides.find((g) => g.slug === slug);
