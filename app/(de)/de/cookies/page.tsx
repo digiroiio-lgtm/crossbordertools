@@ -17,7 +17,7 @@ export default function Cookies() {
       title="Cookie-Richtlinie"
       intro={
         <>
-          <p>{site.name} setzt keine Werbe-Cookies. Analyse-Cookies (über den Google Tag Manager) werden nur verwendet, wenn Sie sie in unserem Cookie-Hinweis akzeptieren.</p>
+          <p>{site.name} setzt keine Werbe-Cookies. Wir nutzen Google Analytics über den Google Tag Manager mit dem Google Consent Mode: Analyse-Cookies werden nur gesetzt, wenn Sie sie in unserem Cookie-Hinweis akzeptieren. Ohne Einwilligung erhält Google nur cookielose, anonyme Signale (z. B. dass eine Seite aufgerufen wurde), ohne Cookies und ohne Werbenutzung.</p>
           <p className="mt-3 text-base text-slate-500">Diese Übersetzung dient der Information; bei Abweichungen ist die <Link className="text-brand-500 underline" href="/cookies" hrefLang="en">englische Fassung</Link> maßgeblich.</p>
         </>
       }
@@ -29,7 +29,7 @@ export default function Cookies() {
           <tbody className="align-top">
             <tr className="border-b border-slate-100"><td className="py-2 pr-4">Gespeicherte Merkliste</td><td className="py-2 pr-4">Lokaler Speicher (Local Storage, kein Cookie)</td><td className="py-2 pr-4">Merkt sich die Tools, die Sie gespeichert haben. Sie bleibt auf Ihrem Gerät und wird nie an uns gesendet.</td><td className="py-2">Bis Sie sie löschen</td></tr>
             <tr className="border-b border-slate-100"><td className="py-2 pr-4">Cookie-Auswahl</td><td className="py-2 pr-4">Lokaler Speicher (kein Cookie)</td><td className="py-2 pr-4">Merkt sich, ob Sie Analyse-Cookies akzeptiert oder abgelehnt haben, damit wir nicht auf jeder Seite erneut fragen.</td><td className="py-2">Bis Sie sie löschen</td></tr>
-            <tr className="border-b border-slate-100"><td className="py-2 pr-4">Analyse (Google Tag Manager)</td><td className="py-2 pr-4">Analyse-Cookies, nur mit Ihrer Einwilligung</td><td className="py-2 pr-4">Wird erst geladen, wenn Sie auf „Akzeptieren“ klicken. Zeigt uns zusammengefasst, welche Seiten nützlich sind. Anbieter ist Google; siehe die Datenschutzerklärung von Google.</td><td className="py-2">Wie von Google festgelegt, bis zu 2 Jahre</td></tr>
+            <tr className="border-b border-slate-100"><td className="py-2 pr-4">Analyse (Google Tag Manager)</td><td className="py-2 pr-4">Analyse-Cookies (_ga, _ga_*), nur mit Ihrer Einwilligung</td><td className="py-2 pr-4">Das Google-Tag lädt auf jeder Seite im Consent Mode. Cookies werden erst gesetzt, wenn Sie auf „Akzeptieren“ klicken; vorher werden nur cookielose, anonyme Signale gesendet. Zeigt uns zusammengefasst, welche Seiten nützlich sind. Anbieter ist Google; siehe die Datenschutzerklärung von Google.</td><td className="py-2">Wie von Google festgelegt, bis zu 2 Jahre</td></tr>
             <tr><td className="py-2 pr-4">Sicherheitsprüfung</td><td className="py-2 pr-4">Unbedingt erforderliches Cookie, gesetzt von unserem Hoster Vercel</td><td className="py-2 pr-4">Wird nur gesetzt, wenn unser Hoster prüfen muss, dass ein Besucher kein automatisierter Bot ist. Schützt die Website vor Missbrauch.</td><td className="py-2">Kurzlebig</td></tr>
           </tbody>
         </table>

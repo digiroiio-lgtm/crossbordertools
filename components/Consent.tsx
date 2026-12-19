@@ -2,17 +2,15 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import Script from "next/script";
 
-/** Google Tag Manager container. It loads only after the visitor accepts analytics cookies. */
-export const GTM_ID = "GTM-T5JG37MT";
+declare global { interface Window { gtag?: (...a: unknown[]) => void } }
 const KEY = "ygt-consent";
 const OPEN = "ygt:consent-open";
 type Choice = "granted" | "denied";
 
 const T = {
-  en: { text: "We'd like to use analytics cookies (Google Tag Manager) to see which pages help people. Nothing loads unless you accept.", more: "Cookie policy", href: "/cookies", yes: "Accept", no: "Reject", settings: "Cookie settings" },
-  de: { text: "Wir möchten Analyse-Cookies (Google Tag Manager) nutzen, um zu sehen, welche Seiten helfen. Ohne Ihre Zustimmung wird nichts geladen.", more: "Cookie-Hinweise", href: "/de/cookies", yes: "Akzeptieren", no: "Ablehnen", settings: "Cookie-Einstellungen" },
+  en: { text: "We'd like to use analytics cookies (Google Analytics) to see which pages help people. No analytics cookies are set unless you accept.", more: "Cookie policy", href: "/cookies", yes: "Accept", no: "Reject", settings: "Cookie settings" },
+  de: { text: "Wir möchten Analyse-Cookies (Google Analytics) nutzen, um zu sehen, welche Seiten helfen. Ohne Ihre Zustimmung werden keine Analyse-Cookies gesetzt.", more: "Cookie-Hinweise", href: "/de/cookies", yes: "Akzeptieren", no: "Ablehnen", settings: "Cookie-Einstellungen" },
 } as const;
 
 export function Consent({ locale = "en" }: { locale?: "en" | "de" }) {
@@ -29,17 +27,13 @@ export function Consent({ locale = "en" }: { locale?: "en" | "de" }) {
     const had = localStorage.getItem(KEY) === "granted";
     localStorage.setItem(KEY, c);
     setChoice(c);
-    // Withdrawing consent: reload so the already-loaded tags stop running.
+    window.gtag?.("consent", "update", { analytics_storage: c });
+    // Withdrawing consent: reload so tags restart in the denied state.
     if (had && c === "denied") window.location.reload();
   };
 
   return (
     <>
-      {choice === "granted" && (
-        <Script id="gtm" strategy="afterInteractive">
-          {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${GTM_ID}');`}
-        </Script>
-      )}
       {choice === null && (
         <div role="dialog" aria-label={t.settings} className="fixed inset-x-3 bottom-3 z-50 mx-auto max-w-xl rounded-2xl border border-slate-200 bg-white p-4 text-sm text-slate-700 shadow-2xl sm:bottom-5">
           <p>{t.text} <Link href={t.href} className="font-semibold text-brand-700 underline">{t.more}</Link></p>
