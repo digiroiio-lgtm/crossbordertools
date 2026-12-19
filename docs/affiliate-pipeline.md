@@ -16,7 +16,7 @@ Status: `approved` · `applied` · `to-apply` · `skip` (with reason). Fit: ✅ 
 |---|---|---|
 | PartnerStack | DigiROI / Werrise Digital Ltd | Network application **rejected** (requirements not met). 14 program applications were on hold behind it. |
 | Reditus | digiroiio@gmail.com, company "Werrise Digital Ltd (YourGrowthTools)", UK | Opened 2026-12-18. Referral code `werris` (links look like `https://vendor.com/?red=werris`; Sub IDs supported on the Links page). Payment details not added yet. Forms that ask for a phone use +90 535 399 89 99. |
-| Dub Partners | — | Not opened yet |
+| Dub Partners | digiroiio@gmail.com, company profile "YourGrowthTools" (Werrise Digital Ltd, UK), @yourgrowthtools | Opened 2026-12-19. Website verified (DNS TXT on Vercel), LinkedIn verified. Network application submitted — pending approval. Payout method not connected yet. Partner API keys available (Settings → API Keys) for a future sync. |
 | Impact | — | Not opened yet (most selective; apply once traffic grows) |
 
 ## Reditus marketplace (scanned 2026-12-18, 57 programs)
