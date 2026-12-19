@@ -15,6 +15,8 @@ import { comparisons } from "@/data/comparisons";
 import { getTool } from "@/data/tools";
 import { guides } from "@/data/guides";
 import { categoryDeByEn } from "@/data/de/categories";
+import { featuredByCategory } from "@/data/featured";
+import { FeaturedPartner } from "@/components/FeaturedPartner";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -47,6 +49,7 @@ export default async function CategoryPage({ params }: Props) {
   if (!category) notFound();
   const s = seoOf(category.slug);
   const list = toolsInCategory(category.slug);
+  const featured = list.find((t) => t.slug === featuredByCategory[category.slug] && t.affiliateUrl);
   const checked = latest(list.map((t) => profileOf(t).verification.checkedAt));
 
   return (
@@ -66,6 +69,8 @@ export default async function CategoryPage({ params }: Props) {
       {["business-banking", "international-payments"].includes(category.slug) && (
         <p className="mt-3 text-sm"><Link href="/calculators/business-account-eligibility" className="font-semibold text-brand-700 underline">Free tool: which accounts accept companies from your country? →</Link></p>
       )}
+
+      {featured && <FeaturedPartner tool={featured} source={`featured-cat-${category.slug}`} />}
 
       <h2 className="mt-10 text-2xl font-bold">{s.h1.replace(/^Best /, "Top ").replace(/^./, (c) => c.toUpperCase())} at a glance</h2>
       <GlanceCards source={`cat-${category.slug}`} items={list.map((t) => { const p = profileOf(t); return { tool: t, href: `/tools/${t.slug}`, bestFor: t.bestFor.join(" · "), price: p.verification.pricing === "verified" && p.pricing.note ? p.pricing.note : "See the official site" }; })} />
