@@ -6,6 +6,86 @@
 export interface ToolTextDe { tagline: string; bestFor: string[]; benefits: string[]; limitations: string[]; ctaLabel: string; price?: string }
 
 export const toolTextDe: Record<string, ToolTextDe> = {
+ "jace": {
+  "tagline": "KI-E-Mail-Assistent, der Antworten in Ihrem Stil entwirft und den Posteingang ordnet.",
+  "bestFor": [
+   "Gründer mit vollem Posteingang",
+   "Vielbeschäftigte, die fertige Antwortentwürfe möchten",
+   "Teams mit mehreren Postfächern"
+  ],
+  "benefits": [
+   "Entwürfe liegen in Ihrem Stil im Posteingang bereit",
+   "Labelt und ordnet E-Mails automatisch",
+   "Chat mit bis zu 3 Jahren E-Mail-Verlauf in Pro"
+  ],
+  "limitations": [
+   "Die Nutzung läuft über monatliche Credits",
+   "Für die Testphase ist eine Karte nötig",
+   "Plus verbindet nur 2 Postfächer"
+  ],
+  "ctaLabel": "Jace kostenlos testen",
+  "price": "Plus 25 $/Monat oder 20 $ bei jährlicher Abrechnung; Pro 50 $/Monat oder 40 $ jährlich; 7 Tage kostenlos testen (Karte erforderlich)"
+ },
+ "demi-ai": {
+  "tagline": "KI-Assistent für den Mac, der Antworten entwirft, Follow-ups nachhält und Meetings vorbereitet.",
+  "bestFor": [
+   "Gründer und Vertriebler mit vielen Follow-ups",
+   "Teams mit Gmail und HubSpot",
+   "Vielbeschäftigte am Mac"
+  ],
+  "benefits": [
+   "Kostenloser Tarif ohne Kreditkarte",
+   "Entwirft Antworten in Ihrem Stil und wartet auf Ihre Freigabe",
+   "Erfasst Meetingnotizen und aktualisiert Ihr CRM"
+  ],
+  "limitations": [
+   "Mac-App",
+   "Die Nutzung läuft über Credits",
+   "Team-Preise sind nicht öffentlich"
+  ],
+  "ctaLabel": "Demi kostenlos testen",
+  "price": "Kostenloser Tarif (bis zu 50 $ Guthaben); Individual 25 $/Monat; Team auf Anfrage"
+ },
+ "circleback": {
+  "tagline": "KI-Meetingnotizen, Aufgaben und Automatisierungen für Online- und Präsenzmeetings.",
+  "bestFor": [
+   "Teams, die aus jedem Meeting Notizen und Aufgaben möchten",
+   "Gründer mit Notizen in persönlichen Meetings",
+   "Teams, die Follow-ups nach Calls automatisieren"
+  ],
+  "benefits": [
+   "Kostenloser Tarif mit KI-Notizen, Aufgaben und Transkripten",
+   "Bot oder botfreie Desktop-App für Online-Meetings, Mobile-App für Präsenzmeetings",
+   "Pro bietet unbegrenzten Verlauf und Automatisierungen mit allen Integrationen"
+  ],
+  "limitations": [
+   "Der kostenlose Tarif speichert Meetings nur 30 Tage",
+   "Preise bei monatlicher Abrechnung stehen nicht auf der Preisseite",
+   "SSO und HIPAA nur bei Enterprise"
+  ],
+  "ctaLabel": "Circleback kostenlos testen",
+  "price": "Kostenloser Tarif (30 Tage Verlauf); Pro 15 $, Business 25 $ und Enterprise 35 $ pro Nutzer/Monat (Preise bei jährlicher Abrechnung)"
+ },
+ "krisp": {
+  "tagline": "Rauschunterdrückung, botfreie KI-Meetingnotizen und Akzentumwandlung.",
+  "bestFor": [
+   "Remote-Mitarbeitende, die aus lauten Umgebungen telefonieren",
+   "Teams, die Meetingnotizen ohne Bot möchten",
+   "Call-Teams mit Akzentumwandlung"
+  ],
+  "benefits": [
+   "Unbegrenzte Rauschunterdrückung und botfreier KI-Notetaker in Core",
+   "KI-Akzentumwandlung (1 Stunde pro Tag in Core, 4 Stunden in Advanced)",
+   "Jährliche Abrechnung halbiert den Monatspreis"
+  ],
+  "limitations": [
+   "Kein dauerhaft kostenloser Tarif, nur 7 Tage Testphase",
+   "SSO, SCIM und Salesforce-Integration brauchen Advanced",
+   "Der Speicher ist in Core auf 10 GB begrenzt"
+  ],
+  "ctaLabel": "Krisp kostenlos testen",
+  "price": "Core 16 $/Nutzer/Monat oder 8 $ bei jährlicher Abrechnung; Advanced 30 $ oder 15 $ jährlich; 7 Tage kostenlos testen"
+ },
  "interact": {
   "tagline": "Lead-Quizze, die Besucher segmentieren und an Ihr E-Mail-Tool senden.",
   "bestFor": [

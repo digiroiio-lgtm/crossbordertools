@@ -6646,10 +6646,10 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
+   "countries": "verified",
    "pricing": "verified",
    "integrations": "verified",
-   "checkedAt": "2026-12-17",
+   "checkedAt": "2026-12-20",
    "sources": [
     "https://buffer.com/pricing",
     "https://buffer.com/pricing.md",
@@ -7319,10 +7319,10 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
+   "countries": "verified",
    "pricing": "verified",
    "integrations": "verified",
-   "checkedAt": "2026-12-17",
+   "checkedAt": "2026-12-20",
    "sources": [
     "https://www.edesk.com/pricing/",
     "https://www.edesk.com/integrations/",
@@ -8893,11 +8893,12 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
+   "countries": "verified",
    "pricing": "verified",
    "integrations": "partial",
-   "checkedAt": "2026-12-18",
+   "checkedAt": "2026-12-20",
    "sources": [
+    "https://pointerpro.com/terms-and-conditions/",
     "https://pointerpro.com/pricing/"
    ]
   }
@@ -12855,11 +12856,12 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
+   "countries": "verified",
    "pricing": "verified",
    "integrations": "partial",
    "checkedAt": "2026-12-20",
    "sources": [
+    "https://peec.ai/terms",
     "https://peec.ai/pricing"
    ]
   }
@@ -12904,11 +12906,12 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
+   "countries": "verified",
    "pricing": "verified",
    "integrations": "partial",
    "checkedAt": "2026-12-20",
    "sources": [
+    "https://www.ranked.ai/terms",
     "https://www.ranked.ai/pricing"
    ]
   }
@@ -13137,11 +13140,12 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
+   "countries": "verified",
    "pricing": "verified",
    "integrations": "partial",
    "checkedAt": "2026-12-20",
    "sources": [
+    "https://postiz.com/terms",
     "https://postiz.com/pricing"
    ]
   }
@@ -13272,11 +13276,12 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
+   "countries": "verified",
    "pricing": "verified",
    "integrations": "partial",
    "checkedAt": "2026-12-20",
    "sources": [
+    "https://cap.so/terms",
     "https://cap.so/pricing"
    ]
   }
@@ -13411,11 +13416,12 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
+   "countries": "verified",
    "pricing": "verified",
    "integrations": "partial",
    "checkedAt": "2026-12-20",
    "sources": [
+    "https://circleback.ai/terms",
     "https://circleback.ai/pricing"
    ]
   }
@@ -13460,11 +13466,12 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
+   "countries": "verified",
    "pricing": "verified",
    "integrations": "partial",
    "checkedAt": "2026-12-20",
    "sources": [
+    "https://krisp.ai/terms-of-use/",
     "https://krisp.ai/pricing/"
    ]
   }
@@ -13603,11 +13610,12 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
+   "countries": "verified",
    "pricing": "verified",
    "integrations": "partial",
    "checkedAt": "2026-12-20",
    "sources": [
+    "https://jace.ai/terms",
     "https://jace.ai/pricing"
    ]
   }

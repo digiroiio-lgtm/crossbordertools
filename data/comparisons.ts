@@ -397,6 +397,49 @@ export const comparisons: Comparison[] = [
       b: ["you want US payroll in every plan (from $49/month + $6 per person)", "you also pay contractors in 120+ countries"],
     },
   },
+  // ── Dub marketplace tools (checked 2026-12-20) ──
+  {
+    slug: "peec-ai-vs-ranked-ai", a: "peec-ai", b: "ranked-ai",
+    reasons: {
+      a: ["you want to measure how ChatGPT, Perplexity and Gemini mention you against competitors, from $95/month", "you want unlimited users on every plan"],
+      b: ["you want SEO done for you: articles, backlinks and on-page fixes from $99/month", "you want a 7-day free trial and month-to-month billing"],
+    },
+  },
+  {
+    slug: "postiz-vs-buffer", a: "postiz", b: "buffer",
+    reasons: {
+      a: ["you want unlimited posts and an MCP server and API on every plan", "you want an open-source tool you can self-host"],
+      b: ["you want a free plan for up to 3 channels", "you pay per channel, from $5/channel/month billed annually"],
+    },
+  },
+  {
+    slug: "circleback-vs-granola", a: "circleback", b: "granola",
+    reasons: {
+      a: ["you also take notes in in-person meetings with the mobile or Apple Watch app", "you want automations with your other tools on Pro ($15 per user/month)"],
+      b: ["you want notes without a meeting bot joining the call", "you're a startup that can get 12 months of Business free"],
+    },
+  },
+  {
+    slug: "krisp-vs-granola", a: "krisp", b: "granola",
+    reasons: {
+      a: ["you also need noise cancellation and AI accent conversion on calls", "you want annual billing from $8/user/month"],
+      b: ["you want a free plan to start", "you mainly need AI meeting notes"],
+    },
+  },
+  {
+    slug: "jace-vs-superhuman", a: "jace", b: "superhuman",
+    reasons: {
+      a: ["you want AI drafts waiting in your existing inbox, from $20/month billed yearly", "you want to chat with your email history"],
+      b: ["you want a fast email client plus Grammarly, Docs and Go", "you start free and upgrade to Pro at $12 per member/month"],
+    },
+  },
+  {
+    slug: "edesk-vs-gorgias", a: "edesk", b: "gorgias",
+    reasons: {
+      a: ["you sell on marketplaces and need a helpdesk per seat, from $45 per seat/month", "you want a 14-day free trial"],
+      b: ["you run a store and want ticket-based pricing from $10/month", "you want a 7-day free trial"],
+    },
+  },
 ];
 
 export const getComparison = (slug: string) => comparisons.find((c) => c.slug === slug);
