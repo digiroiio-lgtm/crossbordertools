@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, AtSign, BadgeCheck, Bot, Calculator, CalendarCheck, CalendarClock, CreditCard, Globe, Landmark, Languages, LayoutTemplate, Mail, MessageCircle, MessageSquare, NotebookPen, PenLine, Receipt, Send, ShieldCheck, Sparkles, Target, Truck, UsersRound } from "lucide-react";
+import { ArrowRight, AtSign, Bot, Calculator, CalendarCheck, CalendarClock, CreditCard, Globe, Landmark, Languages, LayoutTemplate, Mail, MessageCircle, MessageSquare, NotebookPen, PenLine, Receipt, Send, Sparkles, Target, Truck, UsersRound } from "lucide-react";
 import { guidesDe } from "@/data/de/guides";
 import { PLAYBOOKS_DE } from "@/data/de/playbooks";
 import { FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd";
 import type { Faq } from "@/data/seo";
-import { SearchBox } from "@/components/match/SearchBox";
+import { HomeHero } from "@/components/HomeHero";
 
 export const metadata: Metadata = {
   title: { absolute: "Business-Software im Vergleich, passend für Sie | YourGrowthTools" },
@@ -19,11 +19,6 @@ const faqs: Faq[] = [
   { q: "Wie prüfen Sie Preise und Funktionen?", a: "Wir prüfen Preise, unterstützte Länder und Integrationen auf der offiziellen Website jedes Anbieters und zeigen das Prüfdatum. Wenn ein Preis nicht veröffentlicht ist, sagen wir das, statt zu raten." },
 ];
 
-const trust = [
-  { icon: BadgeCheck, text: "Preise auf offiziellen Websites geprüft" },
-  { icon: ShieldCheck, text: "Provisionen beeinflussen das Ranking nie" },
-  { icon: Sparkles, text: "Kostenlos" },
-];
 
 const ICONS: Record<string, typeof Landmark> = {
   "geschaeftskonto-ohne-wohnsitz": Landmark, "auftragnehmer-im-ausland-bezahlen": UsersRound, rechnungsprogramm: Receipt,
@@ -40,21 +35,7 @@ export default function StartseiteDe() {
   return (
     <>
       <JsonLd data={faqLd(faqs)} />
-      <section className="hero-dark text-white">
-        <div className="container-page py-16 text-center sm:py-24">
-          <p className="mb-4 text-sm font-bold uppercase tracking-widest text-lime-400">YourGrowthTools · Business-Software im Vergleich</p>
-          <h1 className="mx-auto max-w-3xl text-4xl font-extrabold sm:text-6xl">Die richtige Business-Software für Ihr Unternehmen.</h1>
-          <p className="mx-auto mt-5 max-w-2xl text-lg text-slate-200">Unabhängige Vergleiche mit geprüften Preisen und Länderregeln: Geschäftskonten, Zahlungen ins Ausland, Rechnungen, E-Mail-Marketing und E-Signaturen.</p>
-          <div className="mx-auto mt-10 max-w-3xl"><SearchBox onDark locale="de" /></div>
-          <div className="mt-8 flex flex-wrap justify-center gap-3 text-sm">
-            <Link href="/de/rechner/geschaeftskonto-pruefen" className="font-semibold text-lime-400 underline underline-offset-4">Geschäftskonto-Check →</Link>
-            <Link href="/de/beste" className="font-semibold text-slate-200 underline underline-offset-4">Alle Ratgeber →</Link>
-          </div>
-          <ul className="mx-auto mt-10 flex max-w-3xl flex-wrap justify-center gap-x-6 gap-y-3 text-sm text-slate-200">
-            {trust.map((t) => <li key={t.text} className="flex items-center gap-2"><t.icon aria-hidden className="h-4 w-4 text-lime-400" strokeWidth={2} />{t.text}</li>)}
-          </ul>
-        </div>
-      </section>
+      <HomeHero locale="de" />
 
       <section className="container-page pt-16">
         <div className="flex flex-wrap items-end justify-between gap-3">

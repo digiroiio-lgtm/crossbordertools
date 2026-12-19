@@ -12,7 +12,7 @@ export const POPULAR = [
 ];
 
 
-export function SearchBox({ initial = "", compact = false, onDark = false, locale = "en" }: { initial?: string; compact?: boolean; onDark?: boolean; locale?: Locale }) {
+export function SearchBox({ initial = "", compact = false, onDark = false, showPopular = true, locale = "en" }: { initial?: string; compact?: boolean; onDark?: boolean; showPopular?: boolean; locale?: Locale }) {
   const t = UI[locale];
   const popular = locale === "de" ? POPULAR_DE : POPULAR;
   const [q, setQ] = useState(initial);
@@ -37,7 +37,7 @@ export function SearchBox({ initial = "", compact = false, onDark = false, local
           <button className="btn-primary ml-auto" disabled={q.trim().length < 2}>{t.findBtn}</button>
         </div>
       </form>
-      {!compact && (
+      {!compact && showPopular && (
         <div className="mt-5">
           <p className={`text-xs font-semibold uppercase tracking-wider ${onDark ? "text-slate-300" : "text-slate-500"}`}>{t.popular}</p>
           <div className="mt-3 flex flex-wrap justify-center gap-2">

@@ -3,11 +3,11 @@ import { categories } from "@/data/categories";
 import { featuredTools, toolsInCategory } from "@/data/tools";
 import { ToolCard } from "@/components/ToolCard";
 import { site } from "@/lib/site";
-import { SearchBox } from "@/components/match/SearchBox";
+import { HomeHero } from "@/components/HomeHero";
 import { FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd";
 import type { Faq } from "@/data/seo";
 import type { Metadata } from "next";
-import { ArrowRight, BadgeCheck, Compass, Rocket, ShieldCheck, Sparkles, UsersRound } from "lucide-react";
+import { ArrowRight, Compass, Rocket, UsersRound } from "lucide-react";
 import { CategoryIcon } from "@/components/Icon";
 import { playbooks } from "@/data/playbooks";
 
@@ -24,11 +24,6 @@ const homeFaqs: Faq[] = [
   { q: "Is YourGrowthTools free?", a: "Yes. Searching, matching, comparing tools and using the calculators is free." },
 ];
 
-const trust = [
-  { icon: BadgeCheck, text: "Prices checked on official sites" },
-  { icon: ShieldCheck, text: "Commission never affects rankings" },
-  { icon: Sparkles, text: "Free, personalised matches" },
-];
 
 const journeys = [
   { icon: Compass, title: "Türkiye → UK exporter", text: "Banking, UK warehousing, B2B leads and a CRM to sell into Britain.", href: "/find?origin=TR&target=UK&type=import-export&needs=logistics,payments,leads,crm" },
@@ -40,18 +35,7 @@ export default function Home() {
   const p0 = categories.filter((c) => c.priority === "P0");
   return (
     <>
-      <section className="hero-dark text-white">
-        <div className="container-page py-16 text-center sm:py-24">
-          <p className="mb-4 text-sm font-bold uppercase tracking-widest text-lime-400">{site.name} · {site.tagline}</p>
-          <h1 className="mx-auto max-w-3xl text-4xl font-extrabold sm:text-6xl">The right business tool for exactly what you&apos;re trying to do.</h1>
-          <p className="mx-auto mt-5 max-w-2xl text-lg text-slate-200">Tell us what you&apos;re trying to get done. We&apos;ll name the one tool that does it, what to add next, and which ones would turn you down. Prices and country rules checked on official websites.</p>
-          <div className="mx-auto mt-10 max-w-3xl"><SearchBox onDark /></div>
-          <p className="mt-8 text-sm text-slate-300">Prefer to click? <Link href="/stack" className="font-semibold text-white underline decoration-lime-400 underline-offset-4">Build My Growth Stack</Link> in 4 steps · <Link href="/tools" className="font-semibold text-white underline decoration-lime-400 underline-offset-4">Explore All Tools</Link></p>
-          <ul className="mx-auto mt-10 flex max-w-3xl flex-wrap justify-center gap-x-6 gap-y-3 text-sm text-slate-200">
-            {trust.map((t) => <li key={t.text} className="flex items-center gap-2"><t.icon aria-hidden className="h-4 w-4 text-lime-400" strokeWidth={2} />{t.text}</li>)}
-          </ul>
-        </div>
-      </section>
+      <HomeHero />
 
       <section className="container-page py-16">
         <h2 className="text-2xl font-bold">Ready-made business tool stacks</h2>
