@@ -3,9 +3,12 @@ import type { Category } from "./types";
 export const categories: Category[] = [
   { slug: "company-formation", name: "Company Formation", priority: "P0", need: "formation", description: "Register a US LLC, UK LTD or other entity online — from anywhere." },
   { slug: "business-banking", name: "Business Banking", priority: "P0", need: "banking", description: "Multi-currency business accounts you can open remotely." },
+  { slug: "spend-management", name: "Spend Management & Corporate Cards", priority: "P1", need: "banking", description: "Company cards, expense approvals and receipt capture so every team spends within budget." },
   { slug: "international-payments", name: "International Payments", priority: "P0", need: "payments", description: "Collect and send money across borders with lower FX fees." },
   { slug: "global-hiring", name: "Global Hiring & EOR", priority: "P0", need: "hiring", description: "Hire and pay employees and contractors abroad without a local entity." },
+  { slug: "payroll-hr", name: "Payroll & HR Software", priority: "P1", need: "hiring", description: "Run payroll, onboard staff and manage time off and HR records in one place." },
   { slug: "accounting-tax", name: "Accounting & Tax", priority: "P0", need: "accounting", description: "Bookkeeping, invoicing, receipts and sales-tax automation." },
+  { slug: "sales-tax-vat", name: "Sales Tax, VAT & Merchant of Record", priority: "P1", need: "accounting", description: "Calculate and file sales tax and VAT, or let a merchant of record take the tax off your hands." },
   { slug: "logistics-fulfilment", name: "Logistics & Fulfilment", priority: "P0", need: "logistics", description: "Warehousing, 3PL, shipping labels and cross-border delivery." },
   { slug: "trade-intelligence", name: "Export & Trade Intelligence", priority: "P0", need: "leads", description: "Find buyers, importers and B2B leads with trade and contact data." },
   { slug: "lead-data", name: "Lead Data & Enrichment", priority: "P1", need: "leads", description: "Find and verify B2B emails, phone numbers and company data for prospecting." },

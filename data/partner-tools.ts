@@ -61,7 +61,7 @@ export const partnerTools: Tool[] = [
  {
   "slug": "gusto",
   "name": "Gusto",
-  "category": "global-hiring",
+  "category": "payroll-hr",
   "network": "Impact",
   "tagline": "US payroll, benefits and HR for small businesses.",
   "description": "Gusto runs US payroll with automatic tax filings, benefits and HR, and can pay contractors in 120+ countries. For US-registered businesses with a US bank account.",
@@ -116,7 +116,7 @@ export const partnerTools: Tool[] = [
  {
   "slug": "soldo",
   "name": "Soldo",
-  "category": "business-banking",
+  "category": "spend-management",
   "network": "Impact",
   "tagline": "Prepaid company cards and spend management for teams.",
   "description": "Soldo issues prepaid Mastercard company cards with spending rules, receipt capture (OCR on Plus), approvals and accounting sync for UK and EU/EEA incorporated companies.",
@@ -2166,7 +2166,7 @@ export const partnerTools: Tool[] = [
  {
   "slug": "paddle",
   "name": "Paddle",
-  "category": "international-payments",
+  "category": "sales-tax-vat",
   "network": "PartnerStack",
   "tagline": "Merchant of record for software sellers, global tax handled.",
   "description": "Paddle sells your software or SaaS as merchant of record: it runs checkout and subscriptions, collects and pays global sales tax and VAT, and handles fraud and payment support. It works with software businesses in every country except a published unsupported list, which does not include Türkiye.",
@@ -3746,7 +3746,388 @@ export const partnerTools: Tool[] = [
  ],
  "businessTypes": "all",
  "lastVerified": "2026-12-19"
-}
+},
+ {
+  "slug": "ramp",
+  "name": "Ramp",
+  "category": "spend-management",
+  "tagline": "Free corporate cards and spend management for US companies",
+  "description": "Ramp combines corporate cards, expense management, bill pay and accounting automation, with AI receipt matching, AI expense reviews and AP agents. For US-registered companies.",
+  "bestFor": [
+   "US-incorporated startups and SMBs",
+   "Founders with a US LLC or C-corp",
+   "Finance teams closing books in QuickBooks or Xero"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://ramp.com",
+  "affiliateUrl": "",
+  "network": "Direct",
+  "status": "not-applied",
+  "regions": [
+   "US"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-19",
+  "commission": {
+   "type": "Custom",
+   "offer": "Accounting partner referral bonus (where eligible): $500 for Partner and Silver tiers, $750 for Gold and Platinum tiers. Customer referral amount is shown in-ap"
+  }
+ },
+ {
+  "slug": "brex",
+  "name": "Brex",
+  "category": "spend-management",
+  "tagline": "Corporate cards, banking and spend management for US startups",
+  "description": "Brex offers global corporate cards, a business account, bill pay, reimbursements and travel, with AI-powered expense rules and compliance audits. For US-incorporated companies.",
+  "bestFor": [
+   "VC-backed US startups",
+   "US companies with overseas subsidiaries",
+   "Teams needing cards in local currencies"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.brex.com",
+  "affiliateUrl": "",
+  "network": "Direct",
+  "status": "not-applied",
+  "regions": [
+   "US"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-19",
+  "commission": {
+   "type": "Custom",
+   "offer": "Customer referral: you and the referred company each get a $500 gift card if they spend $5,000 on Brex cards in the first month; another $500 each if they activ"
+  }
+ },
+ {
+  "slug": "pleo",
+  "name": "Pleo",
+  "category": "spend-management",
+  "tagline": "Smart company cards and expense management for European teams",
+  "description": "Pleo gives every employee a company card, captures receipts automatically (incl. Fetch from Gmail/Outlook), handles invoices and reimbursements, and adds AI spend guidelines and AI expense reviews.",
+  "bestFor": [
+   "UK and EU SMBs",
+   "Teams replacing expense reports",
+   "Companies using Xero, QuickBooks or DATEV"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.pleo.io",
+  "affiliateUrl": "",
+  "network": "Direct",
+  "status": "not-applied",
+  "regions": [
+   "UK",
+   "EU",
+   "DE",
+   "US"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-19",
+  "commission": {
+   "type": "Custom",
+   "offer": "Customer referral: the referrer receives a €400 PayPal transfer per eligible referred company (not available in Denmark). Partners get revenue share, discounts "
+  }
+ },
+ {
+  "slug": "payhawk",
+  "name": "Payhawk",
+  "category": "spend-management",
+  "tagline": "Corporate cards and spend management run by AI finance agents",
+  "description": "Payhawk combines Visa corporate cards, expenses, invoices and procurement with AI agents (Financial Controller, Procurement, Travel) that chase receipts, code spend and prep month-end close.",
+  "bestFor": [
+   "Multi-entity companies in the UK, EU and US",
+   "Mid-size finance teams on NetSuite or SAP",
+   "Companies needing multi-currency cards"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://payhawk.com",
+  "affiliateUrl": "",
+  "network": "Direct",
+  "status": "not-applied",
+  "regions": [
+   "UK",
+   "EU",
+   "DE",
+   "US"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-19",
+  "commission": {
+   "type": "Custom",
+   "offer": "Customer referral: €1,000 cash per referred company that becomes a customer; the referred company gets one month free. Accounting/ERP partners get revenue share"
+  }
+ },
+ {
+  "slug": "spendesk",
+  "name": "Spendesk",
+  "category": "spend-management",
+  "tagline": "Spend management, cards and procurement for European mid-market",
+  "description": "Spendesk combines unlimited company cards, expense reimbursements, invoice payments and procurement, with OCR receipt capture, AI for bookkeeping and an MCP connector for AI assistants.",
+  "bestFor": [
+   "European mid-size companies",
+   "Multi-entity finance teams",
+   "Companies needing procurement and AP in one tool"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.spendesk.com",
+  "affiliateUrl": "",
+  "network": "Direct",
+  "status": "not-applied",
+  "regions": [
+   "UK",
+   "EU",
+   "DE",
+   "US"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-19",
+  "commission": {
+   "type": "Custom",
+   "offer": "Referral: if the referred company signs an annual contract, both referrer and referred company receive up to €400 in Spendesk credits. Partners earn revenue sha"
+  }
+ },
+ {
+  "slug": "avalara",
+  "name": "Avalara",
+  "category": "sales-tax-vat",
+  "tagline": "Sales tax, VAT and e-invoicing automation for growing sellers",
+  "description": "AvaTax calculates sales tax and VAT in real time, files US returns and tracks nexus. Avalara Aviator AI agents flag anomalies and explain tax decisions. For US sellers and global brands.",
+  "bestFor": [
+   "Sellers with US sales tax nexus in several states",
+   "Shopify, Amazon and QuickBooks sellers",
+   "Mid-size and enterprise finance teams"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.avalara.com",
+  "affiliateUrl": "",
+  "network": "Direct",
+  "status": "not-applied",
+  "regions": [
+   "US",
+   "UK",
+   "EU",
+   "DE",
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "ecommerce",
+   "saas",
+   "manufacturing",
+   "wholesale",
+   "import-export"
+  ],
+  "lastVerified": "2026-12-19",
+  "commission": {
+   "type": "Custom",
+   "offer": "Official page only says partners 'earn incentives by referring customers and prospects to Avalara'; amounts are set in the Referral Partner Agreement. A public "
+  }
+ },
+ {
+  "slug": "quaderno",
+  "name": "Quaderno",
+  "category": "sales-tax-vat",
+  "tagline": "Automatic sales tax, VAT and GST with tax-compliant invoices",
+  "description": "Quaderno calculates sales tax, VAT and GST at checkout, sends tax-compliant invoices, alerts you to new thresholds and builds tax reports. For online sellers, SaaS and creators.",
+  "bestFor": [
+   "Digital product and SaaS sellers",
+   "Course creators and online stores",
+   "Small teams selling worldwide"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.quaderno.io",
+  "affiliateUrl": "",
+  "network": "Direct",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "ecommerce",
+   "saas",
+   "digital-products",
+   "freelancing",
+   "consulting"
+  ],
+  "lastVerified": "2026-12-19",
+  "commission": {
+   "type": "Custom",
+   "offer": "Recurring 30% commission for up to 24 months for every paid customer you send our way (manual approval; $100 minimum payout; 3 active referrals needed; paid qua"
+  }
+ },
+ {
+  "slug": "anrok",
+  "name": "Anrok",
+  "category": "sales-tax-vat",
+  "tagline": "Global sales tax and VAT compliance for SaaS and ecommerce",
+  "description": "Anrok monitors tax exposure, registers, calculates, files and reconciles US sales tax and global VAT/GST. Includes Anrok Atlas AI tax intelligence and an MCP server. For SaaS and online brands.",
+  "bestFor": [
+   "SaaS companies selling into many states and countries",
+   "Stripe-billed startups",
+   "Ecommerce brands on Shopify"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.anrok.com",
+  "affiliateUrl": "",
+  "network": "Direct",
+  "status": "not-applied",
+  "regions": [
+   "US",
+   "UK",
+   "EU",
+   "DE",
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "saas",
+   "ecommerce",
+   "digital-products"
+  ],
+  "lastVerified": "2026-12-19",
+  "commission": {
+   "type": "Custom",
+   "offer": "Referral locks in at signing. Choose a revenue share or a partner-exclusive client discount, starting at 15% and holding for the full term (agency/accounting pa"
+  }
+ },
+ {
+  "slug": "fonoa",
+  "name": "Fonoa",
+  "category": "sales-tax-vat",
+  "tagline": "Indirect tax platform: tax ID checks, tax engine, e-invoicing",
+  "description": "Fonoa TaxOS validates tax IDs, calculates VAT, GST and US sales tax, issues e-invoices and prepares returns across 190+ jurisdictions. Fonoa AI agents act on rule changes. For large digital businesses.",
+  "bestFor": [
+   "Global marketplaces and digital platforms",
+   "In-house indirect tax teams",
+   "Tax advisers serving several clients"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.fonoa.com",
+  "affiliateUrl": "",
+  "network": "Direct",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "saas",
+   "ecommerce",
+   "digital-products"
+  ],
+  "lastVerified": "2026-12-19"
+ },
+ {
+  "slug": "rippling",
+  "name": "Rippling",
+  "category": "payroll-hr",
+  "tagline": "All-in-one HR, payroll, IT and global workforce platform",
+  "description": "Runs HR, payroll, benefits, devices and app access on one employee record, with global payroll, EOR in 115 countries and contractor pay in 185+. Rippling AI answers workforce questions and builds reports.",
+  "bestFor": [
+   "Fast-growing startups with US and international staff",
+   "Teams wanting HR, payroll and IT in one system",
+   "Companies paying contractors worldwide"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.rippling.com",
+  "affiliateUrl": "",
+  "network": "PartnerStack",
+  "status": "not-applied",
+  "regions": [
+   "US",
+   "UK",
+   "EU",
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-19",
+  "commission": {
+   "type": "Custom",
+   "offer": "Earn $1600 for every new paying customer ($600 when a referral reaches Sales Qualified Opportunity, $1,000 when Closed Won; 90-day cookie)"
+  }
+ },
+ {
+  "slug": "bamboohr",
+  "name": "BambooHR",
+  "category": "payroll-hr",
+  "tagline": "Easy HR software for SMBs, with US payroll and benefits",
+  "description": "HR platform for employee records, hiring, onboarding, time off and performance, plus US payroll and benefits add-ons. Ask BambooHR AI assistant answers HR questions; global hiring via Remote EOR.",
+  "bestFor": [
+   "US small and mid-size businesses",
+   "Teams replacing HR spreadsheets",
+   "Companies with a few overseas hires via EOR"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.bamboohr.com",
+  "affiliateUrl": "",
+  "network": "Direct",
+  "status": "not-applied",
+  "regions": [
+   "US",
+   "UK",
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-19",
+  "commission": {
+   "type": "Custom",
+   "offer": "Up to 30% Commission from activated referrals or commissions as client discounts."
+  }
+ },
+ {
+  "slug": "personio",
+  "name": "Personio",
+  "category": "payroll-hr",
+  "tagline": "All-in-one HR software for European SMBs",
+  "description": "HR platform for European companies with 10–10,000 staff: employee files, time tracking, absences, recruiting and payroll prep, with native payroll in Germany and a Personio AI Assistant.",
+  "bestFor": [
+   "European SMBs, especially in Germany",
+   "Multi-entity companies needing HR in one place",
+   "Teams preparing payroll for an accountant"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.personio.com",
+  "affiliateUrl": "",
+  "network": "Direct",
+  "status": "not-applied",
+  "regions": [
+   "EU",
+   "DE",
+   "UK"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-19",
+  "commission": {
+   "type": "Custom",
+   "offer": "VC and consultant partners: 'Get rewarded every time one of your customers becomes one of ours' (revenue share; no public rate)"
+  }
+ },
+ {
+  "slug": "hibob",
+  "name": "HiBob (Bob)",
+  "category": "payroll-hr",
+  "tagline": "Modern HR platform with native US and UK payroll",
+  "description": "Bob is an HR, payroll and people platform for mid-size, global companies, with native US and UK payroll, a Payroll Hub for other countries and the Bob AI Companion built in.",
+  "bestFor": [
+   "Mid-size companies with staff in several countries",
+   "UK- and US-based scale-ups",
+   "Hybrid and remote teams"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.hibob.com",
+  "affiliateUrl": "",
+  "network": "Direct",
+  "status": "not-applied",
+  "regions": [
+   "UK",
+   "US",
+   "EU",
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-19",
+  "commission": {
+   "type": "Custom",
+   "offer": "Optional referral fees for qualifying partner relationships"
+  }
+ }
 ];
 
 export const partnerProfiles: Record<string, ToolProfile> = {
@@ -11084,6 +11465,821 @@ export const partnerProfiles: Record<string, ToolProfile> = {
    "sources": [
     "https://localizejs.com/pricing",
     "https://localizejs.com/integrations"
+   ]
+  }
+ },
+ "ramp": {
+  "useCases": [
+   "corporate-cards",
+   "receipts",
+   "bookkeeping",
+   "invoicing"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 0,
+   "note": "Free plan ($0/user/month); Plus from $15/user/month plus a platform fee (20% off with annual billing); Enterprise custom"
+  },
+  "ease": 5,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "quickbooks",
+   "xero",
+   "netsuite",
+   "sage-intacct",
+   "slack",
+   "workday",
+   "acumatica"
+  ],
+  "benefits": [
+   "The free plan includes unlimited physical and virtual cards, card controls, bill pay and QuickBooks Online / Xero sync.",
+   "Receipts are collected and matched automatically, and staff can complete expenses by SMS or Slack.",
+   "No personal guarantee is required; limits are based on the company's cash, cash flow and revenue.",
+   "Owners without an SSN can apply with a foreign passport and proof of address."
+  ],
+  "limitations": [
+   "Only companies registered in the US (corporation, LLC or LP) with most operations and spend in the US and a physical US address can apply; registered-agent or virtual addresses are not accepted.",
+   "A US EIN is mandatory, and the 30-day-repayment card needs USD 25,000 in a linked bank account.",
+   "NetSuite, Sage Intacct, multi-entity and advanced approval rules need the paid Plus plan."
+  ],
+  "ctaLabel": "Get Ramp Free",
+  "complements": [
+   "doola",
+   "mercury",
+   "quickbooks"
+  ],
+  "notForCompaniesIn": [
+   "TR",
+   "UK",
+   "EU",
+   "DE",
+   "AE"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-19",
+   "sources": [
+    "https://ramp.com/pricing",
+    "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+    "https://support.ramp.com/get-started-with-ramp/apply-to-ramp/",
+    "https://ramp.com/accounting-partnerships",
+    "https://support.ramp.com/understanding-ramps-partner-tiers/",
+    "https://support.ramp.com/customer-referrals/"
+   ]
+  }
+ },
+ "brex": {
+  "useCases": [
+   "corporate-cards",
+   "business-account",
+   "multi-currency",
+   "receipts",
+   "bookkeeping"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 0,
+   "note": "Essentials $0/user/month; Premium $12/user/month; Enterprise custom"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "quickbooks",
+   "xero",
+   "netsuite",
+   "sage-intacct",
+   "slack",
+   "zapier",
+   "gusto",
+   "navan"
+  ],
+  "benefits": [
+   "The free Essentials plan includes global cards, bill pay, reimbursements, accounting integrations and local-currency wires.",
+   "Cards are accepted in 210+ countries, and local-currency cards and billing are available in 50+ countries.",
+   "Paid plans add multi-entity support for US and international subsidiaries, VAT documentation and live budgets.",
+   "Syncs directly with QuickBooks Online, Xero, NetSuite and Sage Intacct."
+  ],
+  "limitations": [
+   "Only companies organised and registered in the US with a US EIN, US operations and a US physical address can open an account; foreign companies can only be added as subsidiaries.",
+   "Brex focuses on funded startups or companies with more than $500,000 annual revenue; the monthly-payment card needs at least $50,000 cash for startups.",
+   "Sole proprietors and unincorporated businesses are not accepted."
+  ],
+  "ctaLabel": "Get Brex Free",
+  "complements": [
+   "doola",
+   "quickbooks",
+   "navan"
+  ],
+  "notForCompaniesIn": [
+   "TR",
+   "UK",
+   "EU",
+   "DE",
+   "AE"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-19",
+   "sources": [
+    "https://www.brex.com/pricing",
+    "https://www.brex.com/support/brex-account-requirements",
+    "https://www.brex.com/legal/platform-agreement",
+    "https://www.brex.com/legal/commonly-asked-questions",
+    "https://www.brex.com/product/integrations",
+    "https://www.brex.com/support/brex-erp-integrations",
+    "https://www.brex.com/legal/brex-referrals-program",
+    "https://www.brex.com/brex-referrals",
+    "https://www.brex.com/partners/accounting"
+   ]
+  }
+ },
+ "pleo": {
+  "useCases": [
+   "corporate-cards",
+   "receipts",
+   "bookkeeping",
+   "invoicing"
+  ],
+  "companySizes": [
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "note": "From £8/user/month (Start, monthly billing, max 1 admin); Build £14 and Optimise £18/user/month billed yearly (3 users min)"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "xero",
+   "quickbooks",
+   "datev",
+   "e-conomic",
+   "personio",
+   "hibob",
+   "bamboohr",
+   "gmail"
+  ],
+  "benefits": [
+   "Physical and virtual Mastercard cards for staff, with Apple Pay and Google Pay.",
+   "Fetch finds receipts in Gmail, Outlook or Microsoft 365 and matches them to card expenses.",
+   "Invoice OCR, vendor cards for subscriptions and recurring-vendor tracking on the same platform.",
+   "Direct integrations with 20+ accounting systems including Xero, QuickBooks, DATEV and e-conomic."
+  ],
+  "limitations": [
+   "Only companies registered in the UK, supported EU/EEA countries or the US can sign up; Turkish and UAE companies are not supported.",
+   "Reimbursements, approval workflows and receipt OCR are not in the entry Start plan; budgets and HRIS sync need Optimise.",
+   "FX fees apply on foreign-currency card and invoice payments (1.49%-2.00% depending on plan)."
+  ],
+  "ctaLabel": "See Pleo Pricing",
+  "complements": [
+   "xero",
+   "wise-business",
+   "quickbooks"
+  ],
+  "notForCompaniesIn": [
+   "TR",
+   "AE"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-19",
+   "sources": [
+    "https://www.pleo.io/en/pricing",
+    "https://www.pleo.io/en/faq",
+    "https://www.pleo.io/legal-documents/pleo-master-service-agreement-eea-eu.pdf",
+    "https://www.pleo.io/us",
+    "https://help.pleo.io/en/support/solutions/articles/103000284660-transfer-funds-to-your-account",
+    "https://help.pleo.io/en/support/solutions/articles/103000272757-find-my-limits",
+    "https://help.pleo.io/en/support/solutions/articles/103000269280-earn-rewards-with-our-pleo-referral-program",
+    "https://www.pleo.io/en/partnerships"
+   ]
+  }
+ },
+ "payhawk": {
+  "useCases": [
+   "corporate-cards",
+   "receipts",
+   "bookkeeping",
+   "multi-currency",
+   "invoicing"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 449,
+   "note": "From $449/month (Financial Controller Agent); Travel Agent from $299/month; final pricing tailored, no implementation fee"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "netsuite",
+   "xero",
+   "quickbooks",
+   "datev",
+   "sage-intacct",
+   "slack",
+   "pennylane",
+   "exact-online"
+  ],
+  "benefits": [
+   "AI agents chase missing receipts, code expenses, retrieve supplier invoices and prepare month-end close.",
+   "Visa debit and credit cards, with company accounts and cards in EUR, GBP, USD, RON, PLN, DKK and CHF.",
+   "Existing Amex, Visa and Mastercard cards can be linked and managed alongside Payhawk cards.",
+   "Native integrations with NetSuite, SAP S/4HANA, Xero, QuickBooks and DATEV, plus multi-entity support."
+  ],
+  "limitations": [
+   "Cards and payment services are only for businesses registered in the UK, US, EU/EEA or EFTA; Turkish and UAE companies can only use the software-only version.",
+   "Credit cards are currently available for UK and US entities only.",
+   "Pricing starts at $449/month, which is steep for very small teams."
+  ],
+  "ctaLabel": "See Payhawk Pricing",
+  "complements": [
+   "xero",
+   "quickbooks",
+   "wise-business"
+  ],
+  "notForCompaniesIn": [
+   "TR",
+   "AE"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-19",
+   "sources": [
+    "https://payhawk.com/pricing",
+    "https://payhawk.com/help/faq-on-payhawk-and-its-spend-management-solution",
+    "https://payhawk.com/supported-countries",
+    "https://payhawk.com/why-payhawk",
+    "https://payhawk.com/help/payhawk-s-spend-management-and-finance-orchestration-solution",
+    "https://payhawk.com/integrations",
+    "https://payhawk.com/help/payhawk-s-referral-program",
+    "https://payhawk.com/terms-referral-program",
+    "https://payhawk.com/partner-program"
+   ]
+  }
+ },
+ "spendesk": {
+  "useCases": [
+   "corporate-cards",
+   "receipts",
+   "bookkeeping",
+   "invoicing",
+   "multi-currency"
+  ],
+  "companySizes": [
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "quote",
+   "note": "Custom quote: fixed monthly platform fee plus per-transaction fees; unlimited users and free cards"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "xero",
+   "quickbooks",
+   "datev",
+   "netsuite",
+   "slack"
+  ],
+  "benefits": [
+   "Unlimited physical, single-use, recurring and multi-use virtual cards, with no fee per card or per active user.",
+   "OCR reads receipt data, matches receipts to spend and sends automatic reminders.",
+   "Integrates with Xero, QuickBooks, DATEV and more, and connects to Slack and AI assistants via MCP.",
+   "Multi-entity workflows let you run EUR, GBP and USD subsidiaries from one account."
+  ],
+  "limitations": [
+   "Payment services (cards, accounts) are only available to companies registered in the EEA, UK or US; Turkish and UAE entities can only use it without payment features as subsidiaries.",
+   "No public price list: you must book a demo for a quote.",
+   "Procurement, accounts payable, advanced workflows and HR/ERP integrations are paid add-ons."
+  ],
+  "ctaLabel": "Get a Spendesk Quote",
+  "complements": [
+   "xero",
+   "quickbooks",
+   "wise-business"
+  ],
+  "notForCompaniesIn": [
+   "TR",
+   "AE"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "partial",
+   "integrations": "partial",
+   "checkedAt": "2026-12-19",
+   "sources": [
+    "https://www.spendesk.com/en/pricing/",
+    "https://www.spendesk.com/faq/",
+    "https://www.spendesk.com/legals/terms/customers/",
+    "https://helpcenter.spendesk.com/en/articles/8717417-faq-our-kyc-process",
+    "https://helpcenter.spendesk.com/en/articles/3994794-open-a-spendesk-account",
+    "https://www.spendesk.com/referral-program/",
+    "https://www.spendesk.com/partners/"
+   ]
+  }
+ },
+ "avalara": {
+  "useCases": [
+   "vat-tax",
+   "compliance",
+   "ecommerce-sync",
+   "invoicing"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 69,
+   "note": "From $69 per state/month (Core Compliance + SST, US sales tax) or $79 per state/month (Core Compliance; $799 per state/year, 3-state minimum); VAT/global and Custom plans by quote"
+  },
+  "ease": 3,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "shopify",
+   "quickbooks",
+   "xero",
+   "woocommerce",
+   "amazon",
+   "stripe",
+   "salesforce",
+   "netsuite"
+  ],
+  "benefits": [
+   "Calculates tax in real time across 12,000+ US jurisdictions, plus VAT and cross-border tax in 190+ countries.",
+   "Core plans bundle calculation, nexus tracking, exemption certificates and automated filing with no per-return fees.",
+   "Qualifying remote sellers (including non-US businesses) can get state-funded compliance in up to 25 SST states.",
+   "1,400+ signed partner integrations, including Shopify, QuickBooks, Xero, Amazon, Stripe and NetSuite."
+  ],
+  "limitations": [
+   "Published per-state pricing covers US sales tax only; VAT, e-invoicing and multi-entity needs go to a Custom quote.",
+   "Core Compliance needs at least three states per filing entity and caps volume at 200,000 US transactions.",
+   "The Core plans only support a fixed list of prebuilt integrations; other systems need the Custom plan."
+  ],
+  "ctaLabel": "See Avalara Pricing",
+  "complements": [
+   "shopify",
+   "quickbooks",
+   "xero"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-19",
+   "sources": [
+    "https://www.avalara.com/us/en/products/calculations.html",
+    "https://www.avalara.com/us/en/products/pricing.html",
+    "https://www.avalara.com/us/en/blog/avalara-select-sales-tax-pricing-small-businesses.html",
+    "https://www.avalara.com/us/en/products/integrations.html",
+    "https://www.avalara.com/us/en/products/integrations/shopify.html",
+    "https://www.avalara.com/us/en/products/integrations/quickbooks/quickbooks-online.html",
+    "https://www.avalara.com/us/en/products/integrations/xero.html",
+    "https://www.avalara.com/us/en/products/integrations/salesforce.html",
+    "https://knowledge.avalara.com/category/connect-your-applicaton",
+    "https://www.avalara.com/us/en/partners/partner-programs.html",
+    "https://www.avalara.com/partner/en/deal.html"
+   ]
+  }
+ },
+ "quaderno": {
+  "useCases": [
+   "vat-tax",
+   "invoicing",
+   "receipts",
+   "ecommerce-sync",
+   "compliance"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 24,
+   "note": "From $24/month (Hobby, billed annually; $29 monthly); 7-day free trial"
+  },
+  "ease": 5,
+  "scalability": 3,
+  "support": 4,
+  "integrations": [
+   "stripe",
+   "paypal",
+   "shopify",
+   "woocommerce",
+   "amazon",
+   "square",
+   "braintree",
+   "gocardless"
+  ],
+  "benefits": [
+   "Calculates the right sales tax, VAT or GST on every sale, wherever the customer is.",
+   "Sends branded, localized tax-compliant invoices automatically each time you get paid.",
+   "Alerts you when you approach a tax threshold, and can register and file returns for you.",
+   "Connects to Stripe, PayPal, Shopify, WooCommerce, Amazon FBA and course platforms like Kajabi and Teachable."
+  ],
+  "limitations": [
+   "The Hobby plan covers 1 user, 1 jurisdiction, 1 integration and 25 transactions a month.",
+   "Plans are capped by transaction count; going over repeatedly moves you to the next tier automatically.",
+   "Tax registration and return filing for you are a separate service you book with their team."
+  ],
+  "ctaLabel": "Start Free Trial",
+  "complements": [
+   "shopify",
+   "xero"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-19",
+   "sources": [
+    "https://www.quaderno.io/pricing",
+    "https://support.quaderno.io/article/492-plans-pricing",
+    "https://www.quaderno.io/integrations",
+    "https://www.quaderno.io/affiliates",
+    "https://quaderno.io/legal/terms/"
+   ]
+  }
+ },
+ "anrok": {
+  "useCases": [
+   "vat-tax",
+   "compliance",
+   "invoicing",
+   "ecommerce-sync"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 100,
+   "note": "From $100 per market/month (Starter); Custom plan quoted on markets and volume"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "stripe",
+   "shopify",
+   "quickbooks",
+   "netsuite",
+   "salesforce",
+   "chargebee",
+   "recurly",
+   "woocommerce"
+  ],
+  "benefits": [
+   "One platform covers monitoring, registration, calculation, filing, remittance and reconciliation.",
+   "Alerts you before you cross a registration threshold in the US or abroad.",
+   "Validates customer VAT IDs in real time and supports e-invoicing in each country's format.",
+   "Anrok Atlas AI lets you ask questions about your tax data, and an MCP server connects your own AI tools."
+  ],
+  "limitations": [
+   "Pricing is per market, so costs rise with every state or country you register in.",
+   "E-invoicing, multi-entity and priority support are only on the Custom (quoted) plan.",
+   "Starter sellers with high transaction volumes may pay additional fees."
+  ],
+  "ctaLabel": "See Anrok Pricing",
+  "complements": [
+   "shopify",
+   "quickbooks"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-19",
+   "sources": [
+    "https://www.anrok.com/",
+    "https://www.anrok.com/pricing",
+    "https://www.anrok.com/integrations",
+    "https://www.anrok.com/partners/ecommerce-agency-partner-program",
+    "https://www.anrok.com/partners/advisory"
+   ]
+  }
+ },
+ "fonoa": {
+  "useCases": [
+   "vat-tax",
+   "invoicing",
+   "compliance"
+  ],
+  "companySizes": [
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "quote",
+   "note": "Custom quote based on volume and countries"
+  },
+  "ease": 2,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [],
+  "benefits": [
+   "Checks customer tax IDs and business details against official sources.",
+   "One tax engine and API covers VAT, GST and US sales tax across 190+ jurisdictions.",
+   "Creates, sends and reports e-invoices to meet local requirements, and prepares returns globally.",
+   "Modular: use one product or all, through one integration, with sandbox access usually within 48 hours."
+  ],
+  "limitations": [
+   "No published prices; you need to talk to sales for a quote.",
+   "Built for enterprise tax teams and developers, so it is heavy for small sellers.",
+   "Integration is mainly via API; specific prebuilt connectors are not listed publicly."
+  ],
+  "ctaLabel": "Book a Fonoa Demo",
+  "complements": [],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-19",
+   "sources": [
+    "https://www.fonoa.com/",
+    "https://www.fonoa.com/solutions/tax-engine",
+    "https://www.fonoa.com/resources/partner-program",
+    "https://www.fonoa.com/solutions/partners"
+   ]
+  }
+ },
+ "rippling": {
+  "useCases": [
+   "payroll",
+   "eor",
+   "contractors",
+   "compliance"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 8,
+   "note": "From $8 per employee/month plus a monthly base fee; modular, custom quote"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "quickbooks",
+   "xero",
+   "netsuite",
+   "sage",
+   "slack",
+   "zendesk"
+  ],
+  "benefits": [
+   "Payroll, HR, benefits and IT share one employee record, so changes flow into payroll automatically.",
+   "Hire employees through its own EOR in 115 countries and pay contractors in 185+ countries and 50+ currencies.",
+   "Off-cycle pay runs are free and payroll syncs to QuickBooks Online, Xero, Sage Intacct and NetSuite.",
+   "Rippling AI can answer workforce questions and build reports from a simple prompt."
+  ],
+  "limitations": [
+   "Pricing is modular and quote-based; the $8 starting price excludes a monthly base fee and add-ons.",
+   "Native global payroll runs in a limited set of countries; filings are submitted only in specific markets.",
+   "The 6-month free startup offer is only for eligible US VC-backed startups."
+  ],
+  "ctaLabel": "Get Rippling Pricing",
+  "complements": [
+   "quickbooks",
+   "xero"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-19",
+   "sources": [
+    "https://www.rippling.com/pricing",
+    "https://www.rippling.com/products/global/global-payroll-and-hiring",
+    "https://www.rippling.com/en-GB/products/payroll/global-payroll",
+    "https://www.rippling.com/integrations",
+    "https://www.rippling.com/partners",
+    "https://market.partnerstack.com/program/rippling"
+   ]
+  }
+ },
+ "bamboohr": {
+  "useCases": [
+   "payroll",
+   "recruiting",
+   "compliance"
+  ],
+  "companySizes": [
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 10,
+   "note": "From $10 per employee/month (Core); Pro $17, Elite $25; payroll and benefits are US-only add-ons"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "slack",
+   "xero",
+   "remote",
+   "deel",
+   "greenhouse",
+   "indeed",
+   "checkr",
+   "google"
+  ],
+  "benefits": [
+   "Simple per-employee pricing with published plans and automatic volume discounts.",
+   "Hiring, onboarding, time off, reporting and an AI assistant are included from the Core plan.",
+   "US payroll add-on covers direct deposit and federal and state tax filing using the same HR data.",
+   "Hire abroad through the built-in EOR powered by Remote (90+ countries) and sync UK payroll to Xero."
+  ],
+  "limitations": [
+   "Native payroll and benefits administration are for US employees only.",
+   "Outside the US, payroll needs a partner (e.g. Xero in UK/AU/NZ) or Remote's EOR, managed in another platform.",
+   "Performance management, compensation tools and benchmarks require the higher Pro or Elite plans."
+  ],
+  "ctaLabel": "Get BambooHR Pricing",
+  "complements": [
+   "remote",
+   "xero"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-19",
+   "sources": [
+    "https://www.bamboohr.com/pricing/",
+    "https://www.bamboohr.com/faq",
+    "https://www.bamboohr.com/platform/global-employment/",
+    "https://www.bamboohr.com/platform/global-employment/local-payroll",
+    "https://www.bamboohr.com/uk/pricing",
+    "https://marketplace.bamboohr.com/",
+    "https://www.bamboohr.com/partner-programs/referral-program",
+    "https://partners.bamboohr.com/incentives/"
+   ]
+  }
+ },
+ "personio": {
+  "useCases": [
+   "payroll",
+   "recruiting"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "quote",
+   "note": "Custom quote (Core, Core Pro, Core Enterprise); one-time setup fee; 12-month minimum on yearly plans"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "slack",
+   "microsoft-teams",
+   "google-calendar",
+   "zapier",
+   "xero",
+   "okta"
+  ],
+  "benefits": [
+   "Every plan includes employee profiles, time tracking, absence management, workflows and preliminary payroll exports.",
+   "Native, ITSG-certified payroll for German companies runs inside the same system as HR.",
+   "200+ integrations, including Slack, Microsoft Teams, Zapier and a Xero payroll integration.",
+   "Add-on apps cover recruiting, performance, expenses, cards, benefits and Employer of Record."
+  ],
+  "limitations": [
+   "No public prices; you need a demo to get a quote, plus a one-time setup fee.",
+   "Native Personio Payroll is only available in Germany; UK/Ireland managed payroll (Phase 3) is for select customers.",
+   "Built for companies with 10+ employees, so it is less suited to solo founders."
+  ],
+  "ctaLabel": "Book a Personio Demo",
+  "complements": [
+   "xero"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "partial",
+   "integrations": "verified",
+   "checkedAt": "2026-12-19",
+   "sources": [
+    "https://www.personio.com/pricing/",
+    "https://www.personio.com/product/personio-payroll/",
+    "https://www.personio.com/product/phase3/",
+    "https://www.personio.com/payroll-solutions/",
+    "https://www.personio.com/partner/",
+    "https://www.personio.com/en-ie/partner/consultants/",
+    "https://support.personio.de/hc/en-us/articles/360011430518-First-steps-towards-a-product-partnership-with-Personio"
+   ]
+  }
+ },
+ "hibob": {
+  "useCases": [
+   "payroll"
+  ],
+  "companySizes": [
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "quote",
+   "note": "Custom quote, priced per employee; every plan includes Core HR"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "slack",
+   "microsoft-teams",
+   "netsuite",
+   "adp",
+   "deputy",
+   "workato"
+  ],
+  "benefits": [
+   "Native US payroll with filings in all 50 states and HMRC-recognised UK payroll inside the HR platform.",
+   "Payroll Hub connects other countries' payroll providers with no-code setup and a central dashboard.",
+   "Core includes the Bob AI Companion, employee database, time off, workflows, analytics and mobile app.",
+   "Integrates with Slack, Microsoft Teams, NetSuite, ADP, Deputy and Workato."
+  ],
+  "limitations": [
+   "No public pricing; you must request a tailored quote.",
+   "Native payroll only covers the US and UK; other countries need a third-party payroll provider.",
+   "Aimed at growing mid-size companies rather than very small teams."
+  ],
+  "ctaLabel": "Get HiBob Pricing",
+  "complements": [
+   "deel",
+   "remote"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "partial",
+   "integrations": "verified",
+   "checkedAt": "2026-12-19",
+   "sources": [
+    "https://www.hibob.com/pricing-plans/",
+    "https://www.hibob.com/faq/",
+    "https://www.hibob.com/platform/payroll/",
+    "https://www.hibob.com/platform/payroll/us/",
+    "https://www.hibob.com/platform/payroll/uk/",
+    "https://www.hibob.com/partner/"
    ]
   }
  }

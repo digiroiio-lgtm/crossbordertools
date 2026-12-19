@@ -14,6 +14,10 @@ const SPLIT: Record<string, string[]> = {
   "ai-search-visibility": ["alli-ai", "babylovegrowth", "seospace"],
   "website-translation": ["clonable", "geo-targetly", "weglot", "wpml", "localize"],
   "lead-data": ["apollo", "hunter", "snov-io", "snitcher", "grape-leads"],
+  // 2026-12-19, second batch
+  "spend-management": ["soldo", "ramp", "brex", "pleo", "payhawk", "spendesk"],
+  "sales-tax-vat": ["paddle", "avalara", "quaderno", "anrok", "fonoa"],
+  "payroll-hr": ["gusto", "rippling", "bamboohr", "personio", "hibob"],
 };
 
 describe("category split", () => {
@@ -33,12 +37,23 @@ describe("category split", () => {
   });
 
   it("new tools carry sourced, verified pricing", () => {
-    for (const s of ["lemlist", "instantly", "smartlead", "hubstaff", "time-doctor", "activtrak", "desktime", "weglot", "wpml", "localize"]) {
+    for (const s of ["lemlist", "instantly", "smartlead", "hubstaff", "time-doctor", "activtrak", "desktime", "weglot", "wpml", "localize", "ramp", "brex", "pleo", "payhawk", "avalara", "quaderno", "anrok", "rippling", "bamboohr"]) {
       const p = profileOf(getTool(s)!);
       expect(p.verification.pricing, s).toBe("verified");
       expect(p.verification.sources?.length, s).toBeGreaterThan(0);
       expect(p.pricing.note, s).toBeTruthy();
     }
+  });
+
+  it("US-only spend tools are never offered to companies registered elsewhere", () => {
+    for (const s of ["ramp", "brex"]) {
+      const p = profileOf(getTool(s)!);
+      expect(p.verification.countries, s).toBe("verified");
+      for (const r of ["TR", "UK", "EU", "DE", "AE"]) expect(p.notForCompaniesIn, s).toContain(r);
+    }
+    const tr = findMatches(parseIntent("corporate cards for my team, company registered in Turkey")).results.map((m) => m.tool.slug);
+    expect(tr).not.toContain("ramp");
+    expect(tr).not.toContain("brex");
   });
 
   it("finder sends category searches to the right tools", () => {
@@ -47,5 +62,9 @@ describe("category split", () => {
     expect(top("employee monitoring software")[0]).toBe("employee-monitoring");
     expect(top("translate my website into German")[0]).toBe("website-translation");
     expect(top("LinkedIn automation tool")).toContain("linkedin-automation");
+    expect(top("spend management software with corporate cards")).toContain("spend-management");
+    expect(top("sales tax compliance software")).toContain("sales-tax-vat");
+    expect(top("merchant of record for my SaaS")).toContain("sales-tax-vat");
+    expect(top("HR software with payroll")).toContain("payroll-hr");
   });
 });

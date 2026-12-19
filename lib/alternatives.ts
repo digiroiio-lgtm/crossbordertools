@@ -31,6 +31,9 @@ export const ALTERNATIVE_BASES: { slug: string; need: NeedId; useCases: UseCase[
   { slug: "hubstaff", need: "productivity", useCases: ["time-tracking"], exclude: ["leavo", "timetastic"] },
   { slug: "activtrak", need: "productivity", useCases: ["time-tracking"], exclude: ["leavo", "timetastic"] },
   { slug: "weglot", need: "website", useCases: ["localization"], exclude: ["edesk", "framer", "durable"] },
+  { slug: "ramp", need: "banking", useCases: ["corporate-cards", "receipts"] },
+  { slug: "avalara", need: "accounting", useCases: ["vat-tax"], exclude: ["zoho-books", "xero", "quickbooks", "sage", "kick", "billingnow"] },
+  { slug: "bamboohr", need: "hiring", useCases: ["payroll"], exclude: ["deel", "remote", "oyster", "papaya-global", "hubstaff", "time-doctor", "remotepeople", "sage"] },
 ];
 export const MIN_ALTERNATIVES = 3;
 const MIN_SCORE = 75;

@@ -416,4 +416,20 @@ export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }>
     a: ["Sie einen niedrigeren Preis pro LinkedIn-Konto möchten (79 $/Monat bei jährlicher Abrechnung im Solo-Tarif)", "Sie Kampagnen für mehrere Konten betreiben und den Studio-Mengenrabatt nutzen möchten"],
     b: ["Sie native HubSpot-Synchronisierung und einen Posteingang für LinkedIn und Sales Navigator möchten", "Sie eine Agentur führen und White-Label sowie API-Zugang brauchen"],
   },
+  "ramp-vs-brex": {
+    a: ["Sie einen kostenlosen Tarif mit unbegrenzt physischen und virtuellen Karten und Synchronisierung mit QuickBooks Online oder Xero möchten", "Sie keine SSN haben und sich mit ausländischem Reisepass und Adressnachweis bewerben möchten"],
+    b: ["Sie Karten in Landeswährung (in über 50 Ländern verfügbar) für Teams im Ausland brauchen", "Sie Tochtergesellschaften im Ausland unter Ihrem US-Unternehmen führen möchten"],
+  },
+  "pleo-vs-payhawk": {
+    a: ["Sie ein kleines Team im Vereinigten Königreich oder in der EU sind und günstig einsteigen möchten (ab 8 £/Nutzer/Monat)", "Belege automatisch in Gmail, Outlook oder Microsoft 365 gefunden werden sollen"],
+    b: ["Sie mehrere Gesellschaften führen und Karten in EUR, GBP, USD, RON, PLN, DKK und CHF brauchen", "KI-Agenten Belege anfordern, Ausgaben kontieren und den Monatsabschluss vorbereiten sollen (ab 449 $/Monat)"],
+  },
+  "soldo-vs-pleo": {
+    a: ["Sie Prepaid-Karten zum Aufladen möchten, mit eigenen Karten für Abos und Online-Werbung", "Sie es zuerst 30 Tage kostenlos testen möchten"],
+    b: ["Ihr Unternehmen in den USA statt im Vereinigten Königreich oder in der EU registriert ist", "Sie direkte Integrationen mit über 20 Buchhaltungssystemen möchten, darunter DATEV und e-conomic"],
+  },
+  "bamboohr-vs-gusto": {
+    a: ["Sie hauptsächlich HR brauchen (Einstellung, Onboarding, Abwesenheiten und ein KI-Assistent), ab 10 $ pro Mitarbeiter/Monat", "Sie im Ausland einstellen und den integrierten EOR von Remote nutzen möchten"],
+    b: ["Sie US-Lohnabrechnung in jedem Tarif möchten (ab 49 $/Monat + 6 $ pro Person)", "Sie auch Contractors in über 120 Ländern bezahlen"],
+  },
 };

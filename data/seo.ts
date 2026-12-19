@@ -33,8 +33,8 @@ export const categorySeo: Record<string, CategorySeo> = {
   "business-banking": {
     title: "Best Multi-Currency Business Accounts (2026)",
     h1: "Best multi-currency business accounts",
-    description: "Compare Airwallex, Wise Business, Revolut Business, Mercury and Soldo: currencies, fees and which countries can open an account. Checked on official sites.",
-    intro: "A multi-currency business account lets you hold, receive and convert several currencies with local account details. Airwallex (free Explore plan, 20+ collection currencies) and Wise Business (no monthly fee, 40+ currencies) are the main options. Neither accepts companies registered in Türkiye or the UAE. Revolut Business starts at £10 a month in the UK but doesn't support companies registered in Türkiye or the UAE either. Mercury is US banking only: it needs a US-registered company. For prepaid company cards in the UK and EEA, Soldo starts at £27 a month + VAT (all checked December 2026).",
+    description: "Compare Airwallex, Wise Business, Revolut Business, Mercury and Paysera: currencies, fees and which countries can open an account. Checked on official sites.",
+    intro: "A multi-currency business account lets you hold, receive and convert several currencies with local account details. Airwallex (free Explore plan, 20+ collection currencies) and Wise Business (no monthly fee, 40+ currencies) are the main options. Neither accepts companies registered in Türkiye or the UAE. Revolut Business starts at £10 a month in the UK but doesn't support companies registered in Türkiye or the UAE either. Mercury is US banking only: it needs a US-registered company. Paysera accepts companies registered in Türkiye, with a €10 opening fee and €5 a month for companies outside SEPA (all checked December 2026).",
     faqs: [
       { q: "What is a multi-currency business account?", a: "An account that holds several currencies at once and gives you local account details, such as a UK sort code or a US routing number, so customers abroad can pay you like a local business." },
       { q: "Can a Turkish company open an Airwallex or Wise Business account?", a: "No. As of December 2026 neither lists Türkiye as an eligible country for company sign-ups. Payoneer accepts Türkiye-registered companies. The other route is to set up a UK Ltd and apply with that company." },
@@ -302,6 +302,42 @@ export const categorySeo: Record<string, CategorySeo> = {
       { q: "Is employee monitoring legal?", a: "It depends on the country. Many places, including the EU and the UK, require you to tell employees what you track and why, and features such as screenshots need extra care. Check local law and your employment contracts before you roll out a tool." },
       { q: "Which employee monitoring tool has a free plan?", a: "ActivTrak is free for up to 3 workers, Hubstaff has a free plan for 1 seat and Team Pulse has a free plan for 2 projects. Most of the others offer a 14-day free trial without a card (official sites, December 2026)." },
       { q: "Time tracking or workforce analytics: which do I need?", a: "Time tracking (Hubstaff, DeskTime, Time Doctor) records hours for billing, payroll and projects. Workforce analytics (ActivTrak, Insightful) looks at patterns across the team, such as workload, focus time and capacity." },
+    ],
+  },
+  "spend-management": {
+    title: "Best Spend Management Software & Corporate Cards",
+    h1: "Best spend management software and corporate cards",
+    description: "Compare Ramp, Brex, Pleo, Payhawk, Spendesk and Soldo: company cards, receipt capture and approvals, and which countries each one accepts.",
+    intro: "Spend management software gives staff company cards with limits, collects receipts and syncs spending to your accounting. Ramp and Brex have free plans but only accept companies registered in the US. In the UK and Europe, Pleo starts at £8 per user a month and Soldo at £27 a month + VAT for prepaid cards. Payhawk starts at $449 a month and Spendesk is quote-only, both aimed at larger finance teams. None of them issue cards to companies registered in Türkiye or the UAE (checked December 2026).",
+    faqs: [
+      { q: "What is spend management software?", a: "Software that combines company cards, expense approvals, receipt capture and accounting sync, so you control what staff spend before it happens instead of chasing expense reports afterwards." },
+      { q: "Can a non-US company use Ramp or Brex?", a: "No. Ramp and Brex only accept companies registered in the US with a US EIN and a physical US address; Brex adds foreign companies only as subsidiaries of a US company. A UK or EU company can look at Pleo, Payhawk or Spendesk." },
+      { q: "Which spend management tools are free?", a: "Ramp's free plan and Brex's Essentials plan cost $0 per user a month. Paid plans start at $15 per user a month at Ramp (Plus, plus a platform fee) and $12 at Brex (Premium). Pleo starts at £8 per user a month (official sites, December 2026)." },
+      { q: "Can a company in Türkiye or the UAE get corporate cards from these tools?", a: "No. Pleo, Payhawk and Spendesk only issue cards to companies registered in the UK, the EU/EEA or the US, and Soldo to companies in the UK or EU/EEA. Payhawk and Spendesk let other companies use their software without cards. Another route is to set up a UK Ltd and apply with that company." },
+    ],
+  },
+  "sales-tax-vat": {
+    title: "Sales Tax & VAT Software and Merchant of Record",
+    h1: "Best sales tax, VAT and merchant of record tools",
+    description: "Compare Avalara, Quaderno, Anrok, Fonoa and Paddle: calculate and file sales tax and VAT, or let a merchant of record handle the tax for you.",
+    intro: "If you sell online to customers in other states or countries, you may have to collect and file their sales tax or VAT. Tax software calculates and files it for you: Quaderno starts at $24 a month billed annually, Anrok at $100 per market a month and Avalara at $69 per US state a month; Fonoa is quote-only for large platforms. A merchant of record such as Paddle sells for you and takes on the tax itself, for 5% + 50¢ per transaction with no monthly fee (checked December 2026).",
+    faqs: [
+      { q: "What is a merchant of record?", a: "The company that legally sells your product to the customer. A merchant of record such as Paddle runs checkout, collects and pays sales tax and VAT in its own name and handles refunds and chargebacks, so you don't register for tax in every country." },
+      { q: "Should I use tax software or a merchant of record?", a: "With tax software (Avalara, Quaderno, Anrok) you stay the seller: you register where needed and the tool calculates and files. A merchant of record takes the tax off your hands, which is simpler for software and digital products but costs a percentage of every sale." },
+      { q: "Which sales tax tool is cheapest for a small online business?", a: "Quaderno starts at $24 a month billed annually ($29 monthly), with a 7-day free trial. Paddle has no monthly fee and charges 5% + 50¢ per transaction. Avalara's published plans start at $69 per state a month with a 3-state minimum (official sites, December 2026)." },
+      { q: "Can a Turkish company use Paddle?", a: "Yes. Paddle works with software businesses in every country except a published list of unsupported countries, and Türkiye is not on it. It sells software and digital products only, not physical goods." },
+    ],
+  },
+  "payroll-hr": {
+    title: "Best Payroll & HR Software for Small Businesses",
+    h1: "Best payroll and HR software for small businesses",
+    description: "Compare Gusto, Rippling, BambooHR, Personio and HiBob: run payroll, onboard staff and manage time off. Prices and payroll countries checked.",
+    intro: "Payroll and HR software keeps employee records, time off and onboarding in one place and pays your staff correctly. In the US, Gusto starts at $49 a month + $6 per person, BambooHR at $10 per employee a month (payroll is a US-only add-on) and Rippling at $8 per employee a month plus a base fee. Personio suits European SMBs, with native payroll in Germany, and HiBob runs native payroll in the US and UK; both are quote-only. To employ staff in a country where you have no company, use an Employer of Record instead (checked December 2026).",
+    faqs: [
+      { q: "Which payroll software works outside the US?", a: "Personio runs native payroll in Germany, and HiBob in the US and UK. Gusto and BambooHR payroll only cover the US. Rippling runs native payroll in a limited set of countries and also offers an Employer of Record in 115 countries." },
+      { q: "What is the difference between HR software and payroll software?", a: "HR software (BambooHR, Personio, HiBob) stores employee records, time off, hiring and performance. Payroll software calculates pay and taxes and files them. Gusto and Rippling do both, and BambooHR adds US payroll as an add-on." },
+      { q: "How much does payroll software cost?", a: "Gusto starts at $49 a month plus $6 per person, BambooHR at $10 per employee a month and Rippling at $8 per employee a month plus a monthly base fee. Personio and HiBob only give quotes (official sites, December 2026)." },
+      { q: "Payroll software or an Employer of Record?", a: "Use payroll software when you have your own company in the country where people work. If you don't, an Employer of Record such as Deel or Remote employs them for you." },
     ],
   },
 };

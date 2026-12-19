@@ -355,6 +355,34 @@ export const comparisons: Comparison[] = [
     },
   },
 
+  {
+    slug: "ramp-vs-brex", a: "ramp", b: "brex",
+    reasons: {
+      a: ["you want a free plan with unlimited physical and virtual cards and QuickBooks Online or Xero sync", "you have no SSN and want to apply with a foreign passport and proof of address"],
+      b: ["you need cards in local currencies (available in 50+ countries) for teams abroad", "you have overseas subsidiaries to add under your US company"],
+    },
+  },
+  {
+    slug: "pleo-vs-payhawk", a: "pleo", b: "payhawk",
+    reasons: {
+      a: ["you're a small UK or EU team and want a low entry price (from £8/user/month)", "you want receipts found automatically in Gmail, Outlook or Microsoft 365"],
+      b: ["you run several entities and need cards in EUR, GBP, USD, RON, PLN, DKK and CHF", "you want AI agents to chase receipts, code expenses and prep month-end close (from $449/month)"],
+    },
+  },
+  {
+    slug: "soldo-vs-pleo", a: "soldo", b: "pleo",
+    reasons: {
+      a: ["you want prepaid cards you top up, with dedicated cards for subscriptions and online ads", "you want to try it first with a 30-day free trial"],
+      b: ["your company is registered in the US rather than the UK or EU", "you want direct integrations with 20+ accounting systems, including DATEV and e-conomic"],
+    },
+  },
+  {
+    slug: "bamboohr-vs-gusto", a: "bamboohr", b: "gusto",
+    reasons: {
+      a: ["you mainly need HR (hiring, onboarding, time off and an AI assistant) from $10 per employee/month", "you hire abroad and want the built-in EOR powered by Remote"],
+      b: ["you want US payroll in every plan (from $49/month + $6 per person)", "you also pay contractors in 120+ countries"],
+    },
+  },
 ];
 
 export const getComparison = (slug: string) => comparisons.find((c) => c.slug === slug);

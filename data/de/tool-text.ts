@@ -3710,5 +3710,278 @@ export const toolTextDe: Record<string, ToolTextDe> = {
   ],
   "ctaLabel": "Localize-Demo anfragen",
   "price": "Individuelle Tarife; Preise ab 25.000 $ pro Jahr. Professionelle menschliche Übersetzung wird separat berechnet. 14 Tage alle Funktionen testen"
+ },
+ "ramp": {
+  "tagline": "Kostenlose Firmenkarten und Ausgabenmanagement für US-Unternehmen",
+  "bestFor": [
+   "In den USA gegründete Startups und KMU",
+   "Gründer mit einer US-LLC oder C-Corp",
+   "Finanzteams, die in QuickBooks oder Xero abschließen"
+  ],
+  "benefits": [
+   "Der kostenlose Tarif enthält unbegrenzt physische und virtuelle Karten, Kartenlimits, Rechnungszahlung und Synchronisierung mit QuickBooks Online und Xero.",
+   "Belege werden automatisch gesammelt und zugeordnet; Mitarbeiter können Ausgaben per SMS oder Slack ergänzen.",
+   "Keine persönliche Bürgschaft; die Limits richten sich nach Kassenbestand, Cashflow und Umsatz des Unternehmens.",
+   "Inhaber ohne SSN können sich mit ausländischem Reisepass und Adressnachweis bewerben."
+  ],
+  "limitations": [
+   "Nur in den USA registrierte Unternehmen (Corporation, LLC oder LP) mit Geschäftstätigkeit und Ausgaben überwiegend in den USA und einer physischen US-Adresse; Registered-Agent- oder virtuelle Adressen werden nicht akzeptiert.",
+   "Eine US-EIN ist Pflicht, und die Karte mit 30 Tagen Zahlungsziel erfordert 25.000 $ auf einem verknüpften Bankkonto.",
+   "NetSuite, Sage Intacct, mehrere Gesellschaften und erweiterte Freigaberegeln erfordern den kostenpflichtigen Plus-Tarif."
+  ],
+  "ctaLabel": "Ramp kostenlos holen",
+  "price": "Kostenloser Tarif (0 $/Nutzer/Monat); Plus ab 15 $/Nutzer/Monat plus Plattformgebühr (20 % Rabatt bei jährlicher Abrechnung); Enterprise individuell"
+ },
+ "brex": {
+  "tagline": "Firmenkarten, Geschäftskonto und Ausgabenmanagement für US-Startups",
+  "bestFor": [
+   "Risikokapitalfinanzierte US-Startups",
+   "US-Unternehmen mit Tochtergesellschaften im Ausland",
+   "Teams, die Karten in lokalen Währungen brauchen"
+  ],
+  "benefits": [
+   "Der kostenlose Essentials-Tarif enthält globale Karten, Rechnungszahlung, Erstattungen, Buchhaltungsintegrationen und Überweisungen in Landeswährung.",
+   "Karten werden in über 210 Ländern akzeptiert; Karten und Abrechnung in Landeswährung gibt es in über 50 Ländern.",
+   "Kostenpflichtige Tarife ergänzen mehrere Gesellschaften für US- und ausländische Töchter, MwSt.-Belege und Live-Budgets.",
+   "Direkte Synchronisierung mit QuickBooks Online, Xero, NetSuite und Sage Intacct."
+  ],
+  "limitations": [
+   "Nur in den USA gegründete und registrierte Unternehmen mit US-EIN, US-Geschäftstätigkeit und physischer US-Adresse können ein Konto eröffnen; ausländische Gesellschaften nur als Tochtergesellschaften.",
+   "Brex richtet sich an finanzierte Startups oder Unternehmen mit mehr als 500.000 $ Jahresumsatz; die Karte mit monatlicher Zahlung erfordert bei Startups mindestens 50.000 $ Guthaben.",
+   "Einzelunternehmer und nicht eingetragene Unternehmen werden nicht angenommen."
+  ],
+  "ctaLabel": "Brex kostenlos holen",
+  "price": "Essentials 0 $/Nutzer/Monat; Premium 12 $/Nutzer/Monat; Enterprise individuell"
+ },
+ "pleo": {
+  "tagline": "Smarte Firmenkarten und Spesenmanagement für europäische Teams",
+  "bestFor": [
+   "KMU im Vereinigten Königreich und in der EU",
+   "Teams, die Spesenabrechnungen ersetzen wollen",
+   "Unternehmen mit Xero, QuickBooks oder DATEV"
+  ],
+  "benefits": [
+   "Physische und virtuelle Mastercard-Karten für Mitarbeiter, mit Apple Pay und Google Pay.",
+   "Fetch findet Belege in Gmail, Outlook oder Microsoft 365 und ordnet sie Kartenzahlungen zu.",
+   "Rechnungs-OCR, Lieferantenkarten für Abos und Erfassung wiederkehrender Lieferanten auf derselben Plattform.",
+   "Direkte Integrationen mit über 20 Buchhaltungssystemen, darunter Xero, QuickBooks, DATEV und e-conomic."
+  ],
+  "limitations": [
+   "Nur Unternehmen, die im Vereinigten Königreich, in unterstützten EU-/EWR-Ländern oder in den USA registriert sind; türkische und VAE-Unternehmen werden nicht unterstützt.",
+   "Erstattungen, Freigabe-Workflows und Beleg-OCR sind nicht im Einstiegstarif Start enthalten; Budgets und HRIS-Synchronisierung erfordern Optimise.",
+   "Für Karten- und Rechnungszahlungen in Fremdwährung fallen je nach Tarif 1,49–2,00 % Gebühren an."
+  ],
+  "ctaLabel": "Pleo-Preise ansehen",
+  "price": "Ab 8 £/Nutzer/Monat (Start, monatliche Abrechnung, max. 1 Admin); Build 14 £ und Optimise 18 £/Nutzer/Monat bei jährlicher Abrechnung (mindestens 3 Nutzer)"
+ },
+ "payhawk": {
+  "tagline": "Firmenkarten und Ausgabenmanagement mit KI-Finanzagenten",
+  "bestFor": [
+   "Unternehmen mit mehreren Gesellschaften im Vereinigten Königreich, in der EU und den USA",
+   "Mittelgroße Finanzteams mit NetSuite oder SAP",
+   "Unternehmen, die Karten in mehreren Währungen brauchen"
+  ],
+  "benefits": [
+   "KI-Agenten fordern fehlende Belege an, kontieren Ausgaben, holen Lieferantenrechnungen und bereiten den Monatsabschluss vor.",
+   "Visa-Debit- und Kreditkarten, mit Firmenkonten und Karten in EUR, GBP, USD, RON, PLN, DKK und CHF.",
+   "Bestehende Amex-, Visa- und Mastercard-Karten lassen sich verknüpfen und neben Payhawk-Karten verwalten.",
+   "Native Integrationen mit NetSuite, SAP S/4HANA, Xero, QuickBooks und DATEV sowie Unterstützung mehrerer Gesellschaften."
+  ],
+  "limitations": [
+   "Karten und Zahlungsdienste nur für Unternehmen, die im Vereinigten Königreich, in den USA, im EU-/EWR-Raum oder in der EFTA registriert sind; türkische und VAE-Unternehmen können nur die reine Software nutzen.",
+   "Kreditkarten gibt es derzeit nur für Gesellschaften im Vereinigten Königreich und in den USA.",
+   "Die Preise beginnen bei 449 $/Monat, was für sehr kleine Teams teuer ist."
+  ],
+  "ctaLabel": "Payhawk-Preise ansehen",
+  "price": "Ab 449 $/Monat (Financial Controller Agent); Travel Agent ab 299 $/Monat; endgültiger Preis individuell, keine Einrichtungsgebühr"
+ },
+ "spendesk": {
+  "tagline": "Ausgabenmanagement, Karten und Einkauf für den europäischen Mittelstand",
+  "bestFor": [
+   "Mittelgroße europäische Unternehmen",
+   "Finanzteams mit mehreren Gesellschaften",
+   "Unternehmen, die Einkauf und Kreditorenbuchhaltung in einem Tool wollen"
+  ],
+  "benefits": [
+   "Unbegrenzt physische, Einmal-, wiederkehrende und mehrfach nutzbare virtuelle Karten, ohne Gebühr pro Karte oder aktivem Nutzer.",
+   "OCR liest Belegdaten, ordnet Belege Ausgaben zu und verschickt automatische Erinnerungen.",
+   "Integration mit Xero, QuickBooks, DATEV und weiteren, plus Anbindung an Slack und KI-Assistenten über MCP.",
+   "Workflows für mehrere Gesellschaften: Töchter in EUR, GBP und USD aus einem Konto steuern."
+  ],
+  "limitations": [
+   "Zahlungsdienste (Karten, Konten) nur für Unternehmen, die im EWR, im Vereinigten Königreich oder in den USA registriert sind; türkische und VAE-Gesellschaften können es nur ohne Zahlungsfunktionen als Tochter nutzen.",
+   "Keine öffentliche Preisliste: Für ein Angebot müssen Sie eine Demo buchen.",
+   "Einkauf, Kreditorenbuchhaltung, erweiterte Workflows und HR-/ERP-Integrationen sind kostenpflichtige Add-ons."
+  ],
+  "ctaLabel": "Spendesk-Angebot anfragen",
+  "price": "Individuelles Angebot: feste monatliche Plattformgebühr plus Transaktionsgebühren; unbegrenzt Nutzer und kostenlose Karten"
+ },
+ "avalara": {
+  "tagline": "Automatisierung von Sales Tax, Umsatzsteuer und E-Rechnungen für wachsende Händler",
+  "bestFor": [
+   "Händler mit US-Sales-Tax-Pflicht in mehreren Bundesstaaten",
+   "Händler auf Shopify, Amazon und mit QuickBooks",
+   "Finanzteams im Mittelstand und in Konzernen"
+  ],
+  "benefits": [
+   "Berechnet Steuern in Echtzeit für über 12.000 US-Steuergebiete sowie Umsatzsteuer und grenzüberschreitende Steuern in über 190 Ländern.",
+   "Die Core-Tarife bündeln Berechnung, Nexus-Überwachung, Befreiungszertifikate und automatische Steuererklärungen ohne Gebühr pro Erklärung.",
+   "Qualifizierte Fernverkäufer (auch Unternehmen außerhalb der USA) können in bis zu 25 SST-Bundesstaaten staatlich finanzierte Compliance erhalten.",
+   "Über 1.400 zertifizierte Partnerintegrationen, darunter Shopify, QuickBooks, Xero, Amazon, Stripe und NetSuite."
+  ],
+  "limitations": [
+   "Die veröffentlichten Preise pro Bundesstaat gelten nur für US-Sales-Tax; Umsatzsteuer, E-Rechnungen und mehrere Gesellschaften laufen über ein individuelles Angebot.",
+   "Core Compliance erfordert mindestens drei Bundesstaaten pro meldender Gesellschaft und ist auf 200.000 US-Transaktionen begrenzt.",
+   "Die Core-Tarife unterstützen nur eine feste Liste vorgefertigter Integrationen; andere Systeme erfordern den Custom-Tarif."
+  ],
+  "ctaLabel": "Avalara-Preise ansehen",
+  "price": "Ab 69 $ pro Bundesstaat/Monat (Core Compliance + SST, US-Sales-Tax) oder 79 $ pro Bundesstaat/Monat (Core Compliance; 799 $ pro Bundesstaat/Jahr, mindestens 3 Bundesstaaten); Umsatzsteuer/global und Custom-Tarife auf Anfrage"
+ },
+ "quaderno": {
+  "tagline": "Automatische Sales Tax, Umsatzsteuer und GST mit steuerkonformen Rechnungen",
+  "bestFor": [
+   "Verkäufer digitaler Produkte und SaaS",
+   "Kursanbieter und Onlineshops",
+   "Kleine Teams, die weltweit verkaufen"
+  ],
+  "benefits": [
+   "Berechnet bei jedem Verkauf die richtige Sales Tax, Umsatzsteuer oder GST, egal wo der Kunde sitzt.",
+   "Verschickt bei jeder Zahlung automatisch gebrandete, lokalisierte und steuerkonforme Rechnungen.",
+   "Warnt Sie, wenn Sie sich einer Steuerschwelle nähern, und kann Registrierungen und Steuererklärungen für Sie übernehmen.",
+   "Verbindet sich mit Stripe, PayPal, Shopify, WooCommerce, Amazon FBA und Kursplattformen wie Kajabi und Teachable."
+  ],
+  "limitations": [
+   "Der Hobby-Tarif umfasst 1 Nutzer, 1 Steuergebiet, 1 Integration und 25 Transaktionen pro Monat.",
+   "Die Tarife sind nach Transaktionsanzahl begrenzt; wer wiederholt darüber liegt, wird automatisch in die nächste Stufe verschoben.",
+   "Steuerregistrierung und Abgabe der Erklärungen sind ein separater Service, den Sie beim Team buchen."
+  ],
+  "ctaLabel": "Kostenlos testen",
+  "price": "Ab 24 $/Monat (Hobby, jährliche Abrechnung; 29 $ monatlich); 7 Tage kostenlos testen"
+ },
+ "anrok": {
+  "tagline": "Globale Sales-Tax- und Umsatzsteuer-Compliance für SaaS und E-Commerce",
+  "bestFor": [
+   "SaaS-Unternehmen, die in viele Bundesstaaten und Länder verkaufen",
+   "Startups mit Abrechnung über Stripe",
+   "E-Commerce-Marken auf Shopify"
+  ],
+  "benefits": [
+   "Eine Plattform für Überwachung, Registrierung, Berechnung, Steuererklärung, Abführung und Abgleich.",
+   "Warnt Sie, bevor Sie eine Registrierungsschwelle in den USA oder im Ausland überschreiten.",
+   "Prüft USt-IdNr. Ihrer Kunden in Echtzeit und unterstützt E-Rechnungen im Format des jeweiligen Landes.",
+   "Mit Anrok Atlas AI stellen Sie Fragen zu Ihren Steuerdaten, und ein MCP-Server verbindet Ihre eigenen KI-Tools."
+  ],
+  "limitations": [
+   "Die Preise gelten pro Markt, die Kosten steigen also mit jedem Bundesstaat oder Land, in dem Sie registriert sind.",
+   "E-Rechnungen, mehrere Gesellschaften und Priority-Support nur im individuellen Custom-Tarif.",
+   "Starter-Kunden mit hohem Transaktionsvolumen zahlen eventuell zusätzliche Gebühren."
+  ],
+  "ctaLabel": "Anrok-Preise ansehen",
+  "price": "Ab 100 $ pro Markt/Monat (Starter); Custom-Tarif nach Märkten und Volumen"
+ },
+ "fonoa": {
+  "tagline": "Plattform für indirekte Steuern: USt-IdNr.-Prüfung, Steuer-Engine, E-Rechnungen",
+  "bestFor": [
+   "Globale Marktplätze und digitale Plattformen",
+   "Interne Teams für indirekte Steuern",
+   "Steuerberater mit mehreren Mandanten"
+  ],
+  "benefits": [
+   "Prüft Steuernummern und Unternehmensdaten von Kunden anhand offizieller Quellen.",
+   "Eine Steuer-Engine und API für Umsatzsteuer, GST und US-Sales-Tax in über 190 Steuergebieten.",
+   "Erstellt, versendet und meldet E-Rechnungen nach lokalen Vorgaben und bereitet Steuererklärungen weltweit vor.",
+   "Modular: ein Produkt oder alle über eine Integration nutzen, Sandbox-Zugang meist innerhalb von 48 Stunden."
+  ],
+  "limitations": [
+   "Keine veröffentlichten Preise; für ein Angebot müssen Sie mit dem Vertrieb sprechen.",
+   "Für Steuerabteilungen großer Unternehmen und Entwickler gebaut, für kleine Händler also aufwendig.",
+   "Integration hauptsächlich per API; konkrete vorgefertigte Konnektoren sind nicht öffentlich aufgeführt."
+  ],
+  "ctaLabel": "Fonoa-Demo buchen",
+  "price": "Individuelles Angebot nach Volumen und Ländern"
+ },
+ "rippling": {
+  "tagline": "All-in-one-Plattform für HR, Lohnabrechnung, IT und globale Teams",
+  "bestFor": [
+   "Schnell wachsende Startups mit Mitarbeitern in den USA und im Ausland",
+   "Teams, die HR, Lohnabrechnung und IT in einem System wollen",
+   "Unternehmen, die weltweit Contractors bezahlen"
+  ],
+  "benefits": [
+   "Lohnabrechnung, HR, Benefits und IT nutzen einen gemeinsamen Mitarbeiterdatensatz, Änderungen fließen automatisch in die Abrechnung.",
+   "Mitarbeiter über den eigenen EOR in 115 Ländern einstellen und Contractors in über 185 Ländern und mehr als 50 Währungen bezahlen.",
+   "Sonderabrechnungen sind kostenlos, und die Lohnabrechnung synchronisiert mit QuickBooks Online, Xero, Sage Intacct und NetSuite.",
+   "Rippling AI beantwortet Fragen zu Ihrem Team und erstellt Berichte aus einer einfachen Anfrage."
+  ],
+  "limitations": [
+   "Die Preise sind modular und angebotsbasiert; der Einstiegspreis von 8 $ enthält keine monatliche Grundgebühr und keine Add-ons.",
+   "Die native globale Lohnabrechnung läuft nur in einer begrenzten Zahl von Ländern; Meldungen werden nur in bestimmten Märkten eingereicht.",
+   "Das 6-monatige kostenlose Startup-Angebot gilt nur für berechtigte, risikokapitalfinanzierte US-Startups."
+  ],
+  "ctaLabel": "Rippling-Preise anfragen",
+  "price": "Ab 8 $ pro Mitarbeiter/Monat plus monatliche Grundgebühr; modular, individuelles Angebot"
+ },
+ "bamboohr": {
+  "tagline": "Einfache HR-Software für KMU, mit US-Lohnabrechnung und Benefits",
+  "bestFor": [
+   "Kleine und mittlere Unternehmen in den USA",
+   "Teams, die HR-Tabellen ablösen wollen",
+   "Unternehmen mit wenigen Einstellungen im Ausland über EOR"
+  ],
+  "benefits": [
+   "Einfache Preise pro Mitarbeiter mit veröffentlichten Tarifen und automatischen Mengenrabatten.",
+   "Einstellung, Onboarding, Abwesenheiten, Berichte und ein KI-Assistent sind schon im Core-Tarif enthalten.",
+   "Das Add-on für US-Lohnabrechnung übernimmt Direktüberweisung sowie Steuermeldungen an Bund und Bundesstaaten mit denselben HR-Daten.",
+   "Einstellungen im Ausland über den integrierten EOR von Remote (über 90 Länder) und UK-Lohnabrechnung per Synchronisierung mit Xero."
+  ],
+  "limitations": [
+   "Native Lohnabrechnung und Benefits-Verwaltung nur für Mitarbeiter in den USA.",
+   "Außerhalb der USA braucht die Lohnabrechnung einen Partner (z. B. Xero in UK/AU/NZ) oder den EOR von Remote, verwaltet in einer anderen Plattform.",
+   "Leistungsmanagement, Vergütungstools und Benchmarks erfordern die höheren Tarife Pro oder Elite."
+  ],
+  "ctaLabel": "BambooHR-Preise anfragen",
+  "price": "Ab 10 $ pro Mitarbeiter/Monat (Core); Pro 17 $, Elite 25 $; Lohnabrechnung und Benefits sind Add-ons nur für die USA"
+ },
+ "personio": {
+  "tagline": "All-in-one-HR-Software für europäische KMU",
+  "bestFor": [
+   "Europäische KMU, besonders in Deutschland",
+   "Unternehmen mit mehreren Gesellschaften, die HR an einem Ort brauchen",
+   "Teams, die die Lohnabrechnung für ihr Steuerbüro vorbereiten"
+  ],
+  "benefits": [
+   "Jeder Tarif enthält Mitarbeiterprofile, Zeiterfassung, Abwesenheitsmanagement, Workflows und vorbereitende Lohnexporte.",
+   "Native, ITSG-zertifizierte Lohnabrechnung für deutsche Unternehmen im selben System wie HR.",
+   "Über 200 Integrationen, darunter Slack, Microsoft Teams, Zapier und eine Xero-Lohnintegration.",
+   "Zusatz-Apps für Recruiting, Leistung, Ausgaben, Karten, Benefits und Employer of Record."
+  ],
+  "limitations": [
+   "Keine öffentlichen Preise; für ein Angebot brauchen Sie eine Demo, dazu kommt eine einmalige Einrichtungsgebühr.",
+   "Die native Personio-Lohnabrechnung gibt es nur in Deutschland; die verwaltete Lohnabrechnung für UK/Irland (Phase 3) nur für ausgewählte Kunden.",
+   "Für Unternehmen ab 10 Mitarbeitern gebaut, daher weniger geeignet für Solo-Gründer."
+  ],
+  "ctaLabel": "Personio-Demo buchen",
+  "price": "Individuelles Angebot (Core, Core Pro, Core Enterprise); einmalige Einrichtungsgebühr; 12 Monate Mindestlaufzeit bei Jahrestarifen"
+ },
+ "hibob": {
+  "tagline": "Moderne HR-Plattform mit nativer US- und UK-Lohnabrechnung",
+  "bestFor": [
+   "Mittelgroße Unternehmen mit Mitarbeitern in mehreren Ländern",
+   "Scale-ups mit Sitz im Vereinigten Königreich und in den USA",
+   "Hybride und Remote-Teams"
+  ],
+  "benefits": [
+   "Native US-Lohnabrechnung mit Meldungen in allen 50 Bundesstaaten und von HMRC anerkannte UK-Lohnabrechnung in der HR-Plattform.",
+   "Payroll Hub bindet Lohnanbieter anderer Länder ohne Code an, mit zentralem Dashboard.",
+   "Core enthält den Bob AI Companion, Mitarbeiterdatenbank, Abwesenheiten, Workflows, Analysen und eine mobile App.",
+   "Integration mit Slack, Microsoft Teams, NetSuite, ADP, Deputy und Workato."
+  ],
+  "limitations": [
+   "Keine öffentlichen Preise; Sie müssen ein individuelles Angebot anfragen.",
+   "Die native Lohnabrechnung deckt nur die USA und das Vereinigte Königreich ab; andere Länder brauchen einen externen Lohnanbieter.",
+   "Für wachsende mittelgroße Unternehmen gedacht, weniger für sehr kleine Teams."
+  ],
+  "ctaLabel": "HiBob-Preise anfragen",
+  "price": "Individuelles Angebot, Preis pro Mitarbeiter; jeder Tarif enthält Core HR"
  }
 };
