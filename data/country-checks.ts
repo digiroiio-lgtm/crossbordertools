@@ -29,6 +29,15 @@ export const COUNTRY_CHECKS: Record<string, CountryCheck> = {
   square: { accepts: ["ES", "FR"], rejects: ["NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], checkedAt: "2026-12-19",
     sources: ["https://developer.squareup.com/docs/international-development"] },
   // US formation services: they turn away founders in US-sanctioned countries only; none of the added countries is on those lists.
+  // Phone systems, checked 2026-12-20. Aircall sells worldwide (Aircall SAS outside North America and Australia).
+  // Quo: sign-up from almost anywhere except US-embargoed countries; Nigeria stays unverified (Quo can't call or text it).
+  // RingCentral: an account needs a supported home country with a billing address there.
+  aircall: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-20",
+    sources: ["https://legal.aircall.io/", "https://support.aircall.io/en-gb/articles/18223681596957"] },
+  quo: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "MX"], rejects: [], checkedAt: "2026-12-20",
+    sources: ["https://support.quo.com/core-concepts/phone-numbers/local-numbers", "https://www.quo.com/terms"] },
+  ringcentral: { accepts: ["ES", "FR", "NL", "SG"], rejects: ["PK", "NG"], checkedAt: "2026-12-20",
+    sources: ["https://assets.ringcentral.com/legal/rc-global-platform-terms.pdf", "https://support.ringcentral.com/article-v2/8825.html?brand=RC_US&language=en_US&product=RingEX"] },
   doola: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-19", sources: ["https://www.doola.com/"] },
   firstbase: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-19",
     sources: ["https://help.firstbase.io/hc/en-us/articles/360056689112-Do-you-have-any-restricted-countries"] },

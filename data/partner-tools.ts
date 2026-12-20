@@ -10561,7 +10561,7 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "pricing": {
   "model": "subscription",
-  "note": "Essentials $30 per license/month; Professional $50 per license/month; extra numbers $6/month; AI Voice Agent from $99/month minimum",
+  "note": "Essentials $30 per license/month and Professional $50 per license/month (billed annually; monthly billing costs 25% more); minimum 3 licenses; extra numbers $6/month; AI Voice Agent from $99/month",
   "fromMonthlyUsd": 30
  },
  "ease": 5,
@@ -10576,14 +10576,14 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   "slack"
  ],
  "benefits": [
-  "250+ integrations including major CRMs and helpdesks.",
-  "Local numbers in many countries.",
-  "AI call summaries and voice agents."
+  "250+ integrations including HubSpot, Salesforce, Pipedrive, Zendesk and Intercom.",
+  "Local, national or toll-free numbers in about 40 countries, including the US, UK, Canada, most EU countries, Australia and Singapore.",
+  "Sells to businesses worldwide: customers outside North America and Australia contract with Aircall SAS in France."
  ],
  "limitations": [
-  "Priced per license, adds up for big teams.",
-  "AI features cost extra.",
-  "Minimum license counts may apply."
+  "Minimum 3 licenses on Essentials and Professional.",
+  "No Turkish or UAE phone numbers; some countries ask for a local address or business documents before a number is activated.",
+  "International outbound calls cost extra on Essentials and Professional."
  ],
  "ctaLabel": "Try Aircall",
  "complements": [
@@ -10592,12 +10592,18 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "verification": {
   "features": "verified",
-  "countries": "partial",
+  "countries": "verified",
   "pricing": "verified",
-  "integrations": "partial",
-  "checkedAt": "2026-12-19",
+  "integrations": "verified",
+  "checkedAt": "2026-12-20",
   "sources": [
-   "https://aircall.io/pricing/"
+   "https://aircall.io/pricing/",
+   "https://aircall.io/countries/",
+   "https://support.aircall.io/en-gb/articles/26567725155741",
+   "https://legal.aircall.io/",
+   "https://support.aircall.io/en-gb/articles/18223681596957",
+   "https://aircall.io/integrations/",
+   "https://aircall.io/integrations/pipedrive/"
   ]
  }
 },
@@ -10612,7 +10618,7 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "pricing": {
   "model": "subscription",
-  "note": "Starter $15 per user/month billed annually; Business $23; Scale $35; one number per user included; free trial",
+  "note": "Starter $15, Business $23, Scale $35 per user/month billed annually ($19, $33 and $47 monthly); one number per user included, extra numbers $5/month; 7-day free trial; one-time $19.50 US texting registration",
   "fromMonthlyUsd": 15
  },
  "ease": 5,
@@ -10621,17 +10627,18 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  "integrations": [
   "hubspot",
   "salesforce",
+  "pipedrive",
   "slack"
  ],
  "benefits": [
-  "Simple app on mobile and desktop.",
-  "Shared numbers and inbox for teams.",
-  "Free trial."
+  "Sign up from almost anywhere and use US or Canadian numbers on mobile and desktop.",
+  "Unlimited calling and texting to US and Canadian numbers on every plan.",
+  "Shared numbers and inbox, with HubSpot, Salesforce, Pipedrive and Slack integrations."
  ],
  "limitations": [
-  "Numbers focus on the US and Canada.",
-  "AI features on higher plans.",
-  "Calls and texts use credits."
+  "Numbers are US and Canadian only.",
+  "Every workspace must pass photo-ID verification and a real mobile number check.",
+  "Texts to UK numbers are blocked; international calls and texts use prepaid credits."
  ],
  "ctaLabel": "Try Quo Free",
  "complements": [
@@ -10640,12 +10647,18 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "verification": {
   "features": "verified",
-  "countries": "partial",
+  "countries": "verified",
   "pricing": "verified",
-  "integrations": "partial",
-  "checkedAt": "2026-12-19",
+  "integrations": "verified",
+  "checkedAt": "2026-12-20",
   "sources": [
-   "https://www.quo.com/pricing"
+   "https://www.quo.com/pricing",
+   "https://support.quo.com/core-concepts/phone-numbers/overview",
+   "https://support.quo.com/core-concepts/phone-numbers/local-numbers",
+   "https://support.quo.com/getting-started/sign-up",
+   "https://support.quo.com/core-concepts/calling/international-calling",
+   "https://www.quo.com/terms",
+   "https://www.quo.com/integrations"
   ]
  }
 },
@@ -10674,13 +10687,13 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "benefits": [
   "Phone, video and chat in one platform.",
-  "Scales to large and multi-site teams.",
-  "AI receptionist add-on."
+  "Local service in 45 countries with Global RingEX, and virtual numbers in 100+ countries.",
+  "Integrates with Microsoft Teams, Salesforce and Google Workspace."
  ],
  "limitations": [
-  "More complex than simple phone apps.",
+  "Your account needs a home country among its supported countries, with a billing address there; Türkiye and the UAE aren't on the list.",
   "Best prices need annual billing.",
-  "Add-ons raise the cost."
+  "Salesforce integration needs the Advanced or Ultra plan."
  ],
  "ctaLabel": "See RingCentral Plans",
  "complements": [
@@ -10688,14 +10701,24 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "verification": {
   "features": "verified",
-  "countries": "partial",
+  "countries": "verified",
   "pricing": "verified",
-  "integrations": "partial",
-  "checkedAt": "2026-12-19",
+  "integrations": "verified",
+  "checkedAt": "2026-12-20",
   "sources": [
-   "https://www.ringcentral.com/office/plansandpricing.html"
+   "https://www.ringcentral.com/office/plansandpricing.html",
+   "https://support.ringcentral.com/article-v2/8825.html?brand=RC_US&language=en_US&product=RingEX",
+   "https://support.ringcentral.com/article-v2/International-Numbers-Supported-Countries.html?brand=RC_US&language=en_US&product=RingEX",
+   "https://www.ringcentral.com/ca/en/legal/ringex-service-attachment.html",
+   "https://assets.ringcentral.com/legal/rc-global-platform-terms.pdf",
+   "https://www.ringcentral.com/integrations",
+   "https://www.ringcentral.com/apps/salesforce"
   ]
- }
+ },
+ "notForCompaniesIn": [
+  "TR",
+  "AE"
+ ]
 },
 "zadarma": {
  "useCases": [

@@ -3367,14 +3367,14 @@ export const toolTextDe: Record<string, ToolTextDe> = {
    "Teams, die Anrufe mit dem CRM synchronisieren wollen"
   ],
   "benefits": [
-   "Über 250 Integrationen, darunter große CRMs und Helpdesks.",
-   "Lokale Nummern in vielen Ländern.",
-   "KI-Anrufzusammenfassungen und Sprachagenten."
+   "Über 250 Integrationen, darunter HubSpot, Salesforce, Pipedrive, Zendesk und Intercom.",
+   "Lokale, nationale oder gebührenfreie Nummern in rund 40 Ländern, darunter USA, UK, Kanada, die meisten EU-Länder, Australien und Singapur.",
+   "Verkauft weltweit an Unternehmen: Kunden außerhalb Nordamerikas und Australiens schließen den Vertrag mit Aircall SAS in Frankreich."
   ],
   "limitations": [
-   "Preis pro Lizenz, bei großen Teams teuer.",
-   "KI-Funktionen kosten extra.",
-   "Es können Mindestlizenzzahlen gelten."
+   "Mindestens 3 Lizenzen in Essentials und Professional.",
+   "Keine türkischen oder VAE-Nummern; manche Länder verlangen vor der Aktivierung eine lokale Adresse oder Firmendokumente.",
+   "Internationale ausgehende Anrufe kosten in Essentials und Professional extra."
   ],
   "ctaLabel": "Aircall testen"
  },
@@ -3386,14 +3386,14 @@ export const toolTextDe: Record<string, ToolTextDe> = {
    "Unternehmen, die eine US- oder kanadische Nummer brauchen"
   ],
   "benefits": [
-   "Einfache App für Handy und Desktop.",
-   "Geteilte Nummern und Posteingang für Teams.",
-   "Kostenlose Testphase."
+   "Anmeldung aus fast jedem Land, mit US- oder kanadischen Nummern auf Handy und Desktop.",
+   "Unbegrenzte Anrufe und SMS zu US- und kanadischen Nummern in jedem Tarif.",
+   "Geteilte Nummern und Posteingang, mit Integrationen für HubSpot, Salesforce, Pipedrive und Slack."
   ],
   "limitations": [
-   "Nummern vor allem für die USA und Kanada.",
-   "KI-Funktionen in höheren Tarifen.",
-   "Anrufe und SMS verbrauchen Credits."
+   "Nur US- und kanadische Nummern.",
+   "Jeder Workspace braucht eine Prüfung mit Lichtbildausweis und echter Handynummer.",
+   "SMS an britische Nummern werden blockiert; internationale Anrufe und SMS laufen über Prepaid-Credits."
   ],
   "ctaLabel": "Quo kostenlos testen"
  },
@@ -3406,13 +3406,13 @@ export const toolTextDe: Record<string, ToolTextDe> = {
   ],
   "benefits": [
    "Telefon, Video und Chat auf einer Plattform.",
-   "Skaliert auf große Teams und mehrere Standorte.",
-   "KI-Rezeption als Zusatzoption."
+   "Lokaler Service in 45 Ländern mit Global RingEX und virtuelle Nummern in über 100 Ländern.",
+   "Integriert sich mit Microsoft Teams, Salesforce und Google Workspace."
   ],
   "limitations": [
-   "Komplexer als einfache Telefon-Apps.",
+   "Ihr Konto braucht ein unterstütztes Heimatland mit Rechnungsadresse dort; die Türkei und die VAE gehören nicht dazu.",
    "Die besten Preise nur bei jährlicher Abrechnung.",
-   "Zusatzoptionen erhöhen die Kosten."
+   "Die Salesforce-Integration braucht den Advanced- oder Ultra-Tarif."
   ],
   "ctaLabel": "RingCentral-Tarife ansehen"
  },
