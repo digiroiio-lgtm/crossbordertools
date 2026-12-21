@@ -4679,10 +4679,10 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
+   "countries": "verified",
    "pricing": "verified",
    "integrations": "verified",
-   "checkedAt": "2026-12-17",
+   "checkedAt": "2026-12-21",
    "sources": [
     "https://www.joiin.co/pricing",
     "https://www.joiin.co/",
@@ -6458,13 +6458,15 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
+   "countries": "verified",
    "pricing": "verified",
    "integrations": "verified",
-   "checkedAt": "2026-12-17",
+   "checkedAt": "2026-12-21",
    "sources": [
     "https://geotargetly.com/",
-    "https://geotargetly.com/pricing"
+    "https://geotargetly.com/pricing",
+    "https://geotargetly.com/saas-agreement",
+    "https://geotargetly.com/security"
    ]
   }
  },
@@ -6853,15 +6855,16 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
+   "countries": "verified",
    "pricing": "verified",
    "integrations": "verified",
-   "checkedAt": "2026-12-17",
+   "checkedAt": "2026-12-21",
    "sources": [
     "https://www.algomo.com/pricing",
     "https://www.algomo.com/",
     "https://www.algomo.com/integrations",
-    "https://www.algomo.com/terms"
+    "https://www.algomo.com/terms",
+    "https://www.algomo.com/docs/facts"
    ]
   }
  },
@@ -7880,17 +7883,18 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
+   "countries": "verified",
    "pricing": "verified",
    "integrations": "verified",
-   "checkedAt": "2026-12-17",
+   "checkedAt": "2026-12-21",
    "sources": [
     "https://signeasy.com/pricing",
     "https://signeasy.com/terms",
     "https://signeasy.com/faq",
     "https://signeasy.com/electronic-signature-legality",
     "https://signeasy.com/electronic-signature-legality/germany",
-    "https://signeasy.com/blog/business/electronically-sign-pdf-document"
+    "https://signeasy.com/blog/business/electronically-sign-pdf-document",
+    "https://support.signeasy.com/hc/en-us/articles/54725183985427"
    ]
   }
  },
@@ -8054,12 +8058,13 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
+   "countries": "verified",
    "pricing": "partial",
    "integrations": "verified",
-   "checkedAt": "2026-12-18",
+   "checkedAt": "2026-12-21",
    "sources": [
-    "https://www.guideflow.com/pricing"
+    "https://www.guideflow.com/pricing",
+    "https://www.guideflow.com/legal/terms-conditions"
    ]
   }
  },
@@ -8413,12 +8418,14 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
+   "countries": "verified",
    "pricing": "verified",
    "integrations": "verified",
-   "checkedAt": "2026-12-18",
+   "checkedAt": "2026-12-21",
    "sources": [
-    "https://www.warmupinbox.com/pricing"
+    "https://www.warmupinbox.com/pricing",
+    "https://www.warmupinbox.com/legal/terms/",
+    "https://help.warmupinbox.com/en/articles/4738916-can-i-pay-with-paypal"
    ]
   }
  },
@@ -8463,12 +8470,14 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
+   "countries": "verified",
    "pricing": "verified",
    "integrations": "partial",
-   "checkedAt": "2026-12-18",
+   "checkedAt": "2026-12-21",
    "sources": [
-    "https://www.emaillistverify.com/pricing"
+    "https://www.emaillistverify.com/pricing",
+    "https://www.emaillistverify.com/terms",
+    "https://emaillistverify.com/dpa"
    ]
   }
  },
@@ -8752,12 +8761,15 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "verification": {
   "features": "verified",
-  "countries": "partial",
+  "countries": "verified",
   "pricing": "verified",
   "integrations": "pending",
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-21",
   "sources": [
-   "https://mera.work/pricing"
+   "https://mera.work/pricing",
+   "https://mera.work/contact/",
+   "https://mera.work/terms-of-service/",
+   "https://mera.work/help/plans-and-billing/"
   ]
  }
 },
@@ -9042,12 +9054,14 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "verification": {
   "features": "verified",
-  "countries": "partial",
+  "countries": "verified",
   "pricing": "verified",
   "integrations": "verified",
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-21",
   "sources": [
-   "https://www.babylovegrowth.ai/pricing"
+   "https://www.babylovegrowth.ai/pricing",
+   "https://www.babylovegrowth.ai/en/terms-and-conditions",
+   "https://www.babylovegrowth.ai/docs/plans-and-billing"
   ]
  }
 },
@@ -9422,12 +9436,14 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "verification": {
   "features": "verified",
-  "countries": "partial",
+  "countries": "verified",
   "pricing": "verified",
   "integrations": "pending",
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-21",
   "sources": [
-   "https://truereview.co/"
+   "https://truereview.co/",
+   "https://truereview.help/en/articles/8059503-which-countries-does-truereview-work-in",
+   "https://www.truereview.co/legal/terms-of-service"
   ]
  }
 },
@@ -9615,12 +9631,14 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "verification": {
   "features": "verified",
-  "countries": "partial",
+  "countries": "verified",
   "pricing": "verified",
   "integrations": "verified",
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-21",
   "sources": [
-   "https://uptimerobot.com/pricing/"
+   "https://uptimerobot.com/pricing/",
+   "https://uptimerobot.com/terms/",
+   "https://help.uptimerobot.com/en/articles/11358318-how-to-pay-for-uptimerobot-accepted-payment-methods"
   ]
  }
 },
@@ -10075,12 +10093,14 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "verification": {
   "features": "verified",
-  "countries": "partial",
+  "countries": "verified",
   "pricing": "partial",
   "integrations": "pending",
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-21",
   "sources": [
-   "https://www.getreditus.com/pricing"
+   "https://www.getreditus.com/pricing",
+   "https://getreditus.com/terms-of-service",
+   "https://getreditus.com/help/reditus-pricing"
   ]
  }
 },
@@ -10126,12 +10146,15 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "verification": {
   "features": "verified",
-  "countries": "partial",
+  "countries": "verified",
   "pricing": "verified",
   "integrations": "partial",
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-21",
   "sources": [
-   "https://ahaslides.com/pricing/"
+   "https://ahaslides.com/pricing/",
+   "https://ahaslides.com/terms/",
+   "https://docs.ahaslides.com/payment/what-currencies-can-be-used-to-purchase",
+   "https://docs.ahaslides.com/payment/ahaslides-payment-methods"
   ]
  }
 },
@@ -10217,12 +10240,13 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "verification": {
   "features": "verified",
-  "countries": "partial",
+  "countries": "verified",
   "pricing": "verified",
   "integrations": "pending",
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-21",
   "sources": [
-   "https://www.audiorista.com/pricing"
+   "https://www.audiorista.com/pricing",
+   "https://www.audiorista.com/terms"
   ]
  }
 },
