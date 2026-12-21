@@ -733,8 +733,8 @@ export const toolTextDe: Record<string, ToolTextDe> = {
   ],
   "limitations": [
    "Der kostenlose Plan fügt ein Wasserzeichen hinzu und speichert Analysen nur 7 Tage.",
-   "Team-Pläne springen von Solo direkt auf 499 $/Monat.",
-   "Die Preisseite zeigt zwei Preisreihen, ohne monatliche und jährliche Abrechnung zu kennzeichnen."
+   "Team-Pläne springen von Solo direkt auf 499 $/Monat bei jährlicher Abrechnung.",
+   "Der Enterprise-Preis unterscheidet sich zwischen den Tarifkarten und der Vergleichstabelle."
   ],
   "ctaLabel": "Guideflow kostenlos testen"
  },
@@ -2565,7 +2565,7 @@ export const toolTextDe: Record<string, ToolTextDe> = {
   ],
   "limitations": [
    "Als Integration wird nur die Google-Anmeldung genannt.",
-   "Die Preisangaben auf der Website (3 $ bzw. 5 $) sind nicht einheitlich; prüfen Sie den aktuellen Tarif vor dem Kauf.",
+   "Jährliche Abrechnung bringt 2 Monate gratis; monatlich kostet es 3 $ bzw. 5 $ pro Nutzer.",
    "Keine Lohnabrechnung – kombinieren Sie es mit einem Payroll-Tool."
   ],
   "ctaLabel": "Leavo kostenlos testen"
@@ -2792,7 +2792,7 @@ export const toolTextDe: Record<string, ToolTextDe> = {
    "Misst die Sichtbarkeit in der KI-Suche."
   ],
   "limitations": [
-   "Die Preise konnten auf der offiziellen Seite nicht bestätigt werden.",
+   "Die Preise gibt es nur in Schweizer Franken (CHF).",
    "Automatisch geschriebene Artikel brauchen menschliche Prüfung.",
    "Ergebnisse hängen von der Domain-Autorität ab."
   ],
@@ -2960,14 +2960,14 @@ export const toolTextDe: Record<string, ToolTextDe> = {
   "benefits": [
    "Sehr speziell: Unternehmen ohne Website.",
    "Kartenbasierte Suche ist einfach zu bedienen.",
-   "Kostenlos testbar."
+   "Bezahlung nach Verbrauch, ohne Abo."
   ],
   "limitations": [
    "Eng gefasster Anwendungsfall für Web-Agenturen.",
-   "Preise waren bei der Prüfung nicht öffentlich sichtbar.",
+   "Credits werden pro Suche und pro gefiltertem Lead verbraucht.",
    "Kein CRM und keine Outreach-Funktion integriert."
   ],
-  "ctaLabel": "Grape Leads kostenlos testen"
+  "ctaLabel": "Grape-Leads-Credits ansehen"
  },
  "user-com": {
   "tagline": "Marketing-Automatisierung, CRM, Chat und CDP für wachsende Unternehmen.",

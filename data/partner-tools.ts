@@ -8024,7 +8024,7 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   "pricing": {
    "model": "free-plan",
    "fromMonthlyUsd": 0,
-   "note": "Free plan (5 demos, watermark); Solo from $35–40/month per user; Growth $499/month (10 members); Advanced $1,499/month; Enterprise custom"
+   "note": "Free plan (5 guideflows, watermark, 1 member); Solo $35/month billed yearly or $40 monthly (+$35 per extra user); Growth $499/month billed yearly ($599 monthly, 10 members); Advanced $1,499/month billed yearly ($1,799 monthly); Enterprise on request"
   },
   "ease": 5,
   "scalability": 4,
@@ -8047,8 +8047,8 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "limitations": [
    "The free plan adds a watermark and keeps only 7 days of analytics.",
-   "Team plans jump from Solo to $499/month.",
-   "The pricing page shows two price sets without labelling monthly vs annual billing."
+   "Team plans jump from Solo to $499/month billed yearly.",
+   "The Enterprise price differs between the plan cards and the comparison table."
   ],
   "ctaLabel": "Try Guideflow Free",
   "complements": [
@@ -8059,12 +8059,13 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   "verification": {
    "features": "verified",
    "countries": "verified",
-   "pricing": "partial",
+   "pricing": "verified",
    "integrations": "verified",
    "checkedAt": "2026-12-21",
    "sources": [
     "https://www.guideflow.com/pricing",
-    "https://www.guideflow.com/legal/terms-conditions"
+    "https://www.guideflow.com/legal/terms-conditions",
+    "https://www.guideflow.com/blog/customer-engagement-tools"
    ]
   }
  },
@@ -8934,7 +8935,7 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "pricing": {
   "model": "free-plan",
-  "note": "Free plan up to 300 active users/month; Standard ~$100–120/month (3,000 users); Advanced ~$400–450/month (15,000 users); Large scale custom. The page shows two conflicting price sets",
+  "note": "Free plan (up to 300 active users/month, 1,000 assists); Standard listed at $100 and $120/month and Advanced at $400 and $450/month in two unlabelled price sets; Enterprise on request",
   "fromMonthlyUsd": 0
  },
  "ease": 4,
@@ -8960,7 +8961,7 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   "countries": "partial",
   "pricing": "partial",
   "integrations": "pending",
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-21",
   "sources": [
    "https://icompass.io/pricing"
   ]
@@ -8977,8 +8978,8 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "pricing": {
   "model": "subscription",
-  "note": "Professional $2.50/user/month, Premium $4.17/user/month (annual figures shown for 15 members); 30-day free trial, no card",
-  "fromMonthlyUsd": 2.5
+  "fromMonthlyUsd": 2.5,
+  "note": "Professional $2.50/user/month and Premium $4.17/user/month billed yearly ($450 and $750 a year for 15 members); $3 and $5 per user billed monthly; 30-day free trial, no card"
  },
  "ease": 5,
  "scalability": 3,
@@ -8993,7 +8994,7 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "limitations": [
   "Only Google sign-in is named as an integration.",
-  "Meta description prices ($3/$5) differ from the visible ones.",
+  "Yearly billing gives 2 months free; monthly billing is $3 and $5 per user.",
   "No payroll — pair with a payroll tool."
  ],
  "ctaLabel": "Try Leavo Free",
@@ -9004,12 +9005,13 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  "verification": {
   "features": "verified",
   "countries": "verified",
-  "pricing": "partial",
+  "pricing": "verified",
   "integrations": "partial",
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-21",
   "sources": [
    "https://leavo.com/pricing",
-   "https://leavo.com/en/terms"
+   "https://leavo.com/en/terms",
+   "https://leavo.com/en/pricing"
   ]
  }
 },
@@ -9551,7 +9553,7 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "pricing": {
   "model": "subscription",
-  "note": "Plans on the official pricing page (prices did not render when checked)"
+  "note": "Starter CHF 49/month (1 site, 10 articles), Pro CHF 119/month (3 sites, 30 articles), Agency CHF 249/month (10 sites, 60 articles); prices in Swiss francs only; 3-day free trial, no card"
  },
  "ease": 5,
  "scalability": 4,
@@ -9568,7 +9570,7 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   "Tracks visibility in AI search."
  ],
  "limitations": [
-  "Pricing could not be confirmed on the official page.",
+  "Prices are in Swiss francs (CHF) only.",
   "Auto-written posts need human review.",
   "Results depend on domain authority."
  ],
@@ -9580,9 +9582,9 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  "verification": {
   "features": "verified",
   "countries": "verified",
-  "pricing": "partial",
+  "pricing": "verified",
   "integrations": "partial",
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-21",
   "sources": [
    "https://rankbolt.ai/",
    "https://rankbolt.ai/terms"
@@ -9982,8 +9984,8 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   "small"
  ],
  "pricing": {
-  "model": "free-plan",
-  "note": "Free to try; paid plans on the official site (no prices shown when checked)"
+  "model": "usage",
+  "note": "Pay as you go, no subscription: one-time credit packs of $28 (50 credits), $55 (100 credits) and $127 (250 credits); 1 credit per search plus 1 per filtered lead"
  },
  "ease": 5,
  "scalability": 2,
@@ -9992,14 +9994,14 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  "benefits": [
   "Very specific: businesses without websites.",
   "Map-based search is simple to use.",
-  "Free to try."
+  "Pay as you go, with no subscription."
  ],
  "limitations": [
   "Narrow use case for web agencies.",
-  "Pricing not shown publicly when checked.",
+  "Credits are used per search and per filtered lead.",
   "No CRM or outreach built in."
  ],
- "ctaLabel": "Try Grape Leads Free",
+ "ctaLabel": "See Grape Leads Credit Packs",
  "complements": [
   "woodpecker",
   "hunter"
@@ -10007,11 +10009,12 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  "verification": {
   "features": "verified",
   "countries": "partial",
-  "pricing": "partial",
+  "pricing": "verified",
   "integrations": "pending",
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-21",
   "sources": [
-   "https://grapeleads.com/"
+   "https://grapeleads.com/",
+   "https://grapeleads.com/buy-credits/"
   ]
  }
 },
@@ -10071,7 +10074,8 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "pricing": {
   "model": "subscription",
-  "note": "Tiered by ARR (Growth up to $60K ARR, next tier up to $360K ARR); see the official pricing page for current prices"
+  "fromMonthlyUsd": 99,
+  "note": "No free plan; 14-day free trial, no card. Growth $99/month billed annually or $149 monthly (up to $60K ARR generated through Reditus); Scale Up $399/month, annual only (up to $360K ARR); Enterprise from $799/month, annual only. Same figures in EUR; payout fees 5% by card or 2% by invoice"
  },
  "ease": 4,
  "scalability": 4,
@@ -10094,13 +10098,14 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  "verification": {
   "features": "verified",
   "countries": "verified",
-  "pricing": "partial",
+  "pricing": "verified",
   "integrations": "pending",
   "checkedAt": "2026-12-21",
   "sources": [
    "https://www.getreditus.com/pricing",
    "https://getreditus.com/terms-of-service",
-   "https://getreditus.com/help/reditus-pricing"
+   "https://getreditus.com/help/reditus-pricing",
+   "https://getreditus.com/pricing"
   ]
  }
 },
