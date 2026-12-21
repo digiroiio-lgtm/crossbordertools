@@ -242,6 +242,58 @@ export const comparisons: Comparison[] = [
       b: ["you want video meetings and team chat with your phone system, from $20 per user a month paid annually", "your team lives in Microsoft Teams or Google Workspace"],
     },
   },
+  // ── Reditus partners with verified countries (checked 2026-12-21) ──
+  {
+    slug: "warmupinbox-vs-instantly", a: "warmupinbox", b: "instantly",
+    reasons: {
+      a: ["you only need to warm up and monitor inboxes you already send from, on a free plan or from $15 per inbox a month", "you send from Gmail, Outlook, Amazon SES, Zoho or SendGrid"],
+      b: ["you also want to send cold email campaigns, with unlimited email accounts and warm-up from $47 a month", "you want a unified inbox, A/Z testing and an API"],
+    },
+  },
+  {
+    slug: "emaillistverify-vs-hunter", a: "emaillistverify", b: "hunter",
+    reasons: {
+      a: ["you need to clean large lists in bulk (100K+ emails an hour) before you send", "you want blacklist monitoring and inbox placement tests"],
+      b: ["you want to find new contacts, with AI-built lead lists and a free plan (50 credits a month)", "you want verified emails, enrichment and sequences in one tool, from $34 a month billed annually"],
+    },
+  },
+  {
+    slug: "signeasy-vs-signnow", a: "signeasy", b: "signnow",
+    reasons: {
+      a: ["you want to sign inside Gmail, Google Docs and Microsoft apps", "you're a single user: Personal starts at $7 a month billed annually (5 envelopes a month)"],
+      b: ["your team is growing: every plan includes unlimited users, from $8 a month billed annually", "you need bulk send and payment collection (Business Premium)"],
+    },
+  },
+  {
+    slug: "signeasy-vs-pandadoc", a: "signeasy", b: "pandadoc",
+    reasons: {
+      a: ["you only need to send documents for signature, from $7 a month billed annually", "you want AI contract summaries (Business, $14 per seat a month)"],
+      b: ["you build proposals and quotes from templates and collect payments inside documents", "you want HubSpot, Salesforce or Pipedrive integration, from $19 per seat a month billed annually"],
+    },
+  },
+  {
+    slug: "mera-work-vs-hubstaff", a: "mera-work", b: "hubstaff",
+    reasons: {
+      a: ["you want one of the lowest per-user prices: $3 per user a month billed yearly", "you need private-cloud or on-premise hosting (Enterprise)"],
+      b: ["you pay contractors for tracked hours through PayPal, Payoneer, Wise or Bitwage", "you want 30+ native integrations, an API and Zapier"],
+    },
+  },
+  {
+    slug: "mera-work-vs-time-doctor", a: "mera-work", b: "time-doctor",
+    reasons: {
+      a: ["you want the lower price: $3 per user a month billed yearly, against $12 for Time Doctor", "you need private-cloud or on-premise hosting (Enterprise)"],
+      b: ["you want every feature in one plan, with 60+ integrations", "you need to detect mouse jigglers and auto-clickers, or blur screenshots"],
+    },
+  },
+  { slug: "algomo-vs-tidio", a: "algomo", b: "tidio" },
+  { slug: "joiin-vs-kick", a: "joiin", b: "kick" },
+  {
+    slug: "babylovegrowth-vs-seospace", a: "babylovegrowth", b: "seospace",
+    reasons: {
+      a: ["you publish to WordPress, Shopify, Webflow or another CMS", "you want AI-written articles published for you: Grow is $59 a month for 30 articles"],
+      b: ["your site runs on Squarespace", "you want to start small: Launch is $19 per site a month, with a 14-day trial"],
+    },
+  },
   { slug: "volza-vs-apollo", a: "volza", b: "apollo" },
   { slug: "brevo-vs-activecampaign", a: "brevo", b: "activecampaign" },
   { slug: "shipbob-vs-londradepo", a: "shipbob", b: "londradepo" },

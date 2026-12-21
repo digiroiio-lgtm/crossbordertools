@@ -47,7 +47,7 @@ export const guides: Guide[] = [
     description: "Compare cold email tools for B2B outreach: Apollo, Woodpecker, Snov.io, Hunter, Salesflow and Buzz.ai. Verified prices, limits and who each one suits.",
     need: "leads",
     useCases: ["email-outreach"],
-    tools: ["apollo", "woodpecker", "snov-io", "hunter", "salesflow", "buzz-ai", "salestarget", "expandi", "instantly", "smartlead", "lemlist"],
+    tools: ["apollo", "woodpecker", "snov-io", "hunter", "salesflow", "buzz-ai", "salestarget", "expandi", "instantly", "smartlead", "lemlist", "warmupinbox"],
     intro: "Cold email software finds prospects, sends personalised sequences and stops when someone replies. Apollo and Hunter have free plans to start; Woodpecker starts at $39 a month for 5,000 emails; Snov.io includes unlimited team seats and email warm-ups on every plan. If you also want LinkedIn steps, Salesflow and Buzz.ai combine both channels. Instantly ($47 a month) and Smartlead ($39 a month) include unlimited email accounts and warm-up, and lemlist adds LinkedIn and calls from $55 a month billed yearly.",
     query: "Cold email software to reach B2B prospects",
     howToChoose: [

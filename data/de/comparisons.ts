@@ -351,6 +351,34 @@ export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }>
     a: ["Ihr Vertriebs- oder Supportteam in HubSpot, Salesforce oder Pipedrive arbeitet und Anrufe dort automatisch protokolliert haben will"],
     b: ["Sie Videomeetings und Team-Chat zusätzlich zur Telefonanlage wollen, ab 20 $ pro Nutzer und Monat bei jährlicher Zahlung", "Ihr Team in Microsoft Teams oder Google Workspace arbeitet"],
   },
+  "warmupinbox-vs-instantly": {
+    a: ["Sie nur Postfächer aufwärmen und überwachen wollen, von denen Sie schon senden, im Gratis-Tarif oder ab 15 $ pro Postfach und Monat", "Sie über Gmail, Outlook, Amazon SES, Zoho oder SendGrid senden"],
+    b: ["Sie auch Cold-E-Mail-Kampagnen verschicken wollen, mit unbegrenzten E-Mail-Konten und Warm-up ab 47 $ pro Monat", "Sie einen gemeinsamen Posteingang, A/Z-Tests und eine API wollen"],
+  },
+  "emaillistverify-vs-hunter": {
+    a: ["Sie große Listen vor dem Versand in großen Mengen bereinigen müssen (über 100K E-Mails pro Stunde)", "Sie Blacklist-Überwachung und Inbox-Placement-Tests wollen"],
+    b: ["Sie neue Kontakte finden wollen, mit KI-erstellten Lead-Listen und einem Gratis-Tarif (50 Credits pro Monat)", "Sie verifizierte E-Mails, Anreicherung und Sequenzen in einem Tool wollen, ab 34 $ pro Monat bei jährlicher Abrechnung"],
+  },
+  "signeasy-vs-signnow": {
+    a: ["Sie direkt in Gmail, Google Docs und Microsoft-Apps unterschreiben wollen", "Sie allein arbeiten: Personal startet bei 7 $ pro Monat bei jährlicher Abrechnung (5 Umschläge pro Monat)"],
+    b: ["Ihr Team wächst: Jeder Tarif enthält unbegrenzte Nutzer, ab 8 $ pro Monat bei jährlicher Abrechnung", "Sie Massenversand und Zahlungseinzug brauchen (Business Premium)"],
+  },
+  "signeasy-vs-pandadoc": {
+    a: ["Sie nur Dokumente zur Unterschrift verschicken müssen, ab 7 $ pro Monat bei jährlicher Abrechnung", "Sie KI-Vertragszusammenfassungen wollen (Business, 14 $ pro Platz und Monat)"],
+    b: ["Sie Angebote und Kostenvoranschläge aus Vorlagen erstellen und Zahlungen direkt im Dokument einziehen", "Sie eine Integration mit HubSpot, Salesforce oder Pipedrive wollen, ab 19 $ pro Platz und Monat bei jährlicher Abrechnung"],
+  },
+  "mera-work-vs-hubstaff": {
+    a: ["Sie einen der niedrigsten Preise pro Nutzer wollen: 3 $ pro Nutzer und Monat bei jährlicher Abrechnung", "Sie Private-Cloud- oder On-Premise-Hosting brauchen (Enterprise)"],
+    b: ["Sie Auftragnehmer für erfasste Stunden über PayPal, Payoneer, Wise oder Bitwage bezahlen", "Sie über 30 native Integrationen, eine API und Zapier wollen"],
+  },
+  "mera-work-vs-time-doctor": {
+    a: ["Sie den niedrigeren Preis wollen: 3 $ pro Nutzer und Monat bei jährlicher Abrechnung, gegenüber 12 $ bei Time Doctor", "Sie Private-Cloud- oder On-Premise-Hosting brauchen (Enterprise)"],
+    b: ["Sie alle Funktionen in einem Tarif mit über 60 Integrationen wollen", "Sie Mouse-Jiggler und Auto-Clicker erkennen oder Screenshots verpixeln müssen"],
+  },
+  "babylovegrowth-vs-seospace": {
+    a: ["Sie auf WordPress, Shopify, Webflow oder einem anderen CMS veröffentlichen", "Sie KI-geschriebene Artikel für sich veröffentlichen lassen wollen: Grow kostet 59 $ pro Monat für 30 Artikel"],
+    b: ["Ihre Website auf Squarespace läuft", "Sie klein starten wollen: Launch kostet 19 $ pro Website und Monat, mit 14 Tagen Test"],
+  },
   "copper-vs-hubspot": {
     a: [
       "Ihr Team den ganzen Tag in Gmail und Google Kalender arbeitet: Die Chrome-Erweiterung von Copper bringt das CRM direkt dorthin",
