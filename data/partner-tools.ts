@@ -2519,8 +2519,8 @@ export const partnerTools: Tool[] = [
 },
 {
  "pricingNote": "See current plans and pricing on the official website.",
- "affiliateUrl": "",
- "status": "pending",
+ "affiliateUrl": "https://textexpander.com/?red=werris&utm_source=werris&utm_medium=revshare&utm_affiliate_network=reditus",
+ "status": "approved",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "textexpander",
