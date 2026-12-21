@@ -79,7 +79,7 @@ Yeni eklenen araçların Almanca metni eksik olabilir. Bu yayını engellemez: A
 - [ ] Ana sayfaya "Neden varız" bloğu (metin Oğuz'un onayıyla)
 - [ ] 5 kişiyle senaryo testi: "Seni anladı mı? Güvendin mi? Tıklar mıydın?"
 
-## Ödül platformları, rozetler ve backlink (affiliate linkler oturunca başla)
+## Ödül platformları, rozetler ve backlink (BAŞLADI 21 Aralık 2026 — güncel plan ve takip: docs/backlinks.md)
 
 Örnek: Post Affiliate Pro'nun ödül sayfası (postaffiliatepro.com/awards, incelendi 19 Aralık 2026). Ödüllerin çoğu yazılım listeleme sitelerinden geliyor ve oralardaki **gerçek kullanıcı yorumlarına** dayanıyor:
 
@@ -94,7 +94,7 @@ Yeni eklenen araçların Almanca metni eksik olabilir. Bu yayını engellemez: A
 Başlama koşulu: aktif affiliate link oranı oturmuş olmalı (hedef %90). Böylece platformlardan gelen ziyaretçi gelir getirir.
 
 ### Adımlar
-- [ ] **Uygunluğu kontrol et.** Bu siteler yazılım ürünlerini listeliyor. Biz "ücretsiz araç bulucu / karşılaştırma aracı" olarak başvuracağız (Finder, Stack, hesaplayıcılar). Her platformun kategori ve kabul koşulunu başvurmadan önce oku; kabul etmeyen platformu atla.
+- [x] **Uygunluğu kontrol et.** (21 Aralık: SaaSworthy ve Tekpon atlandı, ayrıntı docs/backlinks.md) Bu siteler yazılım ürünlerini listeliyor. Biz "ücretsiz araç bulucu / karşılaştırma aracı" olarak başvuracağız (Finder, Stack, hesaplayıcılar). Her platformun kategori ve kabul koşulunu başvurmadan önce oku; kabul etmeyen platformu atla.
 - [ ] **Ücretsiz profil aç veya talep et** (her biri profil sayfasından backlink verir). Sıra: SourceForge (Slashdot'a da düşer) → Crozdesk → SaaSworthy → Tekpon → Capterra (tek başvuru GetApp ve Software Advice'ı da kapsar) → G2.
 - [ ] Her profilde aynı bilgiler: ad, logo, kısa açıklama (docs/voice.md tonu), kategori, ekran görüntüleri, "ücretsiz" fiyat bilgisi ve site linki.
 - [ ] **Gerçek kullanıcı yorumu topla.** Finder'ı kullanan kişilerden ve partner firmalardan iste. Sahte yorum, karşılığında ödeme veya ödül ile yorum yok: hem platform kurallarına aykırı, hem de sitenin güvenilirliğine zarar verir.
