@@ -61,6 +61,7 @@ export const guidesDe: GuideDe[] = [
       { q: "Was ist der günstigste Weg, Auftragnehmer im Ausland zu bezahlen?", a: "Die Auftragnehmer-Verwaltung von Papaya Global startet bei 5 $ pro Monat und Auftragnehmer, Remote und Oyster bei 29 $. Gusto hat für internationale Zahlungen keine monatliche Gebühr pro Auftragnehmer, ist aber nur für US-Unternehmen (geprüft im Dezember 2026)." },
       { q: "Deel oder Remote für Auftragnehmer?", a: "Remote startet bei 29 $ pro Monat und Auftragnehmer und berechnet nur aktive Auftragnehmer; Deel startet bei 49 $ und ist monatlich kündbar. Beide bieten auch Employer of Record, falls ein Auftragnehmer zum Angestellten wird." },
       { q: "Kann ich Auftragnehmer auch über ein Geschäftskonto bezahlen?", a: "Ja. Ein Mehrwährungskonto wie Wise Business kann Auftragnehmer direkt mit niedrigen Wechselkursgebühren bezahlen, aber Verträge, Rechnungen und Compliance übernehmen Sie dann selbst." },
+      { q: "Was ist eine Plattform für globale Auftragnehmer-Zahlungen?", a: "Ein Dienst, der Verträge, Rechnungen und Auszahlungen für Auftragnehmer in vielen Ländern in ihrer eigenen Währung über ein Dashboard abwickelt. Deel, Remote, Oyster und Papaya Global arbeiten so und bieten auch Employer of Record; Upwork bezahlt Freelancer, die Sie über den Marktplatz beauftragen." },
     ],
   },
   {

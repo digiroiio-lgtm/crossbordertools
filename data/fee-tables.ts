@@ -133,6 +133,76 @@ export const feeTables: Record<string, FeeTable> = {
       { q: "What are Mercury's bank fees?", a: "Mercury's standard account has no monthly fee. ACH, domestic wires and USD international wires are free; sending money in another currency costs a 1% exchange fee, and non-USD card payments cost 3% (mercury.com, December 2026)." },
     ],
   },
+  similarweb: {
+    kind: "plans",
+    region: "US",
+    // Prices load in the page's Entrepreneurs tab; the entry plan was read there on 2026-12-16 (see the tool profile).
+    checkedAt: "2026-12-16",
+    source: "https://www.similarweb.com/corp/pricing/",
+    rows: [
+      { item: "Free data on similarweb.com", fee: "$0: a high-level traffic overview of any site, without deeper drill-downs" },
+      { item: "Competitive Intelligence (self-service)", fee: "$125 a month billed annually, or $199 billed monthly: 1 user" },
+      { item: "Higher self-service plans", fee: "Add SEO, AI search (AEO) and ads intelligence; prices shown at checkout" },
+      { item: "Businesses & Enterprises", fee: "Custom package by quote, with options such as up to 37 months of data, API and SSO" },
+      { item: "Free trial", fee: "Available on self-service plans" },
+    ],
+    faqs: [
+      { q: "How much does Similarweb cost?", a: "Similarweb's self-service Competitive Intelligence plan costs $125 a month billed annually, or $199 billed monthly, for 1 user. Business and enterprise packages are priced by quote (similarweb.com, December 2026)." },
+      { q: "Is Similarweb free?", a: "Partly. Similarweb.com shows a free high-level traffic overview of any site, and self-service plans come with a free trial. The full platform, with deeper data by country, device and time period, needs a paid plan." },
+    ],
+  },
+  granola: {
+    kind: "plans",
+    region: "US",
+    checkedAt: "2026-12-21",
+    source: "https://www.granola.ai/pricing",
+    rows: [
+      { item: "Basic", fee: "$0: AI meeting notes, AI chat, shared folders and Slack; 30 days of meeting history" },
+      { item: "Business", fee: "$14 per user a month (billed monthly): unlimited history, CRM and Notion integrations, API" },
+      { item: "Enterprise", fee: "From $35 per user a month: SSO, admin controls, HIPAA-compliant workspaces" },
+      { item: "Startups and students", fee: "12 months of Business free" },
+      { item: "Nonprofits", fee: "50% off Business" },
+    ],
+    faqs: [
+      { q: "Is Granola free?", a: "Yes. Granola's Basic plan is free and includes AI meeting notes, AI chat across meetings and shared folders, with 30 days of meeting history. The mobile apps are free too (granola.ai, December 2026)." },
+      { q: "How much does Granola cost?", a: "Business costs $14 per user a month, billed monthly, and adds unlimited history, integrations and API access. Enterprise starts from $35 per user a month. Accepted startups and students get 12 months of Business free." },
+    ],
+  },
+  lovable: {
+    kind: "plans",
+    region: "US",
+    checkedAt: "2026-12-21",
+    source: "https://lovable.dev/pricing",
+    rows: [
+      { item: "Free", fee: "$0: 5 build credits a day (up to 30 a month), unlimited collaborators, no card needed" },
+      { item: "Pro", fee: "$25 a month: 100 monthly credits, custom domains, credit rollovers, unlimited users" },
+      { item: "Business", fee: "$50 a month: 100 Business credits, team workspace, role-based access, security center" },
+      { item: "Enterprise", fee: "Platform fee with volume-based pricing" },
+      { item: "Yearly billing", fee: "2 months free" },
+    ],
+    faqs: [
+      { q: "How much does Lovable cost?", a: "Lovable is free to start with 5 build credits a day. Pro costs $25 a month for 100 monthly credits and Business $50 a month; yearly billing gives 2 months free. Plans are priced by credits, not seats (lovable.dev, December 2026)." },
+      { q: "Does Lovable charge per user?", a: "No. Every plan allows unlimited members in a workspace, who share the workspace's credits. Owners can set monthly credit limits per member." },
+    ],
+  },
+  quickbooks: {
+    kind: "plans",
+    region: "US",
+    checkedAt: "2026-12-21",
+    source: "https://quickbooks.intuit.com/pricing/",
+    rows: [
+      { item: "Free", fee: "$0: 1 user, 2 invoices a month, 1 bank connection, no accountant access" },
+      { item: "Simple Start", fee: "$38 a month: 1 user, access for 2 accountants" },
+      { item: "Essentials", fee: "$85 a month: 3 users" },
+      { item: "Plus", fee: "$140 a month: 5 users, budgets, project profitability, inventory" },
+      { item: "Advanced", fee: "$340 a month: 25 users, access for 3 accountants" },
+      { item: "Bill pay over monthly allotments", fee: "$0.50 per standard ACH transaction" },
+    ],
+    faqs: [
+      { q: "How much does QuickBooks cost?", a: "QuickBooks Online in the US has a free plan for 1 user, then Simple Start at $38 a month, Essentials at $85, Plus at $140 and Advanced at $340. Intuit often runs introductory discounts for the first months (quickbooks.intuit.com, December 2026)." },
+      { q: "Is QuickBooks free?", a: "There is a limited free plan in the US: 1 user, 2 invoices a month and 1 connected bank account, without accountant access, mobile app or third-party integrations." },
+    ],
+  },
 };
 
 export const feeTableFor = (slug: string): FeeTable | undefined => feeTables[slug];
