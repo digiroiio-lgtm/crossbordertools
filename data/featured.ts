@@ -3,7 +3,8 @@
  * Never changes scores or order. A slot only renders when the tool is in that category
  * and has an approved affiliate link. Clicks are tracked as src=featured-cat-<category>.
  * Trial started 2026-12-19; Insightful and Woodpecker moved with their tools to the new
- * employee-monitoring and cold-email categories the same day. Review click data after 4–6 weeks.
+ * employee-monitoring and cold-email categories the same day. RankBolt (SEO & Social) and
+ * Orateur (AI tools) added 2026-12-21. Review click data after 4–6 weeks.
  */
 export const featuredByCategory: Record<string, string> = {
   "website-no-code": "guideflow",
@@ -13,4 +14,6 @@ export const featuredByCategory: Record<string, string> = {
   "cold-email-deliverability": "woodpecker",
   productivity: "signeasy",
   "creator-digital-products": "audiorista",
+  "seo-social": "rankbolt",
+  "ai-tools": "orateur",
 };
