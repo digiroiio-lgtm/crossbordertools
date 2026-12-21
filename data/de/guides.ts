@@ -547,6 +547,24 @@ export const guidesDe: GuideDe[] = [
       { q: "Was ist das günstigste KI-Präsentationstool?", a: "Gixo startet bei 4 $ pro Platz und Monat (Keystone) und 5 $ pro Monat für seine anderen Produkte, Folio ab 9 $ pro Monat. Die bezahlten Tarife von Gamma starten bei 9 $ pro Monat bei jährlicher Abrechnung, Miro Starter bei 8 $ pro Mitglied und Monat bei jährlicher Abrechnung." },
     ],
   },
+  {
+    slug: "us-telefonnummer-aus-dem-ausland",
+    en: "us-phone-number-from-abroad",
+    title: "US-Telefonnummer aus dem Ausland",
+    h1: "So bekommen Sie eine US-Geschäftsnummer aus dem Ausland",
+    description: "Eine US-Nummer für Ihr Unternehmen außerhalb der USA: Aircall, Quo und RingCentral im Vergleich. Preise, Nummernländer und wer sich anmelden kann.",
+    intro: "Mit einer US-Telefonnummer rufen amerikanische Kunden Sie zum Ortstarif an, auch wenn Ihr Unternehmen in der Türkei, in UK oder in Europa sitzt. Cloud-Telefon-Apps bringen die Nummer auf Laptop und Handy. Quo ist am einfachsten: US- oder kanadische Nummern ab 15 $ pro Nutzer und Monat bei jährlicher Abrechnung, und die Anmeldung ist aus fast jedem Land möglich. Aircall bietet Nummern in rund 40 Ländern und über 250 Integrationen, ab 30 $ pro Lizenz und Monat bei mindestens 3 Lizenzen. RingCentral startet bei 20 $ pro Nutzer und Monat bei jährlicher Zahlung, braucht aber ein unterstütztes Heimatland; die Türkei und die VAE gehören nicht dazu.",
+    howToChoose: [
+      { title: "Wo ist Ihr Unternehmen registriert?", text: "Quo und Aircall nehmen Unternehmen aus fast jedem Land. RingCentral braucht eine Rechnungsadresse in einem unterstützten Heimatland; die Türkei und die VAE stehen nicht auf der Liste." },
+      { title: "Nur US-Nummern oder auch andere Länder?", text: "Quo bietet nur US- und kanadische Nummern. Aircall hat lokale, nationale oder gebührenfreie Nummern in rund 40 Ländern, darunter UK und die meisten EU-Länder, aber keine türkischen oder VAE-Nummern." },
+      { title: "Wie groß ist Ihr Team?", text: "Quo rechnet pro Nutzer ohne Mindestanzahl ab und passt zu Gründern und kleinen Teams. Aircall braucht mindestens 3 Lizenzen und passt daher besser zu Vertriebs- und Supportteams." },
+    ],
+    faqs: [
+      { q: "Kann ich eine US-Telefonnummer bekommen, wenn ich außerhalb der USA lebe?", a: "Ja. Quo lässt Unternehmen aus anderen Ländern seine US- und kanadischen Nummern nutzen, ab 15 $ pro Nutzer und Monat bei jährlicher Abrechnung (19 $ monatlich). Jeder Workspace durchläuft eine Prüfung mit Lichtbildausweis (quo.com, Dezember 2026)." },
+      { q: "Welche App für US-Nummern funktioniert für ein Unternehmen in der Türkei?", a: "Quo und Aircall nehmen Unternehmen aus fast jedem Land, auch aus der Türkei. RingCentral nicht: Ein Konto braucht ein unterstütztes Heimatland mit Rechnungsadresse dort." },
+      { q: "Was kostet eine US-Geschäftsnummer?", a: "Quo enthält eine Nummer pro Nutzer ab 15 $ pro Monat bei jährlicher Abrechnung, weitere Nummern kosten 5 $ pro Monat. Aircall kostet 30 $ pro Lizenz und Monat bei mindestens 3 Lizenzen, weitere Nummern 6 $. RingCentral startet bei 20 $ pro Nutzer und Monat bei jährlicher Zahlung." },
+    ],
+  },
 ];
 
 export const getGuideDe = (slug: string) => guidesDe.find((g) => g.slug === slug);

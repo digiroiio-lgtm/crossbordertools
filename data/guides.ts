@@ -741,6 +741,31 @@ export const guides: Guide[] = [
     keyword: "ai presentation maker",
     reviewedAt: "2026-12-19",
   },
+  {
+    slug: "us-phone-number-from-abroad",
+    title: "Best US Business Phone Numbers From Abroad",
+    h1: "How to get a US business phone number from abroad",
+    description: "Get a US number for your business from outside the US: Aircall, Quo and RingCentral compared. Prices, number countries and who can sign up.",
+    need: "crm",
+    useCases: ["virtual-numbers"],
+    queryPattern: /(us|usa|american|uk|british|foreign|local|virtual|second) (business )?(phone )?numbers?|numbers? (from|abroad)|phone number from abroad|abd (telefon )?numara|sanal numara|us-(telefon)?nummer|virtuelle (telefon)?nummer/i,
+    tools: ["aircall", "quo", "ringcentral"],
+    intro: "A US phone number lets American customers call you locally, even if your company is in Türkiye, the UK or Europe. Cloud phone apps put the number on your laptop and mobile. Quo is the simplest: US or Canadian numbers from $15 per user a month billed annually, and you can sign up from almost anywhere. Aircall adds numbers in about 40 countries and 250+ integrations, from $30 per license a month with a minimum of 3 licenses. RingCentral starts at $20 per user a month paid annually, but your account needs a home country it supports, and Türkiye and the UAE aren't on its list.",
+    query: "Get a US phone number for my business from abroad",
+    howToChoose: [
+      { title: "Where is your company registered?", text: "Quo and Aircall take businesses from almost every country. RingCentral needs a billing address in a supported home country; Türkiye and the UAE aren't on the list." },
+      { title: "Only US numbers, or other countries too?", text: "Quo offers US and Canadian numbers only. Aircall has local, national or toll-free numbers in about 40 countries, including the UK and most EU countries, but no Turkish or UAE numbers." },
+      { title: "How big is your team?", text: "Quo is priced per user with no minimum, so it suits founders and small teams. Aircall needs at least 3 licenses, which makes it a better fit for sales and support teams." },
+    ],
+    faqs: [
+      { q: "Can I get a US phone number if I live outside the US?", a: "Yes. Quo lets businesses based in other countries use its US and Canadian numbers, from $15 per user a month billed annually ($19 monthly). Every workspace passes a photo-ID check (quo.com, December 2026)." },
+      { q: "Which US phone number app works for a company in Türkiye?", a: "Quo and Aircall accept businesses from almost every country, Türkiye included. RingCentral doesn't: an account needs a home country it supports, with a billing address there." },
+      { q: "How much does a US business phone number cost?", a: "Quo includes one number per user from $15 a month billed annually, with extra numbers at $5 a month. Aircall costs $30 per license a month for at least 3 licenses, with extra numbers at $6. RingCentral starts at $20 per user a month paid annually." },
+    ],
+    categories: ["business-phone", "crm-sales"],
+    keyword: "us phone number from abroad",
+    reviewedAt: "2026-12-21",
+  },
 ];
 
 export const getGuide = (slug: string) => guides.find((g) => g.slug === slug);
