@@ -33,7 +33,7 @@ export default function UeberUns() {
       <p>Der Score hat maximal 100 Punkte: Kernbedarf 30, Budget 15, Land und Markt 15, erforderliche Funktionen 10, Unternehmensgröße 10 sowie je 5 für Integrationen, Bedienbarkeit, Skalierbarkeit und Support. Ein nicht verifizierter Preis erhält nie die volle Budgetpunktzahl, und ein Tool, das keine Unternehmen aus Ihrem Land akzeptiert, wird gedeckelt und markiert. Provisionen fließen nicht in den Score ein. Siehe unseren <Link className="text-brand-500 underline" href="/de/affiliate-hinweis">Affiliate-Hinweis</Link>.</p>
 
       <H2>Kontakt</H2>
-      <p>Korrekturen, Partnerschaftsanfragen oder Fragen: <Mail />. Mehr auf der <Link className="text-brand-500 underline" href="/de/kontakt">Kontaktseite</Link>.</p>
+      <p>Korrekturen, Partnerschaftsanfragen oder Fragen: <Mail />. Mehr auf der <Link className="text-brand-500 underline" href="/de/kontakt">Kontaktseite</Link>. Folgen Sie uns auf <a className="text-brand-500 underline" href={site.social.linkedin} target="_blank" rel="noopener me">LinkedIn</a>.</p>
     </LegalPage>
     </>
   );

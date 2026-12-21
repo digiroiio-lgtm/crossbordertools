@@ -26,7 +26,7 @@ export default function Partners() {
       <p>
         {site.name} is an independent comparison and matching site for business software. We cover {tools.length} tools in {categories.length} categories,
         for founders and small teams who launch, sell, get paid and hire at home and across borders (UK, EU, US, Türkiye and the UAE).
-        Company page: <a className="text-brand-500 underline" href="https://www.linkedin.com/company/yourgrowthtools/" rel="noopener" target="_blank">linkedin.com/company/yourgrowthtools</a>.
+        Company page: <a className="text-brand-500 underline" href={site.social.linkedin} rel="noopener me" target="_blank">linkedin.com/company/yourgrowthtools</a>.
       </p>
 
       <H2>How we promote partner products</H2>

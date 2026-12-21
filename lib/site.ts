@@ -11,6 +11,8 @@ export const site = {
     law: "England and Wales",
     updated: "2026-12-19",
   },
+  /** Official profiles, used in Organization sameAs and the footer. */
+  social: { linkedin: "https://www.linkedin.com/company/yourgrowthtools/" },
   tagline: "Everything you need to grow your business.",
   description:
     "Discover, compare and connect the tools you need to launch, operate and scale your business — at home and across borders.",

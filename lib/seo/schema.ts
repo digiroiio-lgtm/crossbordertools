@@ -42,6 +42,7 @@ export function pageSchema({ locale, path, title, description, crumbs, pageType 
   const org: Node = {
     "@type": "Organization", "@id": ORG_ID, name: site.name, legalName: site.legal.entity, url: site.url,
     logo: { "@type": "ImageObject", url: `${site.url}/icon-512.png`, width: 512, height: 512 }, email: site.legal.email,
+    sameAs: [site.social.linkedin],
     ...(home && locale === "en" ? { slogan: site.tagline } : {}),
   };
   const website: Node = {

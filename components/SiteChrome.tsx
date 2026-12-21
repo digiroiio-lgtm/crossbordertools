@@ -69,6 +69,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
           <p>© {new Date().getFullYear()} {site.name}{site.legal.entity ? ` · ${t.operated} ${site.legal.entity}` : ""}</p>
           <div className="flex flex-wrap gap-x-5 gap-y-2">
             {t.legal.map(([href, label]) => <Link key={href} href={href} className="transition hover:text-white">{label}</Link>)}
+            <a href={site.social.linkedin} target="_blank" rel="noopener me" className="transition hover:text-white">LinkedIn</a>
             <ConsentSettingsButton locale={t.other[0] === "/de" ? "en" : "de"} className="transition hover:text-white" />
             <Link href={t.other[0]} hrefLang={t.other[0] === "/de" ? "de" : "en"} className="font-semibold text-slate-200 transition hover:text-white">🌐 {t.other[1]}</Link>
           </div>

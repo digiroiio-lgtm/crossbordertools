@@ -25,7 +25,7 @@ Ekran görüntüleri: `docs/press/` (1280×800, 6 adet). Kare logo: `public/icon
 | Site | Link | Durum |
 |---|---|---|
 | Crunchbase | nofollow | ☐ |
-| LinkedIn şirket sayfası | nofollow | ☐ |
+| LinkedIn şirket sayfası (linkedin.com/company/yourgrowthtools) | nofollow | ✅ 21 Ara, siteye bağlandı (sameAs, footer, /about) |
 | Indie Hackers ürün sayfası | nofollow | ☐ |
 | Product Hunt hesabı (lansman 4–6. haftada) | nofollow | ☐ |
 
