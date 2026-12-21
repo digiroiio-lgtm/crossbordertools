@@ -128,6 +128,14 @@ export default async function ToolDePage({ params }: Props) {
               </Link>
             )}
           </div>
+          {comps.length > 1 && (
+          <section className="mt-10">
+            <h2 className="text-xl font-bold">{tool.name} im Vergleich</h2>
+            <div className="mt-4 flex flex-wrap gap-3">
+              {comps.map((x) => <Link key={x.slug} href={`/de/vergleich/${x.slug}`} className="chip border-slate-200 hover:border-brand-500">{tool.name} vs {getTool(x.a === tool.slug ? x.b : x.a)!.name} →</Link>)}
+            </div>
+          </section>
+        )}
         </article>
         <aside className="h-fit rounded-2xl border border-slate-200 p-6 lg:sticky lg:top-24">
           <p className="text-sm text-slate-500">Kategorie</p>

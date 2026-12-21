@@ -19,6 +19,8 @@ import { profileOf } from "@/lib/match/score";
 import { bestForDe, priceDe, taglineDe } from "@/lib/compare-de";
 import { monatLabel } from "@/lib/de";
 import { site } from "@/lib/site";
+import { calculatorsFor } from "@/lib/calculators";
+import { calculatorDeByEn } from "@/lib/calculators-de";
 
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
@@ -90,6 +92,12 @@ export default async function KategoriePage({ params }: Props) {
         <section className="mt-12">
           <h2 className="text-2xl font-bold">Ratgeber</h2>
           <div className="mt-4 flex flex-wrap gap-3">{gs.map((g) => <Link key={g.slug} href={`/de/beste/${g.slug}`} className="chip border-slate-200 hover:border-brand-500">{g.h1} →</Link>)}</div>
+        </section>
+      )}
+      {calculatorsFor([c.en]).some((x) => calculatorDeByEn(x.slug)) && (
+        <section className="mt-12">
+          <h2 className="text-2xl font-bold">Kostenloser Kostenrechner</h2>
+          <div className="mt-4 flex flex-wrap gap-3">{calculatorsFor([c.en]).map((x) => calculatorDeByEn(x.slug)).filter((x) => !!x).map((x) => <Link key={x!.slug} href={`/de/rechner/${x!.slug}`} className="chip border-slate-200 hover:border-brand-500">{x!.title} →</Link>)}</div>
         </section>
       )}
 

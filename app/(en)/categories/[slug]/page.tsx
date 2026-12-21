@@ -18,6 +18,7 @@ import { comparisons } from "@/data/comparisons";
 import { getTool } from "@/data/tools";
 import { guides } from "@/data/guides";
 import { categoryDeByEn } from "@/data/de/categories";
+import { calculatorsFor } from "@/lib/calculators";
 import { featuredByCategory } from "@/data/featured";
 import { FeaturedPartner } from "@/components/FeaturedPartner";
 
@@ -123,6 +124,15 @@ export default async function CategoryPage({ params }: Props) {
           </section>
         );
       })()}
+
+      {calculatorsFor([category.slug]).length > 0 && (
+        <section className="mt-12">
+          <h2 className="text-2xl font-bold">Free cost calculator</h2>
+          <div className="mt-4 flex flex-wrap gap-3">
+            {calculatorsFor([category.slug]).map((c) => <Link key={c.slug} href={`/calculators/${c.slug}`} className="chip border-slate-200 hover:border-brand-500">{c.title} →</Link>)}
+          </div>
+        </section>
+      )}
 
       <section className="mt-12 max-w-3xl">
         <h2 className="text-2xl font-bold">How we compare these tools</h2>

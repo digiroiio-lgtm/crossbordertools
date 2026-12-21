@@ -15,6 +15,8 @@ import { site } from "@/lib/site";
 import { StepShowcase } from "@/components/StepShowcase";
 import { guideShowcase } from "@/lib/guide-showcase";
 import { hasDe } from "@/lib/tool-de";
+import { calculatorsFor } from "@/lib/calculators";
+import { calculatorDeByEn } from "@/lib/calculators-de";
 
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
@@ -98,6 +100,15 @@ export default async function GuideDePage({ params }: Props) {
       </div>
 
       <FaqSection title="Häufige Fragen" faqs={d.faqs} />
+      {(() => {
+        const calcs = calculatorsFor(en.categories).map((x) => calculatorDeByEn(x.slug)).filter((x) => !!x);
+        return calcs.length > 0 && (
+          <section className="mt-12">
+            <h2 className="text-2xl font-bold">Kostenloser Kostenrechner</h2>
+            <div className="mt-4 flex flex-wrap gap-3">{calcs.map((x) => <Link key={x!.slug} href={`/de/rechner/${x!.slug}`} className="chip border-slate-200 hover:border-brand-500">{x!.title} →</Link>)}</div>
+          </section>
+        );
+      })()}
       <p className="mt-10 text-xs text-slate-500">Einige Links sind Affiliate-Links: Wir erhalten eventuell eine Provision, ohne Mehrkosten für Sie. <Link href="/de/affiliate-hinweis" className="underline">Hinweis</Link> · <Link href={`/best/${en.slug}`} hrefLang="en" className="underline">English version</Link></p>
     </div>
   );

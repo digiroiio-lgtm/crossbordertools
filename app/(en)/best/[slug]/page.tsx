@@ -8,7 +8,9 @@ import { notFound } from "next/navigation";
 import { guides, getGuide } from "@/data/guides";
 import { deGuideForEn } from "@/data/de/guides";
 import { awardsFor, listYear, monthLabel, rankGuide, yearTitle } from "@/lib/guides";
-import { getTool } from "@/data/tools";
+import { getTool, toolsInCategory } from "@/data/tools";
+import { MIN_TOOLS_TO_INDEX } from "@/data/seo";
+import { calculatorsFor } from "@/lib/calculators";
 import { getCategory } from "@/data/categories";
 import { comparisons } from "@/data/comparisons";
 import { AffiliateButton } from "@/components/AffiliateButton";
@@ -47,7 +49,8 @@ export default async function GuidePage({ params }: Props) {
   const awards = awardsFor(ranked);
   const slugs = new Set(g.tools);
   const related = comparisons.filter((c) => slugs.has(c.a) && slugs.has(c.b));
-  const cats = g.categories.map(getCategory).filter((c): c is NonNullable<typeof c> => Boolean(c));
+  const cats = g.categories.map(getCategory).filter((c): c is NonNullable<typeof c> => Boolean(c) && toolsInCategory(c!.slug).length >= MIN_TOOLS_TO_INDEX);
+  const calcs = calculatorsFor(g.categories);
 
   return (
     <div className="container-page py-12">
@@ -170,11 +173,12 @@ export default async function GuidePage({ params }: Props) {
       <FaqSection title="Frequently asked questions" faqs={g.faqs} />
       <NextStep tools={g.tools} query={g.query} current={`/best/${g.slug}`} />
 
-      {cats.length > 0 && (
+      {cats.length + calcs.length > 0 && (
         <section className="mt-12">
           <h2 className="text-2xl font-bold">Explore more tools</h2>
           <div className="mt-4 flex flex-wrap gap-3">
             {cats.map((c) => <Link key={c.slug} href={`/categories/${c.slug}`} className="chip border-slate-200 hover:border-brand-500">{c.name} →</Link>)}
+            {calcs.map((c) => <Link key={c.slug} href={`/calculators/${c.slug}`} className="chip border-slate-200 hover:border-brand-500">{c.title} →</Link>)}
           </div>
         </section>
       )}

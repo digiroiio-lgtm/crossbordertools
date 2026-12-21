@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { seo } from "@/lib/seo/meta";
-import { JsonLd } from "@/components/seo/JsonLd";
+import { FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd";
+import { getCategory } from "@/data/categories";
+import { guides } from "@/data/guides";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { calculators, getCalculator } from "@/lib/calculators";
@@ -27,7 +29,7 @@ export default async function CalculatorPage({ params }: Props) {
   const partners = def.partners.map(getTool).filter((t) => !!t);
   return (
     <>
-    <JsonLd locale="en" crumbs={[{ name: "Calculators", path: "/calculators" }, { name: def.title, path: `/calculators/${def.slug}` }]} />
+    <JsonLd locale="en" data={[faqLd(def.faqs)]} crumbs={[{ name: "Calculators", path: "/calculators" }, { name: def.title, path: `/calculators/${def.slug}` }]} />
     <div className="container-page py-12">
       <nav className="text-sm text-slate-500"><Link href="/calculators" className="hover:text-ink">Calculators</Link> / {def.title}</nav>
       <h1 className="mt-4 text-3xl font-extrabold">{def.title}</h1>
@@ -39,6 +41,29 @@ export default async function CalculatorPage({ params }: Props) {
           {partners.map((t) => <ToolCard key={t.slug} tool={t} />)}
         </div>
       </section>
+      <section className="mt-16 max-w-3xl">
+        <h2 className="text-xl font-bold">How this estimate works</h2>
+        <p className="mt-3 text-slate-700">The calculator adds up these inputs. Every default is an editable estimate, so change them to match your case:</p>
+        <ul className="mt-3 list-disc space-y-1 pl-6 text-slate-700">
+          {def.fields.map((f) => <li key={f.key}>{f.label}{f.suffix ? ` (${f.suffix})` : ""}</li>)}
+        </ul>
+        <p className="mt-3 text-sm text-slate-500">{def.note}</p>
+      </section>
+      <FaqSection title="Frequently asked questions" faqs={def.faqs} />
+      {(() => {
+        const cat = getCategory(def.category);
+        const gs = guides.filter((g) => g.categories.includes(def.category));
+        return (
+          <section className="mt-12">
+            <h2 className="text-xl font-bold">Compare providers</h2>
+            <div className="mt-4 flex flex-wrap gap-3">
+              {cat && <Link href={`/categories/${cat.slug}`} className="chip border-brand-200 font-semibold hover:border-brand-500">{cat.name} →</Link>}
+              {gs.map((g) => <Link key={g.slug} href={`/best/${g.slug}`} className="chip border-slate-200 hover:border-brand-500">{g.h1} →</Link>)}
+              <Link href="/calculators" className="chip border-slate-200 hover:border-brand-500">All calculators →</Link>
+            </div>
+          </section>
+        );
+      })()}
     </div>
     </>
   );

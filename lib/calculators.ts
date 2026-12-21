@@ -16,6 +16,9 @@ export interface CalculatorDef {
   compute: (v: Record<string, number>) => { lines: Line[]; total: Line };
   partners: string[]; // tool slugs
   note: string;
+  /** Category page that links here (and guides in that category). */
+  category: string;
+  faqs: { q: string; a: string }[];
 }
 
 export const calculators: CalculatorDef[] = [
@@ -38,6 +41,12 @@ export const calculators: CalculatorDef[] = [
     },
     partners: ["deel", "oyster", "papaya-global", "remotepeople"],
     note: "Employer on-costs vary widely by country (roughly 10–45%). EOR fees vary by provider and plan.",
+    category: "global-hiring",
+    faqs: [
+      { q: "What makes up the cost of an Employer of Record?", a: "Three parts: the employee's gross salary, the employer taxes and benefits their country requires (roughly 10–45% of salary, depending on the country) and the EOR provider's monthly fee per employee. This calculator adds them up for one year." },
+      { q: "When do I need an EOR instead of paying a contractor?", a: "When someone works only for you, on your schedule, their country may treat them as an employee. An Employer of Record employs them legally on your behalf and runs local payroll, taxes and benefits, so you don't need your own company there." },
+      { q: "Is this calculator a quote?", a: "No. The defaults are rough, editable estimates. Change them to match the country and salary, then ask the providers below for a quote." },
+    ],
   },
   {
     slug: "uk-ltd-cost",
@@ -65,6 +74,12 @@ export const calculators: CalculatorDef[] = [
     },
     partners: ["xero", "airwallex", "wise-business", "dext"],
     note: "Government fees change; check gov.uk/Companies House for current fees. Excludes VAT registration and banking fees.",
+    category: "company-formation",
+    faqs: [
+      { q: "What are the main first-year costs of a UK limited company?", a: "The Companies House incorporation fee, a registered office address (needed if you don't live in the UK), the yearly confirmation statement, and accounting and bookkeeping. This calculator adds them up; check gov.uk for current government fees." },
+      { q: "Can I set up a UK limited company if I live abroad?", a: "Yes. Formation agents offer packages for non-residents that include a UK registered office address. Compare them on our company formation page." },
+      { q: "Is this calculator a quote?", a: "No. The defaults are rough, editable estimates. VAT registration and banking fees are not included." },
+    ],
   },
   {
     slug: "3pl-cost",
@@ -93,7 +108,16 @@ export const calculators: CalculatorDef[] = [
     },
     partners: ["londradepo", "shipbob", "sendcloud"],
     note: "Rates are illustrative. Ask providers for a quote based on your SKUs, sizes and destinations.",
+    category: "logistics-fulfilment",
+    faqs: [
+      { q: "How do 3PL warehouses usually charge?", a: "Most bills have four parts: storage (per pallet or bin), a pick-and-pack fee per order, packaging, and postage. This calculator estimates each one and your cost per order." },
+      { q: "What is a 3PL?", a: "A third-party logistics provider stores your stock in its warehouse, packs your orders and ships them to customers, so you don't run your own warehouse." },
+      { q: "Is this calculator a quote?", a: "No. The rates are illustrative. Ask providers for a quote based on your products, sizes and destinations." },
+    ],
   },
 ];
 
 export const getCalculator = (slug: string) => calculators.find((c) => c.slug === slug);
+
+/** Calculators to link from a category or guide. */
+export const calculatorsFor = (categorySlugs: string[]) => calculators.filter((c) => categorySlugs.includes(c.category));
