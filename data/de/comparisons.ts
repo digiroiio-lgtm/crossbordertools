@@ -339,6 +339,18 @@ export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }>
       "Sie Debit- und Kreditkarten mit Ausgabenkontrollen benötigen",
     ],
   },
+  "aircall-vs-quo": {
+    a: ["Sie lokale Nummern außerhalb Nordamerikas brauchen: Aircall hat Nummern in rund 40 Ländern, darunter UK und die meisten EU-Länder", "Ihr Vertriebs- oder Supportteam mindestens 3 Personen hat und mit einem CRM arbeitet: über 250 Integrationen, ab 30 $ pro Lizenz und Monat bei jährlicher Abrechnung"],
+    b: ["Sie nur US- oder kanadische Nummern brauchen und klein starten wollen, ab 15 $ pro Nutzer und Monat bei jährlicher Abrechnung", "Sie sich aus fast jedem Land anmelden und Ihre Nummer auf Handy und Desktop nutzen wollen"],
+  },
+  "quo-vs-ringcentral": {
+    a: ["Sie eine einfache Telefon-App mit geteilten Nummern und gemeinsamem Posteingang wollen, ab 15 $ pro Nutzer und Monat bei jährlicher Abrechnung"],
+    b: ["Sie Telefon, Videomeetings und Team-Chat auf einer Plattform wollen, ab 20 $ pro Nutzer und Monat bei jährlicher Zahlung", "Sie lokalen Service in mehreren Ländern brauchen: Global RingEX deckt 45 Länder ab"],
+  },
+  "aircall-vs-ringcentral": {
+    a: ["Ihr Vertriebs- oder Supportteam in HubSpot, Salesforce oder Pipedrive arbeitet und Anrufe dort automatisch protokolliert haben will"],
+    b: ["Sie Videomeetings und Team-Chat zusätzlich zur Telefonanlage wollen, ab 20 $ pro Nutzer und Monat bei jährlicher Zahlung", "Ihr Team in Microsoft Teams oder Google Workspace arbeitet"],
+  },
   "copper-vs-hubspot": {
     a: [
       "Ihr Team den ganzen Tag in Gmail und Google Kalender arbeitet: Die Chrome-Erweiterung von Copper bringt das CRM direkt dorthin",

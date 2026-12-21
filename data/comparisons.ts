@@ -221,6 +221,27 @@ export const comparisons: Comparison[] = [
       b: ["you hold and convert many currencies: FX costs 0.5% above interbank rates for major currencies", "you want multi-currency corporate cards with zero international fees, or your company is registered outside the US in a country Airwallex supports"],
     },
   },
+  {
+    slug: "aircall-vs-quo", a: "aircall", b: "quo",
+    reasons: {
+      a: ["you need local numbers outside North America: Aircall has numbers in about 40 countries, including the UK and most EU countries", "your sales or support team has at least 3 people and works in a CRM: 250+ integrations, from $30 per license a month billed annually"],
+      b: ["you only need US or Canadian numbers and want to start small, from $15 per user a month billed annually", "you want to sign up from almost anywhere and use your number on mobile and desktop"],
+    },
+  },
+  {
+    slug: "quo-vs-ringcentral", a: "quo", b: "ringcentral",
+    reasons: {
+      a: ["you want a simple phone app with shared numbers and a shared inbox, from $15 per user a month billed annually"],
+      b: ["you want phone, video meetings and team chat in one platform, from $20 per user a month paid annually", "you need local service in several countries: Global RingEX covers 45 countries"],
+    },
+  },
+  {
+    slug: "aircall-vs-ringcentral", a: "aircall", b: "ringcentral",
+    reasons: {
+      a: ["your sales or support team works in HubSpot, Salesforce or Pipedrive and wants calls logged there automatically"],
+      b: ["you want video meetings and team chat with your phone system, from $20 per user a month paid annually", "your team lives in Microsoft Teams or Google Workspace"],
+    },
+  },
   { slug: "volza-vs-apollo", a: "volza", b: "apollo" },
   { slug: "brevo-vs-activecampaign", a: "brevo", b: "activecampaign" },
   { slug: "shipbob-vs-londradepo", a: "shipbob", b: "londradepo" },
