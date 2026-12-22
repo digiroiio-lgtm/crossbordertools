@@ -60,6 +60,24 @@ export const feeTables: Record<string, FeeTable> = {
       { q: "Does 1Password offer nonprofit discounts?", a: "Yes. 1Password says it offers discounts for eligible organizations, including nonprofits and journalists, plus custom volume pricing; you request them from its sales team (1password.com, December 2026)." },
     ],
   },
+  "zoho-books": {
+    kind: "plans",
+    region: "US",
+    checkedAt: "2026-12-22",
+    source: "https://www.zoho.com/us/books/pricing/",
+    rows: [
+      { item: "Free", fee: "$0: invoices, expenses, bank reconciliation, 1099s and 50+ reports; 1 user + 1 accountant" },
+      { item: "Standard", fee: "$15 per organization a month, billed annually ($20 monthly): bank feeds, sales tax, custom reports, API; 3 users" },
+      { item: "Professional", fee: "$40 a month, billed annually: multi-currency, inventory, projects, purchase orders; 5 users" },
+      { item: "Premium", fee: "$60 a month, billed annually: budgets, cash flow forecasting, fixed assets, vendor portal; 10 users" },
+      { item: "Extra users", fee: "$2.50 per user a month billed annually ($3 monthly); add-ons not available on Free" },
+      { item: "Free trial", fee: "14 days on paid plans" },
+    ],
+    faqs: [
+      { q: "Is Zoho Books free?", a: "Yes. Zoho Books has a free plan for 1 user plus 1 accountant, with invoices, quotes, expenses, bank reconciliation, 1099 tracking and 50+ reports. Paid plans start at $15 per organization a month billed annually, with a 14-day free trial (zoho.com, December 2026)." },
+      { q: "Which Zoho Books plan includes multi-currency?", a: "Multi-currency transactions and inventory tracking start on Professional, at $40 per organization a month billed annually in the US, which includes 5 users (zoho.com, December 2026). Prices exclude local taxes." },
+    ],
+  },
   xero: {
     kind: "plans",
     region: "US",
@@ -172,7 +190,7 @@ export const feeTables: Record<string, FeeTable> = {
   granola: {
     kind: "plans",
     region: "US",
-    checkedAt: "2026-12-21",
+    checkedAt: "2026-12-22",
     source: "https://www.granola.ai/pricing",
     rows: [
       { item: "Basic", fee: "$0: AI meeting notes, AI chat, shared folders and Slack; 30 days of meeting history" },
@@ -180,10 +198,13 @@ export const feeTables: Record<string, FeeTable> = {
       { item: "Enterprise", fee: "From $35 per user a month: SSO, admin controls, HIPAA-compliant workspaces" },
       { item: "Startups and students", fee: "12 months of Business free" },
       { item: "Nonprofits", fee: "50% off Business" },
+      { item: "Mobile apps", fee: "Free on iPhone, Apple Watch and Android" },
     ],
     faqs: [
       { q: "Is Granola free?", a: "Yes. Granola's Basic plan is free and includes AI meeting notes, AI chat across meetings and shared folders, with 30 days of meeting history. The mobile apps are free too (granola.ai, December 2026)." },
       { q: "How much does Granola cost?", a: "Business costs $14 per user a month, billed monthly, and adds unlimited history, integrations and API access. Enterprise starts from $35 per user a month. Accepted startups and students get 12 months of Business free." },
+      { q: "Does Granola join my calls as a bot?", a: "No. Granola records your device's audio, so no bot joins the meeting, and it works with any meeting app on desktop, iOS and Android. Audio is deleted after transcription, and an optional message can tell other participants you're using Granola (granola.ai, December 2026)." },
+      { q: "Can I pay for Granola annually?", a: "Business is billed monthly only. Annual billing is available on Enterprise contracts through Granola's sales team. Granola bills per workspace, and every active member is a paid seat (granola.ai, December 2026)." },
     ],
   },
   lovable: {
