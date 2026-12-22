@@ -157,7 +157,7 @@ export default async function ToolPage({ params }: Props) {
           <p className="font-semibold">{category.name}</p>
           <AffiliateButton tool={tool} source={`tool-${tool.slug}`} className="btn-primary mt-6 w-full" />
           <Link href="/stack" className="btn-secondary mt-3 w-full">Build my full stack</Link>
-          <p className="mt-4 text-xs text-slate-400">We may earn a commission if you sign up via our links. <Link href="/disclosure" className="underline">Learn more</Link>.</p>
+          <p className="mt-4 text-xs text-slate-500">We may earn a commission if you sign up via our links. <Link href="/disclosure" className="underline">How we make money</Link>.</p>
         </aside>
       </div>
       {alternatives.length > 0 && (

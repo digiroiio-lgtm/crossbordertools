@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { CountryLinks } from "@/components/seo/RelatedPages";
 import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -92,6 +93,8 @@ export default async function FragePage({ params }: Props) {
         <p className="mt-1 text-sm text-slate-600">Nennen Sie uns Land, Budget und Teamgröße, und wir bewerten die passenden Tools.</p>
         <Link href={`/de/finder?q=${encodeURIComponent(q.question)}`} className="btn-primary mt-3 inline-block !py-2">Passendes Tool finden →</Link>
       </div>
+
+      {ELIGIBILITY_QS.includes(base.slug) && <CountryLinks locale="de" />}
 
       <FaqSection title="Verwandte Fragen" faqs={q.faqs} />
 

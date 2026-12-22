@@ -1,5 +1,6 @@
 import { mcpFor } from "@/data/mcp";
 import { RelatedQuestions } from "@/components/RelatedQuestions";
+import { ToolComparisonsDe } from "@/components/seo/RelatedPages";
 import type { Metadata } from "next";
 import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
@@ -148,7 +149,7 @@ export default async function ToolDePage({ params }: Props) {
           <p className="font-semibold">{cat}</p>
           <AffiliateButton tool={tool} source={`de-tool-${tool.slug}`} label={`${d.ctaLabel} ↗`} className="btn-primary mt-6 w-full" />
           <Link href="/de/finder" className="btn-secondary mt-3 w-full">Meinen ganzen Plan erstellen</Link>
-          <p className="mt-4 text-xs text-slate-400">Wir erhalten eventuell eine Provision, wenn Sie sich über unsere Links anmelden. <Link href="/de/affiliate-hinweis" className="underline">Mehr erfahren</Link>.</p>
+          <p className="mt-4 text-xs text-slate-500">Wir erhalten eventuell eine Provision, wenn Sie sich über unsere Links anmelden. <Link href="/de/affiliate-hinweis" className="underline">So verdienen wir Geld</Link>.</p>
         </aside>
       </div>
 
@@ -166,6 +167,7 @@ export default async function ToolDePage({ params }: Props) {
         </section>
       )}
 
+      <ToolComparisonsDe slug={tool.slug} />
       <RelatedQuestions tools={[tool.slug]} locale="de" />
       <FaqSection title={`${tool.name}: häufige Fragen`} faqs={faqs} />
       <p className="mt-10 text-xs text-slate-500"><Link href={`/tools/${tool.slug}`} hrefLang="en" className="underline">English version</Link></p>

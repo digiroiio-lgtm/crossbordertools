@@ -1,4 +1,5 @@
 import { RelatedQuestions } from "@/components/RelatedQuestions";
+import { AlternativeLinks, CountryLinks } from "@/components/seo/RelatedPages";
 import type { Metadata } from "next";
 import { seo } from "@/lib/seo/meta";
 import { NextStep } from "@/components/NextStep";
@@ -144,7 +145,9 @@ export default async function CategoryPage({ params }: Props) {
         </p>
       </section>
 
-      <RelatedQuestions tools={list.map((t) => t.slug)} />
+      <AlternativeLinks tools={list.map((t) => t.slug)} />
+      {["business-banking", "international-payments"].includes(category.slug) && <CountryLinks />}
+      <RelatedQuestions tools={list.map((t) => t.slug)} limit={8} />
       <FaqSection title="Frequently asked questions" faqs={s.faqs} />
       <NextStep tools={list.map((t) => t.slug)} need={category.need} current={`/categories/${category.slug}`} />
     </div>

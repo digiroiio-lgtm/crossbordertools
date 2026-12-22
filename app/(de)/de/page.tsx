@@ -1,5 +1,7 @@
 import { siteLastUpdated } from "@/lib/freshness";
 import type { Metadata } from "next";
+import { RelatedQuestions } from "@/components/RelatedQuestions";
+import { CountryLinks } from "@/components/seo/RelatedPages";
 import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { ArrowRight, AtSign, Bot, Calculator, CalendarCheck, CalendarClock, CreditCard, Globe, Landmark, Languages, LayoutTemplate, Mail, MessageCircle, MessageSquare, NotebookPen, PenLine, Receipt, Send, Sparkles, Target, Truck, UsersRound } from "lucide-react";
@@ -86,6 +88,9 @@ export default function StartseiteDe() {
           <p className="mt-1 text-sm text-slate-600">Beschreiben Sie Ihr Vorhaben, und unser Tool-Finder bewertet passende Tools für Ihr Land, Budget und Team.</p>
           <Link href="/de/finder" className="btn-primary mt-3 inline-block !py-2">Zum Tool-Finder →</Link>
         </div>
+        <CountryLinks locale="de" />
+        <RelatedQuestions tools={tools.map((t) => t.slug)} locale="de" limit={6} />
+        <Link href="/de/fragen" className="mt-4 inline-block text-sm font-semibold text-brand-700">Alle Fragen ansehen →</Link>
         <FaqSection title="Häufige Fragen" faqs={faqs} intro="Wir wählen Tools mit einem Tool Match Score von 100 Punkten aus, der auf Ihrer eigenen Beschreibung beruht: Kernbedarf, Budget, Land, Funktionen und Teamgröße. Preise und Länderregeln prüfen wir auf der offiziellen Website jedes Anbieters, und Affiliate-Provisionen fließen nie in die Bewertung oder die Reihenfolge ein." />
       </section>
     </>

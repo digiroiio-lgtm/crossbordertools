@@ -1,5 +1,6 @@
 import { localizedToolUrl } from "@/lib/seo/schema";
 import { RelatedQuestions } from "@/components/RelatedQuestions";
+import { AlternativeLinks, CountryLinks } from "@/components/seo/RelatedPages";
 import type { Metadata } from "next";
 import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
@@ -110,7 +111,9 @@ export default async function KategoriePage({ params }: Props) {
         </p>
       </section>
 
-      <RelatedQuestions tools={list.map((t) => t.slug)} locale="de" />
+      <AlternativeLinks tools={list.map((t) => t.slug)} locale="de" />
+      {["business-banking", "international-payments"].includes(c.en) && <CountryLinks locale="de" />}
+      <RelatedQuestions tools={list.map((t) => t.slug)} locale="de" limit={8} />
       <FaqSection title="Häufige Fragen" faqs={c.faqs} />
       <p className="mt-10 text-xs text-slate-500"><Link href={`/categories/${c.en}`} hrefLang="en" className="underline">English version</Link></p>
     </div>

@@ -9,6 +9,8 @@ import { howItWorks } from "@/lib/how-it-works";
 import { FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd";
 import type { Faq } from "@/data/seo";
 import type { Metadata } from "next";
+import { RelatedQuestions } from "@/components/RelatedQuestions";
+import { CountryLinks } from "@/components/seo/RelatedPages";
 import { seo } from "@/lib/seo/meta";
 import { StackCards } from "@/components/StackCards";
 import { stackCards } from "@/lib/stacks";
@@ -83,6 +85,12 @@ export default function Home() {
         <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {featuredTools().map((t) => <ToolCard key={t.slug} tool={t} plainTitle />)}
         </div>
+      </section>
+
+      <section className="container-page pb-16">
+        <CountryLinks />
+        <RelatedQuestions tools={tools.map((t) => t.slug)} limit={6} />
+        <Link href="/questions" className="mt-4 inline-block text-sm font-semibold text-brand-700">All questions →</Link>
       </section>
 
       <section className="container-page pb-16">

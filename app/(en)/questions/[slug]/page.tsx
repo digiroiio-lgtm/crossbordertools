@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { CountryLinks } from "@/components/seo/RelatedPages";
 import { seo } from "@/lib/seo/meta";
 import { NextStep } from "@/components/NextStep";
 import Link from "next/link";
@@ -95,6 +96,8 @@ export default async function QuestionPage({ params }: Props) {
         <p className="mt-1 text-sm text-slate-600">Tell us your country, budget and team size and we&apos;ll rank the tools that fit.</p>
         <Link href={`/find?q=${encodeURIComponent(q.query)}`} className="btn-primary mt-3 inline-block !py-2">Match me with the right tool →</Link>
       </div>
+
+      {ELIGIBILITY_QS.includes(q.slug) && <CountryLinks />}
 
       <FaqSection title="Related questions" faqs={q.faqs} />
       <NextStep tools={q.tools} query={q.query} current={`/questions/${q.slug}`} />
