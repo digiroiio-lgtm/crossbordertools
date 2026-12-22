@@ -1282,8 +1282,8 @@ export const partnerTools: Tool[] = [
   ],
   "pricingNote": "See current plans and pricing on the official website.",
   "officialUrl": "https://www.edesk.com",
-  "affiliateUrl": "",
-  "status": "pending",
+  "affiliateUrl": "https://www.edesk.com/?red=werris",
+  "status": "approved",
   "regions": [
    "GLOBAL"
   ],
@@ -2002,8 +2002,8 @@ export const partnerTools: Tool[] = [
  },
  {
   "pricingNote": "See current plans and pricing on the official website.",
-  "affiliateUrl": "",
-  "status": "pending",
+  "affiliateUrl": "https://www.alliai.com/?red=werris",
+  "status": "approved",
   "lastVerified": "2026-12-18",
   "network": "Reditus",
   "slug": "alli-ai",
@@ -2388,7 +2388,7 @@ export const partnerTools: Tool[] = [
  "network": "Reditus",
  "slug": "leavo",
  "name": "Leavo",
- "category": "global-hiring",
+ "category": "payroll-hr",
  "tagline": "Leave, time-off and shift management for teams.",
  "description": "Leavo handles leave requests and approvals, time tracking, shift planning and overtime with an AI assistant and an audit trail.",
  "bestFor": [
@@ -2439,8 +2439,8 @@ export const partnerTools: Tool[] = [
 },
 {
  "pricingNote": "See current plans and pricing on the official website.",
- "affiliateUrl": "",
- "status": "pending",
+ "affiliateUrl": "https://getpagepulse.io/?red=werris",
+ "status": "approved",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "page-pulse",
@@ -2465,8 +2465,8 @@ export const partnerTools: Tool[] = [
 },
 {
  "pricingNote": "See current plans and pricing on the official website.",
- "affiliateUrl": "",
- "status": "pending",
+ "affiliateUrl": "https://goteampulse.io/?red=werris",
+ "status": "approved",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "team-pulse",
@@ -2603,8 +2603,8 @@ export const partnerTools: Tool[] = [
 },
 {
  "pricingNote": "See current plans and pricing on the official website.",
- "affiliateUrl": "",
- "status": "pending",
+ "affiliateUrl": "https://app.expandi.io/?red=werris",
+ "status": "approved",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "expandi",
