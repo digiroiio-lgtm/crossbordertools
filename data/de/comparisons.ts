@@ -1,5 +1,35 @@
 /** German translations of the hand-written comparison reasons in data/comparisons.ts (same order, same facts). */
 export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }> = {
+  "lindy-vs-marblism": {
+    a: [
+      "Sie einen Assistenten in Slack und iMessage möchten, der Meetings, Terminplanung und Nachfassen übernimmt",
+      "Sie über 3.000 Apps oder beliebige MCP-Server anbinden möchten",
+    ],
+    b: [
+      "Sie KI-Mitarbeiter für Anrufe, Lead-Outreach, Social-Posts und SEO-Artikel zu einem Preis möchten (ab 24 $/Monat bei jährlicher Abrechnung)",
+      "Sie unbegrenzt viele Teammitglieder ohne Abrechnung pro Nutzer möchten",
+    ],
+  },
+  "lindy-vs-make": {
+    a: [
+      "Sie einen KI-Assistenten in Slack und iMessage möchten, der auch Meeting-Notizen schreibt",
+      "nichts mit Außenwirkung ohne Ihre Freigabe verschickt werden soll",
+    ],
+    b: [
+      "Sie visuelle No-Code-Abläufe für über 3.500 Apps bauen möchten, beginnend mit einem Gratis-Tarif",
+      "Sie unbegrenzt viele Nutzer möchten, mit Core ab 12 $/Monat bei jährlicher Abrechnung",
+    ],
+  },
+  "granola-vs-lindy": {
+    a: [
+      "Sie hauptsächlich Meeting-Notizen brauchen, ohne dass ein Bot Ihren Calls beitritt",
+      "Sie einen kostenlosen Tarif möchten oder Business für 14 $ pro Nutzer/Monat",
+    ],
+    b: [
+      "Sie einen Assistenten möchten, der auch Terminplanung, Vorbereitung und Nachfassen über 3.000+ Apps übernimmt",
+      "Sie in Slack-Threads oder iMessage arbeiten (ab 49,99 $ pro aktivem Nutzer/Monat)",
+    ],
+  },
   "granola-vs-fyxer": {
     a: [
       "Sie Meeting-Notizen möchten, ohne dass ein Bot Ihren Calls beitritt",

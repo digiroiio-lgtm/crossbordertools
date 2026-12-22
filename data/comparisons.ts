@@ -14,6 +14,27 @@ export interface Comparison {
 
 export const comparisons: Comparison[] = [
   {
+    slug: "lindy-vs-marblism", a: "lindy", b: "marblism",
+    reasons: {
+      a: ["you want one assistant in Slack and iMessage that handles meetings, scheduling and follow-up", "you want to connect 3,000+ apps or any MCP server"],
+      b: ["you want AI employees for calls, lead outreach, social posts and SEO articles at one price (from $24/month billed yearly)", "you want unlimited team members without paying per user"],
+    },
+  },
+  {
+    slug: "lindy-vs-make", a: "lindy", b: "make",
+    reasons: {
+      a: ["you want an AI assistant in Slack and iMessage that also takes meeting notes", "you want nothing with outside impact sent without your approval"],
+      b: ["you want to build visual no-code workflows across 3,500+ apps, starting on a free plan", "you want unlimited users, with Core from $12/month billed annually"],
+    },
+  },
+  {
+    slug: "granola-vs-lindy", a: "granola", b: "lindy",
+    reasons: {
+      a: ["you mainly need meeting notes without a bot joining your calls", "you want a free plan, or Business at $14 per user/month"],
+      b: ["you want an assistant that also handles scheduling, prep and follow-up across 3,000+ apps", "you work in Slack threads or iMessage (from $49.99 per active user/month)"],
+    },
+  },
+  {
     slug: "granola-vs-fyxer", a: "granola", b: "fyxer",
     reasons: {
       a: ["you want meeting notes without a bot joining your calls", "you want a free plan, or Business at $14 per user/month"],
