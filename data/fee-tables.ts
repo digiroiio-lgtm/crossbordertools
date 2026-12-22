@@ -42,6 +42,24 @@ export const feeTables: Record<string, FeeTable> = {
       { q: "What are Airwallex's payment gateway fees?", a: "In the US, 2.8% + $0.30 for domestic cards (Visa, Mastercard, American Express, Apple Pay, Google Pay), 4.3% + $0.30 for international cards, and $0.30 plus the method's own fee for local payment methods such as WeChat Pay (December 2026)." },
     ],
   },
+  "1password": {
+    kind: "plans",
+    region: "US",
+    checkedAt: "2026-12-22",
+    source: "https://1password.com/pricing/business",
+    rows: [
+      { item: "Teams Starter Pack", fee: "$24.95 a month for up to 10 users ($2.49 per user), billed yearly" },
+      { item: "Business", fee: "$8.99 per user a month, billed yearly ($107.88 per user a year); 1 user minimum; adds SSO and identity-provider integrations" },
+      { item: "Enterprise Password Manager", fee: "Custom quote" },
+      { item: "Individual (personal)", fee: "$3.99 a month, billed yearly" },
+      { item: "Families (personal, 5 users)", fee: "$5.99 a month, billed yearly" },
+      { item: "Free trial", fee: "14 days, no credit card" },
+    ],
+    faqs: [
+      { q: "How much is 1Password Business per user?", a: "1Password Business costs $8.99 per user per month with annual billing, or $107.88 per user per year (€7.99 per user per month in euros). Small teams can choose the Teams Starter Pack at $24.95 a month for up to 10 users (1password.com, December 2026)." },
+      { q: "Does 1Password offer nonprofit discounts?", a: "Yes. 1Password says it offers discounts for eligible organizations, including nonprofits and journalists, plus custom volume pricing; you request them from its sales team (1password.com, December 2026)." },
+    ],
+  },
   xero: {
     kind: "plans",
     region: "US",
