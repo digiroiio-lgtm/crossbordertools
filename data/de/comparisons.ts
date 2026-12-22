@@ -1,5 +1,15 @@
 /** German translations of the hand-written comparison reasons in data/comparisons.ts (same order, same facts). */
 export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }> = {
+  "granola-vs-fyxer": {
+    a: [
+      "Sie Meeting-Notizen möchten, ohne dass ein Bot Ihren Calls beitritt",
+      "Sie einen kostenlosen Tarif möchten oder Business für 14 $ pro Nutzer/Monat",
+    ],
+    b: [
+      "Sie zusätzlich einen Assistenten möchten, der Ihr Postfach sortiert und Antworten in Ihrem Ton entwirft",
+      "Meetings aufgezeichnet und Notizen mit zugesagten Aufgaben verschickt werden sollen (ab 37 $ pro Person/Monat bei jährlicher Abrechnung)",
+    ],
+  },
   "leadpages-vs-framer": {
     a: [
       "Sie Landingpages zur Lead-Gewinnung mit unbegrenztem Traffic erstellen",

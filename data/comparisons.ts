@@ -13,6 +13,13 @@ export interface Comparison {
 }
 
 export const comparisons: Comparison[] = [
+  {
+    slug: "granola-vs-fyxer", a: "granola", b: "fyxer",
+    reasons: {
+      a: ["you want meeting notes without a bot joining your calls", "you want a free plan, or Business at $14 per user/month"],
+      b: ["you also want an assistant that sorts your inbox and drafts replies in your tone", "you want meetings recorded and notes sent with promised actions (from $37 per person/month billed annually)"],
+    },
+  },
   // ── Impact / Reditus / Dub tools (checked 2026-12-17) ──
   {
     slug: "leadpages-vs-framer", a: "leadpages", b: "framer",

@@ -55,6 +55,10 @@ export const COUNTRY_CHECKS: Record<string, CountryCheck> = {
   "mera-work": { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-21", sources: ["https://mera.work/contact/"] },
   reditus: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-21", sources: ["https://getreditus.com/terms-of-service"] },
   // MCP-ready tools, checked 2026-12-22: terms exclude only sanctioned/embargoed countries; self-serve sign-up.
+  // Checked 2026-12-22: Fyxer excludes only comprehensively sanctioned countries (§5.6); Lindy and Marblism terms name no country restriction; all self-serve.
+  fyxer: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-22", sources: ["https://app.fyxer.com/terms/organisation"] },
+  lindy: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-22", sources: ["https://www.lindy.ai/terms-of-service"] },
+  marblism: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-22", sources: ["https://www.marblism.com/terms-of-service"] },
   make: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-22", sources: ["https://cdn.make.com/cms/documents/master-service-agreement.pdf"] },
   apify: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-22", sources: ["https://docs.apify.com/legal/general-terms-and-conditions"] },
   coupler: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-22", sources: ["https://www.coupler.io/terms-of-use"] },

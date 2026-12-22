@@ -7309,14 +7309,15 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
+   "countries": "verified",
    "pricing": "verified",
    "integrations": "verified",
-   "checkedAt": "2026-12-17",
+   "checkedAt": "2026-12-22",
    "sources": [
     "https://www.lindy.ai/pricing",
     "https://www.lindy.ai/integrations",
-    "https://www.lindy.ai/terms"
+    "https://www.lindy.ai/terms",
+    "https://www.lindy.ai/terms-of-service"
    ]
   }
  },
@@ -7429,14 +7430,15 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
+   "countries": "verified",
    "pricing": "verified",
    "integrations": "verified",
-   "checkedAt": "2026-12-17",
+   "checkedAt": "2026-12-22",
    "sources": [
     "https://www.marblism.com/pricing",
     "https://www.marblism.com/integrations",
     "https://help.marblism.com/en/articles/15278633-what-integrations-are-available",
+    "https://www.marblism.com/terms-of-service",
     "https://www.marblism.com/terms-of-service"
    ]
   }
@@ -7548,17 +7550,18 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
+   "countries": "verified",
    "pricing": "verified",
    "integrations": "verified",
-   "checkedAt": "2026-12-17",
+   "checkedAt": "2026-12-22",
    "sources": [
     "https://www.fyxer.com/pricing",
     "https://www.fyxer.com",
     "https://www.fyxer.com/security",
     "https://support.fyxer.com/article/fyxer-terms-of-use",
     "https://support.fyxer.com/article/how-to-add-your-vat-or-tax-registration-number",
-    "https://support.fyxer.com/article/understanding-your-fyxer-invoice"
+    "https://support.fyxer.com/article/understanding-your-fyxer-invoice",
+    "https://app.fyxer.com/terms/organisation"
    ]
   }
  },
