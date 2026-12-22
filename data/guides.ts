@@ -198,7 +198,7 @@ export const guides: Guide[] = [
     slug: "social-media-scheduling-tools",
     title: "Best Social Media Scheduling Tools",
     h1: "Best social media scheduling tools",
-    description: "Schedule posts across social networks: Buffer, Hootsuite, Sintra and Marblism compared. Free plans, AI writing, per-channel pricing and limits.",
+    description: "Social media schedulers compared: Buffer, Hootsuite, SocialDesk, Sintra and more. Free plans, inbox for comments and DMs, social listening, verified prices.",
     need: "marketing",
     useCases: ["social-media"],
     tools: ["buffer", "hootsuite", "socialdesk", "authoredup", "taplio", "sintra", "marblism"],
@@ -210,6 +210,8 @@ export const guides: Guide[] = [
       { title: "Want AI to do the posting?", text: "Sintra's social helper and Marblism's Sonny draft and post content for you, bundled with other AI helpers. Check their monthly credit or work allowances." },
     ],
     faqs: [
+      { q: "Which social media scheduler also has social listening?", a: "Hootsuite does: you can monitor mentions of your brand, competitors and industry keywords, with longer history and alerts on higher plans. Buffer says it has no dedicated social listening tool, and we found no listening feature on the official pages of the other tools here (December 2026)." },
+      { q: "Which social media scheduler has an inbox for comments and messages?", a: "Hootsuite answers comments and DMs from Facebook, Instagram, WhatsApp, LinkedIn, X and TikTok in one inbox. SocialDesk's inbox collects comments from six networks plus Instagram, Facebook and X DMs. Buffer's Community replies to comments on every plan, Free included, with DMs still in beta (official pages, December 2026)." },
       { q: "What is the best free social media scheduler?", a: "Buffer's free plan covers 3 channels with 10 scheduled posts each and includes its AI Assistant (checked December 2026)." },
       { q: "Buffer or Hootsuite?", a: "Buffer is cheaper and simpler for scheduling. Hootsuite costs more but adds a unified inbox and social listening with sentiment analysis on Standard and above. Hootsuite's Essentials plan has neither." },
       { q: "Can AI schedule social media posts for me?", a: "Yes. Buffer and Hootsuite both write captions with AI, and Buffer connects to Claude and ChatGPT to draft and schedule posts. Sintra and Marblism go further and post content for you." },
@@ -563,6 +565,7 @@ export const guides: Guide[] = [
       { title: "Be open with your team", text: "Screenshots, app and URL tracking need clear employee notice or consent and a check of local law. Start with the features you really need." },
     ],
     faqs: [
+      { q: "Which time tracking software works with Microsoft Teams?", a: "None of these tools tracks time from inside a Teams app. ActivTrak sends alerts to a Teams channel and its Power BI dashboards can be added as a Teams tab. Insightful reports time spent in Teams on every plan and pulls in Teams meetings booked in Outlook. Time Doctor counts meeting time while the microphone is active in Teams, and Hubstaff's Insights add-on shows Microsoft 365 calls and messages (official pages, December 2026)." },
       { q: "What is the cheapest time tracking software for a team?", a: "Mera Work starts at $3 per user a month billed yearly and Hubstaff at $4.99 per seat billed annually (minimum 2 paid seats). ActivTrak is free for up to 3 workers (official sites, December 2026)." },
       { q: "Which time tracker pays contractors too?", a: "Hubstaff has built-in team payments through PayPal, Payoneer, Wise and Bitwage, so you can pay contractors for tracked hours." },
       { q: "Is there a free trial?", a: "Hubstaff, Time Doctor and DeskTime offer a 14-day free trial with no card, and Insightful offers a free trial without a card on its Analytics plan." },
@@ -588,6 +591,7 @@ export const guides: Guide[] = [
       { title: "Watch how pricing grows", text: "Anrok charges per market and Avalara per state, so costs rise with each registration. Quaderno's plans are capped by transaction count." },
     ],
     faqs: [
+      { q: "Which tools file 1099 and 1042-S forms?", a: "Avalara does, through Avalara 1099 & W-9: it e-files the 1099 series, Form 1042 and 1042-S with the IRS and states, and collects W-9 and W-8 forms. Zoho Books e-files 1099-NEC and 1099-MISC only. Quaderno, Anrok and Fonoa cover sales tax and VAT, not 1099 or 1042-S filing, and Paddle only issues Form 1099-K to its own sellers (official pages, December 2026)." },
       { q: "Do I need sales tax software?", a: "If you sell to customers in several US states or in countries that charge VAT on your products, software saves you working out rates and deadlines yourself. Quaderno also alerts you when you approach a tax threshold." },
       { q: "What is the cheapest sales tax software?", a: "Quaderno starts at $24 a month billed annually ($29 monthly), with a 7-day free trial. Paddle has no monthly fee and charges 5% + 50¢ per transaction instead (checked December 2026)." },
       { q: "Can a merchant of record replace sales tax software?", a: "For software and digital products, yes: Paddle collects and pays sales tax and VAT for you as the seller. For physical goods you need tax software such as Avalara or Quaderno." },

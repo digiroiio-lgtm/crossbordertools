@@ -14,6 +14,13 @@ export interface Comparison {
 
 export const comparisons: Comparison[] = [
   {
+    slug: "similarweb-vs-semrush", a: "similarweb", b: "semrush",
+    reasons: {
+      a: ["you want to see competitors' website traffic, engagement and marketing channels", "you want country-level traffic data across 100+ countries"],
+      b: ["you mainly need SEO and daily keyword rank tracking (500 keywords on the SEO plan)", "you want a free plan to start, then SEO from $117.33/month billed annually"],
+    },
+  },
+  {
     slug: "lindy-vs-marblism", a: "lindy", b: "marblism",
     reasons: {
       a: ["you want one assistant in Slack and iMessage that handles meetings, scheduling and follow-up", "you want to connect 3,000+ apps or any MCP server"],

@@ -1,5 +1,15 @@
 /** German translations of the hand-written comparison reasons in data/comparisons.ts (same order, same facts). */
 export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }> = {
+  "similarweb-vs-semrush": {
+    a: [
+      "Sie Traffic, Engagement und Marketingkanäle der Websites Ihrer Wettbewerber sehen möchten",
+      "Sie Traffic-Daten auf Länderebene für über 100 Länder brauchen",
+    ],
+    b: [
+      "Sie vor allem SEO und tägliches Keyword-Ranking-Tracking brauchen (500 Keywords im SEO-Tarif)",
+      "Sie mit einem Gratis-Tarif starten möchten, danach SEO ab 117,33 $/Monat bei jährlicher Abrechnung",
+    ],
+  },
   "lindy-vs-marblism": {
     a: [
       "Sie einen Assistenten in Slack und iMessage möchten, der Meetings, Terminplanung und Nachfassen übernimmt",

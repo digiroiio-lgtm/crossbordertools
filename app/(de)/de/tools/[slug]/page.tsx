@@ -15,6 +15,7 @@ import { alternativePages } from "@/lib/alternatives";
 import { CATEGORY_DE, datumDe } from "@/lib/de";
 import { profileOf } from "@/lib/match/score";
 import { categoryDeByEn } from "@/data/de/categories";
+import { feeTableFor } from "@/data/fee-tables";
 
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
@@ -35,7 +36,9 @@ export default async function ToolDePage({ params }: Props) {
   const tool = getTool((await params).slug);
   if (!tool || !hasDe(tool.slug)) notFound();
   const d = toolPageDe(tool);
-  const faqs = toolFaqsDe(tool);
+  const fees = feeTableFor(tool.slug);
+  const feesDe = fees?.de;
+  const faqs = [...toolFaqsDe(tool), ...(feesDe?.faqs ?? [])];
   const cat = CATEGORY_DE[tool.category] ?? tool.category;
   const catDe = categoryDeByEn(tool.category);
   const alternatives = alternativesOf(tool).filter((t) => hasDe(t.slug));
@@ -69,6 +72,16 @@ export default async function ToolDePage({ params }: Props) {
           </dl>
           <h2 className="mt-8 text-xl font-bold">{tool.name} Preise</h2>
           <p className="mt-3 text-slate-700">{d.price ? <>{d.price}. <span className="text-slate-500">Am {datumDe(d.checkedAt!)} auf der offiziellen Website geprüft. Preise können sich ändern, prüfen Sie sie vor dem Kauf.</span></> : <>{tool.name} {d.pricingModel}. Aktuelle Preise finden Sie auf der offiziellen Website.</>}</p>
+          {fees && feesDe && <>
+            <h2 className="mt-8 text-xl font-bold">{tool.name} {fees.kind === "fees" ? "Gebühren" : "Tarife und Preise"} ({fees.region})</h2>
+            <div className="mt-3 overflow-x-auto rounded-2xl border border-slate-200">
+              <table className="w-full text-left text-sm">
+                <thead className="bg-slate-50 text-slate-600"><tr><th className="p-3 font-semibold">Leistung</th><th className="p-3 font-semibold">Preis</th></tr></thead>
+                <tbody>{feesDe.rows.map((r) => <tr key={r.item} className="border-t border-slate-200"><td className="p-3 text-slate-700">{r.item}</td><td className="p-3 font-medium">{r.fee}</td></tr>)}</tbody>
+              </table>
+            </div>
+            <p className="mt-2 text-sm text-slate-500">Von der <a href={fees.source} target="_blank" rel="noopener nofollow" className="underline hover:text-ink">offiziellen Preisseite von {tool.name}</a>, geprüft am {datumDe(fees.checkedAt)}. Preise unterscheiden sich je nach Land und können sich ändern; prüfen Sie sie vor der Anmeldung.</p>
+          </>}
 
           <h2 className="mt-10 text-xl font-bold">Passt {tool.name} zu Ihnen?</h2>
           <div className="mt-3 grid gap-4 sm:grid-cols-2">

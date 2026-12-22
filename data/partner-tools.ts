@@ -10347,7 +10347,7 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "pricing": {
   "model": "subscription",
-  "note": "Premium $2.99/month on a 48-month term ($143.52 upfront), renews at $10.99/month; Business $3.99/month; Cloud Startup $7.99/month; 30-day money-back guarantee",
+  "note": "Premium $2.99/month on a 48-month term ($143.52 upfront), renews at $10.99/month; Unlimited $3.99/month ($191.52 upfront, renews at $16.99); cloud from $7.99/month ($383.52 upfront, renews at $25.99); 30-day money-back guarantee",
   "fromMonthlyUsd": 2.99
  },
  "ease": 5,

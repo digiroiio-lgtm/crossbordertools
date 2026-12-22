@@ -14,6 +14,8 @@ export interface FeeTable {
   rows: FeeRow[];
   /** Extra FAQs answered only from the rows above. */
   faqs: { q: string; a: string }[];
+  /** German version (same facts and amounts), shown on the DE tool page. */
+  de?: { rows: FeeRow[]; faqs: { q: string; a: string }[] };
 }
 
 export const feeTables: Record<string, FeeTable> = {
@@ -77,6 +79,98 @@ export const feeTables: Record<string, FeeTable> = {
       { q: "Is Zoho Books free?", a: "Yes. Zoho Books has a free plan for 1 user plus 1 accountant, with invoices, quotes, expenses, bank reconciliation, 1099 tracking and 50+ reports. Paid plans start at $15 per organization a month billed annually, with a 14-day free trial (zoho.com, December 2026)." },
       { q: "Which Zoho Books plan includes multi-currency?", a: "Multi-currency transactions and inventory tracking start on Professional, at $40 per organization a month billed annually in the US, which includes 5 users (zoho.com, December 2026). Prices exclude local taxes." },
     ],
+  },
+  semrush: {
+    kind: "plans",
+    region: "US",
+    checkedAt: "2026-12-22",
+    source: "https://www.semrush.com/prices/",
+    rows: [
+      { item: "Free", fee: "$0: 1 project and 10 reports a day, no credit card" },
+      { item: "SEO", fee: "$117.33 a month billed annually, or $139 monthly: 5 websites, 500 keywords tracked daily" },
+      { item: "Starter (SEO + AI Search)", fee: "$165.17 a month billed annually, or $199 monthly: adds 50 AI prompts tracked daily" },
+      { item: "Pro+", fee: "$248.17 a month billed annually, or $299 monthly: 15 websites, 1,500 keywords" },
+      { item: "Advanced", fee: "$455.67 a month billed annually, or $549 monthly: 40 websites, 5,000 keywords, API" },
+      { item: "Extra users", fee: "From $45 a month per user; every plan includes 1 user" },
+      { item: "Free trial", fee: "7 days on most toolkits" },
+    ],
+    faqs: [
+      { q: "How much does Semrush cost?", a: "Semrush's SEO plan costs $117.33 a month billed annually, or $139 billed monthly. Starter (SEO + AI Search) is $165.17 a month annually, Pro+ $248.17 and Advanced $455.67. Each plan includes 1 user; extra users start at $45 a month (semrush.com, December 2026)." },
+      { q: "Is Semrush free?", a: "Semrush has a free plan with 1 project and 10 reports a day, with no credit card needed. Most paid toolkits also come with a 7-day free trial (semrush.com, December 2026)." },
+    ],
+    de: {
+      rows: [
+        { item: "Gratis", fee: "0 $: 1 Projekt und 10 Berichte pro Tag, ohne Kreditkarte" },
+        { item: "SEO", fee: "117,33 $ pro Monat bei jährlicher Abrechnung oder 139 $ monatlich: 5 Websites, 500 täglich verfolgte Keywords" },
+        { item: "Starter (SEO + KI-Suche)", fee: "165,17 $ pro Monat bei jährlicher Abrechnung oder 199 $ monatlich: dazu 50 täglich verfolgte KI-Prompts" },
+        { item: "Pro+", fee: "248,17 $ pro Monat bei jährlicher Abrechnung oder 299 $ monatlich: 15 Websites, 1.500 Keywords" },
+        { item: "Advanced", fee: "455,67 $ pro Monat bei jährlicher Abrechnung oder 549 $ monatlich: 40 Websites, 5.000 Keywords, API" },
+        { item: "Zusätzliche Nutzer", fee: "Ab 45 $ pro Monat und Nutzer; jeder Tarif enthält 1 Nutzer" },
+        { item: "Kostenloser Test", fee: "7 Tage für die meisten Toolkits" },
+      ],
+      faqs: [
+        { q: "Was kostet Semrush?", a: "Der SEO-Tarif von Semrush kostet 117,33 $ pro Monat bei jährlicher Abrechnung oder 139 $ monatlich. Starter (SEO + KI-Suche) kostet 165,17 $ pro Monat jährlich, Pro+ 248,17 $ und Advanced 455,67 $. Jeder Tarif enthält 1 Nutzer; weitere Nutzer gibt es ab 45 $ pro Monat (semrush.com, Dezember 2026)." },
+        { q: "Ist Semrush kostenlos?", a: "Semrush hat einen Gratis-Tarif mit 1 Projekt und 10 Berichten pro Tag, ohne Kreditkarte. Die meisten bezahlten Toolkits lassen sich außerdem 7 Tage kostenlos testen (semrush.com, Dezember 2026)." },
+      ],
+    },
+  },
+  hostinger: {
+    kind: "plans",
+    region: "US",
+    checkedAt: "2026-12-22",
+    source: "https://www.hostinger.com/pricing",
+    rows: [
+      { item: "Premium", fee: "$2.99 a month on a 48-month term ($143.52 paid upfront); renews at $10.99 a month" },
+      { item: "Unlimited", fee: "$3.99 a month on a 48-month term ($191.52 upfront); renews at $16.99 a month" },
+      { item: "Cloud Pro", fee: "$7.99 a month on a 48-month term ($383.52 upfront); renews at $25.99 a month" },
+      { item: "Payment", fee: "All plans are paid upfront for the whole term" },
+      { item: "Money-back guarantee", fee: "30 days" },
+    ],
+    faqs: [
+      { q: "How much does Hostinger cost?", a: "Hostinger Premium costs $2.99 a month on a 48-month term, paid upfront as $143.52, and renews at $10.99 a month. Unlimited is $3.99 a month ($191.52 upfront, renewing at $16.99) and cloud hosting starts at $7.99 a month ($383.52 upfront, renewing at $25.99) (hostinger.com, December 2026)." },
+      { q: "Does Hostinger's price go up at renewal?", a: "Yes. The low monthly prices apply to the first term, which you pay upfront. Premium renews at $10.99 a month, Unlimited at $16.99 and Cloud Pro at $25.99. Every plan has a 30-day money-back guarantee (hostinger.com, December 2026)." },
+    ],
+    de: {
+      rows: [
+        { item: "Premium", fee: "2,99 $ pro Monat bei 48 Monaten Laufzeit (143,52 $ im Voraus); Verlängerung für 10,99 $ pro Monat" },
+        { item: "Unlimited", fee: "3,99 $ pro Monat bei 48 Monaten Laufzeit (191,52 $ im Voraus); Verlängerung für 16,99 $ pro Monat" },
+        { item: "Cloud Pro", fee: "7,99 $ pro Monat bei 48 Monaten Laufzeit (383,52 $ im Voraus); Verlängerung für 25,99 $ pro Monat" },
+        { item: "Zahlung", fee: "Alle Tarife werden für die gesamte Laufzeit im Voraus bezahlt" },
+        { item: "Geld-zurück-Garantie", fee: "30 Tage" },
+      ],
+      faqs: [
+        { q: "Was kostet Hostinger?", a: "Hostinger Premium kostet 2,99 $ pro Monat bei 48 Monaten Laufzeit, im Voraus bezahlt (143,52 $), und verlängert sich für 10,99 $ pro Monat. Unlimited kostet 3,99 $ pro Monat (191,52 $ im Voraus, Verlängerung 16,99 $), Cloud-Hosting beginnt bei 7,99 $ pro Monat (383,52 $ im Voraus, Verlängerung 25,99 $) (hostinger.com, Dezember 2026)." },
+        { q: "Wird Hostinger bei der Verlängerung teurer?", a: "Ja. Die niedrigen Monatspreise gelten für die erste Laufzeit, die Sie im Voraus bezahlen. Premium verlängert sich für 10,99 $ pro Monat, Unlimited für 16,99 $ und Cloud Pro für 25,99 $. Alle Tarife haben eine 30-tägige Geld-zurück-Garantie (hostinger.com, Dezember 2026)." },
+      ],
+    },
+  },
+  printify: {
+    kind: "plans",
+    region: "US",
+    checkedAt: "2026-12-22",
+    source: "https://printify.com/pricing/",
+    rows: [
+      { item: "Free", fee: "$0: 5 stores per account, unlimited designs, 25 AI Studio credits a month" },
+      { item: "Premium", fee: "$24.99 a month billed yearly ($299 a year), or $39 monthly: up to 20% off most products, 10 stores" },
+      { item: "Enterprise", fee: "Custom pricing: unlimited stores, custom API, dedicated account manager" },
+      { item: "Refunds", fee: "Premium is non-refundable; cancel any time" },
+    ],
+    faqs: [
+      { q: "How much is Printify Premium?", a: "Printify Premium costs $39 a month, or $24.99 a month on the yearly plan, billed at $299 a year. It gives up to 20% off most catalog products and 10 stores per account. Printify says it pays off from about $195 a month in product costs on monthly billing, or about $125 on yearly (printify.com, December 2026)." },
+      { q: "Is Printify free?", a: "Yes. The Free plan costs $0 and includes 5 stores per account, unlimited designs and 25 AI Studio credits a month. You pay only for the products you sell (printify.com, December 2026)." },
+    ],
+    de: {
+      rows: [
+        { item: "Gratis", fee: "0 $: 5 Shops pro Konto, unbegrenzt Designs, 25 AI-Studio-Credits pro Monat" },
+        { item: "Premium", fee: "24,99 $ pro Monat bei jährlicher Abrechnung (299 $ pro Jahr) oder 39 $ monatlich: bis zu 20 % Rabatt auf die meisten Produkte, 10 Shops" },
+        { item: "Enterprise", fee: "Individueller Preis: unbegrenzt Shops, eigene API, persönlicher Account Manager" },
+        { item: "Erstattung", fee: "Premium wird nicht erstattet; jederzeit kündbar" },
+      ],
+      faqs: [
+        { q: "Was kostet Printify Premium?", a: "Printify Premium kostet 39 $ pro Monat oder 24,99 $ pro Monat im Jahrestarif, abgerechnet mit 299 $ pro Jahr. Es bietet bis zu 20 % Rabatt auf die meisten Katalogprodukte und 10 Shops pro Konto. Laut Printify lohnt es sich ab etwa 195 $ Produktkosten pro Monat bei monatlicher Abrechnung oder etwa 125 $ bei jährlicher (printify.com, Dezember 2026)." },
+        { q: "Ist Printify kostenlos?", a: "Ja. Der Gratis-Tarif kostet 0 $ und enthält 5 Shops pro Konto, unbegrenzt Designs und 25 AI-Studio-Credits pro Monat. Sie zahlen nur für die Produkte, die Sie verkaufen (printify.com, Dezember 2026)." },
+      ],
+    },
   },
   xero: {
     kind: "plans",
@@ -186,6 +280,19 @@ export const feeTables: Record<string, FeeTable> = {
       { q: "How much does Similarweb cost?", a: "Similarweb's self-service Competitive Intelligence plan costs $125 a month billed annually, or $199 billed monthly, for 1 user. Business and enterprise packages are priced by quote (similarweb.com, December 2026)." },
       { q: "Is Similarweb free?", a: "Partly. Similarweb.com shows a free high-level traffic overview of any site, and self-service plans come with a free trial. The full platform, with deeper data by country, device and time period, needs a paid plan." },
     ],
+    de: {
+      rows: [
+        { item: "Kostenlose Daten auf similarweb.com", fee: "0 $: grober Traffic-Überblick jeder Website, ohne tiefere Auswertungen" },
+        { item: "Competitive Intelligence (Self-Service)", fee: "125 $ pro Monat bei jährlicher Abrechnung oder 199 $ bei monatlicher Abrechnung: 1 Nutzer" },
+        { item: "Höhere Self-Service-Tarife", fee: "Ergänzen SEO, KI-Suche (AEO) und Werbedaten; Preise im Checkout" },
+        { item: "Business & Enterprise", fee: "Individuelles Paket auf Anfrage, mit Optionen wie bis zu 37 Monaten Daten, API und SSO" },
+        { item: "Kostenloser Test", fee: "Für Self-Service-Tarife verfügbar" },
+      ],
+      faqs: [
+        { q: "Was kostet Similarweb?", a: "Der Self-Service-Tarif Competitive Intelligence kostet 125 $ pro Monat bei jährlicher Abrechnung oder 199 $ bei monatlicher Abrechnung, für 1 Nutzer. Business- und Enterprise-Pakete gibt es auf Anfrage (similarweb.com, Dezember 2026)." },
+        { q: "Ist Similarweb kostenlos?", a: "Teilweise. Similarweb.com zeigt kostenlos einen groben Traffic-Überblick jeder Website, und Self-Service-Tarife lassen sich kostenlos testen. Die volle Plattform mit Daten nach Land, Gerät und Zeitraum braucht einen bezahlten Tarif." },
+      ],
+    },
   },
   granola: {
     kind: "plans",

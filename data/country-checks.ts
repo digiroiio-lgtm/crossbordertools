@@ -59,6 +59,8 @@ export const COUNTRY_CHECKS: Record<string, CountryCheck> = {
   fyxer: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-22", sources: ["https://app.fyxer.com/terms/organisation"] },
   lindy: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-22", sources: ["https://www.lindy.ai/terms-of-service"] },
   marblism: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-22", sources: ["https://www.marblism.com/terms-of-service"] },
+  // Similarweb, checked 2026-12-22: terms grant a worldwide licence and name no excluded country; self-service packages sign up online.
+  similarweb: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-22", sources: ["https://www.similarweb.com/corp/legal/terms/"] },
   make: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-22", sources: ["https://cdn.make.com/cms/documents/master-service-agreement.pdf"] },
   apify: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-22", sources: ["https://docs.apify.com/legal/general-terms-and-conditions"] },
   coupler: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-22", sources: ["https://www.coupler.io/terms-of-use"] },

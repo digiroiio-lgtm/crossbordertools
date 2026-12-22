@@ -205,7 +205,7 @@ export const guidesDe: GuideDe[] = [
     en: "social-media-scheduling-tools",
     title: "Die besten Social-Media-Planer",
     h1: "Die besten Tools zur Planung von Social-Media-Beiträgen",
-    description: "Beiträge für alle Netzwerke planen: Buffer, Hootsuite, Sintra und Marblism im Vergleich. Gratis-Tarife, KI-Texte, Preise pro Kanal und Limits.",
+    description: "Social-Media-Planer im Vergleich: Buffer, Hootsuite, SocialDesk, Sintra und mehr. Gratis-Tarife, Posteingang für Kommentare und DMs, Social Listening, Preise.",
     intro: "Mit einem Planungstool planen Sie Beiträge für jedes Netzwerk in einem Kalender. Buffer hat einen kostenlosen Tarif für 3 Kanäle und kostenpflichtige Tarife ab 5 $ pro Kanal und Monat; Hootsuite ergänzt ab dem Standard-Tarif ein gemeinsames Postfach und Social Listening. Sintra und Marblism sind KI-Assistenten, die als Teil eines größeren Pakets Inhalte für Sie schreiben und veröffentlichen.",
     howToChoose: [
       { title: "Nur planen oder auch zuhören?", text: "Buffer deckt Planung, KI-Entwürfe und einfache Analysen zu einem niedrigen Preis ab. Hootsuite ergänzt ab dem Standard-Tarif ein Postfach für Kommentare und Nachrichten sowie Social Listening." },
@@ -213,6 +213,8 @@ export const guidesDe: GuideDe[] = [
       { title: "Soll die KI für Sie posten?", text: "Der Social-Media-Helfer von Sintra und Sonny von Marblism entwerfen und veröffentlichen Inhalte für Sie, gebündelt mit weiteren KI-Helfern. Prüfen Sie die monatlichen Credits oder Arbeitskontingente." },
     ],
     faqs: [
+      { q: "Welcher Social-Media-Planer hat auch Social Listening?", a: "Hootsuite: Sie können Erwähnungen Ihrer Marke, Ihrer Wettbewerber und Branchen-Keywords beobachten, mit längerem Verlauf und Benachrichtigungen in höheren Tarifen. Buffer sagt selbst, dass es kein eigenes Social-Listening-Tool hat, und auf den offiziellen Seiten der anderen Tools hier fanden wir keine Listening-Funktion (Dezember 2026)." },
+      { q: "Welcher Social-Media-Planer hat einen Posteingang für Kommentare und Nachrichten?", a: "Hootsuite beantwortet Kommentare und DMs von Facebook, Instagram, WhatsApp, LinkedIn, X und TikTok in einem Posteingang. Der Posteingang von SocialDesk sammelt Kommentare aus sechs Netzwerken sowie DMs von Instagram, Facebook und X. Community von Buffer beantwortet Kommentare in jedem Tarif, auch im Gratis-Tarif; DMs sind noch in der Beta (offizielle Seiten, Dezember 2026)." },
       { q: "Was ist der beste kostenlose Social-Media-Planer?", a: "Der kostenlose Tarif von Buffer umfasst 3 Kanäle mit je 10 geplanten Beiträgen und enthält den AI Assistant (geprüft im Dezember 2026)." },
       { q: "Buffer oder Hootsuite?", a: "Buffer ist günstiger und einfacher für die Planung. Hootsuite kostet mehr, ergänzt ab dem Standard-Tarif aber ein gemeinsames Postfach und Social Listening mit Stimmungsanalyse. Der Essentials-Tarif von Hootsuite hat beides nicht." },
       { q: "Kann KI Social-Media-Beiträge für mich planen?", a: "Ja. Buffer und Hootsuite schreiben beide Bildunterschriften mit KI, und Buffer verbindet sich mit Claude und ChatGPT, um Beiträge zu entwerfen und zu planen. Sintra und Marblism gehen weiter und veröffentlichen Inhalte für Sie." },
@@ -421,6 +423,7 @@ export const guidesDe: GuideDe[] = [
       { title: "Gehen Sie offen mit Ihrem Team um", text: "Screenshots sowie App- und URL-Erfassung erfordern eine klare Information oder Einwilligung der Mitarbeiter und eine Prüfung des lokalen Rechts. Starten Sie mit den Funktionen, die Sie wirklich brauchen." },
     ],
     faqs: [
+      { q: "Welche Zeiterfassung funktioniert mit Microsoft Teams?", a: "Keines dieser Tools erfasst Zeit direkt in einer Teams-App. ActivTrak schickt Warnungen in einen Teams-Kanal, und seine Power-BI-Dashboards lassen sich als Teams-Tab einbinden. Insightful zeigt in jedem Tarif die in Teams verbrachte Zeit und übernimmt Teams-Meetings aus Outlook. Time Doctor zählt Meetingzeit, solange das Mikrofon in Teams aktiv ist, und das Insights-Add-on von Hubstaff zeigt Microsoft-365-Anrufe und -Nachrichten (offizielle Seiten, Dezember 2026)." },
       { q: "Was ist die günstigste Zeiterfassungssoftware für ein Team?", a: "Mera Work startet bei 3 $ pro Nutzer und Monat bei jährlicher Abrechnung, Hubstaff bei 4,99 $ pro Lizenz bei jährlicher Abrechnung (mindestens 2 bezahlte Lizenzen). ActivTrak ist für bis zu 3 Mitarbeiter kostenlos (offizielle Websites, Dezember 2026)." },
       { q: "Welche Zeiterfassung bezahlt auch Contractors?", a: "Hubstaff hat integrierte Team-Zahlungen über PayPal, Payoneer, Wise und Bitwage, sodass Sie Contractors für erfasste Stunden bezahlen können." },
       { q: "Gibt es eine kostenlose Testphase?", a: "Hubstaff, Time Doctor und DeskTime bieten 14 Tage kostenlose Testphase ohne Karte, und Insightful bietet im Analytics-Tarif eine kostenlose Testphase ohne Karte." },
@@ -439,6 +442,7 @@ export const guidesDe: GuideDe[] = [
       { title: "Achten Sie darauf, wie die Preise wachsen", text: "Anrok rechnet pro Markt ab und Avalara pro Bundesstaat, die Kosten steigen also mit jeder Registrierung. Die Tarife von Quaderno sind nach Transaktionsanzahl begrenzt." },
     ],
     faqs: [
+      { q: "Welche Tools übermitteln die Formulare 1099 und 1042-S?", a: "Avalara, über Avalara 1099 & W-9: Es übermittelt die 1099-Formulare, Form 1042 und 1042-S elektronisch an den IRS und die Bundesstaaten und sammelt W-9- und W-8-Formulare ein. Zoho Books übermittelt nur 1099-NEC und 1099-MISC. Quaderno, Anrok und Fonoa decken Sales Tax und Umsatzsteuer ab, nicht 1099 oder 1042-S, und Paddle stellt Form 1099-K nur für die eigenen Verkäufer aus (offizielle Seiten, Dezember 2026)." },
       { q: "Brauche ich Software für Sales Tax?", a: "Wenn Sie an Kunden in mehreren US-Bundesstaaten oder in Ländern verkaufen, die auf Ihre Produkte Umsatzsteuer erheben, erspart Ihnen Software das eigene Ermitteln von Sätzen und Fristen. Quaderno warnt Sie außerdem, wenn Sie sich einer Steuerschwelle nähern." },
       { q: "Was ist die günstigste Software für Sales Tax?", a: "Quaderno startet bei 24 $ pro Monat bei jährlicher Abrechnung (29 $ monatlich), mit 7 Tagen kostenloser Testphase. Paddle hat keine Monatsgebühr und berechnet stattdessen 5 % + 50 ¢ pro Transaktion (geprüft im Dezember 2026)." },
       { q: "Kann ein Merchant of Record Steuersoftware ersetzen?", a: "Für Software und digitale Produkte ja: Paddle erhebt und zahlt Sales Tax und Umsatzsteuer als Verkäufer für Sie. Für physische Waren brauchen Sie Steuersoftware wie Avalara oder Quaderno." },
