@@ -83,7 +83,7 @@ export const questions: Question[] = [
     sections: [
       { h: "Published starting prices", p: "Deel: EOR employees from $599/month each, month-to-month. Remote: EOR from $599 per employee/month on an annual contract, with no setup or platform fees. Oyster: EOR from $599/employee/month on an annual contract. Papaya Global: EOR from $499/employee/month. RemotePeople: from $199 (EOR Select, conditions apply) or $499 (EOR Global)." },
       { h: "Costs on top of the fee", p: "The EOR fee doesn't include the employee's salary, employer taxes or benefits. Oyster requires a refundable deposit for EOR hires, Remote may ask for a refundable reserve payment, and RemotePeople may add deposits and extra charges in its proposal." },
-      { h: "When it's cheaper to use contractors", p: "If the person can legally work as a contractor, contractor platforms cost much less: Deel from $49/month per contractor, Remote and Oyster from $29/month each, and Papaya Global from $5/contractor/month." },
+      { h: "When it's cheaper to use contractors", p: "If the person can legally work as a contractor, contractor platforms cost much less: Deel from $49/month per contractor, Remote and Oyster from $29/month each, and Papaya Global's contractor management has no monthly fee ($0 per contractor)." },
     ],
     tools: ["deel", "remote", "oyster", "papaya-global", "remotepeople"],
     compare: ["remote-vs-deel", "deel-vs-oyster", "papaya-global-vs-oyster"],

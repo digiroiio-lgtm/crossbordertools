@@ -203,6 +203,77 @@ export const feeTables: Record<string, FeeTable> = {
       { q: "Is QuickBooks free?", a: "There is a limited free plan in the US: 1 user, 2 invoices a month and 1 connected bank account, without accountant access, mobile app or third-party integrations." },
     ],
   },
+  "revolut-business": {
+    kind: "plans",
+    region: "UK",
+    checkedAt: "2026-12-22",
+    source: "https://www.revolut.com/en-GB/business/business-account-plans/",
+    rows: [
+      { item: "Basic", fee: "From £10 a month: 10 no-fee local transfers, £1,000 exchanged at the interbank rate (market hours), unlimited team members" },
+      { item: "Grow", fee: "From £30 a month: 5 no-fee international and 100 local transfers, £15,000 at the interbank rate, bulk transfers, bills and custom approvals" },
+      { item: "Scale", fee: "From £90 a month: 25 no-fee international and 1,000 local transfers, £60,000 at the interbank rate" },
+      { item: "Enterprise", fee: "Custom" },
+      { item: "Card payments (Revolut Pay, terminal, checkout)", fee: "In person from 0.8% + £0.02; online from 1% + £0.20; not included in the plan price" },
+      { item: "Billing", fee: "Monthly subscription; switch plans anytime" },
+    ],
+    faqs: [
+      { q: "How much does Revolut Business cost?", a: "In the UK, Basic is from £10 a month, Grow from £30 and Scale from £90; Enterprise is custom. Plans differ in free transfers and how much you can exchange at the interbank rate. Card payment fees are extra (revolut.com, December 2026)." },
+      { q: "What are Revolut Business card payment fees?", a: "Accepting card payments costs from 0.8% + £0.02 in person and from 1% + £0.20 online on the Basic, Grow and Scale plans. These fees are not included in the monthly plan price." },
+    ],
+  },
+  "papaya-global": {
+    kind: "plans",
+    region: "US",
+    checkedAt: "2026-12-22",
+    source: "https://www.papayaglobal.com/pricing/",
+    rows: [
+      { item: "Employer of Record (EOR)", fee: "From $499 per employee a month: hire in 180+ countries, payroll, benefits and local compliance" },
+      { item: "Contractor of Record (COR)", fee: "From $199 per contractor a month: compliant contractor hiring in 160+ countries, no deposit" },
+      { item: "Contractor management", fee: "$0 per contractor, no monthly fee: invoices, onboarding and payouts" },
+      { item: "Payroll Plus", fee: "From $29 per employee a month: fully managed global payroll" },
+      { item: "OnePay (payments)", fee: "$0 platform fees; you pay the FX" },
+      { item: "Workforce OS and Contingent OS", fee: "By quote" },
+    ],
+    faqs: [
+      { q: "How much does Papaya Global cost?", a: "Employer of Record starts at $499 per employee a month and Payroll Plus at $29 per employee a month. Contractor management costs $0 per contractor with no monthly fee, and Contractor of Record starts at $199 per contractor a month (papayaglobal.com, December 2026)." },
+      { q: "Is Papaya Global free for contractors?", a: "Its contractor management product has no monthly fee per contractor. If you need Papaya to take on the compliance risk as Contractor of Record, that starts at $199 per contractor a month." },
+    ],
+  },
+  oyster: {
+    kind: "plans",
+    region: "US",
+    checkedAt: "2026-12-22",
+    source: "https://www.oysterhr.com/pricing",
+    rows: [
+      { item: "Employer of Record", fee: "USD 599 per employee a month on annual contracts: employment in 120+ countries, payroll in 120+ currencies" },
+      { item: "Global Contractors", fee: "Free for 30 days, then USD 29 per contractor a month: contracts in 180+ countries" },
+      { item: "People Partner Services", fee: "USD 300 per hour of HR advisory" },
+      { item: "Setup, onboarding and terminations", fee: "Included; a refundable deposit is required for EOR team members" },
+      { item: "Account", fee: "Free to create; fees start once you engage someone" },
+    ],
+    faqs: [
+      { q: "How much does Oyster cost?", a: "Employer of Record costs USD 599 per employee a month on annual contracts. Global Contractors is free for 30 days, then USD 29 per contractor a month. HR advisory is USD 300 an hour (oysterhr.com, December 2026)." },
+      { q: "Does Oyster charge setup or onboarding fees?", a: "No. Setup, onboarding, HR expert calls and terminations are included in the subscription. Oyster does ask for a refundable deposit for EOR team members." },
+    ],
+  },
+  monday: {
+    kind: "plans",
+    region: "US",
+    checkedAt: "2026-12-22",
+    source: "https://mondaycrm.ai/pricing",
+    rows: [
+      { item: "monday CRM Basic", fee: "$12 per seat a month billed annually ($18 monthly): 1,000 active contacts and deals, 20 quotes and invoices a month" },
+      { item: "Standard", fee: "$25 per seat a month billed monthly: 10,000 contacts and deals, 250 automations a month, AI agents" },
+      { item: "Pro", fee: "$41 per seat a month billed monthly: 100,000 contacts and deals, mass emails and email sequences" },
+      { item: "Ultimate", fee: "Custom price" },
+      { item: "Minimum seats", fee: "3 seats" },
+      { item: "Yearly billing", fee: "Saves up to 33% against monthly billing" },
+    ],
+    faqs: [
+      { q: "How much does monday CRM cost?", a: "Basic is $12 per seat a month billed annually ($18 monthly), with a minimum of 3 seats. Standard is $25 and Pro $41 per seat a month on monthly billing; yearly billing saves up to 33%. Ultimate is custom (mondaycrm.ai, December 2026)." },
+      { q: "Does monday CRM have a free trial?", a: "Yes, a 14-day free trial. monday.com's free plan is for Work Management, not for monday CRM." },
+    ],
+  },
 };
 
 export const feeTableFor = (slug: string): FeeTable | undefined => feeTables[slug];

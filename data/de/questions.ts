@@ -70,7 +70,7 @@ export const questionsDe: QuestionDe[] = [
     sections: [
       { h: "Veröffentlichte Einstiegspreise", p: "Deel: EOR-Mitarbeitende ab 599 $/Monat pro Person, monatlich kündbar. Remote: EOR ab 599 $ pro Mitarbeitendem/Monat mit Jahresvertrag, ohne Einrichtungs- oder Plattformgebühren. Oyster: EOR ab 599 $/Mitarbeitendem/Monat mit Jahresvertrag. Papaya Global: EOR ab 499 $/Mitarbeitendem/Monat. RemotePeople: ab 199 $ (EOR Select, Bedingungen gelten) oder 499 $ (EOR Global)." },
       { h: "Kosten zusätzlich zur Gebühr", p: "Die EOR-Gebühr umfasst weder das Gehalt noch Arbeitgebersteuern oder Benefits. Oyster verlangt für EOR-Einstellungen eine erstattungsfähige Kaution, Remote kann eine erstattungsfähige Reservezahlung verlangen, und RemotePeople kann in seinem Angebot Kautionen und Zusatzkosten aufschlagen." },
-      { h: "Wann Contractor günstiger sind", p: "Wenn die Person rechtlich als Contractor arbeiten darf, kosten Contractor-Plattformen deutlich weniger: Deel ab 49 $/Monat pro Contractor, Remote und Oyster ab je 29 $/Monat und Papaya Global ab 5 $/Contractor/Monat." },
+      { h: "Wann Contractor günstiger sind", p: "Wenn die Person rechtlich als Contractor arbeiten darf, kosten Contractor-Plattformen deutlich weniger: Deel ab 49 $/Monat pro Contractor, Remote und Oyster ab je 29 $/Monat und die Contractor-Verwaltung von Papaya Global kostet keine Monatsgebühr (0 $ pro Contractor)." },
     ],
     faqs: [
       { q: "Welcher EOR ist der günstigste?", a: "Von den geprüften veröffentlichten Preisen beginnt EOR Select von RemotePeople am niedrigsten mit 199 $ pro Mitarbeitendem und Monat, die Bedingungen sind aber nicht veröffentlicht. Papaya Global beginnt bei 499 $, Deel, Remote und Oyster bei 599 $." },

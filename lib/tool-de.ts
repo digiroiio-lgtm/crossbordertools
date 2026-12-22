@@ -1,3 +1,4 @@
+import { splitTopLevel } from "@/lib/tool-seo";
 import type { Tool } from "@/data/types";
 import type { Faq } from "@/data/seo";
 import { toolTextDe } from "@/data/de/tool-text";
@@ -76,6 +77,7 @@ export function toolDescriptionDe(tool: Tool): string {
   const opts = [
     d.price && alts.length ? `${tool.name} Preise: ${d.price}. Vor- und Nachteile und Alternativen wie ${und(alts)}.` : "",
     d.price ? `${tool.name} Preise: ${d.price}. Vor- und Nachteile und Alternativen.` : "",
+    ...(d.price ? splitTopLevel(d.price).map((_, i, parts) => parts.slice(0, parts.length - 1 - i).join("; ")).filter(Boolean).flatMap((short) => [`${tool.name} Preise: ${short.replace(/[.,]$/, "")}. Tarife, Vor- und Nachteile und Alternativen.`, `${tool.name} Preise: ${short.replace(/[.,]$/, "")}.`]) : []),
     `${tool.name}: Preise, Funktionen, Vor- und Nachteile, für wen es passt${alts.length ? ` und Alternativen wie ${und(alts)}` : ""}. ${d.tagline}`,
     `${tool.name}: Preise, Funktionen, Vor- und Nachteile, für wen es passt${alts.length ? ` und Alternativen wie ${und(alts)}` : ""}.`,
   ].filter(Boolean);

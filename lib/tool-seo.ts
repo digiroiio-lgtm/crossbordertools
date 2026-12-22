@@ -29,6 +29,20 @@ export function toolTitle(tool: Tool): string {
   return full.length > 52 ? `${tool.name} Pricing & Alternatives` : full;
 }
 
+/** Split a price note at ";" outside brackets, so no part ends inside "( … )". */
+export function splitTopLevel(text: string): string[] {
+  const out: string[] = [];
+  let depth = 0, cur = "";
+  for (const ch of text) {
+    if (ch === "(") depth++;
+    if (ch === ")") depth = Math.max(0, depth - 1);
+    if (ch === ";" && depth === 0) { out.push(cur.trim()); cur = ""; continue; }
+    cur += ch;
+  }
+  if (cur.trim()) out.push(cur.trim());
+  return out.length > 1 ? out : text.split(/\.\s+(?=[A-Z])/);
+}
+
 export function toolDescription(tool: Tool): string {
   const alts = alternativesOf(tool).slice(0, 2).map((t) => t.name);
   const vp = verifiedPrice(tool);
@@ -38,6 +52,12 @@ export function toolDescription(tool: Tool): string {
       `${tool.name} pricing: ${vp.text}. Pros, cons and alternatives like ${alts.join(" and ")}.`,
       `${tool.name} pricing: ${vp.text}. See pros, cons and alternatives.`,
     ].filter((o) => alts.length || !o.includes("like ."));
+    // Long notes: lead with the first part of the price (up to the first ";"), so pricing searches still see a figure.
+    const parts = splitTopLevel(vp.text);
+    for (let n = parts.length - 1; n >= 1; n--) {
+      const short = parts.slice(0, n).join("; ").replace(/[.,]$/, "");
+      options.push(`${tool.name} pricing: ${short}. See plans, pros, cons and alternatives.`, `${tool.name} pricing: ${short}.`);
+    }
     const fit = options.find((o) => o.length <= 160);
     if (fit) return fit;
   }

@@ -50,7 +50,7 @@ export const guidesDe: GuideDe[] = [
     title: "Auftragnehmer im Ausland bezahlen: Top-Tools",
     h1: "Die besten Wege, Auftragnehmer im Ausland zu bezahlen",
     description: "Freelancer und Auftragnehmer im Ausland bezahlen: Deel, Remote, Oyster, Papaya Global, Upwork, RemotePeople und Gusto im Vergleich. Kosten und Abdeckung.",
-    intro: "Eine Plattform für Auftragnehmer übernimmt Verträge, Rechnungen und Auszahlungen in der Währung des Auftragnehmers. Remote und Oyster starten bei 29 $ pro Monat und Auftragnehmer, Deel bei 49 $; die Auftragnehmer-Verwaltung von Papaya Global startet bei 5 $ pro Monat und Auftragnehmer. Wenn Sie über einen Marktplatz beauftragen, berechnet Upwork im Basic-Tarif statt einer Monatsgebühr 5 % pro Zahlung.",
+    intro: "Eine Plattform für Auftragnehmer übernimmt Verträge, Rechnungen und Auszahlungen in der Währung des Auftragnehmers. Remote und Oyster starten bei 29 $ pro Monat und Auftragnehmer, Deel bei 49 $; die Auftragnehmer-Verwaltung von Papaya Global kostet keine Monatsgebühr pro Auftragnehmer. Wenn Sie über einen Marktplatz beauftragen, berechnet Upwork im Basic-Tarif statt einer Monatsgebühr 5 % pro Zahlung.",
     howToChoose: [
       { title: "Auftragnehmer oder Angestellter?", text: "Wer nur für Sie und nach Ihrem Zeitplan arbeitet, kann in seinem Land rechtlich als Angestellter gelten. Dann ist ein Employer of Record (EOR) die richtige Wahl; alle Plattformen hier außer Upwork und Gusto bieten auch EOR an." },
       { title: "Vergleichen Sie die Kosten pro aktivem Auftragnehmer", text: "Remote berechnet nur Auftragnehmer, die im Monat aktiv waren, und Oyster ist die ersten 30 Tage kostenlos. Upwork berechnet einen Prozentsatz jeder Zahlung statt einer Monatsgebühr." },
@@ -58,10 +58,12 @@ export const guidesDe: GuideDe[] = [
       { title: "Schutz bei Scheinselbstständigkeit", text: "Remote Contractor Management Plus bietet eine Absicherung gegen Fehlklassifizierung von bis zu 100.000 $ pro Auftragnehmer." },
     ],
     faqs: [
-      { q: "Was ist der günstigste Weg, Auftragnehmer im Ausland zu bezahlen?", a: "Die Auftragnehmer-Verwaltung von Papaya Global startet bei 5 $ pro Monat und Auftragnehmer, Remote und Oyster bei 29 $. Gusto hat für internationale Zahlungen keine monatliche Gebühr pro Auftragnehmer, ist aber nur für US-Unternehmen (geprüft im Dezember 2026)." },
+      { q: "Was ist der günstigste Weg, Auftragnehmer im Ausland zu bezahlen?", a: "Die Auftragnehmer-Verwaltung von Papaya Global kostet 0 $ pro Auftragnehmer ohne Monatsgebühr, Remote und Oyster starten bei 29 $. Gusto hat für internationale Zahlungen keine monatliche Gebühr pro Auftragnehmer, ist aber nur für US-Unternehmen (geprüft im Dezember 2026)." },
       { q: "Deel oder Remote für Auftragnehmer?", a: "Remote startet bei 29 $ pro Monat und Auftragnehmer und berechnet nur aktive Auftragnehmer; Deel startet bei 49 $ und ist monatlich kündbar. Beide bieten auch Employer of Record, falls ein Auftragnehmer zum Angestellten wird." },
       { q: "Kann ich Auftragnehmer auch über ein Geschäftskonto bezahlen?", a: "Ja. Ein Mehrwährungskonto wie Wise Business kann Auftragnehmer direkt mit niedrigen Wechselkursgebühren bezahlen, aber Verträge, Rechnungen und Compliance übernehmen Sie dann selbst." },
       { q: "Was ist eine Plattform für globale Auftragnehmer-Zahlungen?", a: "Ein Dienst, der Verträge, Rechnungen und Auszahlungen für Auftragnehmer in vielen Ländern in ihrer eigenen Währung über ein Dashboard abwickelt. Deel, Remote, Oyster und Papaya Global arbeiten so und bieten auch Employer of Record; Upwork bezahlt Freelancer, die Sie über den Marktplatz beauftragen." },
+      { q: "Wie bezahlen Unternehmen internationale Auftragnehmer?", a: "Die meisten nutzen eine Auftragnehmer-Plattform, die Verträge, Rechnungen und Auszahlungen in der Währung des Auftragnehmers abwickelt, einen Freelancer-Marktplatz wie Upwork (5 % Gebühr pro Zahlung im Basic-Tarif) oder ein Mehrwährungskonto wie Wise Business für direkte Überweisungen." },
+      { q: "Soll ich jemanden im Ausland als Angestellten (EOR) oder als Auftragnehmer beschäftigen?", a: "Wenn die Person nur für Sie und nach Ihrem Zeitplan arbeitet, kann das Land sie als Angestellte einstufen; dann nutzen Sie einen Employer of Record. Das kostet mehr: Deel, Remote und Oyster starten bei 599 $ pro Mitarbeiter und Monat und Papaya Global bei 499 $, während die Auftragnehmer-Verwaltung zwischen 0 $ (Papaya Global) und 49 $ pro Monat und Auftragnehmer kostet." },
     ],
   },
   {
@@ -100,6 +102,7 @@ export const guidesDe: GuideDe[] = [
       { q: "Was ist die beste E-Mail-Marketing-Software für Shopify-Shops?", a: "Omnisend ist für Onlineshops gebaut und verbindet sich mit einem Klick mit Shopify, mit fertigen E-Commerce-Automatisierungen schon im kostenlosen Tarif. MailerLite und Brevo sind günstigere Allrounder; Privy kombiniert Pop-ups, E-Mail und SMS." },
       { q: "Gibt es kostenlose E-Mail-Marketing-Software für Onlineshops?", a: "Ja. Der kostenlose Tarif von Omnisend umfasst 250 Kontakte und 500 E-Mails pro Monat, der von MailerLite 250 Abonnenten und 2.500 E-Mails pro Monat, und Brevo verschickt bis zu 300 E-Mails pro Tag (geprüft im Dezember 2026)." },
       { q: "Welche Tools verschicken E-Mail und SMS?", a: "Omnisend, Brevo und Privy. Omnisend berechnet SMS pro Nachricht je nach Land; Privy enthält 250 SMS-Credits pro Monat, verschickt SMS aber derzeit nur in den USA und Kanada." },
+      { q: "Welches E-Mail-Marketing-Tool ist für einen kleinen Onlineshop am günstigsten?", a: "Die bezahlten Tarife von MailerLite starten bei 10,80 $ pro Monat bei jährlicher Abrechnung (12 $ monatlich), und der Gratis-Tarif umfasst 250 Abonnenten. Der Gratis-Tarif von Omnisend enthält E-Commerce-Automatisierungen für 250 Kontakte; bezahlte Tarife starten bei 16 $ pro Monat." },
     ],
   },
   {
@@ -289,6 +292,8 @@ export const guidesDe: GuideDe[] = [
       { q: "Was ist die beste kostenlose Terminbuchungssoftware?", a: "Cal.com ist für einen Nutzer dauerhaft kostenlos, mit unbegrenzten Links, Kalendern und Meetings. Der kostenlose Tarif von Fillout enthält ebenfalls Terminplanung, mit 1.000 Formularantworten pro Monat (geprüft im Dezember 2026)." },
       { q: "Können Kunden bei der Buchung bezahlen?", a: "Ja. Cal.com nimmt Stripe und PayPal an, Fillout enthält Zahlungen in jedem Tarif, und Square und Wix (ab dem Core-Tarif) nehmen Zahlungen zusammen mit Buchungen an." },
       { q: "Welches Buchungstool eignet sich für die Website eines Dienstleisters?", a: "Wix und Durable bauen beide eine Website mit integrierten Buchungen; Durable ergänzt ein CRM und Bewertungsanfragen und richtet sich an lokale Dienstleister." },
+      { q: "Was ist die beste Terminbuchungssoftware für eine Website?", a: "Wenn Sie schon eine Website haben, gibt Ihnen Cal.com einen kostenlosen Buchungslink für einen Nutzer, und SimplyBook.me ergänzt Zahlungen, Anzahlungen und Kassensystem, mit einem Gratis-Tarif für 10 Buchungen pro Monat. Brauchen Sie auch die Website, enthalten Wix und Durable Buchungen direkt im Website-Baukasten." },
+      { q: "Mit welcher Buchungssoftware kann ich eigene Formulare einbauen?", a: "Fillout verbindet Formulare mit Terminplanung und Zahlungen schon im Gratis-Tarif (1.000 Antworten pro Monat), sodass Kunden Ihre Fragen vor der Buchung beantworten. Die Routing-Formulare von Cal.com brauchen den Teams-Tarif, ab 12 $ pro Nutzer und Monat bei jährlicher Abrechnung." },
     ],
   },
   {
@@ -437,6 +442,8 @@ export const guidesDe: GuideDe[] = [
       { q: "Brauche ich Software für Sales Tax?", a: "Wenn Sie an Kunden in mehreren US-Bundesstaaten oder in Ländern verkaufen, die auf Ihre Produkte Umsatzsteuer erheben, erspart Ihnen Software das eigene Ermitteln von Sätzen und Fristen. Quaderno warnt Sie außerdem, wenn Sie sich einer Steuerschwelle nähern." },
       { q: "Was ist die günstigste Software für Sales Tax?", a: "Quaderno startet bei 24 $ pro Monat bei jährlicher Abrechnung (29 $ monatlich), mit 7 Tagen kostenloser Testphase. Paddle hat keine Monatsgebühr und berechnet stattdessen 5 % + 50 ¢ pro Transaktion (geprüft im Dezember 2026)." },
       { q: "Kann ein Merchant of Record Steuersoftware ersetzen?", a: "Für Software und digitale Produkte ja: Paddle erhebt und zahlt Sales Tax und Umsatzsteuer als Verkäufer für Sie. Für physische Waren brauchen Sie Steuersoftware wie Avalara oder Quaderno." },
+      { q: "Gibt es Software, die Umsatzsteuer automatisiert?", a: "Ja. Avalara berechnet die Steuer in Echtzeit für über 12.000 US-Steuergebiete und reicht Erklärungen in den Core-Tarifen automatisch ein, und Anrok deckt Überwachung, Registrierung, Berechnung, Meldung und Abführung in einer Plattform ab. Quaderno berechnet die Steuer bei jedem Verkauf und warnt Sie, bevor Sie eine Schwelle erreichen." },
+      { q: "Was ist der beste Umsatzsteuer-Service für ein kleines Onlinegeschäft?", a: "Quaderno hat den niedrigsten veröffentlichten Preis, ab 24 $ pro Monat bei jährlicher Abrechnung; der Hobby-Tarif umfasst 25 Transaktionen pro Monat. Wenn Sie Software oder digitale Produkte verkaufen, übernimmt Paddle die Steuer als Merchant of Record für 5 % + 50¢ pro Transaktion, ohne Monatsgebühr." },
     ],
   },
   {

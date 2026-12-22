@@ -1293,7 +1293,7 @@ export const toolTextDe: Record<string, ToolTextDe> = {
    "Nur Einstiegspreise werden veröffentlicht"
   ],
   "ctaLabel": "Payroll-Angebot anfordern",
-  "price": "EOR ab 499 $/Mitarbeiter/Monat; Payroll ab 29 $/Mitarbeiter/Monat; Freelancer-Management ab 5 $/Freelancer/Monat"
+  "price": "EOR ab 499 $/Mitarbeiter/Monat; Payroll ab 29 $/Mitarbeiter/Monat; Freelancer-Management 0 $ pro Freelancer ohne Monatsgebühr"
  },
  "papermark": {
   "tagline": "Sicheres Teilen von Dokumenten und virtuelle Datenräume mit Analysen",

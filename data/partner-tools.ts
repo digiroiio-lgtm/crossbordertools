@@ -10075,7 +10075,7 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  "pricing": {
   "model": "subscription",
   "fromMonthlyUsd": 99,
-  "note": "No free plan; 14-day free trial, no card. Growth $99/month billed annually or $149 monthly (up to $60K ARR generated through Reditus); Scale Up $399/month, annual only (up to $360K ARR); Enterprise from $799/month, annual only. Same figures in EUR; payout fees 5% by card or 2% by invoice"
+  "note": "Growth $99/month billed annually or $149 monthly (up to $60K ARR generated through Reditus); Scale Up $399/month, annual only (up to $360K ARR); Enterprise from $799/month, annual only; same figures in EUR; payout fees 5% by card or 2% by invoice; no free plan, 14-day free trial without a card"
  },
  "ease": 4,
  "scalability": 4,
