@@ -2388,7 +2388,7 @@ export const partnerTools: Tool[] = [
  "network": "Reditus",
  "slug": "leavo",
  "name": "Leavo",
- "category": "global-hiring",
+ "category": "payroll-hr",
  "tagline": "Leave, time-off and shift management for teams.",
  "description": "Leavo handles leave requests and approvals, time tracking, shift planning and overtime with an AI assistant and an audit trail.",
  "bestFor": [
