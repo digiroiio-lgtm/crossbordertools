@@ -17,6 +17,8 @@ import { guidesDe } from "@/data/de/guides";
 import { hasDe } from "@/lib/tool-de";
 import { categoriesDe } from "@/data/de/categories";
 import { COUNTRY_PAGES } from "@/lib/country-pages";
+import { mcpServers } from "@/data/mcp";
+const MCP_CHECKED = mcpServers.map((m) => m.checkedAt).sort().at(-1)!;
 import { COUNTRY_CHECKS } from "@/data/country-checks";
 
 /** Last significant content change of the site's static pages (update when they change). */
@@ -45,6 +47,7 @@ export function sitemapEntries(): MetadataRoute.Sitemap {
     ...alternativePages().map((a): [string, string] => [`/alternatives/${a.base.slug}`, latest([a.base.slug, ...a.alts.map((m) => m.tool.slug)])]),
     ...questions.map((q): [string, string] => [`/questions/${q.slug}`, q.reviewedAt]),
     ["/business-accounts", COUNTRY_CHECKED],
+    ["/mcp", MCP_CHECKED],
     ...COUNTRY_PAGES.map((c): [string, string] => [`/business-accounts/${c.enSlug}`, COUNTRY_CHECKED]),
   ];
   const pairs = languagePairs();
@@ -77,6 +80,7 @@ export function languagePairs(): [string, string, string][] {
     ...questionsDe.map((q): [string, string, string] => [`/questions/${q.en}`, `/de/fragen/${q.slug}`, questions.find((x) => x.slug === q.en)?.reviewedAt ?? SITE_UPDATED]),
     ["/resources", "/de/ressourcen", SITE_UPDATED],
     ["/business-accounts", "/de/geschaeftskonten", COUNTRY_CHECKED],
+    ["/mcp", "/de/mcp", MCP_CHECKED],
     ...COUNTRY_PAGES.map((c): [string, string, string] => [`/business-accounts/${c.enSlug}`, `/de/geschaeftskonten/${c.deSlug}`, COUNTRY_CHECKED]),
     ["/methodology", "/de/methodik", SITE_UPDATED],
     ["/about", "/de/ueber-uns", SITE_UPDATED],

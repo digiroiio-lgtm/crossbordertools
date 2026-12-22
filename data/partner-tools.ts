@@ -4127,6 +4127,84 @@ export const partnerTools: Tool[] = [
    "type": "Custom",
    "offer": "Optional referral fees for qualifying partner relationships"
   }
+ },
+ {
+  "slug": "make",
+  "name": "Make",
+  "category": "productivity",
+  "network": "Direct",
+  "tagline": "Visual no-code automation and AI agents across 3,500+ apps",
+  "description": "Make is a visual no-code platform for building automated workflows (scenarios) and AI agents across 3,500+ apps. Its official MCP server lets Claude, ChatGPT, Cursor and other AI assistants run your scenarios as tools.",
+  "bestFor": [
+   "No-code workflow automation",
+   "Letting AI assistants run real business actions",
+   "Connecting many apps without code"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.make.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-22",
+  "commission": {
+   "type": "RevShare",
+   "offer": "35% for 12 months"
+  }
+ },
+ {
+  "slug": "apify",
+  "name": "Apify",
+  "category": "lead-data",
+  "network": "Direct",
+  "tagline": "Web scraping and automation tools your AI agents can run",
+  "description": "Apify is a cloud platform with a store of ready-made scrapers and automation tools (Actors) that pull data from websites and run browser tasks. Its official MCP server lets AI assistants find, run and read the results of Actors.",
+  "bestFor": [
+   "Web scraping at scale",
+   "Feeding live web data to AI agents",
+   "Lead lists and competitor monitoring"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://apify.com",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-22",
+  "commission": {
+   "type": "RevShare",
+   "offer": "20% for 3 months, then 30% (up to $2,500 per customer)"
+  }
+ },
+ {
+  "slug": "coupler",
+  "name": "Coupler.io",
+  "category": "marketing-automation",
+  "network": "Other",
+  "tagline": "Sync 400+ business data sources to sheets, BI and AI tools",
+  "description": "Coupler.io pulls data from 400+ sources such as ads, analytics, CRM and finance apps into spreadsheets, BI tools, warehouses and dashboards on a schedule. Its official MCP server lets Claude, ChatGPT and other AI tools answer questions about that data.",
+  "bestFor": [
+   "Marketing and agency reporting",
+   "Asking AI about ads, CRM and finance data",
+   "Automated exports to Google Sheets or BI"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.coupler.io",
+  "affiliateUrl": "",
+  "status": "not-applied",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-22",
+  "commission": {
+   "type": "RevShare",
+   "offer": "25% lifetime"
+  }
  }
 ];
 
@@ -12332,6 +12410,187 @@ export const partnerProfiles: Record<string, ToolProfile> = {
     "https://www.hibob.com/platform/payroll/us/",
     "https://www.hibob.com/platform/payroll/uk/",
     "https://www.hibob.com/partner/"
+   ]
+  }
+ },
+ "make": {
+  "useCases": [
+   "ai-agents",
+   "ai-general",
+   "project-management"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 12,
+   "note": "Free $0 (1,000 credits a month); Core $12/month billed annually or $16 monthly (10,000 credits a month); US prices, which vary by country"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "google-sheets",
+   "hubspot",
+   "salesforce",
+   "shopify",
+   "notion",
+   "asana",
+   "quickbooks",
+   "gmail"
+  ],
+  "benefits": [
+   "The free plan includes 1,000 credits a month, the visual builder and 3,500+ apps.",
+   "The official Make MCP server is included in every plan, Free included, at no extra cost: you pay only for the credits your scenarios use.",
+   "Core and higher plans add unlimited active scenarios, 1-minute scheduling and API access.",
+   "Every plan allows unlimited users."
+  ],
+  "limitations": [
+   "Each module action uses credits, and scenarios stop when credits run out until you buy more or upgrade.",
+   "Free allows only 2 active scenarios with a 15-minute minimum interval; managing scenarios through MCP needs a paid plan.",
+   "Unused credits expire at the end of each term."
+  ],
+  "ctaLabel": "Try Make Free",
+  "complements": [
+   "hubspot",
+   "shopify"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-22",
+   "sources": [
+    "https://www.make.com/en/pricing",
+    "https://www.make.com/en/mcp",
+    "https://developers.make.com/mcp-server",
+    "https://help.make.com/make-mcp-server",
+    "https://cdn.make.com/cms/documents/master-service-agreement.pdf"
+   ]
+  }
+ },
+ "apify": {
+  "useCases": [
+   "ai-agents",
+   "market-research",
+   "competitor-intel",
+   "contact-data",
+   "find-buyers"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 19,
+   "note": "Free $0 with $5 of usage a month; Starter $19/month including $19 of usage, then pay as you go (monthly billing); Scale and Business include $199 and $999 of usage"
+  },
+  "ease": 3,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "make",
+   "zapier",
+   "n8n",
+   "google-drive",
+   "airtable",
+   "hubspot",
+   "snowflake",
+   "openai"
+  ],
+  "benefits": [
+   "The free plan gives $5 of usage every month and full access to Apify Store, with no credit card needed.",
+   "Each paid plan includes usage equal to its price ($19, $199 or $999) and pay as you go beyond it.",
+   "The official MCP server lets AI assistants search for, run and read the results of Actors.",
+   "Native integrations with Make, Zapier, n8n, Google Drive, Airtable and HubSpot."
+  ],
+  "limitations": [
+   "Costs depend on usage: Actors charge per event or per compute, proxy and storage use, so a run's cost varies.",
+   "Prepaid usage does not roll over, and pay-as-you-go is capped at $100 on Starter.",
+   "Add-ons such as residential proxies cost extra; the free plan has community support only."
+  ],
+  "ctaLabel": "Try Apify Free",
+  "complements": [
+   "hubspot",
+   "make"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-22",
+   "sources": [
+    "https://apify.com/pricing",
+    "https://docs.apify.com/platform/integrations/mcp",
+    "https://docs.apify.com/legal/general-terms-and-conditions"
+   ]
+  }
+ },
+ "coupler": {
+  "useCases": [
+   "web-analytics",
+   "ai-general"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 24,
+   "note": "Free plan (1 account, 1 destination, manual refresh, 100 rows per run); Starter $24/month billed annually or $32 monthly; Pro $199/month billed annually"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "google-sheets",
+   "looker-studio",
+   "bigquery",
+   "power-bi",
+   "hubspot",
+   "salesforce",
+   "shopify",
+   "airtable"
+  ],
+  "benefits": [
+   "Every plan includes all 400+ data sources, priced by connected accounts and destinations, not by reports.",
+   "Each AI tool you connect (Claude, ChatGPT, Cursor, Gemini and others) counts as one destination, and the questions you ask are not metered.",
+   "Every plan includes 230+ dashboard templates and data transformations.",
+   "SOC 2 Type II and ISO 27001 certified, with data hosted in the US or EU."
+  ],
+  "limitations": [
+   "Starter allows 3 accounts, 1 destination, daily refresh and 5,000 rows per run.",
+   "Hourly refresh starts at Pro ($199/month billed annually).",
+   "Its official pages differ on whether MCP needs a paid plan, so check before you rely on the free plan."
+  ],
+  "ctaLabel": "Try Coupler.io Free",
+  "complements": [
+   "hubspot",
+   "shopify"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-22",
+   "sources": [
+    "https://www.coupler.io/pricing",
+    "https://docs.coupler.io/ai/mcp",
+    "https://www.coupler.io/mcp",
+    "https://www.coupler.io/terms-of-use"
    ]
   }
  }

@@ -54,6 +54,10 @@ export const COUNTRY_CHECKS: Record<string, CountryCheck> = {
   truereview: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-21", sources: ["https://truereview.help/en/articles/8059503-which-countries-does-truereview-work-in"] },
   "mera-work": { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-21", sources: ["https://mera.work/contact/"] },
   reditus: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-21", sources: ["https://getreditus.com/terms-of-service"] },
+  // MCP-ready tools, checked 2026-12-22: terms exclude only sanctioned/embargoed countries; self-serve sign-up.
+  make: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-22", sources: ["https://cdn.make.com/cms/documents/master-service-agreement.pdf"] },
+  apify: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-22", sources: ["https://docs.apify.com/legal/general-terms-and-conditions"] },
+  coupler: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-22", sources: ["https://www.coupler.io/terms-of-use"] },
   doola: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-19", sources: ["https://www.doola.com/"] },
   firstbase: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-19",
     sources: ["https://help.firstbase.io/hc/en-us/articles/360056689112-Do-you-have-any-restricted-countries"] },

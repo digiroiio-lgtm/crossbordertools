@@ -1,3 +1,4 @@
+import { mcpFor } from "@/data/mcp";
 import { RelatedQuestions } from "@/components/RelatedQuestions";
 import type { Metadata } from "next";
 import { seo } from "@/lib/seo/meta";
@@ -123,6 +124,11 @@ export default async function ToolPage({ params }: Props) {
             <p className="mt-2 text-slate-600">{tool.name} connects with these, checked on its official website{p.verification.checkedAt ? ` (${fmt(p.verification.checkedAt)})` : ""}:</p>
             <div className="mt-3 flex flex-wrap gap-2">{fit.integrations.map((i) => <span key={i} className="chip border-slate-200">{prettyIntegration(i)}</span>)}</div>
           </>}
+          {mcpFor(tool.slug) && (() => { const m = mcpFor(tool.slug)!; return <>
+            <h2 className="mt-8 text-xl font-bold">Use {tool.name} with Claude, ChatGPT and other AI assistants</h2>
+            <p className="mt-2 text-slate-600">{tool.name} has an official MCP server, so an AI assistant can work with your {tool.name} account{m.clients.length ? ` (named on its site: ${m.clients.join(", ")})` : ""}. {m.plan.en}.</p>
+            <p className="mt-2 text-sm"><a href={m.url} target="_blank" rel="noopener nofollow" className="font-semibold text-brand-700 underline">Official MCP setup guide ↗</a> · <a href="/mcp" className="font-semibold text-brand-700 underline">More MCP-ready business tools</a></p>
+          </>; })()}
           <h2 className="mt-10 text-xl font-bold">Not sure yet?</h2>
           <div className="mt-3 grid gap-3 sm:grid-cols-3">
             <Link href={compareHref} className="rounded-2xl border border-slate-200 p-4 hover:border-brand-500">

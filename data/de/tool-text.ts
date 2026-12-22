@@ -4003,5 +4003,65 @@ export const toolTextDe: Record<string, ToolTextDe> = {
    "Der Gratis-Tarif ist auf einen Nutzer begrenzt"
   ],
   "ctaLabel": "Melio kostenlos testen"
+ },
+ "make": {
+  "tagline": "Visuelle No-Code-Automatisierung und KI-Agenten für über 3.500 Apps",
+  "bestFor": [
+   "No-Code-Automatisierung von Abläufen",
+   "KI-Assistenten echte Geschäftsaktionen ausführen lassen",
+   "Viele Apps ohne Code verbinden"
+  ],
+  "benefits": [
+   "Der Gratis-Tarif enthält 1.000 Credits pro Monat, den visuellen Builder und über 3.500 Apps.",
+   "Der offizielle MCP-Server von Make ist in jedem Tarif enthalten, auch im Gratis-Tarif, ohne Aufpreis: Sie zahlen nur die Credits, die Ihre Szenarien verbrauchen.",
+   "Core und höhere Tarife bieten unbegrenzt aktive Szenarien, Planung im 1-Minuten-Takt und API-Zugang.",
+   "Jeder Tarif erlaubt unbegrenzt viele Nutzer."
+  ],
+  "limitations": [
+   "Jede Modulaktion verbraucht Credits, und Szenarien stoppen, wenn die Credits aufgebraucht sind.",
+   "Der Gratis-Tarif erlaubt nur 2 aktive Szenarien mit mindestens 15 Minuten Abstand; Szenarien über MCP verwalten erfordert einen bezahlten Tarif.",
+   "Nicht genutzte Credits verfallen am Ende jeder Laufzeit."
+  ],
+  "ctaLabel": "Make kostenlos testen"
+ },
+ "apify": {
+  "tagline": "Web-Scraping- und Automatisierungstools, die Ihre KI-Agenten ausführen",
+  "bestFor": [
+   "Web-Scraping in großem Umfang",
+   "KI-Agenten mit aktuellen Webdaten versorgen",
+   "Lead-Listen und Wettbewerbsbeobachtung"
+  ],
+  "benefits": [
+   "Der Gratis-Tarif enthält jeden Monat 5 $ Nutzung und vollen Zugang zum Apify Store, ohne Kreditkarte.",
+   "Jeder bezahlte Tarif enthält Nutzung im Wert seines Preises (19 $, 199 $ oder 999 $), darüber hinaus nach Verbrauch.",
+   "Der offizielle MCP-Server lässt KI-Assistenten Actors suchen, ausführen und deren Ergebnisse lesen.",
+   "Native Integrationen mit Make, Zapier, n8n, Google Drive, Airtable und HubSpot."
+  ],
+  "limitations": [
+   "Die Kosten hängen von der Nutzung ab: Actors rechnen pro Ereignis oder nach Rechen-, Proxy- und Speichernutzung ab.",
+   "Vorausbezahlte Nutzung verfällt am Monatsende, und die Abrechnung nach Verbrauch ist im Starter-Tarif auf 100 $ begrenzt.",
+   "Zusatzoptionen wie Residential Proxies kosten extra; der Gratis-Tarif hat nur Community-Support."
+  ],
+  "ctaLabel": "Apify kostenlos testen"
+ },
+ "coupler": {
+  "tagline": "Über 400 Datenquellen mit Tabellen, BI und KI-Tools synchronisieren",
+  "bestFor": [
+   "Marketing- und Agentur-Reporting",
+   "KI zu Werbe-, CRM- und Finanzdaten befragen",
+   "Automatische Exporte nach Google Sheets oder BI"
+  ],
+  "benefits": [
+   "Jeder Tarif enthält alle über 400 Datenquellen; abgerechnet wird nach verbundenen Konten und Zielen, nicht nach Berichten.",
+   "Jedes verbundene KI-Tool (Claude, ChatGPT, Cursor, Gemini und andere) zählt als ein Ziel, und Ihre Fragen werden nicht gezählt.",
+   "Jeder Tarif enthält über 230 Dashboard-Vorlagen und Datentransformationen.",
+   "Zertifiziert nach SOC 2 Typ II und ISO 27001, Datenhaltung in den USA oder der EU."
+  ],
+  "limitations": [
+   "Starter erlaubt 3 Konten, 1 Ziel, tägliche Aktualisierung und 5.000 Zeilen pro Lauf.",
+   "Stündliche Aktualisierung gibt es ab Pro (199 $/Monat bei jährlicher Abrechnung).",
+   "Die offiziellen Seiten widersprechen sich, ob MCP einen bezahlten Tarif braucht; prüfen Sie das, bevor Sie sich auf den Gratis-Tarif verlassen."
+  ],
+  "ctaLabel": "Coupler.io kostenlos testen"
  }
 };

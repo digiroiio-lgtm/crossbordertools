@@ -1,3 +1,4 @@
+import { mcpFor } from "@/data/mcp";
 import { RelatedQuestions } from "@/components/RelatedQuestions";
 import type { Metadata } from "next";
 import { seo } from "@/lib/seo/meta";
@@ -109,6 +110,11 @@ export default async function ToolDePage({ params }: Props) {
             <div className="mt-3 flex flex-wrap gap-2">{d.integrations.map((i) => <span key={i} className="chip border-slate-200">{i}</span>)}</div>
           </>}
 
+          {mcpFor(tool.slug) && (() => { const m = mcpFor(tool.slug)!; return <>
+            <h2 className="mt-8 text-xl font-bold">{tool.name} mit Claude, ChatGPT und anderen KI-Assistenten nutzen</h2>
+            <p className="mt-2 text-slate-600">{tool.name} hat einen offiziellen MCP-Server, sodass ein KI-Assistent mit Ihrem {tool.name}-Konto arbeiten kann{m.clients.length ? ` (auf der Website genannt: ${m.clients.join(", ")})` : ""}. {m.plan.de}.</p>
+            <p className="mt-2 text-sm"><a href={m.url} target="_blank" rel="noopener nofollow" className="font-semibold text-brand-700 underline">Offizielle MCP-Anleitung ↗</a> · <a href="/de/mcp" className="font-semibold text-brand-700 underline">Weitere MCP-fähige Business-Tools</a></p>
+          </>; })()}
           <h2 className="mt-10 text-xl font-bold">Noch unsicher?</h2>
           <div className="mt-3 grid gap-3 sm:grid-cols-3">
             <Link href={d.finderQuery ? `/de/finder?q=${encodeURIComponent(d.finderQuery)}` : "/de/finder"} className="rounded-2xl border border-slate-200 p-4 hover:border-brand-500">
