@@ -1,3 +1,4 @@
+import { feeTablesDe } from "@/data/de/fee-tables";
 /**
  * Per-transaction fee tables for tools people search "fees" for.
  * Every row is copied from the official pricing page in `source` on `checkedAt`.
@@ -421,5 +422,8 @@ export const feeTables: Record<string, FeeTable> = {
     ],
   },
 };
+
+// German versions kept in data/de/fee-tables.ts (inline `de` wins).
+for (const [slug, de] of Object.entries(feeTablesDe)) if (feeTables[slug] && !feeTables[slug].de) feeTables[slug].de = de;
 
 export const feeTableFor = (slug: string): FeeTable | undefined => feeTables[slug];

@@ -16,6 +16,7 @@ import { categories } from "@/data/categories";
 import { seoForCategory } from "@/data/seo";
 import { toolsInCategory } from "@/data/tools";
 import { feeTables } from "@/data/fee-tables";
+import { feeTablesDe } from "@/data/de/fee-tables";
 
 /** Money/percent amounts in German text ("29,95 $", "6.000 $", "0,23 %", "15 ¢", "50 £"), as plain numbers. */
 const deAmounts = (s: string) =>
@@ -118,6 +119,8 @@ describe("German pages", () => {
   });
 
   it("German fee tables keep the English rows, FAQs and amounts", () => {
+    for (const slug of Object.keys(feeTablesDe)) expect(feeTables[slug], slug).toBeTruthy();
+    expect(Object.values(feeTables).every((f) => f.de), "every fee table has a German version").toBe(true);
     for (const [slug, f] of Object.entries(feeTables)) {
       if (!f.de) continue;
       expect(f.de.rows.length, slug).toBe(f.rows.length);
