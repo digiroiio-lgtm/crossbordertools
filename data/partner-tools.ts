@@ -2325,7 +2325,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "pending",
+ "status": "not-applied",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "firstquote",
@@ -2354,7 +2354,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "https://icompass.io/?red=werris",
- "status": "not-applied",
+ "status": "approved",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "compass",
@@ -2771,7 +2771,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "pending",
+ "status": "not-applied",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "alttext-ai",
@@ -2827,7 +2827,7 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "not-applied",
+ "status": "pending",
  "lastVerified": "2026-12-19",
  "network": "Reditus",
  "slug": "authoredup",
