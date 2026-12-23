@@ -1820,9 +1820,9 @@ export const partnerTools: Tool[] = [
  },
  {
   "pricingNote": "See current plans and pricing on the official website.",
-  "affiliateUrl": "",
-  "status": "pending",
-  "lastVerified": "2026-12-18",
+  "affiliateUrl": "https://playground.nrich.io/?red=werris",
+  "status": "approved",
+  "lastVerified": "2026-12-23",
   "network": "Reditus",
   "slug": "n-rich",
   "name": "N.Rich",
@@ -1849,7 +1849,7 @@ export const partnerTools: Tool[] = [
   ],
   "commission": {
    "type": "RevShare",
-   "offer": "15% for 12 months"
+   "offer": "€750 per qualified discovery call; 15% of first-year licence on signing (60-day tracking)"
   }
  },
  {
