@@ -18,6 +18,7 @@ import { hasDe } from "@/lib/tool-de";
 import { categoriesDe } from "@/data/de/categories";
 import { COUNTRY_PAGES } from "@/lib/country-pages";
 import { mcpServers } from "@/data/mcp";
+import { esPagePairs } from "@/lib/es-pages";
 const MCP_CHECKED = mcpServers.map((m) => m.checkedAt).sort().at(-1)!;
 import { COUNTRY_CHECKS } from "@/data/country-checks";
 
@@ -50,15 +51,8 @@ export function sitemapEntries(): MetadataRoute.Sitemap {
     ["/mcp", MCP_CHECKED],
     ...COUNTRY_PAGES.map((c): [string, string] => [`/business-accounts/${c.enSlug}`, COUNTRY_CHECKED]),
   ];
-  const pairs = languagePairs();
-  const alt = new Map<string, Record<string, string>>();
-  for (const [en, de] of pairs) {
-    const languages = { en: `${site.url}${en}`, de: `${site.url}${de}`, "x-default": `${site.url}${en}` };
-    alt.set(en, languages);
-    alt.set(de, languages);
-  }
-  const all2: [string, string][] = [...entries, ...pairs.map(([, de, d]): [string, string] => [de, d])];
-  return all2.map(([p, d]) => ({ url: `${site.url}${p}`, lastModified: d, ...(alt.has(p) ? { alternates: { languages: alt.get(p)! } } : {}) }));
+  const all2: [string, string][] = [...entries, ...languagePairs().map(([, de, d]): [string, string] => [de, d]), ...spanishPairs().map(([, es, d]): [string, string] => [es, d])];
+  return all2.map(([p, d]) => { const languages = alternatesFor(p); return { url: `${site.url}${p}`, lastModified: d, ...(languages ? { alternates: { languages } } : {}) }; });
 }
 
 let pairCache: [string, string, string][] | undefined;
@@ -98,6 +92,34 @@ export function languagePairs(): [string, string, string][] {
     ...guidesDe.map((g): [string, string, string] => [`/best/${g.en}`, `/de/beste/${g.slug}`, guides.find((x) => x.slug === g.en)?.reviewedAt ?? SITE_UPDATED]),
   ];
   return (pairCache = pairs);
+}
+
+let spanishCache: [string, string, string][] | undefined;
+/** English ↔ Spanish page pairs (EN path, ES path, last change): the Spanish pilot (30 pages). */
+export function spanishPairs(): [string, string, string][] {
+  return (spanishCache ??= esPagePairs().map(([en, es]): [string, string, string] => [en, es, lastEnChange(en)]));
+}
+const lastEnChange = (en: string) => sitemapEntriesEnDe().get(en) ?? SITE_UPDATED;
+let enDeCache: Map<string, string> | undefined;
+function sitemapEntriesEnDe(): Map<string, string> {
+  if (!enDeCache) { enDeCache = new Map(); for (const [en, , d] of languagePairs()) enDeCache.set(en, d); }
+  return enDeCache;
+}
+
+let groupCache: Map<string, Record<string, string>> | undefined;
+/** hreflang group of a path: English plus every translation of it (de, es), with x-default = English. */
+export function alternatesFor(path: string): Record<string, string> | undefined {
+  if (!groupCache) {
+    const byEn = new Map<string, { de?: string; es?: string }>();
+    for (const [en, de] of languagePairs()) byEn.set(en, { ...byEn.get(en), de });
+    for (const [en, es] of spanishPairs()) byEn.set(en, { ...byEn.get(en), es });
+    groupCache = new Map();
+    for (const [en, t] of byEn) {
+      const g: Record<string, string> = { en: `${site.url}${en}`, ...(t.de ? { de: `${site.url}${t.de}` } : {}), ...(t.es ? { es: `${site.url}${t.es}` } : {}), "x-default": `${site.url}${en}` };
+      groupCache.set(en, g); if (t.de) groupCache.set(t.de, g); if (t.es) groupCache.set(t.es, g);
+    }
+  }
+  return groupCache.get(path);
 }
 
 let modCache: Map<string, string> | undefined;

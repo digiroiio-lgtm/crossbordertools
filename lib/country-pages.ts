@@ -2,6 +2,7 @@ import { COUNTRY_CHECKS } from "@/data/country-checks";
 import { getTool } from "@/data/tools";
 import type { Region, Tool } from "@/data/types";
 import { toolsDe } from "@/data/de/tools";
+import { toolsEs } from "@/data/es/tools";
 import { parseIntent } from "@/lib/match/intent";
 import { companyCountry, matchScore, profileOf } from "@/lib/match/score";
 import { eligibilityFor } from "@/lib/eligibility";
@@ -63,7 +64,7 @@ function row(t: Tool, region: Region, jobs: string[], price?: string): CountryRo
   };
 }
 
-export function countryData(meta: CountryMeta, locale: "en" | "de" = "en"): CountryData {
+export function countryData(meta: CountryMeta, locale: "en" | "de" | "es" = "en"): CountryData {
   const region = meta.region;
   // Ranked by Tool Match Score for "business account + receiving payments" with this company country. No commission input.
   const intent = { ...parseIntent(""), needs: ["banking" as const], specificNeeds: ["banking" as const], useCases: ["business-account" as const, "multi-currency" as const, "receive-payments" as const], origin: region };
@@ -74,7 +75,7 @@ export function countryData(meta: CountryMeta, locale: "en" | "de" = "en"): Coun
   const by = (s: string) => rows.filter((r) => r.status === s).map((r) => r.row);
   const accepts = by("accepts").sort((a, b) => (b.score ?? 0) - (a.score ?? 0) || a.tool.name.localeCompare(b.tool.name));
   const formation = FORMATION.map(getTool).filter((t): t is Tool => !!t && companyCountry(t, region).status === "accepts")
-    .map((t) => row(t, region, [], profileOf(t).verification.pricing === "verified" ? (locale === "de" ? toolsDe[t.slug]?.price : profileOf(t).pricing.note) : undefined));
+    .map((t) => row(t, region, [], profileOf(t).verification.pricing === "verified" ? (locale === "de" ? toolsDe[t.slug]?.price : locale === "es" ? toolsEs[t.slug]?.price : profileOf(t).pricing.note) : undefined));
   const dates = [...accepts, ...by("not-accepted"), ...formation].map((r) => r.checkedAt ?? "").filter(Boolean).sort();
   return { meta, accepts, rejects: by("not-accepted"), unverified: by("unverified"), formation, checkedAt: dates.at(-1) ?? "", total: rows.length };
 }

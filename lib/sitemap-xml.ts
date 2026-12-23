@@ -7,7 +7,7 @@ import { sitemapEntries } from "@/lib/sitemap-entries";
  * English is the default (no URL prefix); every other language lives under /<code>.
  * To add a language: add its code here once its pages exist.
  */
-export const SITEMAP_LOCALES = ["en", "de"] as const;
+export const SITEMAP_LOCALES = ["en", "de", "es"] as const;
 export type SitemapLocale = (typeof SITEMAP_LOCALES)[number];
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");

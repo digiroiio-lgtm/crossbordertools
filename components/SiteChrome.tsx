@@ -3,7 +3,7 @@ import { Logo } from "@/components/Logo";
 import { site } from "@/lib/site";
 import { ConsentSettingsButton } from "@/components/Consent";
 
-export type Locale = "en" | "de";
+export type Locale = "en" | "de" | "es";
 
 const T = {
   en: {
@@ -15,7 +15,7 @@ const T = {
       ["Company", [["/about", "About"], ["/partners", "For partners"], ["/contact", "Contact"]]],
     ],
     legal: [["/terms", "Terms of use"], ["/privacy", "Privacy policy"], ["/cookies", "Cookie policy"], ["/disclosure", "Affiliate disclosure"]],
-    tagline: site.tagline, operated: "Operated by", other: ["/de", "Deutsch"],
+    tagline: site.tagline, operated: "Operated by", langs: [["/de", "de", "Deutsch"], ["/es", "es", "Español"]],
   },
   de: {
     home: "/de", find: "/de/finder", findShort: "Tool-Finder", findLong: "Tool-Finder",
@@ -26,7 +26,18 @@ const T = {
       ["Unternehmen", [["/de/ueber-uns", "Über uns"], ["/de/kontakt", "Kontakt"], ["/de/methodik", "So bewerten wir"]]],
     ],
     legal: [["/de/nutzungsbedingungen", "Nutzungsbedingungen"], ["/de/datenschutz", "Datenschutz"], ["/de/cookies", "Cookies"], ["/de/affiliate-hinweis", "Affiliate-Hinweis"]],
-    tagline: "Business-Software verglichen und passend für Sie ausgewählt.", operated: "Betrieben von", other: ["/", "English"],
+    tagline: "Business-Software verglichen und passend für Sie ausgewählt.", operated: "Betrieben von", langs: [["/", "en", "English"], ["/es", "es", "Español"]],
+  },
+  es: {
+    home: "/es", find: "/find", findShort: "Buscar", findLong: "Buscar herramientas",
+    nav: [["/es/mejores", "Mejores herramientas"], ["/es/cuentas-empresa", "Cuentas por país"], ["/es/sobre-nosotros", "Sobre nosotros"]],
+    cols: [
+      ["Guías", [["/es/mejores", "Todas las guías"], ["/es/mejores/software-de-facturacion", "Software de facturación"], ["/es/mejores/recibir-pagos-internacionales", "Recibir pagos internacionales"], ["/es/mejores/pagar-contratistas-internacionales", "Pagar a contratistas"]]],
+      ["Cuentas", [["/es/cuentas-empresa", "Cuentas por país"], ["/es/cuentas-empresa/espana", "Cuentas para empresas en España"], ["/es/cuentas-empresa/mexico", "Cuentas para empresas en México"], ["/es/comparar/airwallex-vs-wise", "Airwallex vs Wise"]]],
+      ["Empresa", [["/es/sobre-nosotros", "Sobre nosotros"], ["/es/aviso-de-afiliados", "Aviso de afiliados"], ["/contact", "Contacto (en inglés)"]]],
+    ],
+    legal: [["/terms", "Términos de uso"], ["/privacy", "Privacidad"], ["/cookies", "Cookies"], ["/es/aviso-de-afiliados", "Aviso de afiliados"]],
+    tagline: "Software para empresas comparado y elegido para ti.", operated: "Operado por", langs: [["/", "en", "English"], ["/de", "de", "Deutsch"]],
   },
 } as const;
 
@@ -70,8 +81,8 @@ export function SiteFooter({ locale }: { locale: Locale }) {
           <div className="flex flex-wrap gap-x-5 gap-y-2">
             {t.legal.map(([href, label]) => <Link key={href} href={href} className="transition hover:text-white">{label}</Link>)}
             <a href={site.social.linkedin} target="_blank" rel="noopener me" className="transition hover:text-white">LinkedIn</a>
-            <ConsentSettingsButton locale={t.other[0] === "/de" ? "en" : "de"} className="transition hover:text-white" />
-            <Link href={t.other[0]} hrefLang={t.other[0] === "/de" ? "de" : "en"} className="font-semibold text-slate-200 transition hover:text-white">🌐 {t.other[1]}</Link>
+            <ConsentSettingsButton locale={locale} className="transition hover:text-white" />
+            {t.langs.map(([href, lang, label]) => <Link key={href} href={href} hrefLang={lang} className="font-semibold text-slate-200 transition hover:text-white">🌐 {label}</Link>)}
           </div>
         </div>
       </div>

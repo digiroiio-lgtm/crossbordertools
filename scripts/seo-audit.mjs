@@ -93,7 +93,7 @@ for (const [url, page] of pages) {
   const wp = nodes.find((n) => ["WebPage", "CollectionPage", "AboutPage", "ContactPage", "FAQPage", "ItemPage"].includes(n["@type"]) && n.inLanguage);
   if (!wp) err(url, `no WebPage node with inLanguage (types: ${types.join(",") || "none"})`);
   else if (lang && !wp.inLanguage.startsWith(lang)) err(url, `JSON-LD inLanguage ${wp.inLanguage} ≠ ${lang}`);
-  const isHome = url === SITE || url === `${SITE}/de`;
+  const isHome = url === SITE || url === `${SITE}/de` || url === `${SITE}/es`;
   if (!isHome && !types.includes("BreadcrumbList")) err(url, "no BreadcrumbList");
   if (lang === "de") {
     const json = blocks.join(" ");

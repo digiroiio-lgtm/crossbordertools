@@ -10,10 +10,11 @@ type Choice = "granted" | "denied";
 
 const T = {
   en: { text: "We'd like to use analytics cookies (Google Analytics) to see which pages help people. No analytics cookies are set unless you accept.", more: "Cookie policy", href: "/cookies", yes: "Accept", no: "Reject", settings: "Cookie settings" },
+  es: { text: "Nos gustaría usar cookies de analítica (Google Analytics) para ver qué páginas ayudan a la gente. No se instala ninguna cookie de analítica si no aceptas.", more: "Política de cookies", href: "/cookies", yes: "Aceptar", no: "Rechazar", settings: "Configuración de cookies" },
   de: { text: "Wir möchten Analyse-Cookies (Google Analytics) nutzen, um zu sehen, welche Seiten helfen. Ohne Ihre Zustimmung werden keine Analyse-Cookies gesetzt.", more: "Cookie-Hinweise", href: "/de/cookies", yes: "Akzeptieren", no: "Ablehnen", settings: "Cookie-Einstellungen" },
 } as const;
 
-export function Consent({ locale = "en" }: { locale?: "en" | "de" }) {
+export function Consent({ locale = "en" }: { locale?: "en" | "de" | "es" }) {
   const t = T[locale];
   const [choice, setChoice] = useState<Choice | null | undefined>(undefined);
   useEffect(() => {
@@ -48,6 +49,6 @@ export function Consent({ locale = "en" }: { locale?: "en" | "de" }) {
 }
 
 /** Reopens the consent box so the visitor can change their choice. */
-export function ConsentSettingsButton({ locale = "en", className }: { locale?: "en" | "de"; className?: string }) {
+export function ConsentSettingsButton({ locale = "en", className }: { locale?: "en" | "de" | "es"; className?: string }) {
   return <button type="button" onClick={() => window.dispatchEvent(new Event(OPEN))} className={className}>{T[locale].settings}</button>;
 }

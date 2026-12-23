@@ -1,3 +1,4 @@
+import { hasEs } from "@/lib/es-pages";
 import { site } from "@/lib/site";
 import { hasDe } from "@/lib/tool-de";
 import { lastModified } from "@/lib/sitemap-entries";
@@ -8,11 +9,12 @@ import { absUrl, fullTitle, type Locale } from "@/lib/seo/meta";
  * Organization + WebSite + WebPage (+ BreadcrumbList) + the page's own nodes, linked by @id.
  */
 export const ORG_ID = `${site.url}/#organization`;
-const websiteId = (locale: Locale) => `${site.url}${locale === "de" ? "/de" : ""}/#website`;
+const homeOf = (locale: Locale) => (locale === "en" ? "" : `/${locale}`);
+const websiteId = (locale: Locale) => `${site.url}${homeOf(locale)}/#website`;
 
 /** A tool's page URL in the page's language: German pages link to the German tool page when one exists. */
 export const localizedToolUrl = (slug: string, locale: Locale) =>
-  absUrl(locale === "de" && hasDe(slug) ? `/de/tools/${slug}` : `/tools/${slug}`);
+  absUrl(locale === "de" && hasDe(slug) ? `/de/tools/${slug}` : locale === "es" && hasEs(slug) ? `/es/herramientas/${slug}` : `/tools/${slug}`);
 
 export type Crumb = { name: string; path: string };
 type Node = Record<string, unknown>;
@@ -46,7 +48,7 @@ export function pageSchema({ locale, path, title, description, crumbs, pageType 
     ...(home && locale === "en" ? { slogan: site.tagline } : {}),
   };
   const website: Node = {
-    "@type": "WebSite", "@id": websiteId(locale), name: site.name, url: absUrl(locale === "de" ? "/de" : ""), inLanguage: locale, publisher: { "@id": ORG_ID },
+    "@type": "WebSite", "@id": websiteId(locale), name: site.name, url: absUrl(homeOf(locale)), inLanguage: locale, publisher: { "@id": ORG_ID },
     ...(home ? { potentialAction: { "@type": "SearchAction", target: `${site.url}${locale === "de" ? "/de/finder" : "/find"}?q={search_term_string}`, "query-input": "required name=search_term_string" } } : {}),
   };
   const page: Node = {
@@ -58,8 +60,8 @@ export function pageSchema({ locale, path, title, description, crumbs, pageType 
     ...(crumbs?.length ? { breadcrumb: { "@id": crumbId } } : {}),
   };
   const nodes: Node[] = [org, website, page];
-  const homePath = locale === "de" ? "/de" : "";
-  if (crumbs?.length && crumbs[0].path !== homePath && crumbs[0].path !== "/") crumbs = [{ name: locale === "de" ? "Startseite" : "Home", path: homePath }, ...crumbs];
+  const homePath = homeOf(locale);
+  if (crumbs?.length && crumbs[0].path !== homePath && crumbs[0].path !== "/") crumbs = [{ name: locale === "de" ? "Startseite" : locale === "es" ? "Inicio" : "Home", path: homePath }, ...crumbs];
   if (crumbs?.length) {
     nodes.push({
       "@type": "BreadcrumbList", "@id": crumbId,

@@ -1,16 +1,19 @@
 import type { Metadata } from "next";
 import { site } from "@/lib/site";
-import { languagePairs } from "@/lib/sitemap-entries";
+import { alternatesFor } from "@/lib/sitemap-entries";
 
 /**
  * The one place page metadata is built: title, description, canonical, hreflang, Open Graph,
  * Twitter card and robots. Every page calls pageMeta(); nothing sets these tags by hand.
  */
-export type Locale = "en" | "de";
+export type Locale = "en" | "de" | "es";
 
-const OG_LOCALE: Record<Locale, string> = { en: "en_US", de: "de_DE" };
+const OG_LOCALE: Record<Locale, string> = { en: "en_US", de: "de_DE", es: "es_ES" };
 
 /** Page-type label shown on the share image, from the first path segment. */
+const KICKERS_ES: Record<string, string> = {
+  herramientas: "Análisis de herramienta", mejores: "Mejores herramientas", comparar: "Comparativa", "cuentas-empresa": "Cuentas de empresa",
+};
 const KICKERS: Record<string, [string, string]> = {
   tools: ["Tool review", "Tool-Profil"], categories: ["Category", "Kategorie"], kategorien: ["Category", "Kategorie"],
   compare: ["Comparison", "Vergleich"], vergleich: ["Comparison", "Vergleich"], best: ["Best tools", "Bestenliste"], beste: ["Best tools", "Bestenliste"],
@@ -20,20 +23,15 @@ const KICKERS: Record<string, [string, string]> = {
   stack: ["Tool stack", "Tool-Stack"], "tool-stack": ["Tool stack", "Tool-Stack"], resources: ["Resources", "Ressourcen"], ressourcen: ["Resources", "Ressourcen"],
 };
 export function kickerFor(path: string, locale: Locale): string {
-  const seg = path.replace(/^\/de/, "").split("/")[1] ?? "";
+  const seg = path.replace(/^\/(de|es)(?=\/|$)/, "").split("/")[1] ?? "";
+  if (locale === "es") return KICKERS_ES[seg] ?? "Software para empresas comparado";
   const k = KICKERS[seg];
   return k ? k[locale === "de" ? 1 : 0] : locale === "de" ? "Business-Software im Vergleich" : "Business tools compared";
 }
 
-let pairMap: Map<string, { en: string; de: string }> | undefined;
-/** hreflang alternates for a path, from the same EN↔DE pairs as the sitemap. */
+/** hreflang alternates for a path, from the same language groups as the sitemap (EN plus every translation that exists). */
 export function languagesFor(path: string): Record<string, string> | undefined {
-  if (!pairMap) {
-    pairMap = new Map();
-    for (const [en, de] of languagePairs()) { pairMap.set(en, { en, de }); pairMap.set(de, { en, de }); }
-  }
-  const p = pairMap.get(path);
-  return p ? { en: `${site.url}${p.en}`, de: `${site.url}${p.de}`, "x-default": `${site.url}${p.en}` } : undefined;
+  return alternatesFor(path);
 }
 
 export const fullTitle = (title: string) => (title.endsWith(`| ${site.name}`) ? title : `${title} | ${site.name}`);
@@ -67,7 +65,7 @@ export function pageMeta({ locale, path, title, description, noindex, ogType = "
     ...(noindex ? { robots: { index: false, follow: true } } : { alternates: { canonical: url, ...(languages ? { languages } : {}) } }),
     openGraph: {
       title: t, description, url, siteName: site.name, type: ogType, locale: OG_LOCALE[locale],
-      ...(languages ? { alternateLocale: [OG_LOCALE[locale === "en" ? "de" : "en"]] } : {}),
+      ...(languages ? { alternateLocale: (Object.keys(languages) as string[]).filter((l): l is Locale => l !== locale && l in OG_LOCALE).map((l) => OG_LOCALE[l]) } : {}),
       images: [image],
     },
     twitter: { card: "summary_large_image", title: t, description, images: [image.url] },
@@ -76,11 +74,13 @@ export function pageMeta({ locale, path, title, description, noindex, ogType = "
 
 /** Defaults for a language's root layout; every page overrides them through pageMeta(). */
 export function siteMeta(locale: Locale): Metadata {
-  const title = locale === "de" ? "Business-Software im Vergleich" : "Business Tools Compared & Matched to You";
+  const title = locale === "de" ? "Business-Software im Vergleich" : locale === "es" ? "Software para empresas comparado" : "Business Tools Compared & Matched to You";
   const description = locale === "de"
     ? "Business-Software unabhängig verglichen: Geschäftskonten, Zahlungen, Rechnungen, E-Mail-Marketing und mehr, mit geprüften Preisen und Länderregeln."
-    : site.description;
-  const base = pageMeta({ locale, path: locale === "de" ? "/de" : "", title, description });
+    : locale === "es"
+      ? "Software para empresas comparado de forma independiente: cuentas de empresa, pagos, facturación y más, con precios y reglas por país verificados."
+      : site.description;
+  const base = pageMeta({ locale, path: locale === "en" ? "" : `/${locale}`, title, description });
   // No canonical or hreflang here: a page without its own pageMeta() (e.g. a 404) must not claim the home page's URL.
   return {
     metadataBase: new URL(site.url),
