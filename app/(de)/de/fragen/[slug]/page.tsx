@@ -33,7 +33,7 @@ export default async function FragePage({ params }: Props) {
   const base = q && getQuestion(q.en);
   if (!q || !base) notFound();
   const tools = base.tools.map((s) => getTool(s)!).filter(Boolean);
-  const sources = [...new Set(tools.flatMap((t) => (profileOf(t).verification.sources ?? []).slice(0, 2)))].slice(0, 10);
+  const sources = [...new Set([...(base.sources ?? []), ...tools.flatMap((t) => (profileOf(t).verification.sources ?? []).slice(0, 2))])].slice(0, 10);
   const cmps = (base.compare ?? []).map((s) => comparisons.find((c) => c.slug === s)).filter((c) => c !== undefined);
   const alts = alternativePages().filter((a) => base.alternatives?.includes(a.base.slug));
   const bests = (base.best ?? []).map(deGuideForEn).filter((g) => g !== undefined);
