@@ -378,6 +378,29 @@ export const questions: Question[] = [
     ],
     reviewedAt: R,
   },
+  {
+    slug: "how-to-turn-mermaid-code-into-a-miro-diagram",
+    question: "How do I turn Mermaid code into an editable Miro diagram?",
+    title: "How to Turn Mermaid Code into a Miro Diagram",
+    description: "Paste Mermaid code onto a Miro board and it becomes editable Miro shapes. How it works, how AI agents use it through Miro MCP, and what it can't do yet.",
+    answer: "Paste the Mermaid code onto a Miro board, drop in a .mmd file, or ask an AI agent connected to Miro MCP to draw it. Miro renders it as editable Miro shapes, not an image, and keeps the code and the diagram in sync. It works on every plan, Free included.",
+    sections: [
+      { h: "Why founders end up with Mermaid in the first place", p: "If you ask Claude, ChatGPT or Cursor to explain how your onboarding, payment or approval flow works, the answer often comes back as a Mermaid diagram: a few lines of text that describe boxes and arrows. It is quick to write and easy to keep in a repo or a doc, but it is hard to discuss with a co-founder, an accountant or a client who doesn't read code. Miro's Mermaid support closes that gap: the same text becomes a diagram your whole team can look at, comment on and change on a shared board." },
+      { h: "Three ways to get the diagram onto a board", p: "The quickest is to copy the Mermaid code from your editor, docs or an AI chat and paste it straight onto a Miro board. You can also drag a .mmd or .mermaid file from your computer onto the board. Or start from the Diagram format: open the Creation bar, choose Formats, then Diagram, click Build with code and paste your code or pick a Mermaid template. If the code has a syntax error, Miro flags it on the canvas, and the diagram renders as soon as you fix it in the code panel." },
+      { h: "Let your AI agent draw it for you", p: "If you use an MCP-compatible tool such as Claude Code or Cursor, connect it to Miro's MCP server and ask it to create a Mermaid diagram on a board, adding the board link when you want it on an existing one. The agent can also read the diagram back and update it in place, so you can keep the version in your codebase and the version your team edits in Miro in step. When an agent changes a diagram it can add a legend showing what was added, removed or changed. On Enterprise plans an admin has to switch Miro MCP on first." },
+      { h: "Edit it like a whiteboard, keep it as code", p: "Open the diagram in focus mode and you can change shapes, text and colours directly; the Mermaid code updates to match. Edit the code instead and the diagram re-renders. Selecting a shape highlights its line of code and the other way round, which makes it easy to see what a change does. You can also grow a flowchart without touching code: add a shape from the shapes panel, or click the + on a shape to add a connected step. The layout panel sets the direction, the spacing and how shapes are sized." },
+      { h: "A practical example for a small team", p: "Say you are setting up a company abroad and want everyone to see the order of steps: form the company, get the tax number, open the business account, connect payments, then hire. Ask your AI assistant to write that as a Mermaid flowchart, paste it into Miro, and walk through it on a call. Your accountant can leave a comment on the bank step; your co-founder can add a branch for the case where the first bank says no. The code still matches the board, so you can paste it back into your internal docs when the plan is settled." },
+      { h: "What it can't do yet", p: "Visual editing works for flowcharts only for now. State, sequence, class and ER diagrams already render as native Miro shapes, but you edit them in code until visual editing arrives; other Mermaid diagram types render as an image you can't edit on the board. Visual editing and the code panel are only available in focus mode, and Miro lays the diagram out automatically, so you can't drag shapes freely. If you need that, you can switch a diagram to free-form, but it then stops syncing with the Mermaid code and agents can no longer edit it through MCP." },
+    ],
+    tools: ["miro"],
+    query: "Online whiteboard for diagrams and planning with my team",
+    faqs: [
+      { q: "Is Mermaid in Miro free?", a: "Yes. Mermaid diagrams are available on Miro's Free, Starter, Business, Enterprise and Education plans, in the browser and the desktop app." },
+      { q: "Which Mermaid diagrams can I edit visually in Miro?", a: "Flowcharts. State, sequence, class and ER diagrams render as Miro shapes but are edited in code for now; other Mermaid types render as an image." },
+      { q: "Can I export the diagram?", a: "Yes. From the diagram's More menu you can export it as a PDF or an image, or copy a link that opens the diagram in focus mode. A connected agent can also read the Mermaid code back for your docs." },
+    ],
+    reviewedAt: "2026-12-24",
+  },
 ];
 
 export const getQuestion = (slug: string) => questions.find((q) => q.slug === slug);

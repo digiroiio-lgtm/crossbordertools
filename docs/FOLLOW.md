@@ -64,6 +64,13 @@ Ara çözüm: Payoneer hesabı (Türkiye'de çalışıyor, USD/GBP/EUR alım hes
 - Çalışan takibi kategorisinde öne çıkan kart 15 Ocak'a kadar Insightful yerine Mera Work; sonra geri değerlendir
 - Atlandı: Mera Work içerik kampanyaları ($20, $15) DA/DR 65+ istiyor; Expandi içerikleri ürünü bizzat kullanmayı ve karşılaştırma yapmamayı istiyor; Miro ve Clonable ortağı değiliz; diğer performans kampanyaları 30–1.000 ödeme yapan müşteri istiyor
 
+## Miro – Mermaid kampanyası (bitiş 31 Aralık 2026)
+
+- 24 Aralık: Miro affiliate başvurusu gönderildi (Reditus, "pending review")
+- Yazı yayında: /questions/how-to-turn-mermaid-code-into-a-miro-diagram (+ DE). Kaynak: help.miro.com Mermaid makalesi
+- Onay gelince: (1) Miro affiliate linkini partner-tools.ts'e bağla, (2) Reditus'ta Google Analytics'i bağla, (3) kampanyaya kaydol ve yazının linkini gönder
+- Ödül: DA 0–10 için $25; Miro "tamamen yapay zekâyla yazılmış içerik" kabul etmiyor → Oğuz yazıyı okuyup kendi deneyimiyle düzenlemeli
+
 ## Oğuz'dan beklenenler
 
 - [ ] Payoneer hesabı aç
