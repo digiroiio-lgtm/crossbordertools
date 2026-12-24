@@ -58,6 +58,12 @@ Ara çözüm: Payoneer hesabı (Türkiye'de çalışıyor, USD/GBP/EUR alım hes
 | CloudTalk | Ömür boyu MRR'ın %25'ine kadar | İş telefonu | Kendi formu |
 | Eliminate Wasted Spend | 12 ay %10 | Pazarlama | Reditus |
 
+## Reditus kampanyaları (24 Aralık 2026)
+
+- Kayıt isteği gönderildi: Mera Work Demo Drive ($25 / tamamlanan demo; 10+ çalışan, kurumsal e-posta; bitiş 15 Oca 2027) ve Audiorista 3 ödeme yapan müşteri ($100; bitiş 31 Oca 2027)
+- Çalışan takibi kategorisinde öne çıkan kart 15 Ocak'a kadar Insightful yerine Mera Work; sonra geri değerlendir
+- Atlandı: Mera Work içerik kampanyaları ($20, $15) DA/DR 65+ istiyor; Expandi içerikleri ürünü bizzat kullanmayı ve karşılaştırma yapmamayı istiyor; Miro ve Clonable ortağı değiliz; diğer performans kampanyaları 30–1.000 ödeme yapan müşteri istiyor
+
 ## Oğuz'dan beklenenler
 
 - [ ] Payoneer hesabı aç

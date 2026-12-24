@@ -13,7 +13,8 @@ export const featuredByCategory: Record<string, string> = {
   "website-no-code": "guideflow",
   "accounting-tax": "joiin",
   "customer-support": "algomo",
-  "employee-monitoring": "insightful",
+  // Mera Work until 15 Jan 2027: Reditus Demo Drive Bounty ($25 per completed demo) + 30% lifetime. Then review vs Insightful.
+  "employee-monitoring": "mera-work",
   "cold-email-deliverability": "woodpecker",
   productivity: "signeasy",
   "creator-digital-products": "audiorista",
