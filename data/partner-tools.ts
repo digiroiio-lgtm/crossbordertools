@@ -1910,7 +1910,7 @@ export const partnerTools: Tool[] = [
  },
  {
   "pricingNote": "See current plans and pricing on the official website.",
-  "affiliateUrl": "https://www.convert.com/?red=werris&utm_source=werris&utm_medium=revshare&utm_affiliate_network=reditus",
+  "affiliateUrl": "https://www.convert.com/free-trial/?red=werris",
   "status": "approved",
   "lastVerified": "2026-12-24",
   "network": "Reditus",
