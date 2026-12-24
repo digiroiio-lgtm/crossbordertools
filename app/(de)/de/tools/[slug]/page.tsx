@@ -1,5 +1,6 @@
 import { mcpFor } from "@/data/mcp";
 import { RelatedQuestions } from "@/components/RelatedQuestions";
+import { PrerequisiteCallout } from "@/components/PrerequisiteCallout";
 import type { Metadata } from "next";
 import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
@@ -65,6 +66,7 @@ export default async function ToolDePage({ params }: Props) {
           </div>
           <h2 className="mt-10 text-xl font-bold">Was ist {tool.name}?</h2>
           <p className="mt-3 text-lg leading-relaxed text-slate-700">{d.description}</p>
+          <PrerequisiteCallout slug={tool.slug} locale="de" />
           <dl className="mt-6 grid gap-4 rounded-2xl border border-slate-200 p-5 text-sm sm:grid-cols-3">
             <div><dt className="text-slate-500">Ideal für</dt><dd className="mt-1 font-medium">{d.bestFor.join(" · ")}</dd></div>
             <div><dt className="text-slate-500">Einstiegspreis</dt><dd className="mt-1 font-medium">{d.price ?? "Siehe offizielle Website"}</dd></div>

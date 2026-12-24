@@ -104,7 +104,7 @@ export const questionsDe: QuestionDe[] = [
     sections: [
       { h: "Payoneer: offen für türkische Unternehmen", p: "Payoneer steht Unternehmen aus der Türkei, Großbritannien, der EU, den USA und den VAE offen. Sie können Auszahlungen von Amazon, Walmart, eBay, Upwork und weiteren Plattformen empfangen und Lieferanten sowie Freelancer im Ausland bezahlen. Es gibt kein Monatsabo; Sie zahlen Transaktionsgebühren sowie eine jährliche Kontogebühr von 29,95 $, wenn Sie in 12 Monaten weniger als 6.000 $ empfangen." },
       { h: "Konten, die keine türkischen Unternehmen annehmen", p: "Wise Business steht Unternehmen mit Sitz in der Türkei nicht zur Verfügung. Airwallex ist nicht für in der Türkei registrierte Unternehmen offen. Revolut Business betreut nur Unternehmen, die in einem unterstützten Land registriert und physisch präsent sind; türkische Unternehmen können kein Konto eröffnen." },
-      { h: "Option: ein US-Unternehmen", p: "Manche Gründer gründen eine US-LLC und eröffnen dafür ein US-Konto. Mercury verlangt ein in den USA gegründetes und registriertes Unternehmen mit bestehender oder geplanter US-Geschäftstätigkeit und steht Gründern mit Wohnsitz in einigen Ländern nicht zur Verfügung; prüfen Sie also zuerst die Länderliste." },
+      { h: "Option: ein US-Unternehmen", p: "Manche Gründer gründen eine US-LLC und eröffnen dafür ein US-Konto. Gründungsdienste wie Firstbase oder doola gründen die LLC online, einschließlich der EIN. Mercury verlangt ein in den USA gegründetes und registriertes Unternehmen mit bestehender oder geplanter US-Geschäftstätigkeit und steht Gründern mit Wohnsitz in einigen Ländern nicht zur Verfügung; prüfen Sie also zuerst die Länderliste." },
     ],
     faqs: [
       { q: "Kann ein türkisches Unternehmen ein Wise-Business-Konto eröffnen?", a: "Nein. Wise Business steht Unternehmen mit Sitz in der Türkei nicht zur Verfügung." },
@@ -296,6 +296,60 @@ export const questionsDe: QuestionDe[] = [
     faqs: [
       { q: "Ist Wise günstiger als Revolut Business?", a: "Das hängt vom Volumen ab. Wise hat keine Monatsgebühr und Umrechnung ab 0,23 %. Revolut Business berechnet einen Monatstarif, enthält aber ein FX-Kontingent zum Interbankenkurs; darüber kostet der Umtausch 0,6 %." },
       { q: "Können Unternehmen aus der Türkei oder den VAE diese Konten nutzen?", a: "Payoneer steht Unternehmen aus der Türkei und den VAE offen. Wise Business, Revolut Business und Airwallex nicht." },
+    ],
+  },
+  {
+    slug: "was-kostet-firstbase",
+    en: "how-much-does-firstbase-cost",
+    question: "Was kostet Firstbase?",
+    title: "Was kostet Firstbase? Tarife und jährliche Kosten",
+    description: "Firstbase gründet eine Delaware- oder Wyoming-Gesellschaft ab 99 $ einmalig. Jährliche Agent-Gebühr, Steuererklärung und Vergleich mit doola und Stripe Atlas.",
+    answer: "Der Tarif Start von Firstbase kostet 99 $ einmalig für die Gründung einer LLC oder C-Corp in Delaware oder Wyoming, zuzüglich staatlicher Gebühren. Jede Gesellschaft braucht außerdem einen Registered Agent, den Firstbase mit 299 $/Jahr pro Bundesstaat berechnet. Steuererklärung, US-Postadresse und das Paket Firstbase One sind optional.",
+    sections: [
+      { h: "Was der Tarif Start enthält", p: "Mit Start gründen Sie Ihre Gesellschaft online in Delaware oder Wyoming, und die EIN wird beschleunigt beantragt. Sie müssen weder in den USA wohnen noch US-Bürger sein; Firstbase betreut Gründer aus über 190 Ländern. Der Registered Agent ist nicht in Start enthalten, sondern wird jedes Jahr separat berechnet." },
+      { h: "Jährliche Kosten, die Sie einplanen sollten", p: "Der Registered Agent kostet 299 $/Jahr pro Bundesstaat und umfasst auch Annual Report und Franchise Tax. Besitzen Sie eine Single-Member-LLC von außerhalb der USA, kostet das Steuerpaket von Firstbase 899 $/Jahr inklusive Form 5472. Staatliche Gebühren und Steuern kommen hinzu. Eine US-Postadresse gibt es ab 35 $/Monat, das Paket Firstbase One kostet 199 $/Monat." },
+      { h: "Preisvergleich", p: "Firstbase hat von den drei großen Gründungsdiensten den niedrigsten Einstiegspreis. doola beginnt ab 297 $/Jahr zuzüglich staatlicher Gebühren und enthält im Starter-Tarif EIN, Registered Agent und eine US-Adresse. Stripe Atlas berechnet einmalig 500 $ inklusive des ersten Jahres Registered Agent, danach 100 $/Jahr." },
+      { h: "Wann Firstbase die richtige Wahl ist", p: "Firstbase passt zu Gründern, die einen niedrigen Gründungspreis wollen, zwischen Delaware und Wyoming wählen möchten und später Buchhaltung und Steuererklärung beim selben Anbieter dazubuchen wollen. Wer lieber einen Jahrespreis zahlt, der den Registered Agent schon enthält, sollte zuerst doola vergleichen." },
+    ],
+    faqs: [
+      { q: "Ist der Registered Agent im Preis von 99 $ enthalten?", a: "Nein. Der Registered Agent wird separat mit 299 $/Jahr pro Bundesstaat berechnet. Jede US-Gesellschaft braucht einen, planen Sie ihn also ab dem ersten Jahr ein." },
+      { q: "Verlangt Firstbase eine Monatsgebühr?", a: "Nur wenn Sie ein Monatsprodukt wählen. Das Paket Firstbase One kostet 199 $/Monat, eine US-Postadresse ab 35 $/Monat. Die Gründung selbst ist eine einmalige Gebühr." },
+    ],
+  },
+  {
+    slug: "ist-firstbase-gut-fuer-gruender-ohne-us-wohnsitz",
+    en: "is-firstbase-good-for-non-us-founders",
+    question: "Ist Firstbase eine gute Wahl für Gründer außerhalb der USA?",
+    title: "Firstbase für Gründer ohne US-Wohnsitz: Fazit",
+    description: "Firstbase gründet US-Gesellschaften für Gründer aus über 190 Ländern ab 99 $. Für wen es passt, Haken und Vergleich mit doola und Stripe Atlas.",
+    answer: "Ja, für die meisten Gründer außerhalb der USA. Firstbase gründet online eine LLC oder C-Corp in Delaware oder Wyoming ab 99 $ einmalig, beantragt Ihre EIN und betreut Gründer aus über 190 Ländern. Planen Sie die jährliche Gebühr für den Registered Agent ein; Gründer in sanktionierten Ländern wie Russland, Iran oder Belarus betreut Firstbase nicht.",
+    sections: [
+      { h: "Für wen Firstbase passt", p: "Firstbase richtet sich an Gründer, die eine US-Gesellschaft wollen, ohne in die USA zu ziehen: SaaS-Gründer, Agenturen, Berater und Online-Händler, die eine US-Gesellschaft für US-Kunden, Zahlungsanbieter oder Investoren brauchen. Sie können eine LLC oder C-Corp gründen und zwischen Delaware und Wyoming wählen." },
+      { h: "Worauf Sie achten sollten", p: "Der Preis von 99 $ deckt nur die Gründung ab. Der Registered Agent kostet 299 $/Jahr pro Bundesstaat, und eine Single-Member-LLC mit Eigentümer außerhalb der USA braucht jedes Jahr eine Steuererklärung; das Paket von Firstbase dafür kostet 899 $/Jahr. Firstbase gründet nur US-Gesellschaften und hilft nicht, wenn Sie eine britische oder EU-Gesellschaft brauchen." },
+      { h: "Firstbase vs. doola vs. Stripe Atlas", p: "doola bündelt EIN, Registered Agent und eine US-Adresse in einem Jahrespreis ab 297 $/Jahr. Stripe Atlas gründet nur in Delaware und berechnet einmalig 500 $, mit einem Stripe-Konto, das sofort Zahlungen annimmt. Firstbase ist am günstigsten im Einstieg und als einziger der drei auch in Wyoming verfügbar." },
+      { h: "Nach der Gründung", p: "Die meisten Gründer eröffnen danach ein US-Geschäftskonto. Mercury eröffnet Konten für in den USA gegründete Gesellschaften mit US-Geschäftstätigkeit und verlangt keinen Wohnsitz in den USA, ist aber nicht in jedem Land verfügbar; prüfen Sie die Länderliste vor der Gründung." },
+    ],
+    faqs: [
+      { q: "Muss ich für Firstbase in die USA reisen?", a: "Nein. Firstbase gründet die Gesellschaft und beantragt die EIN online, sodass Sie alles von zu Hause aus erledigen." },
+      { q: "Kann Firstbase eine Gesellschaft in Wyoming gründen?", a: "Ja. Firstbase bietet Delaware oder Wyoming. Stripe Atlas gründet nur in Delaware." },
+    ],
+  },
+  {
+    slug: "us-llc-aus-deutschland-gruenden",
+    en: "how-to-form-a-us-llc-from-germany",
+    question: "Wie gründe ich eine US-LLC aus Deutschland?",
+    title: "US-LLC aus Deutschland gründen: Schritt für Schritt",
+    description: "US-LLC aus Deutschland online gründen, ohne Reise: Schritte, Kosten bei Firstbase, doola und Stripe Atlas und die Steuerfrage vorab.",
+    answer: "Sie können eine US-LLC von Deutschland aus online gründen, ohne zu reisen. Wählen Sie einen Bundesstaat wie Delaware oder Wyoming, lassen Sie Firstbase, doola oder Stripe Atlas die Gesellschaft anmelden und die EIN beantragen und eröffnen Sie dann ein US-Geschäftskonto. Klären Sie die deutsche Steuerseite vorher mit einem Steuerberater.",
+    sections: [
+      { h: "Schritt 1: Zuerst die Steuerfrage klären", p: "Wenn Sie in Deutschland wohnen und die LLC von dort aus führen, müssen Sie wissen, wo die Gewinne versteuert werden und was Sie in Deutschland melden. Das hängt von Ihrer Struktur ab; sprechen Sie deshalb vor der Gründung mit einem deutschen Steuerberater, nicht danach." },
+      { h: "Schritt 2: Bundesstaat und Gründungsdienst wählen", p: "Firstbase gründet eine LLC oder C-Corp in Delaware oder Wyoming ab 99 $ einmalig, der Registered Agent kostet 299 $/Jahr pro Bundesstaat. doola beginnt ab 297 $/Jahr zuzüglich staatlicher Gebühren und enthält EIN, Registered Agent und eine US-Adresse. Stripe Atlas gründet nur in Delaware, für einmalig 500 $." },
+      { h: "Schritt 3: EIN und US-Geschäftskonto", p: "Die EIN ist die US-Steuernummer, die Banken und Zahlungsanbieter verlangen, und alle drei Dienste beantragen sie für Sie. Mit der EIN können Sie ein US-Geschäftskonto beantragen. Mercury eröffnet Konten für in den USA gegründete Gesellschaften mit US-Geschäftstätigkeit; prüfen Sie vorher die Länderliste." },
+      { h: "Schritt 4: Jährliche Meldungen erledigen", p: "Eine US-LLC hat jährliche Meldungen auf Bundesstaatsebene, und eine Single-Member-LLC mit Eigentümer im Ausland reicht zusätzlich Form 5472 beim IRS ein. Das Steuerpaket von Firstbase für solche LLCs kostet 899 $/Jahr inklusive Form 5472; doola deckt State Reports und Steuererklärungen im Tarif Tax & Compliance für 1.999 $/Jahr ab." },
+    ],
+    faqs: [
+      { q: "Brauche ich eine US-Adresse, um aus Deutschland eine LLC zu gründen?", a: "Nein. Ihr Registered Agent stellt die Adresse, die der Bundesstaat verlangt. Der Starter-Tarif von doola enthält zusätzlich eine US-Adresse, und Firstbase bietet eine Postadresse als Zusatzleistung." },
+      { q: "Welcher Gründungsdienst ist im Einstieg am günstigsten?", a: "Firstbase, mit 99 $ einmalig zuzüglich staatlicher Gebühren. Denken Sie an den Registered Agent für 299 $/Jahr pro Bundesstaat obendrauf." },
     ],
   },
   {
