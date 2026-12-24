@@ -14,6 +14,27 @@ export interface Comparison {
 
 export const comparisons: Comparison[] = [
   {
+    slug: "edesk-vs-gorgias", a: "edesk", b: "gorgias",
+    reasons: {
+      a: ["you sell on marketplaces such as Amazon, Kaufland, Bol or Otto and want them in one inbox", "you want replies translated automatically for buyers in many countries"],
+      b: ["you sell mainly on your own Shopify, BigCommerce, Magento or WooCommerce store", "you prefer paying by ticket volume instead of per seat (from $10/month)"],
+    },
+  },
+  {
+    slug: "alli-ai-vs-semrush", a: "alli-ai", b: "semrush",
+    reasons: {
+      a: ["you want technical SEO, AEO and GEO fixes pushed to many pages automatically", "you manage several sites (Business from $249/month billed annually covers 5)"],
+      b: ["you need keyword, competitor and backlink research in one tool", "you want a free plan to start, with 10 reports a day"],
+    },
+  },
+  {
+    slug: "orateur-vs-aircall", a: "orateur", b: "aircall",
+    reasons: {
+      a: ["you want an AI receptionist that answers every call, books appointments and takes messages", "you are a clinic, salon or local service without a receptionist (from £49/month)"],
+      b: ["you have a team making and taking calls and need a full cloud phone system", "you need 250+ integrations such as HubSpot, Salesforce and Zendesk"],
+    },
+  },
+  {
     slug: "ahaslides-vs-gamma", a: "ahaslides", b: "gamma",
     reasons: {
       a: ["you want live polls, quizzes and Q&A during a session", "you present to up to 50 people and want a free plan"],

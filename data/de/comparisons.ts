@@ -1,5 +1,17 @@
 /** German translations of the hand-written comparison reasons in data/comparisons.ts (same order, same facts). */
 export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }> = {
+  "edesk-vs-gorgias": {
+    a: ["Sie auf Marktplätzen wie Amazon, Kaufland, Bol oder Otto verkaufen und alles in einem Posteingang möchten", "Antworten für Käufer in vielen Ländern automatisch übersetzt werden sollen"],
+    b: ["Sie hauptsächlich über Ihren eigenen Shopify-, BigCommerce-, Magento- oder WooCommerce-Shop verkaufen", "Sie lieber nach Ticketvolumen statt pro Platz zahlen (ab 10 $/Monat)"],
+  },
+  "alli-ai-vs-semrush": {
+    a: ["technische SEO-, AEO- und GEO-Korrekturen automatisch auf viele Seiten ausgespielt werden sollen", "Sie mehrere Websites betreuen (Business ab 249 $/Monat bei jährlicher Abrechnung umfasst 5)"],
+    b: ["Sie Keyword-, Wettbewerbs- und Backlink-Recherche in einem Tool brauchen", "Sie mit einem Gratis-Tarif mit 10 Berichten pro Tag starten möchten"],
+  },
+  "orateur-vs-aircall": {
+    a: ["Sie eine KI-Rezeption möchten, die jeden Anruf annimmt, Termine bucht und Nachrichten aufnimmt", "Sie eine Praxis, ein Salon oder ein lokaler Dienstleister ohne Empfang sind (ab 49 £/Monat)"],
+    b: ["Ihr Team Anrufe tätigt und annimmt und eine vollständige Cloud-Telefonanlage braucht", "Sie über 250 Integrationen wie HubSpot, Salesforce und Zendesk brauchen"],
+  },
   "ahaslides-vs-gamma": {
     a: ["Sie Live-Umfragen, Quizze und Q&A während einer Session möchten", "Sie vor bis zu 50 Personen präsentieren und einen Gratis-Tarif möchten"],
     b: ["KI die Präsentation aus einem Prompt erstellen soll", "Sie Export nach PowerPoint, PDF oder Google Slides brauchen"],

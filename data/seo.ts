@@ -282,7 +282,7 @@ export const categorySeo: Record<string, CategorySeo> = {
     faqs: [
       { q: "What is the difference between SEO, GEO and AEO?", a: "SEO helps you rank in classic search results. GEO and AEO help AI tools such as ChatGPT, Perplexity and Google's AI answers pick up and cite your content. The basics overlap: clear answers, well-structured pages and pages that crawlers can read." },
       { q: "Can I track whether ChatGPT mentions my brand?", a: "Yes. BabyLoveGrowth tracks visibility on Google, ChatGPT and Perplexity, and SEOSpace tracks AI visibility for Squarespace sites." },
-      { q: "How much do AI search visibility tools cost?", a: "SEOSpace starts at $19 per site a month and BabyLoveGrowth at $59 a month for 30 articles. Alli AI offers a 10-day free trial; its plan prices weren't shown on its pricing page when we checked (official sites, December 2026)." },
+      { q: "How much do AI search visibility tools cost?", a: "SEOSpace starts at $19 per site a month and BabyLoveGrowth at $59 a month for 30 articles. Alli AI starts at $249 a month billed annually ($299 monthly) for 5 sites, with a 10-day free trial (official sites, December 2026)." },
     ],
   },
   "website-translation": {

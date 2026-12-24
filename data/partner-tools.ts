@@ -6867,10 +6867,10 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
+   "countries": "verified",
    "pricing": "verified",
    "integrations": "verified",
-   "checkedAt": "2026-12-17",
+   "checkedAt": "2026-12-24",
    "sources": [
     "https://www.edesk.com/pricing/",
     "https://www.edesk.com/integrations/",
@@ -8365,7 +8365,8 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "pricing": {
    "model": "subscription",
-   "note": "10-day free trial on all plans; plan prices weren't visible on the official pricing page when checked"
+   "fromMonthlyUsd": 249,
+   "note": "Business $299/month or $249/month billed annually ($2,990/year; 5 sites, 500 keywords); Agency $599/month or $499/month billed annually ($5,990/year; 15 sites, API access); Enterprise custom; 10-day free trial; 30-day money-back guarantee"
   },
   "ease": 4,
   "scalability": 5,
@@ -8385,7 +8386,7 @@ export const partnerProfiles: Record<string, ToolProfile> = {
    "Every plan includes a 10-day free trial."
   ],
   "limitations": [
-   "Prices weren't shown on the official pricing page at our check — confirm before buying.",
+   "Business covers 5 sites and 500 keywords; API access and daily crawls start on Agency ($599/month).",
    "Changes are injected by script, so review them with your developer.",
    "Aimed at agencies and larger sites rather than single small sites."
   ],
@@ -8397,11 +8398,12 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
-   "pricing": "partial",
+   "countries": "verified",
+   "pricing": "verified",
    "integrations": "verified",
-   "checkedAt": "2026-12-18",
+   "checkedAt": "2026-12-24",
    "sources": [
+    "https://www.alliai.com/terms-of-service",
     "https://www.alliai.com/pricing"
    ]
   }
@@ -9423,11 +9425,13 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "verification": {
   "features": "verified",
-  "countries": "partial",
+  "countries": "verified",
   "pricing": "verified",
   "integrations": "partial",
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-24",
   "sources": [
+   "https://orateur.ai/terms",
+   "https://orateur.ai/pricing",
    "https://orateur.ai/"
   ]
  }

@@ -13,6 +13,13 @@ export interface CountryCheck { accepts: Region[]; rejects: Region[]; checkedAt:
 const ALL_NON_EU: Region[] = ["BR", "IN", "SG", "PK", "NG", "MX"];
 
 export const COUNTRY_CHECKS: Record<string, CountryCheck> = {
+  // Checked 2026-12-24: self-serve sign-up and terms with no country restriction (eDesk, Alli AI, Orateur).
+  edesk: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-24",
+    sources: ["https://www.edesk.com/terms-and-conditions/"] },
+  "alli-ai": { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-24",
+    sources: ["https://www.alliai.com/terms-of-service"] },
+  orateur: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-24",
+    sources: ["https://orateur.ai/terms"] },
   airwallex: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "MX"], rejects: ["PK", "NG"], checkedAt: "2026-12-19",
     sources: ["https://help.airwallex.com/hc/en-gb/articles/4408591334937-Eligible-Countries-and-Territories"] },
   // India: Wise lets Indian residents hold money only while travelling, so it stays "not verified" for Indian companies.

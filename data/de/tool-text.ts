@@ -118,7 +118,7 @@ export const toolTextDe: Record<string, ToolTextDe> = {
    "Jeder Tarif beinhaltet eine 10-tägige kostenlose Testphase."
   ],
   "limitations": [
-   "Bei unserer Prüfung waren auf der offiziellen Preisseite keine Preise angegeben – bitte vor dem Kauf bestätigen.",
+   "Business umfasst 5 Websites und 500 Keywords; API-Zugang und tägliche Crawls gibt es erst ab Agency (599 $/Monat).",
    "Änderungen werden per Skript eingefügt; prüfen Sie sie daher mit Ihrem Entwickler.",
    "Eher auf Agenturen und größere Websites ausgerichtet als auf einzelne kleine Websites."
   ],
