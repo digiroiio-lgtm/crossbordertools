@@ -36,7 +36,7 @@ const T = {
       ["Cuentas", [["/es/cuentas-empresa", "Cuentas por país"], ["/es/cuentas-empresa/espana", "Cuentas para empresas en España"], ["/es/cuentas-empresa/mexico", "Cuentas para empresas en México"], ["/es/comparar/airwallex-vs-wise", "Airwallex vs Wise"]]],
       ["Empresa", [["/es/sobre-nosotros", "Sobre nosotros"], ["/es/aviso-de-afiliados", "Aviso de afiliados"], ["/contact", "Contacto (en inglés)"]]],
     ],
-    legal: [["/terms", "Términos de uso"], ["/privacy", "Privacidad"], ["/cookies", "Cookies"], ["/es/aviso-de-afiliados", "Aviso de afiliados"]],
+    legal: [["/es/terminos", "Términos de uso"], ["/es/privacidad", "Privacidad"], ["/es/cookies", "Cookies"], ["/es/aviso-de-afiliados", "Aviso de afiliados"]],
     tagline: "Software para empresas comparado y elegido para ti.", operated: "Operado por", langs: [["/", "en", "English"], ["/de", "de", "Deutsch"]],
   },
 } as const;

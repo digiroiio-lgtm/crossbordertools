@@ -1,5 +1,5 @@
 /**
- * The Spanish pilot: a fixed set of 30 pages, each the translation of an English page.
+ * The Spanish pilot: a fixed set of 33 pages (30 content pages + 3 legal pages), each the translation of an English page.
  * One source for routes (generateStaticParams), the sitemap and hreflang. Add a page here only
  * when its Spanish content exists and is complete; never index machine-thin pages.
  */
@@ -34,6 +34,9 @@ export const ES_STATIC: [string, string][] = [
   ["/business-accounts", "/es/cuentas-empresa"],
   ["/disclosure", "/es/aviso-de-afiliados"],
   ["/about", "/es/sobre-nosotros"],
+  ["/privacy", "/es/privacidad"],
+  ["/cookies", "/es/cookies"],
+  ["/terms", "/es/terminos"],
 ];
 
 export const hasEs = (slug: string) => (ES_TOOLS as readonly string[]).includes(slug);

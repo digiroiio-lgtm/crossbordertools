@@ -19,10 +19,10 @@ const enNumbers = (s: string) => new Set([...s.matchAll(/\d[\d,]*(?:\.\d+)?/g)].
 const toolText = (slug: string) => { const t = getTool(slug); return t ? JSON.stringify([t, profileOf(t)]) : ""; };
 
 describe("Spanish pilot", () => {
-  it("is exactly 30 pages, each with a unique Spanish path", () => {
+  it("is exactly 33 pages, each with a unique Spanish path", () => {
     const pairs = esPagePairs();
-    expect(pairs.length).toBe(30);
-    expect(new Set(pairs.map(([, es]) => es)).size).toBe(30);
+    expect(pairs.length).toBe(33);
+    expect(new Set(pairs.map(([, es]) => es)).size).toBe(33);
   });
 
   it("every Spanish guide translates a listed English guide with the same FAQs and steps", () => {
