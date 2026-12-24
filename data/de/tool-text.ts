@@ -1580,7 +1580,7 @@ export const toolTextDe: Record<string, ToolTextDe> = {
    "Preise unterscheiden sich je nach Land; die gezeigten UK-Tarifpreise sind in GBP."
   ],
   "ctaLabel": "Revolut-Business-Konto eröffnen",
-  "price": "UK: ab 10 £/Monat (Basic); Grow 30 £/Monat, Scale 90 £/Monat; Enterprise individuell; Transaktionsgebühren extra"
+  "price": "Deutschland: ab 10 €/Monat (Basic), Grow 35 €/Monat, Scale 125 €/Monat; UK: ab 10 £/Monat, Grow 30 £, Scale 90 £; Enterprise individuell; Transaktionsgebühren extra"
  },
  "sage": {
   "tagline": "UK-Cloud-Buchhaltung und Payroll mit Sage Copilot KI.",

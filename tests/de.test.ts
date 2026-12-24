@@ -123,6 +123,13 @@ describe("German pages", () => {
     expect(Object.values(feeTables).every((f) => f.de), "every fee table has a German version").toBe(true);
     for (const [slug, f] of Object.entries(feeTables)) {
       if (!f.de) continue;
+      if (f.de.region) {
+        // The German market's own table: must cite the vendor's official German page.
+        const host = (u: string) => new URL(u).hostname.replace(/^www\./, "");
+        expect(f.de.source && host(f.de.source), slug).toBe(host(f.source));
+        expect(f.de.faqs.length, slug).toBeGreaterThan(0);
+        continue;
+      }
       expect(f.de.rows.length, slug).toBe(f.rows.length);
       expect(f.de.faqs.length, slug).toBe(f.faqs.length);
       const en = enNumbers(JSON.stringify([f.rows, f.faqs]));

@@ -165,20 +165,6 @@ export const feeTablesDe: Record<string, NonNullable<FeeTable["de"]>> = {
       { q: "Ist QuickBooks kostenlos?", a: "In den USA gibt es einen eingeschränkten Gratis-Tarif: 1 Nutzer, 2 Rechnungen pro Monat und 1 verbundenes Bankkonto, ohne Steuerberater-Zugang, mobile App oder Integrationen von Drittanbietern." },
     ],
   },
-  "revolut-business": {
-    rows: [
-      { item: "Basic", fee: "Ab 10 £ pro Monat: 10 gebührenfreie Inlandsüberweisungen, 1.000 £ zum Interbankenkurs umtauschen (zu Marktzeiten), unbegrenzt Teammitglieder" },
-      { item: "Grow", fee: "Ab 30 £ pro Monat: 5 gebührenfreie internationale und 100 Inlandsüberweisungen, 15.000 £ zum Interbankenkurs, Sammelüberweisungen, Rechnungen und eigene Freigaben" },
-      { item: "Scale", fee: "Ab 90 £ pro Monat: 25 gebührenfreie internationale und 1.000 Inlandsüberweisungen, 60.000 £ zum Interbankenkurs" },
-      { item: "Enterprise", fee: "Individuell" },
-      { item: "Kartenzahlungen (Revolut Pay, Terminal, Checkout)", fee: "Vor Ort ab 0,8 % + 0,02 £; online ab 1 % + 0,20 £; nicht im Tarifpreis enthalten" },
-      { item: "Abrechnung", fee: "Monatsabo; Tarifwechsel jederzeit" },
-    ],
-    faqs: [
-      { q: "Was kostet Revolut Business?", a: "In Großbritannien kostet Basic ab 10 £ pro Monat, Grow ab 30 £ und Scale ab 90 £; Enterprise ist individuell. Die Tarife unterscheiden sich bei den kostenlosen Überweisungen und darin, wie viel Sie zum Interbankenkurs umtauschen können. Gebühren für Kartenzahlungen kommen dazu (revolut.com, Dezember 2026)." },
-      { q: "Welche Gebühren hat Revolut Business für Kartenzahlungen?", a: "Die Annahme von Kartenzahlungen kostet in den Tarifen Basic, Grow und Scale vor Ort ab 0,8 % + 0,02 £ und online ab 1 % + 0,20 £. Diese Gebühren sind nicht im monatlichen Tarifpreis enthalten." },
-    ],
-  },
   "papaya-global": {
     rows: [
       { item: "Employer of Record (EOR)", fee: "Ab 499 $ pro Mitarbeiter und Monat: Einstellung in 180+ Ländern, Lohnabrechnung, Benefits und lokale Compliance" },

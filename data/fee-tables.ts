@@ -15,8 +15,9 @@ export interface FeeTable {
   rows: FeeRow[];
   /** Extra FAQs answered only from the rows above. */
   faqs: { q: string; a: string }[];
-  /** German version (same facts and amounts), shown on the DE tool page. */
-  de?: { rows: FeeRow[]; faqs: { q: string; a: string }[] };
+  /** German version (same facts and amounts), shown on the DE tool page. With `region`, it is the German
+   *  market's own table from the official German page (`source`), not a translation of the rows above. */
+  de?: { rows: FeeRow[]; faqs: { q: string; a: string }[]; region?: string; source?: string; checkedAt?: string };
 }
 
 export const feeTables: Record<string, FeeTable> = {
@@ -367,6 +368,27 @@ export const feeTables: Record<string, FeeTable> = {
       { q: "How much does Revolut Business cost?", a: "In the UK, Basic is from £10 a month, Grow from £30 and Scale from £90; Enterprise is custom. Plans differ in free transfers and how much you can exchange at the interbank rate. Card payment fees are extra (revolut.com, December 2026)." },
       { q: "What are Revolut Business card payment fees?", a: "Accepting card payments costs from 0.8% + £0.02 in person and from 1% + £0.20 online on the Basic, Grow and Scale plans. These fees are not included in the monthly plan price." },
     ],
+    de: {
+      region: "Deutschland",
+      source: "https://www.revolut.com/de-DE/business/business-account-plans/",
+      checkedAt: "2026-12-24",
+      rows: [
+        { item: "Basic", fee: "10 € pro Monat: 10 gebührenfreie Inlandsüberweisungen, Umtausch von 1.000 € zum Interbankenkurs, unbegrenzt Teammitglieder" },
+        { item: "Grow", fee: "35 € pro Monat: 5 gebührenfreie Auslands- und 100 Inlandsüberweisungen, 15.000 € zum Interbankenkurs, Rechnungen und eigene Freigaben" },
+        { item: "Scale", fee: "125 € pro Monat: 25 gebührenfreie Auslands- und 1.000 Inlandsüberweisungen, 60.000 € zum Interbankenkurs" },
+        { item: "Enterprise", fee: "Individuell" },
+        { item: "Über dem Freibetrag", fee: "Umtausch 0,6 % (außerhalb der Marktzeiten 1 %); Auslandsüberweisung 5 €; Inlandsüberweisung 0,20 €" },
+        { item: "Firmenkarten", fee: "Bis zu 50 virtuelle und 3 physische Karten pro Teammitglied; Metal-Karte 57,99 €; Bargeldabhebung 2 %" },
+        { item: "Kartenzahlungen annehmen", fee: "Vor Ort ab 0,8 % + 0,02 €, online ab 1 % + 0,20 €; nicht im Abopreis enthalten" },
+        { item: "Ausgaben-Tool (Spesen)", fee: "8 € pro Person und Monat" },
+        { item: "Abrechnung", fee: "Monatsabo, jederzeit wechselbar; keine zusätzliche Kontoführungsgebühr" },
+      ],
+      faqs: [
+        { q: "Was kostet ein Revolut-Business-Geschäftskonto in Deutschland?", a: "In Deutschland kostet Basic 10 € pro Monat, Grow 35 € und Scale 125 €; Enterprise ist individuell. Die Tarife unterscheiden sich bei den gebührenfreien Überweisungen und dem Betrag, den Sie zum Interbankenkurs umtauschen können. Eine zusätzliche Kontoführungsgebühr gibt es nicht (revolut.com/de-DE, Dezember 2026)." },
+        { q: "Welche Gebühren fallen bei Revolut Business zusätzlich an?", a: "Über dem monatlichen Freibetrag kostet der Umtausch 0,6 % (außerhalb der Marktzeiten 1 %), eine Auslandsüberweisung 5 € und eine Inlandsüberweisung 0,20 €. Kartenzahlungen anzunehmen kostet vor Ort ab 0,8 % + 0,02 € und online ab 1 % + 0,20 €; Bargeldabhebungen 2 % (Dezember 2026)." },
+        { q: "Bei welcher Bank liegt das Revolut-Business-Konto?", a: "Bei der Revolut Bank UAB, einer Bank mit Sitz in Litauen, die von der Europäischen Zentralbank lizenziert ist und von der Bank of Lithuania beaufsichtigt wird. Den Kundenservice gibt es rund um die Uhr auf Deutsch (revolut.com/de-DE, Dezember 2026)." },
+      ],
+    },
   },
   "papaya-global": {
     kind: "plans",

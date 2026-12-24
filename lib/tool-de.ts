@@ -66,7 +66,10 @@ export function toolPageDe(tool: Tool) {
   };
 }
 
+/** Titles matched to what German searchers type, where the default doesn't. */
+const TITLE_DE: Record<string, string> = { "revolut-business": "Revolut Business: Geschäftskonto, Kosten & Tarife" };
 export function toolTitleDe(tool: Tool) {
+  if (TITLE_DE[tool.slug]) return TITLE_DE[tool.slug];
   const full = `${tool.name}: Preise, Funktionen & Alternativen`;
   return full.length > 52 ? `${tool.name}: Preise & Alternativen` : full;
 }

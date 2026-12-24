@@ -4406,7 +4406,7 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "pricing": {
    "model": "subscription",
-   "note": "UK: from £10/month (Basic); Grow £30/month, Scale £90/month; Enterprise custom; processing fees extra"
+   "note": "UK: from £10/month (Basic); Grow £30/month, Scale £90/month; Germany: from €10/month (Basic), Grow €35/month, Scale €125/month; Enterprise custom; processing fees extra"
   },
   "ease": 5,
   "scalability": 5,
@@ -4445,6 +4445,7 @@ export const partnerProfiles: Record<string, ToolProfile> = {
    "integrations": "verified",
    "checkedAt": "2026-12-17",
    "sources": [
+    "https://www.revolut.com/de-DE/business/business-account-plans/",
     "https://www.revolut.com/en-GB/business/business-account-plans/",
     "https://help.revolut.com/en-US/business/help/setting-up-an-account/is-my-business-eligible/where-is-revolut-business-available/",
     "https://www.revolut.com/business/integrations/"

@@ -6,7 +6,7 @@
 export interface ToolDe { bestFor: string[]; price?: string }
 
 export const toolsDe: Record<string, ToolDe> = {
-  "revolut-business": { bestFor: ["Unternehmen aus UK und EU, die in mehreren Währungen handeln", "Onlineshops mit Kartenzahlungen", "Teams, die Firmenkarten brauchen"], price: "UK: ab 10 £/Monat (Basic); Grow 30 £/Monat, Scale 90 £/Monat; Enterprise individuell; Transaktionsgebühren extra" },
+  "revolut-business": { bestFor: ["Unternehmen aus UK und EU, die in mehreren Währungen handeln", "Onlineshops mit Kartenzahlungen", "Teams, die Firmenkarten brauchen"], price: "Deutschland: ab 10 €/Monat (Basic), Grow 35 €/Monat, Scale 125 €/Monat; UK: ab 10 £/Monat, Grow 30 £, Scale 90 £; Enterprise individuell; Transaktionsgebühren extra" },
   airwallex: { bestFor: ["Importeure und Exporteure", "Onlinehändler auf mehreren Marktplätzen", "Unternehmen, die Lieferanten im Ausland bezahlen"], price: "Kostenloser Explore-Tarif; Grow ab 12 $ pro Nutzer/Monat plus Plattformgebühr; Wechselkurs- und Überweisungsgebühren extra" },
   "wise-business": { bestFor: ["Freelancer und Agenturen", "Kleine Exporteure", "Bezahlung internationaler Auftragnehmer"], price: "Keine Monatsgebühr; einmalige Einrichtungsgebühr (31 $ in den USA, 50 £ in UK) für Kontodaten; Umrechnung ab 0,23 %" },
   payoneer: { bestFor: ["Marktplatz-Händler", "Freelancer", "Unternehmen mit internationalen Auftragnehmern"], price: "Kein Monatsabo; Transaktionsgebühren, plus 29,95 $ Jahresgebühr, wenn Sie in 12 Monaten weniger als 6.000 $ empfangen" },
