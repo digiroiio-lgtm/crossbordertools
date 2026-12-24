@@ -44,11 +44,31 @@ Ara çözüm: Payoneer hesabı (Türkiye'de çalışıyor, USD/GBP/EUR alım hes
 - Hostinger, Cloudways, Zoho (hesap açılması gerekiyor; önce ödeme yöntemleri kontrol edilecek)
 - Impact üzerindeki programlar: HubSpot, Airwallex (Impact), NordLayer, Shopify, Helium 10, Namecheap, Revolut Business
 
+## Tekil başvurular, ağ dışı (24 Aralık 2026)
+
+Gönderilenler (e-posta: digiroiio@gmail.com):
+
+| Program | Nereden | Durum |
+|---|---|---|
+| Hunter | Kendi formu (Typeform) | Bekliyor, 7 gün içinde dönüş |
+| BambooHR | Referral partner formu | Bekliyor |
+| Weglot | Influencer/medya formu (Tally) | Bekliyor |
+
+Gönderilemeyenler ve nedeni:
+
+| Neden | Programlar | Ne zaman açılır |
+|---|---|---|
+| PartnerStack hesabı kilitli ("ilk komisyonu kazan"), marka linkiyle gidince de kilit var | ActiveCampaign, ManyChat, Instantly, lemlist, Hubstaff, Xero, Livestorm, PandaDoc, WiseStamp, HiBob, Time Doctor, Brevo, Pipedrive, Sendcloud, KrispCall, Aircall, Jungle Scout | Firstbase'ten ilk komisyon gelince hepsi tek seferde |
+| Şifreli hesap açmak gerekiyor (FirstPromoter / Rewardful / ağ hesabı) | Quaderno (şirket no. + adres de istiyor), Coupler.io, Apify, Snov.io, Smartlead, Make (Make hesabı, Wise ile ödeme), DeskTime, Paysera, Wise (Partnerize) | Oğuz şifreyi kendisi girerse hemen |
+| İş e-postası istiyor, Gmail'i reddetti | Ramp ($500/müşteri, yalnızca ABD) | hello@yourgrowthtools.com çalışınca |
+| Impact (hesap kapalı) | Helium 10, Namecheap, Airwallex | Impact düzelince |
+| Affiliate programı yok veya içerik sitesine kapalı | Pleo (financeAds), Payhawk, Personio, Avalara, Anrok (danışman/muhasebeci), WPML (yalnızca müşteri), Taplio (ücretli abonelik şart), Brex (satın alma sonrası askıda) | — |
+
 ## Sıradaki başvurular (ödeme yöntemi kontrolünden sonra)
 
 | Program | Komisyon | Kategori | Nereden |
 |---|---|---|---|
-| Airwallex | $200 / müşteri | Banka / ödemeler | PartnerStack |
+| Airwallex | $200 / müşteri | Banka / ödemeler | Impact (hesap kapalı, düzeltildi 24 Ara) |
 | Brevo | $100 / ödeyen müşteri + $5 / hesap | Pazarlama / CRM | PartnerStack |
 | Jungle Scout | %25–30 yinelenen | Amazon araçları | PartnerStack |
 | KrispCall | Ömür boyu %30 | İş telefonu | PartnerStack |
@@ -77,5 +97,6 @@ Ara çözüm: Payoneer hesabı (Türkiye'de çalışıyor, USD/GBP/EUR alım hes
 - [ ] Impact'in Spam'deki e-postasını ilet
 - [ ] Werrise Digital Ltd'nin doğru şirket numarası ve adresi
 - [ ] Reditus ve Dub'da ödeme bilgisi
-- [ ] hello@yourgrowthtools.com için MX kaydı (e-postalar geri dönüyor)
+- [ ] hello@yourgrowthtools.com için MX kaydı (e-postalar geri dönüyor; Ramp gibi iş e-postası isteyen formlar için de şart)
+- [ ] Şifreli hesap isteyen programlara kayıt: Coupler.io, Apify, Snov.io, Smartlead, Quaderno, Make
 - [ ] Upstash Redis'i Vercel'de bağla (tıklama sayımı için)

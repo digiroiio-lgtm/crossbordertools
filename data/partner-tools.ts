@@ -617,7 +617,7 @@ export const partnerTools: Tool[] = [
   "slug": "hunter",
   "name": "Hunter",
   "category": "lead-data",
-  "network": "Other",
+  "network": "Direct",
   "tagline": "Find and verify professional email addresses",
   "description": "Email finder and verifier with a B2B lead database, AI Assistant for building lead lists, AI Writing Assistant and cold email sequences, for teams doing outreach.",
   "bestFor": [
@@ -628,7 +628,7 @@ export const partnerTools: Tool[] = [
   "pricingNote": "See current plans and pricing on the official website.",
   "officialUrl": "https://hunter.io",
   "affiliateUrl": "",
-  "status": "not-applied",
+  "status": "pending",
   "regions": [
    "GLOBAL"
   ],
@@ -1648,7 +1648,7 @@ export const partnerTools: Tool[] = [
   "pricingNote": "See current plans and pricing on the official website.",
   "officialUrl": "https://miro.com",
   "affiliateUrl": "",
-  "status": "not-applied",
+  "status": "pending",
   "regions": [
    "GLOBAL"
   ],
@@ -3681,7 +3681,7 @@ export const partnerTools: Tool[] = [
  "slug": "weglot",
  "name": "Weglot",
  "category": "website-translation",
- "network": "Other",
+ "network": "Direct",
  "tagline": "AI website translation with multilingual SEO, live in minutes",
  "description": "Weglot translates websites with AI plus human editing, connects natively to 70+ platforms, and handles multilingual SEO with subdomains or subdirectories, visitor language redirection and translated URLs.",
  "bestFor": [
@@ -3692,7 +3692,7 @@ export const partnerTools: Tool[] = [
  "pricingNote": "See current plans and pricing on the official website.",
  "officialUrl": "https://www.weglot.com",
  "affiliateUrl": "",
- "status": "not-applied",
+ "status": "pending",
  "regions": [
   "GLOBAL"
  ],
@@ -4058,7 +4058,7 @@ export const partnerTools: Tool[] = [
   "officialUrl": "https://www.bamboohr.com",
   "affiliateUrl": "",
   "network": "Direct",
-  "status": "not-applied",
+  "status": "pending",
   "regions": [
    "US",
    "UK",
