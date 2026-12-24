@@ -2518,10 +2518,10 @@ export const partnerTools: Tool[] = [
  }
 },
 {
- "pricingNote": "See current plans and pricing on the official website.",
+ "pricingNote": "Free (5 active snippets); Pro $5/user/month; Business $10/user/month billed annually; Enterprise custom",
  "affiliateUrl": "https://textexpander.com/?red=werris&utm_source=werris&utm_medium=revshare&utm_affiliate_network=reditus",
  "status": "approved",
- "lastVerified": "2026-12-19",
+ "lastVerified": "2026-12-24",
  "network": "Reditus",
  "slug": "textexpander",
  "name": "TextExpander",

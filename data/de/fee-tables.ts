@@ -23,6 +23,21 @@ export const feeTablesDe: Record<string, NonNullable<FeeTable["de"]>> = {
       { q: "Welche Payment-Gateway-Gebühren hat Airwallex?", a: "In den USA 2,8 % + 0,30 $ für inländische Karten (Visa, Mastercard, American Express, Apple Pay, Google Pay), 4,3 % + 0,30 $ für internationale Karten und 0,30 $ plus die Gebühr der Methode für lokale Zahlungsmethoden wie WeChat Pay (Dezember 2026)." },
     ],
   },
+  "textexpander": {
+    rows: [
+      { item: "Free", fee: "0 $: bis zu 5 aktive Snippets, ohne Karte" },
+      { item: "Pro", fee: "5 $ pro Nutzer und Monat" },
+      { item: "Business", fee: "10 $ pro Nutzer und Monat, jährliche Abrechnung; gemeinsame Snippet-Bibliotheken für Teams" },
+      { item: "Enterprise", fee: "Individuelles Angebot; mit SSO und Admin-Funktionen" },
+      { item: "Monatliche Abrechnung", fee: "Teurer als jährliche Abrechnung" },
+      { item: "Vorschau", fee: "30 Tage Vorschau auf erweiterte Funktionen" },
+    ],
+    faqs: [
+      { q: "Ist TextExpander kostenlos?", a: "Ja. TextExpander hat einen Gratis-Tarif mit bis zu 5 aktiven Snippets, ohne Karte. Bezahlte Tarife starten bei 5 $ pro Nutzer und Monat für Pro (textexpander.com, Dezember 2026)." },
+      { q: "Was kostet TextExpander für ein Team?", a: "TextExpander Business kostet 10 $ pro Nutzer und Monat bei jährlicher Abrechnung und bietet gemeinsame Snippet-Bibliotheken, damit ein Team dieselben Formulierungen nutzt. SSO und Admin-Funktionen gibt es mit Enterprise, dessen Preis auf Anfrage festgelegt wird (textexpander.com, Dezember 2026)." },
+      { q: "Auf welchen Geräten funktioniert TextExpander?", a: "TextExpander funktioniert app-übergreifend auf Mac, Windows und in Chrome, sodass dieselben Snippets überall verfügbar sind, wo Sie tippen (textexpander.com, Dezember 2026)." },
+    ],
+  },
   "1password": {
     rows: [
       { item: "Teams Starter Pack", fee: "24,95 $ pro Monat für bis zu 10 Nutzer (2,49 $ pro Nutzer), jährliche Abrechnung" },

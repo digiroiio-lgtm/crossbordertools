@@ -46,6 +46,25 @@ export const feeTables: Record<string, FeeTable> = {
       { q: "What are Airwallex's payment gateway fees?", a: "In the US, 2.8% + $0.30 for domestic cards (Visa, Mastercard, American Express, Apple Pay, Google Pay), 4.3% + $0.30 for international cards, and $0.30 plus the method's own fee for local payment methods such as WeChat Pay (December 2026)." },
     ],
   },
+  "textexpander": {
+    kind: "plans",
+    region: "US",
+    checkedAt: "2026-12-19",
+    source: "https://textexpander.com/pricing",
+    rows: [
+      { item: "Free", fee: "$0: up to 5 active snippets, no card needed" },
+      { item: "Pro", fee: "$5 per user a month" },
+      { item: "Business", fee: "$10 per user a month, billed annually; shared snippet libraries for teams" },
+      { item: "Enterprise", fee: "Custom quote; adds SSO and admin controls" },
+      { item: "Monthly billing", fee: "Costs more than annual billing" },
+      { item: "Preview", fee: "30-day preview of advanced features" },
+    ],
+    faqs: [
+      { q: "Is TextExpander free?", a: "Yes. TextExpander has a free plan with up to 5 active snippets and no card needed. Paid plans start at $5 per user a month for Pro (textexpander.com, December 2026)." },
+      { q: "How much does TextExpander cost for a team?", a: "TextExpander Business costs $10 per user a month, billed annually, and adds shared snippet libraries so a team uses the same wording. SSO and admin controls come with Enterprise, which is priced on request (textexpander.com, December 2026)." },
+      { q: "Which devices does TextExpander work on?", a: "TextExpander works across apps on Mac, Windows and in Chrome, so the same snippets are available wherever you type (textexpander.com, December 2026)." },
+    ],
+  },
   "1password": {
     kind: "plans",
     region: "US",
