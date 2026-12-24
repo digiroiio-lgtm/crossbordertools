@@ -97,7 +97,7 @@ export default async function QuestionPage({ params }: Props) {
       </div>
 
       <FaqSection title="Related questions" faqs={q.faqs} />
-      <NextStep tools={q.tools} query={q.query} current={`/questions/${q.slug}`} />
+      <NextStep tools={q.tools} query={q.query} current={`/questions/${q.slug}`} compare={q.compare} />
 
       {(bests.length > 0 || cmps.length > 0 || alts.length > 0) && (
         <section className="mt-12">
