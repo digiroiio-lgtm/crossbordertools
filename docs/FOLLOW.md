@@ -1,0 +1,68 @@
+# Takip listesi (follow-up)
+
+Son güncelleme: 24 Aralık 2026. İç not, sitede gösterilmez. Yapılacak işler: `docs/TODO.md`. Program ayrıntıları: `docs/affiliate-pipeline.md`.
+
+## Engel: ödeme altyapısı (24 Aralık 2026)
+
+PayPal Türkiye'de çalışmıyor. Bu yüzden sadece PayPal'la ödeyen programlar UK şirketi kurulana kadar bekliyor.
+
+| Ödeme şekli | Programlar | Türkiye'den şu an |
+|---|---|---|
+| Sadece PayPal | Kinsta | ❌ UK şirketi + UK PayPal sonrası |
+| PayPal veya Stripe | PartnerStack (Firstbase, Quo, Deel…), Sendcloud | ⚠️ PartnerStack PayPal olmayan ülkelere alternatif sunuyor; Türkiye için kontrol edilecek |
+| Banka havalesi / diğer | Hostinger, Reditus, Dub | ⚠️ Her birinin ödeme ekranı kontrol edilecek |
+
+Ara çözüm: Payoneer hesabı (Türkiye'de çalışıyor, USD/GBP/EUR alım hesapları).
+
+## Ağlar
+
+| Ağ | Durum | Sonraki adım |
+|---|---|---|
+| Reditus | 32 aktif ortaklık, hepsi sitede canlı. ~30 bekleyen, 1 ret (rapidmail). Pazar yerinde başvurulmamış 4 program kaldı: Eliminate Wasted Spend (uygun) ve elenen Kosmic AI, Charlie Chat, Moby Tick | Onaylar gelince "Reditus'u güncelle". Ödeme bilgisi ("Add payment details") eksik |
+| Dub Partners | Ağ başvurusu "Pending approval" (19 Aralık). Pazar yerinde 77 program var, Apply butonu onaya kadar pasif | Onay gelince: beehiiv, Framer, Heyy, Superhuman, Marblism, Chatbase, Dub, Buffer, Lindy. Payout method bağlı değil |
+| PartnerStack | Ağ başvurusu reddedildi (yeniden başvuru 31 Aralık 2026). Marka formları kısmen açık (Quo açıktı, doola kilitliydi) | Firstbase'ten ilk komisyon gelince kilitli formlar açılır |
+| Impact | Hesap (ID 8484263) DEVRE DIŞI. Neden e-postası Gmail Spam klasöründe | Oğuz Spam'deki nedeni iletecek; UK şirketi sonrası doğru bilgilerle itiraz veya yeniden başvuru |
+
+## Bekleyen doğrudan başvurular (19 Aralık 2026)
+
+| Program | Nereden | Durum |
+|---|---|---|
+| Firstbase | PartnerStack | ✅ Onaylı, sitede canlı |
+| Deel | PartnerStack | Bekliyor |
+| Quo | PartnerStack | Bekliyor |
+| doola | Kendi formu | Bekliyor |
+| Mercury | Formstack | Bekliyor |
+| Payoneer | Partner formu | Bekliyor |
+| Northwest Registered Agent | Kendi formu | Bekliyor |
+| SellerApp | Kendi formu | Bekliyor |
+| sellerboard | Kendi formu | Bekliyor |
+| Webflow | PartnerStack | ❌ Ret (kitle < 1.000) |
+
+## UK şirketi sonrasına park edilenler
+
+- Kinsta (sadece PayPal; form 24 Aralık'ta dolduruldu ama gönderilmedi)
+- Hostinger, Cloudways, Zoho (hesap açılması gerekiyor; önce ödeme yöntemleri kontrol edilecek)
+- Impact üzerindeki programlar: HubSpot, Airwallex (Impact), NordLayer, Shopify, Helium 10, Namecheap, Revolut Business
+
+## Sıradaki başvurular (ödeme yöntemi kontrolünden sonra)
+
+| Program | Komisyon | Kategori | Nereden |
+|---|---|---|---|
+| Airwallex | $200 / müşteri | Banka / ödemeler | PartnerStack |
+| Brevo | $100 / ödeyen müşteri + $5 / hesap | Pazarlama / CRM | PartnerStack |
+| Jungle Scout | %25–30 yinelenen | Amazon araçları | PartnerStack |
+| KrispCall | Ömür boyu %30 | İş telefonu | PartnerStack |
+| Aircall | $75 / nitelikli lead | İş telefonu | PartnerStack |
+| Pipedrive | 12 ay %20 → %30 | CRM | PartnerStack |
+| Sendcloud | İlk ayın %100'ü | Lojistik | PartnerStack |
+| CloudTalk | Ömür boyu MRR'ın %25'ine kadar | İş telefonu | Kendi formu |
+| Eliminate Wasted Spend | 12 ay %10 | Pazarlama | Reditus |
+
+## Oğuz'dan beklenenler
+
+- [ ] Payoneer hesabı aç
+- [ ] Impact'in Spam'deki e-postasını ilet
+- [ ] Werrise Digital Ltd'nin doğru şirket numarası ve adresi
+- [ ] Reditus ve Dub'da ödeme bilgisi
+- [ ] hello@yourgrowthtools.com için MX kaydı (e-postalar geri dönüyor)
+- [ ] Upstash Redis'i Vercel'de bağla (tıklama sayımı için)
