@@ -36,7 +36,7 @@ export default async function QuestionPage({ params }: Props) {
   const q = getQuestion((await params).slug);
   if (!q) notFound();
   const tools = q.tools.map((s) => getTool(s)!).filter(Boolean);
-  const sources = [...new Set(tools.flatMap((t) => (profileOf(t).verification.sources ?? []).slice(0, 2)))].slice(0, 10);
+  const sources = [...new Set([...(q.sources ?? []), ...tools.flatMap((t) => (profileOf(t).verification.sources ?? []).slice(0, 2))])].slice(0, 10);
   const cmps = (q.compare ?? []).map((s) => comparisons.find((c) => c.slug === s)).filter((c) => c !== undefined);
   const alts = alternativePages().filter((a) => q.alternatives?.includes(a.base.slug));
   const bests = (q.best ?? []).map(getGuide).filter((g) => g !== undefined);
@@ -97,7 +97,7 @@ export default async function QuestionPage({ params }: Props) {
       </div>
 
       <FaqSection title="Related questions" faqs={q.faqs} />
-      <NextStep tools={q.tools} query={q.query} current={`/questions/${q.slug}`} />
+      <NextStep tools={q.tools} query={q.query} current={`/questions/${q.slug}`} compare={q.compare} />
 
       {(bests.length > 0 || cmps.length > 0 || alts.length > 0) && (
         <section className="mt-12">
