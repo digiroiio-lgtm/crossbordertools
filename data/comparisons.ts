@@ -14,6 +14,27 @@ export interface Comparison {
 
 export const comparisons: Comparison[] = [
   {
+    slug: "ahaslides-vs-gamma", a: "ahaslides", b: "gamma",
+    reasons: {
+      a: ["you want live polls, quizzes and Q&A during a session", "you present to up to 50 people and want a free plan"],
+      b: ["you want AI to create the deck from a prompt", "you need PowerPoint, PDF or Google Slides export"],
+    },
+  },
+  {
+    slug: "team-pulse-vs-monday", a: "team-pulse", b: "monday",
+    reasons: {
+      a: ["you want simple projects plus a deal pipeline with flat team pricing", "you want a free plan with unlimited collaborators"],
+      b: ["you need a customisable CRM with lead, contact, deal and account boards", "you want email sequences and 850+ integrations"],
+    },
+  },
+  {
+    slug: "leavo-vs-bamboohr", a: "leavo", b: "bamboohr",
+    reasons: {
+      a: ["you only need leave, time-off and shift management at a low per-user price", "you want a 30-day free trial with full access"],
+      b: ["you want a full HR system with hiring, onboarding, time off and reporting", "you hire abroad through its built-in EOR powered by Remote"],
+    },
+  },
+  {
     slug: "similarweb-vs-semrush", a: "similarweb", b: "semrush",
     reasons: {
       a: ["you want to see competitors' website traffic, engagement and marketing channels", "you want country-level traffic data across 100+ countries"],

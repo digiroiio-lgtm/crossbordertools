@@ -9,7 +9,7 @@ import { findMatches } from "@/lib/match/match";
 /** Categories split out of CRM, Productivity, SEO and Website on 2026-12-19. */
 const SPLIT: Record<string, string[]> = {
   "cold-email-deliverability": ["woodpecker", "scaledmail", "warmupinbox", "emaillistverify", "salestarget", "lemlist", "instantly", "smartlead"],
-  "employee-monitoring": ["insightful", "mera-work", "team-pulse", "hubstaff", "time-doctor", "activtrak", "desktime"],
+  "employee-monitoring": ["insightful", "mera-work", "hubstaff", "time-doctor", "activtrak", "desktime"],
   "linkedin-automation": ["expandi", "salesflow", "buzz-ai", "taplio", "authoredup"],
   "ai-search-visibility": ["alli-ai", "babylovegrowth", "seospace"],
   "website-translation": ["clonable", "geo-targetly", "weglot", "wpml", "localize"],

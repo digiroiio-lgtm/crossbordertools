@@ -1,5 +1,17 @@
 /** German translations of the hand-written comparison reasons in data/comparisons.ts (same order, same facts). */
 export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }> = {
+  "ahaslides-vs-gamma": {
+    a: ["Sie Live-Umfragen, Quizze und Q&A während einer Session möchten", "Sie vor bis zu 50 Personen präsentieren und einen Gratis-Tarif möchten"],
+    b: ["KI die Präsentation aus einem Prompt erstellen soll", "Sie Export nach PowerPoint, PDF oder Google Slides brauchen"],
+  },
+  "team-pulse-vs-monday": {
+    a: ["Sie einfache Projekte plus Deal-Pipeline zum Team-Pauschalpreis möchten", "Sie einen Gratis-Tarif mit unbegrenzt Mitwirkenden möchten"],
+    b: ["Sie ein anpassbares CRM mit Lead-, Kontakt-, Deal- und Account-Boards brauchen", "Sie E-Mail-Sequenzen und über 850 Integrationen möchten"],
+  },
+  "leavo-vs-bamboohr": {
+    a: ["Sie nur Urlaubs-, Abwesenheits- und Schichtverwaltung zu einem niedrigen Preis pro Nutzer brauchen", "Sie 30 Tage kostenlos mit vollem Zugang testen möchten"],
+    b: ["Sie ein vollständiges HR-System mit Recruiting, Onboarding, Abwesenheiten und Reporting möchten", "Sie über das integrierte EOR von Remote im Ausland einstellen"],
+  },
   "similarweb-vs-semrush": {
     a: [
       "Sie Traffic, Engagement und Marketingkanäle der Websites Ihrer Wettbewerber sehen möchten",

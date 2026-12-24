@@ -2471,7 +2471,7 @@ export const partnerTools: Tool[] = [
  "network": "Reditus",
  "slug": "team-pulse",
  "name": "Team Pulse",
- "category": "employee-monitoring",
+ "category": "productivity",
  "tagline": "Projects and sales pipelines in one simple workspace.",
  "description": "Team Pulse combines drag-and-drop project boards, tasks, chat and a lightweight sales pipeline with leaderboards and AI insights.",
  "bestFor": [
