@@ -7,6 +7,7 @@ import { getTool } from "@/data/tools";
 import { taglineDe } from "@/lib/compare-de";
 import { hasDe } from "@/lib/tool-de";
 import { McpExplorer } from "@/components/McpExplorer";
+import { OwnMcpServer } from "@/components/OwnMcpServer";
 
 export const metadata: Metadata = seo("de", {
   title: "MCP-Server für Business-Tools: Claude & ChatGPT",
@@ -33,6 +34,7 @@ export default function McpPageDe() {
       <h1 className="text-3xl font-extrabold">MCP-Server für Business-Tools</h1>
       <p className="mt-3 max-w-3xl text-slate-700">Diese Business-Tools haben einen offiziellen MCP-Server, sodass Claude, ChatGPT, Cursor und andere KI-Assistenten mit Ihren Daten und Apps arbeiten können: einen Bericht abrufen, eine Automatisierung starten, eine E-Mail-Liste prüfen oder Ausgaben kontrollieren. Jeder Eintrag verlinkt die offizielle Anleitung des Anbieters, geprüft auf seiner Website ({mcpServers.length} Tools, Dezember 2026).</p>
       <div className="mt-10 max-w-4xl"><McpExplorer locale="de" items={items} jobs={MCP_JOBS.map((j) => ({ id: j.id, label: j.de, keywords: j.keywords }))} /></div>
+      <OwnMcpServer locale="de" />
       <section className="mt-14 max-w-3xl">
         <h2 className="text-xl font-bold">Unsicher, welches Tool Sie brauchen?</h2>
         <p className="mt-2 text-slate-700">Beschreiben Sie Ihr Unternehmen in eigenen Worten, und der <Link href="/de/finder" className="font-semibold text-brand-700 underline">Tool-Finder</Link> bewertet jedes Tool für Bedarf, Budget und Land.</p>

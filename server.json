@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.digiroiio-lgtm/yourgrowthtools",
+  "title": "YourGrowthTools",
+  "description": "Find and compare business software, and check which accounts accept your company's country.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.yourgrowthtools.com/mcp",
+  "icons": [{ "src": "https://www.yourgrowthtools.com/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] }],
+  "remotes": [{ "type": "streamable-http", "url": "https://www.yourgrowthtools.com/api/mcp" }]
+}
