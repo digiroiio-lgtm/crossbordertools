@@ -7,7 +7,7 @@ import { H2, LegalPage, Mail, Operator } from "@/components/legal/LegalPage";
 
 export const metadata: Metadata = seo("es", {
   title: "Política de privacidad",
-  description: "Qué datos personales recoge YourGrowthTools, para qué, cuánto tiempo los guardamos y tus derechos según la normativa de protección de datos del Reino Unido y la UE.",
+  description: "Qué datos personales recoge YourGrowthTools, para qué, cuánto tiempo los guardamos y tus derechos según la ley de protección de datos del Reino Unido y la UE.",
   alternates: { canonical: "/es/privacidad" },
 });
 
