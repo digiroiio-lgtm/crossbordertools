@@ -10489,7 +10489,8 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  ],
  "pricing": {
   "model": "subscription",
-  "note": "Business plans priced by number of sites, with the first month free on single-site plans; WP 2 from $70/month; agency plans from $340/month; Enterprise from $500/month"
+  "fromMonthlyUsd": 30,
+  "note": "Single 20GB $35/month or $30/month billed annually ($350/year), first month free; WP 2 $70/month ($59 billed annually); Agency from $340/month ($284 billed annually); Enterprise from $500/month"
  },
  "ease": 4,
  "scalability": 5,
@@ -10514,9 +10515,9 @@ export const partnerProfiles: Record<string, ToolProfile> = {
  "verification": {
   "features": "verified",
   "countries": "partial",
-  "pricing": "partial",
+  "pricing": "verified",
   "integrations": "partial",
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-24",
   "sources": [
    "https://kinsta.com/pricing/"
   ]

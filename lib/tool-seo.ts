@@ -17,7 +17,7 @@ const PRICING_TEXT = { "free-plan": "has a free plan, with paid plans for more f
 export function verifiedPrice(tool: Tool): { text: string; checked: string } | null {
   const p = profileOf(tool);
   if (p.verification.pricing !== "verified" || !p.pricing.note || !p.verification.checkedAt) return null;
-  return { text: p.pricing.note, checked: p.verification.checkedAt };
+  return { text: p.pricing.note.replace(/[.\s]+$/, ""), checked: p.verification.checkedAt };
 }
 
 export const alternativesOf = (tool: Tool) => toolsInCategory(tool.category).filter((t) => t.slug !== tool.slug);

@@ -251,7 +251,7 @@ export const guides: Guide[] = [
   },
   {
     slug: "pay-international-contractors",
-    title: "Best Global Contractor Payment Platforms",
+    title: "Best Ways to Pay International Contractors",
     h1: "Best global contractor payment platforms",
     description: "Global contractor payments compared: Deel, Remote, Oyster, Papaya Global, Upwork, RemotePeople and Gusto. Fees per contractor and country coverage.",
     need: "hiring",
@@ -592,7 +592,7 @@ export const guides: Guide[] = [
     slug: "sales-tax-software",
     title: "Best Sales Tax & VAT Software and Services",
     h1: "Best sales tax and VAT software and automation services",
-    description: "Automate sales tax and VAT: Quaderno, Avalara, Anrok, Fonoa and Paddle compared. Calculate tax at checkout, file returns or use a merchant of record.",
+    description: "Best sales tax compliance software compared: Quaderno from $24/month, Avalara, Anrok, Fonoa and Paddle. Calculate tax at checkout, file returns or use an MoR.",
     need: "accounting",
     useCases: ["vat-tax"],
     queryPattern: /sales tax|vat (software|compliance|tool)|merchant of record|tax compliance software|kdv yaz|umsatzsteuer-software/i,

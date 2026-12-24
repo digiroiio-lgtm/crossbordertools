@@ -247,7 +247,7 @@ export const guidesDe: GuideDe[] = [
     en: "expense-management-software",
     title: "Spesenmanagement und Firmenkarten: Top-Tools",
     h1: "Die beste Software für Spesenmanagement und Firmenkarten",
-    description: "Firmenkarten und Spesen-Tools im Vergleich: Soldo, Navan, Revolut Business, Airwallex, Mercury und Dext. Wer sich anmelden kann, Belegerfassung, Preise.",
+    description: "Spesen- und Ausgabenmanagement: Soldo, Navan, Revolut Business, Airwallex, Mercury und Dext im Vergleich. Firmenkarten, Belegerfassung, Preise.",
     intro: "Spesensoftware gibt Ihrem Team Firmenkarten mit Limits, sammelt Belege und überträgt die Ausgaben in Ihre Buchhaltung. Navan ist für Unternehmen bis 300 Mitarbeitende kostenlos und enthält das Spesenmanagement für 5 Nutzer; Soldo gibt Prepaid-Karten mit Regeln pro Karte für Unternehmen aus UK und der EU aus; Revolut Business und Airwallex enthalten Karten zu ihren Geschäftskonten. Pleo startet bei 8 £ pro Nutzer und Monat für Teams in UK und der EU, Ramp hat einen kostenlosen Tarif für in den USA registrierte Unternehmen, und Dext erfasst Belege und Lieferantenrechnungen automatisch.",
     howToChoose: [
       { title: "Karten vom Geschäftskonto oder ein separates Tool?", text: "Revolut Business, Airwallex und Mercury geben Karten direkt zu Ihrem Geschäftskonto aus. Soldo arbeitet neben Ihrer Hausbank, mit Prepaid-Karten, die Sie aufladen." },
