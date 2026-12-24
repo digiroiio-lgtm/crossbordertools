@@ -1,3 +1,4 @@
+import { HubFaqs } from "@/components/HubFaqs";
 import type { Metadata } from "next";
 import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
@@ -33,6 +34,7 @@ export default function CuentasIndex() {
         <h2 className="text-xl font-bold">Comparativas</h2>
         <p className="mt-2 text-slate-700"><Link href="/es/comparar/airwallex-vs-wise" className="underline">Airwallex vs Wise</Link> · <Link href="/es/comparar/airwallex-vs-payoneer" className="underline">Airwallex vs Payoneer</Link> · <Link href="/es/comparar/wise-vs-payoneer" className="underline">Wise vs Payoneer</Link> · <Link href="/es/mejores/cuenta-bancaria-empresa-no-residentes" className="underline">Cuentas para no residentes</Link></p>
       </section>
+      <HubFaqs hub="accounts" locale="es" />
     </div>
   );
 }

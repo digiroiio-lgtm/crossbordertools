@@ -1,3 +1,4 @@
+import { HubFaqs } from "@/components/HubFaqs";
 import type { Metadata } from "next";
 import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
@@ -32,6 +33,7 @@ export default function GeschaeftskontenIndex() {
         <h2 className="text-xl font-bold">Weitere Länder</h2>
         <p className="mt-2 text-slate-700">Für Unternehmen in der <Link href="/de/fragen/geschaeftskonto-fuer-tuerkisches-unternehmen" className="font-semibold text-brand-700 underline">Türkei</Link> und den <Link href="/de/fragen/geschaeftskonto-fuer-unternehmen-in-den-vae" className="font-semibold text-brand-700 underline">VAE</Link> beantworten wir das ausführlich. Für Deutschland, das Vereinigte Königreich und die USA nutzen Sie den <Link href="/de/rechner/geschaeftskonto-pruefen" className="font-semibold text-brand-700 underline">Geschäftskonto-Check</Link>.</p>
       </section>
+      <HubFaqs hub="accounts" locale="de" />
     </div>
   );
 }

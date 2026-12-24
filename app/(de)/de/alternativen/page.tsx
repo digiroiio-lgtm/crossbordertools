@@ -1,3 +1,4 @@
+import { HubFaqs } from "@/components/HubFaqs";
 import type { Metadata } from "next";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { seo } from "@/lib/seo/meta";
@@ -27,6 +28,7 @@ export default function AlternativenIndex() {
           </Link>
         ))}
       </div>
+      <HubFaqs hub="alternatives" locale="de" />
     </div>
     </>
   );

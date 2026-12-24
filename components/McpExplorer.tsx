@@ -28,7 +28,7 @@ export function McpExplorer({ items, jobs, locale }: { items: McpItem[]; jobs: M
 
   return (
     <div>
-      <label htmlFor="mcp-q" className="block text-lg font-bold">{t.ask}</label>
+      <h2 className="text-lg font-bold"><label htmlFor="mcp-q">{t.ask}</label></h2>
       <input id="mcp-q" value={q} onChange={(e) => setQ(e.target.value)} placeholder={t.ph} className="mt-3 w-full rounded-2xl border border-slate-300 px-4 py-3 text-base outline-none focus:border-brand-500" />
       <div className="mt-4 flex flex-wrap gap-2">
         <button type="button" onClick={() => setJob(null)} className={`chip ${job === null ? "border-brand-500 bg-brand-50" : "border-slate-200"}`} aria-pressed={job === null}>{t.all}</button>

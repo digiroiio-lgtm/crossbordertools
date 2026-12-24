@@ -1,3 +1,4 @@
+import { HubFaqs } from "@/components/HubFaqs";
 import type { Metadata } from "next";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { seo } from "@/lib/seo/meta";
@@ -28,6 +29,7 @@ export default function RechnerIndex() {
           <p className="mt-2 text-sm text-slate-600">Sehen Sie, welche Geschäftskonten und Zahlungsanbieter Unternehmen aus Ihrem Land annehmen.</p>
         </Link>
       </div>
+      <HubFaqs hub="calculators" locale="de" />
     </div>
     </>
   );

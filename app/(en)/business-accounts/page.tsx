@@ -1,3 +1,4 @@
+import { HubFaqs } from "@/components/HubFaqs";
 import type { Metadata } from "next";
 import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
@@ -32,6 +33,7 @@ export default function BusinessAccountsIndex() {
         <h2 className="text-xl font-bold">Other countries</h2>
         <p className="mt-2 text-slate-700">For companies in <Link href="/questions/business-account-for-turkish-company" className="font-semibold text-brand-700 underline">Türkiye</Link> and the <Link href="/questions/business-account-for-uae-company" className="font-semibold text-brand-700 underline">UAE</Link> we answer this in detail. For the UK, the US and Germany, use the <Link href="/calculators/business-account-eligibility" className="font-semibold text-brand-700 underline">account eligibility checker</Link>.</p>
       </section>
+      <HubFaqs hub="accounts" locale="en" />
     </div>
   );
 }
