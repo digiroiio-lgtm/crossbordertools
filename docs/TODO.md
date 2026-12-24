@@ -1,10 +1,23 @@
 # Yapılacaklar ve yol haritası
 
-Son güncelleme: 19 Aralık 2026. Sitede gösterilmez, iç notlar.
+Son güncelleme: 24 Aralık 2026. Sitede gösterilmez, iç notlar.
 
 ## Karar: önce katalog, sonra yeni diller
 
 Yeni dile (Fransızca, İspanyolca…) katalog oturmadan başlanmaz. Gerekçe: katalog, kategoriler ve karşılaştırmalar daha çok değişecek. Şimdi çevrilen her sayfa tekrar çevrilmek zorunda kalır. Dil altyapısı hazır (Almancada kuruldu), yeni bir dil 1–2 çalışma oturumunda eklenebilir.
+
+## 0. Ödeme altyapısı ve UK şirketi (ENGEL, 24 Aralık 2026)
+
+PayPal Türkiye'de çalışmıyor. Bazı programlar sadece PayPal'la ödüyor; Impact hesabı da şirket doğrulamasına takılmış olabilir. Takip ve durum: `docs/FOLLOW.md`.
+
+- [ ] Oğuz: Payoneer hesabı aç (Türkiye'de çalışıyor; USD/GBP/EUR alım hesapları). Banka havalesiyle ödeyen programlar için ara çözüm
+- [ ] Her programın ödeme yöntemini başvurudan ÖNCE kontrol et (PayPal / Stripe / banka / Payoneer); Türkiye'den ödeme alınamayanı UK şirketi sonrasına bırak
+- [ ] UK şirketi kurulunca (İngiltere Limited üzerinden):
+  - [ ] Şirket numarası ve adresini siteye ve partner profillerine (Reditus, Dub, PartnerStack) işle
+  - [ ] UK PayPal Business hesabı aç → Kinsta ve diğer PayPal'lı programlar
+  - [ ] Şirket adına UK banka hesabı aç
+  - [ ] Impact'e doğru şirket bilgileriyle yeniden başvur veya itiraz et (support@impact.com)
+- [ ] Werrise Digital Ltd Companies House'ta bulunamıyor: doğru şirket numarası ve adres netleşmeli
 
 ## 1. Katalog büyütme (öncelik 1)
 
