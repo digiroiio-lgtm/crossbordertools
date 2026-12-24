@@ -359,3 +359,5 @@ export function seoForCategory(slug: string, name: string, description: string, 
 
 /** A category needs at least this many tools to be indexed (avoid thin "best of" pages). */
 export const MIN_TOOLS_TO_INDEX = 2;
+/** Pages that are always noindex (they set robots: { index: false }); never list them in a sitemap. */
+export const NOINDEX_PATHS = ["/find", "/de/finder", "/badges", "/admin"];

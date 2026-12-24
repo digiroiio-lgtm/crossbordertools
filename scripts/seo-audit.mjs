@@ -15,7 +15,7 @@ const meta = (html, key) => { const t = metas(html).find((m) => attr(m, "propert
 
 async function get(url) {
   for (let i = 0; i < 3; i++) {
-    try { const r = await fetch(url, { redirect: "manual" }); return { status: r.status, type: r.headers.get("content-type") ?? "", text: r.status === 200 && /html|xml/.test(r.headers.get("content-type") ?? "") ? await r.text() : "" }; }
+    try { const r = await fetch(url, { redirect: "manual" }); return { status: r.status, robots: r.headers.get("x-robots-tag") ?? "", type: r.headers.get("content-type") ?? "", text: r.status === 200 && /html|xml/.test(r.headers.get("content-type") ?? "") ? await r.text() : "" }; }
     catch { await new Promise((r) => setTimeout(r, 500 * (i + 1))); }
   }
   return { status: 0, type: "", text: "" };
@@ -63,6 +63,7 @@ for (const [url, page] of pages) {
   else { if (desc.length > 160 || desc.length < 50) err(url, `description ${desc.length} chars`); (descs.get(desc) ?? descs.set(desc, []).get(desc)).push(url); }
   if (canonical !== url) err(url, `canonical ${canonical ?? "missing"}`);
   if (/noindex/.test(meta(h, "robots") ?? "")) err(url, "noindex page listed in sitemap");
+  if (/noindex/i.test(page.robots ?? "")) err(url, "noindex header on sitemap URL");
 
   // hreflang: page and sitemap must agree, and each alternate must point back.
   const sm = urls.get(url);

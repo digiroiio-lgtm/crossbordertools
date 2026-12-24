@@ -2,6 +2,10 @@ import { describe, expect, it } from "vitest";
 import { sitemapEntries } from "@/lib/sitemap-entries";
 import { entriesFor, localeOf, SITEMAP_LOCALES } from "@/lib/sitemap-xml";
 import { site } from "@/lib/site";
+import { MIN_TOOLS_TO_INDEX, NOINDEX_PATHS } from "@/data/seo";
+import { categories } from "@/data/categories";
+import { categoriesDe } from "@/data/de/categories";
+import { toolsInCategory } from "@/data/tools";
 
 describe("sitemaps", () => {
   const all = sitemapEntries();
@@ -10,8 +14,14 @@ describe("sitemaps", () => {
     expect(new Set(urls).size).toBe(urls.length);
     for (const u of urls) {
       expect(u.startsWith(site.url), u).toBe(true);
-      expect(u, u).not.toMatch(/\/(go|api|admin|find|de\/finder)(\/|$)|[?#]/);
+      expect(u, u).not.toMatch(/\/(go|api|admin|find|badges|de\/finder)(\/|$)|[?#]/);
     }
+  });
+  it("never list a page that renders noindex", () => {
+    const paths = new Set(all.map((e) => e.url.replace(site.url, "")));
+    for (const p of NOINDEX_PATHS) expect(paths.has(p), p).toBe(false);
+    for (const c of categories) if (toolsInCategory(c.slug).length < MIN_TOOLS_TO_INDEX) expect(paths.has(`/categories/${c.slug}`), c.slug).toBe(false);
+    for (const c of categoriesDe) if (toolsInCategory(c.en).length < MIN_TOOLS_TO_INDEX) expect(paths.has(`/de/kategorien/${c.slug}`), c.slug).toBe(false);
   });
   it("split every URL into exactly one language sitemap", () => {
     const parts = SITEMAP_LOCALES.map((l) => entriesFor(l, all).length);

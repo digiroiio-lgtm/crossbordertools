@@ -103,7 +103,10 @@ export function seo(locale: Locale, m: Metadata): Metadata {
   const path = raw === "/" ? "" : raw;
   const r = m.robots;
   const noindex = !!r && typeof r === "object" && r.index === false;
-  const out = pageMeta({ locale, path, title, description: m.description ?? "", noindex: noindex || !raw });
+  // A page must say what it is: indexable with a canonical, or explicitly noindex. A forgotten canonical
+  // used to turn a page into noindex silently (and Search Console flagged sitemap URLs); now the build fails.
+  if (!raw && !noindex) throw new Error(`seo(): page "${title}" has no canonical; add alternates.canonical or robots: { index: false }`);
+  const out = pageMeta({ locale, path, title, description: m.description ?? "", noindex });
   if (noindex && typeof r === "object" && r.follow === false) out.robots = { index: false, follow: false };
   return out;
 }

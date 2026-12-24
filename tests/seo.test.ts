@@ -63,3 +63,10 @@ describe("structured data", () => {
     }
   });
 });
+
+describe("seo() guards", () => {
+  it("refuses a page with neither a canonical nor an explicit noindex", () => {
+    expect(() => seo("en", { title: "No canonical", description: "x".repeat(60) })).toThrow(/no canonical/);
+    expect(seo("en", { title: "Private", description: "x".repeat(60), robots: { index: false, follow: true } }).robots).toEqual({ index: false, follow: true });
+  });
+});
