@@ -12,7 +12,8 @@ import { NEED_USECASES, REGION_LABELS } from "./vocab";
 export const BLOCKED_CAP = 55;
 export const WEIGHTS = { core: 30, budget: 15, market: 15, features: 10, size: 10, integrations: 5, ease: 5, scalability: 5, reliability: 5 } as const;
 
-export type Status = "good" | "ok" | "check" | "poor";
+/** "na": the user didn't give this, so it is neither good nor bad (same points for every tool). */
+export type Status = "good" | "ok" | "check" | "poor" | "na";
 export interface Criterion { key: keyof typeof WEIGHTS; label: string; weight: number; points: number; status: Status; note: string }
 export interface ScoreResult { total: number; label: MatchLabel; breakdown: Criterion[]; covered: UseCase[]; missing: UseCase[]; conditional: boolean }
 export type MatchLabel = "Exceptional Match" | "Excellent Match" | "Strong Match" | "Good Match" | "Partial Match" | "Low Match";
@@ -67,7 +68,7 @@ export function matchScore(tool: Tool, intent: Intent, need: NeedId): ScoreResul
   // 2. Budget (15) — never assume an unverified price fits.
   let budget: number, bNote: string, bStatus: Status;
   const verifiedPrice = p.verification.pricing === "verified" && p.pricing.fromMonthlyUsd !== undefined;
-  if (intent.budgetUsd === undefined) { budget = 12; bNote = "No budget given"; bStatus = "ok"; }
+  if (intent.budgetUsd === undefined) { budget = 12; bNote = "No budget given"; bStatus = "na"; }
   else if (intent.budgetUsd === null) { budget = 15; bNote = "Flexible budget"; bStatus = "good"; }
   else if (verifiedPrice) {
     const price = p.pricing.fromMonthlyUsd!;
@@ -97,7 +98,7 @@ export function matchScore(tool: Tool, intent: Intent, need: NeedId): ScoreResul
   const mFit = markets.length ? markets.reduce((a, t) => a + marketFit(tool, t), 0) / markets.length : reach;
   const blocked = isBlockedFor(tool, intent);
   const market = WEIGHTS.market * mFit * (blocked ? 0.3 : 1);
-  out.push({ key: "market", label: "Country & market", weight: 15, points: market, status: blocked ? "poor" : markets.length ? status(mFit) : "ok",
+  out.push({ key: "market", label: "Country & market", weight: 15, points: market, status: blocked ? "poor" : markets.length ? status(mFit) : "na",
     note: blocked ? `Not available to companies registered in ${REGION_LABELS[intent.origin!]} — total capped at ${BLOCKED_CAP}` : !markets.length ? "No target market given" : mFit >= 1 ? "Serves your target market" : mFit >= 0.8 ? "Works internationally — confirm local coverage" : mFit > 0 ? "Limited coverage in your target market" : "Doesn't serve your target market" });
   if (markets.length && p.verification.countries !== "verified") conditional = conditional || mFit < 1;
 
@@ -113,13 +114,13 @@ export function matchScore(tool: Tool, intent: Intent, need: NeedId): ScoreResul
   if (!size) sz = 8;
   else if (p.companySizes.includes(size)) sz = 10;
   else sz = p.companySizes.some((s) => Math.abs(SIZES.indexOf(s) - SIZES.indexOf(size)) === 1) ? 5 : 0;
-  out.push({ key: "size", label: "Company size fit", weight: 10, points: sz, status: size ? status(sz / 10) : "ok",
+  out.push({ key: "size", label: "Company size fit", weight: 10, points: sz, status: size ? status(sz / 10) : "na",
     note: !size ? "Team size not given" : sz === 10 ? "Built for companies your size" : sz === 5 ? "Usually used by slightly different-sized teams" : "Aimed at a different company size" });
 
   // 6. Integrations (5)
   const wanted = intent.integrations.filter((i) => i !== "whatsapp" || !p.useCases.includes("whatsapp"));
   const iRatio = wanted.length ? wanted.filter((i) => p.integrations.includes(i)).length / wanted.length : 1;
-  out.push({ key: "integrations", label: "Integrations", weight: 5, points: 5 * iRatio, status: wanted.length ? status(iRatio) : "good",
+  out.push({ key: "integrations", label: "Integrations", weight: 5, points: 5 * iRatio, status: wanted.length ? status(iRatio) : "na",
     note: wanted.length ? `Connects with ${wanted.filter((i) => p.integrations.includes(i)).length} of ${wanted.length} tools you use` : "No specific integrations requested" });
 
   // 7–9. Editorial ratings

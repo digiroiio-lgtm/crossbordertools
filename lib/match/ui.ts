@@ -27,7 +27,7 @@ export const UI = {
     saved: (n: number) => `★ You have ${n} saved tool${n > 1 ? "s" : ""} on this device.`,
     affiliate: "Some links are affiliate links: we may earn a commission at no extra cost to you.", disclosure: "Disclosure", disclosurePath: "/disclosure",
     // MatchCard
-    status: { good: "Excellent", ok: "Good", check: "Needs checking", poor: "Weak" },
+    status: { good: "Excellent", ok: "Good", check: "Needs checking", poor: "Weak", na: "Not given" },
     conf: { High: "🟢 High data confidence", Medium: "🟡 Medium data confidence", Low: "⚪ Low data confidence" },
     bestMatch: "Best match for your business", bestForUc: (l: string) => `Best for: ${l}`,
     yourNeed: "Your need", fit: "Fit", whyRec: "Why we recommend this", benefits: "Key benefits", bestFor: "Best for:", pricing: "Pricing:",
@@ -72,7 +72,7 @@ export const UI = {
     goalTitle: "Ihre nächsten Schritte", goalLead: "Die Aufgaben, die bei diesem Ziel meist als Nächstes kommen, je eine Empfehlung nach demselben Score.", goalLink: (h: string) => `Ganzer Plan: ${h}`,
     saved: (n: number) => `★ Sie haben ${n} ${n > 1 ? "Tools" : "Tool"} auf diesem Gerät gespeichert.`,
     affiliate: "Einige Links sind Affiliate-Links: Wir erhalten eventuell eine Provision, ohne Mehrkosten für Sie.", disclosure: "Hinweis", disclosurePath: "/de/affiliate-hinweis",
-    status: { good: "Hervorragend", ok: "Gut", check: "Bitte prüfen", poor: "Schwach" },
+    status: { good: "Hervorragend", ok: "Gut", check: "Bitte prüfen", poor: "Schwach", na: "Nicht angegeben" },
     conf: { High: "🟢 Hohe Datenqualität", Medium: "🟡 Mittlere Datenqualität", Low: "⚪ Geringe Datenqualität" },
     bestMatch: "Beste Wahl für Ihr Unternehmen", bestForUc: (l: string) => `Ideal für: ${l}`,
     yourNeed: "Ihr Bedarf", fit: "Passung", whyRec: "Warum wir es empfehlen", benefits: "Wichtigste Vorteile", bestFor: "Ideal für:", pricing: "Preis:",

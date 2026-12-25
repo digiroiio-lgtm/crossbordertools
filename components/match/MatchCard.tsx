@@ -7,7 +7,7 @@ import { UI, useCaseLabels, type Locale } from "@/lib/match/ui";
 import { ScoreBadge } from "./ScoreBadge";
 import { toolHref } from "@/lib/de";
 
-const ICON = { good: "🟢", ok: "🟢", check: "🟡", poor: "🔴" } as const;
+const ICON = { good: "🟢", ok: "🟢", check: "🟡", poor: "🔴", na: "⚪" } as const;
 
 export function MatchCard({ m, rank, source, compared, onCompare, saved, onSave, locale = "en" }: {
   m: SlimMatch; rank: number; source: string; locale?: Locale;

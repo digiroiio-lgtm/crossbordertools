@@ -9,6 +9,8 @@ export interface Intent {
   mustHaves: UseCase[];
   targets: Region[];
   origin?: Region;
+  /** Where the founder lives, when that differs from where the company is (or will be) registered. */
+  residence?: Region;
   businessType?: BusinessType;
   /** undefined = not stated, null = flexible. */
   budgetUsd?: number | null;
@@ -63,7 +65,11 @@ export function parseIntent(raw: string): Intent {
   }
   // "UK company needs X" describes the user's own company, not a request to form one.
   const own = t.match(OWN_COMPANY);
-  if (own && !FORM_VERB.test(t)) {
+  // "US LLC for a Turkish founder" / a bare "UK Ltd" asks for formation, not about an existing company:
+  // strip formation hits only when the query also asks for something else.
+  const onlyFormation = hits.every((h) => ["us-llc", "uk-ltd", "registered-agent"].includes(h.uc));
+  const founderSignal = /\bfounders?\b|non[- ]?(us|uk|resident)|yabancı|kurucu/.test(t);
+  if (own && !FORM_VERB.test(t) && !onlyFormation && !founderSignal) {
     for (const uc of ["us-llc", "uk-ltd"] as UseCase[]) {
       const i = hits.findIndex((h) => h.uc === uc && h.at <= (own.index ?? 0) + own[0].length);
       if (i >= 0) hits.splice(i, 1);
@@ -111,7 +117,7 @@ export function parseIntent(raw: string): Intent {
     if (isOrigin && !origin) origin = region; else targets.push(region);
   }
   // "UK company …", "Turkish business …" → where the user's company is registered.
-  if (own && !FORM_VERB.test(t)) {
+  if (own && !FORM_VERB.test(t) && !onlyFormation && !founderSignal) {
     const r = OWN_REGION[own[1] ?? own[3]];
     if (r && !origin) { origin = r; const i = targets.indexOf(r); if (i >= 0) targets.splice(i, 1); }
   }
@@ -119,6 +125,10 @@ export function parseIntent(raw: string): Intent {
   if (!origin && targets.includes("TR") && !/\b(to|into|in|nach)\s+(turkey|türkiye|turkiye|die türkei|der türkei)/.test(t)) {
     origin = "TR"; targets.splice(targets.indexOf("TR"), 1);
   }
+
+  // "Turkish founder forming a US LLC": the country is where the founder lives, not where the company is.
+  let residence: Region | undefined;
+  if (founderSignal && origin && hits.some((h) => h.uc === "us-llc" || h.uc === "uk-ltd")) { residence = origin; origin = undefined; }
 
   // Formation: choose US vs UK by target market.
   const ucs = hits.map((h) => h.uc);
@@ -147,6 +157,7 @@ export function parseIntent(raw: string): Intent {
     mustHaves: ucs.filter((u) => FEATURE_USECASES.includes(u)),
     targets: [...new Set(targets)],
     origin,
+    residence,
     businessType,
     budgetUsd,
     teamSize,

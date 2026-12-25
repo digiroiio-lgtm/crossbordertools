@@ -247,3 +247,30 @@ describe("pending Reditus programs and their competitors (2026-12-19)", () => {
     expect(parseIntent("randevu sistemi lazım").useCases).toContain("scheduling");
   });
 });
+
+describe("Werrise formation test (Dec 2026)", () => {
+  it("shows 'not given' instead of a rating when budget, market or size are missing", async () => {
+    const { parseIntent } = await import("@/lib/match/intent");
+    const { findMatches } = await import("@/lib/match/match");
+    const r = findMatches(parseIntent("form a US company"));
+    const top = r.results[0].score.breakdown;
+    expect(top.find((b) => b.key === "budget")!.status).toBe("na");
+    expect(top.find((b) => b.key === "size")!.status).toBe("na");
+  });
+  it("suggests the higher-scoring tool for the same job next (Airwallex over Mercury)", async () => {
+    const { parseIntent } = await import("@/lib/match/intent");
+    const { findMatches } = await import("@/lib/match/match");
+    const r = findMatches(parseIntent("form a US company"));
+    const banking = r.complements.filter((c) => c.need === "banking");
+    expect(banking.length).toBeLessThanOrEqual(1);
+    const all = ["mercury", "airwallex"].map((s) => r.complements.find((c) => c.tool.slug === s)).filter(Boolean);
+    for (const c of r.complements) for (const o of all) if (o!.need === c.need) expect(c.score.total).toBeGreaterThanOrEqual(o!.score.total);
+  });
+  it("reads 'US LLC for a Turkish founder' as formation, with the founder living in Türkiye", async () => {
+    const { parseIntent } = await import("@/lib/match/intent");
+    const i = parseIntent("US LLC for a Turkish founder");
+    expect(i.needs).toContain("formation");
+    expect(i.residence).toBe("TR");
+    expect(i.origin).toBeUndefined();
+  });
+});

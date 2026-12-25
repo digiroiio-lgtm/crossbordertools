@@ -24,7 +24,7 @@ describe("goal plan (next steps for the user's goal)", () => {
 
   it("only uses the Türkiye→US plan for someone in Türkiye", () => {
     expect(plan("Turkish company wants to sell on Amazon US, need an LLC").g?.playbook.slug).toBe("sell-to-the-us-from-turkiye");
-    expect(plan("German founder needs a US LLC").g).toBeUndefined();
+    expect(plan("German founder needs a US LLC").g?.playbook.slug).toBe("start-a-us-llc-from-anywhere");
     expect(plan("I want to form a US LLC from abroad").g?.playbook.slug).toBe("start-a-us-llc-from-anywhere");
   });
 

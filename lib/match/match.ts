@@ -98,14 +98,20 @@ export function findMatches(intent: Intent, opts: { top?: number; tools?: Tool[]
 
   // Complementary tools recommended alongside the best match (e.g. Apollo → Pipedrive).
   const seen = new Set([...results, ...stack.map((s) => s.match)].map((m) => m.tool.slug));
-  const complements: Match[] = [];
+  // Ranked by match score (editorial order only breaks ties), one per need, so a weaker tool is never
+  // suggested ahead of a stronger one for the same job.
+  const candidates: Match[] = [];
   for (const slug of results[0] ? profileOf(results[0].tool).complements : []) {
     const t = getTool(slug);
     if (!t || seen.has(slug) || !pool.includes(t)) continue;
     const need = needOfTool(t);
     if (!need || isExcluded(t, intent, need)) continue;
-    complements.push(build(t, intent, need));
-    seen.add(slug);
+    candidates.push(build(t, intent, need));
+  }
+  const complements: Match[] = [];
+  for (const m of candidates.map((m, i) => ({ m, i })).sort((a, b) => b.m.score.total - a.m.score.total || a.i - b.i).map((x) => x.m)) {
+    if (complements.some((c) => c.need === m.need)) continue;
+    complements.push(m);
     if (complements.length === 2) break;
   }
 

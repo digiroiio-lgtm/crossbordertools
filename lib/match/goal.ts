@@ -38,7 +38,7 @@ function fits(pb: Playbook, intent: Intent): number {
     const hit = [...intent.targets, ...company].some((r) => (regions as Region[]).includes(r) || (europe && EUROPE.includes(r)));
     if (!hit && !(europe && !intent.targets.length)) return 0;
   }
-  if (pb.from && intent.origin !== pb.from) return 0;
+  if (pb.from && (intent.origin ?? intent.residence) !== pb.from) return 0;
   if (pb.businessType === "freelancing" && !FREELANCE.includes(intent.businessType ?? "")) return 0;
   if (pb.businessType && intent.businessType && pb.businessType !== intent.businessType && pb.businessType !== "freelancing") return 0;
   return 1 + pb.steps.reduce((n, s) => n + s.useCases.filter((u) => intent.useCases.includes(u)).length, 0);
