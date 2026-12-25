@@ -33,6 +33,21 @@ export function questionsFor(intent: Intent): Question[] {
     qs.push({ id: "useCase", title: `What will you mainly use it for?`, options: opts });
   }
 
+  // Forming a US LLC: who lives where, which state and what model decide cost and which bank will say yes.
+  const usFormation = primary === "formation" && intent.useCases.includes("us-llc");
+  if (usFormation && qs.length === 0) {
+    if (!intent.residence && !intent.origin) qs.push({ id: "residence", title: "Where do you (the founder) live?", options: [
+      { label: "🇹🇷 Türkiye", value: "TR" }, { label: "🇬🇧 UK", value: "UK" }, { label: "🇩🇪 Germany", value: "DE" }, { label: "🇦🇪 UAE", value: "AE" }, { label: "🇮🇳 India", value: "IN" }, { label: "🌍 Elsewhere", value: null },
+    ] });
+    if (!intent.usState) qs.push({ id: "usState", title: "Which state will the LLC be in?", options: [
+      { label: "Delaware", value: "DE" }, { label: "Wyoming", value: "WY" }, { label: "New Mexico", value: "NM" }, { label: "Florida", value: "FL" }, { label: "Not sure yet", value: null },
+    ] });
+    if (!intent.businessType) qs.push({ id: "businessType", title: "What will the company do?", options: [
+      { label: "SaaS / software", value: "saas" }, { label: "E-commerce", value: "ecommerce" }, { label: "Affiliate marketing", value: "affiliate" }, { label: "Agency / services", value: "agency" },
+    ] });
+    return qs.slice(0, 3);
+  }
+
   const marketMissing = !intent.targets.length && (!primary || intent.needs.some((n) => MARKET_DEPENDENT.includes(n)));
   if (qs.length === 0 && !marketMissing) return [];
 

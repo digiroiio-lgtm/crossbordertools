@@ -28,7 +28,7 @@ export interface VerdictText {
 }
 
 const BT_EN: Record<BusinessType, string> = {
-  ecommerce: "an online store", saas: "a SaaS company", manufacturing: "a manufacturer", "import-export": "an import/export business", agency: "an agency",
+  ecommerce: "an online store", affiliate: "an affiliate business", saas: "a SaaS company", manufacturing: "a manufacturer", "import-export": "an import/export business", agency: "an agency",
   consulting: "a consultancy", freelancing: "a freelancer", wholesale: "a wholesaler", dropshipping: "a dropshipping store", "digital-products": "a digital product seller",
 };
 const FEEL_EN: Record<NeedId, string> = {

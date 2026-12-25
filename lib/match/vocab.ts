@@ -231,6 +231,7 @@ export const COUNTRY_PATTERNS: [RegExp, Region][] = [
 export const BUSINESS_TYPE_PATTERNS: [RegExp, BusinessType][] = [
   [/manufactur|factory|producer|üretici|fabrika|imalat|hersteller|produktion/, "manufacturing"],
   [/dropship/, "dropshipping"],
+  [/\baffiliate (site|website|marketer|marketing business|business|blog)|affiliate model|affiliate geliri|affiliate-website/, "affiliate"],
   [/e-?commerce|online store|online shop|shopify|amazon seller|etsy|e-?ticaret|web shop|my store|onlineshop|online-shop|webshop|mein shop/, "ecommerce"],
   [/\bsaas\b|software company|app startup|yazılım şirketi|softwarefirma|softwareunternehmen/, "saas"],
   [/agency|ajans|agentur/, "agency"],

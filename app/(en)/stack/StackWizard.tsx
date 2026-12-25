@@ -11,7 +11,7 @@ const UI = {
   de: { steps: ["Wo ist Ihr Unternehmen ansässig?", "Wo möchten Sie wachsen?", "Welche Art von Unternehmen führen Sie?", "Was brauchen Sie?"], step: (n: number) => `Schritt ${n} von 4`, back: "← Zurück", finish: "Meinen Tool-Stack zeigen →", find: "/de/finder" },
 };
 const ORIGIN_DE: Partial<Record<Region, string>> = { TR: "Türkei", UK: "Vereinigtes Königreich", US: "USA", DE: "Deutschland", AE: "VAE", ES: "Spanien", FR: "Frankreich", NL: "Niederlande", PL: "Polen", BR: "Brasilien", IN: "Indien", SG: "Singapur", PK: "Pakistan", NG: "Nigeria", MX: "Mexiko" };
-const TYPE_DE: Record<BusinessType, string> = { ecommerce: "E-Commerce", saas: "SaaS", manufacturing: "Produktion", "import-export": "Import & Export", agency: "Agentur", consulting: "Beratung", freelancing: "Freiberuflich", wholesale: "Großhandel", dropshipping: "Dropshipping", "digital-products": "Digitale Produkte" };
+const TYPE_DE: Record<BusinessType, string> = { ecommerce: "E-Commerce", affiliate: "Affiliate-Marketing", saas: "SaaS", manufacturing: "Produktion", "import-export": "Import & Export", agency: "Agentur", consulting: "Beratung", freelancing: "Freiberuflich", wholesale: "Großhandel", dropshipping: "Dropshipping", "digital-products": "Digitale Produkte" };
 
 /** 4-step alternative to free-text search. Sends structured answers to /find, which uses the same matching engine. */
 export function StackWizard({ locale = "en" }: { locale?: "en" | "de" }) {

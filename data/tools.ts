@@ -35,6 +35,12 @@ export const tools: Tool[] = [
     bestFor: ["Founders who want to take payments with Stripe from day one", "Startups that want founder shares and 83(b) filings handled"],
     officialUrl: "https://stripe.com/atlas", regions: ["US"], businessTypes: ["saas", "digital-products", "ecommerce"] }),
 
+  t({ slug: "mukellef", name: "Mükellef", category: "company-formation", network: "Direct",
+    tagline: "US LLC, UK Ltd and Turkish company formation with Turkish-language support.",
+    description: "Mükellef forms US LLCs and C Corps, UK Ltds (as a Companies House authorised agent) and Turkish companies, with tax and accounting packages and support in Turkish.",
+    bestFor: ["Founders in Türkiye who want help in Turkish", "Turkish entrepreneurs forming a US LLC or UK Ltd"],
+    officialUrl: "https://mukellef.co", regions: ["TR", "US", "UK"], businessTypes: "all" }),
+
   // ── Business Banking ─────────────────────────────────────────────
   t({ slug: "airwallex", name: "Airwallex", category: "business-banking", network: "PartnerStack", commission: { type: "CPA", offer: "Up to $400" },
     tagline: "Global business account with multi-currency wallets and cards.",

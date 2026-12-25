@@ -22,11 +22,11 @@ import { MATCH_LABEL_DE, NEED_LABELS_DE, REGION_AUS_DE, REGION_SHORT_DE, USECASE
 const num = (n: number) => n.toLocaleString("de-DE");
 const list = (xs: string[]) => (xs.length <= 1 ? xs.join("") : `${xs.slice(0, -1).join(", ")} und ${xs[xs.length - 1]}`);
 
-const BT_DE: Record<BusinessType, string> = {
+const BT_DE: Record<BusinessType, string> = { affiliate: "Affiliate-Geschäft",
   ecommerce: "Onlineshop", saas: "SaaS", manufacturing: "Hersteller", "import-export": "Import & Export", agency: "Agentur",
   consulting: "Beratung", freelancing: "Freelancer", wholesale: "Großhandel", dropshipping: "Dropshipping", "digital-products": "Digitale Produkte",
 };
-const BT_FOR_DE: Record<BusinessType, string> = {
+const BT_FOR_DE: Record<BusinessType, string> = { affiliate: "Affiliate-Geschäfte",
   manufacturing: "Hersteller", "import-export": "Exporteure und Importeure", ecommerce: "Onlineshops", saas: "SaaS-Unternehmen", agency: "Agenturen",
   consulting: "Beratungen", freelancing: "Freelancer", wholesale: "Großhändler", dropshipping: "Dropshipper", "digital-products": "Anbieter digitaler Produkte",
 };
@@ -134,7 +134,7 @@ export function slimDe(m: Match, intent: Intent) {
     score: { ...m.score, label: MATCH_LABEL_DE[m.score.label] as typeof m.score.label, breakdown: m.score.breakdown.map((c) => ({ ...c, label: CRITERION_DE[c.key], note: noteDe(c.note, intent) ?? c.note })) },
     confidence: { level: m.confidence.level, checks: m.confidence.checks.map((c) => ({ ok: c.ok, text: checkDe(c.text) })) },
     why: whyDe(m.tool, intent, m), benefits: d.benefits, considerations: considerationsDe(m.tool, intent, m), bestFor: d.bestFor,
-    ctaLabel: d.ctaLabel, pricingModel: d.price, pricingVerified: m.pricingVerified, checkedAt: m.checkedAt, sources: m.sources, useCases: profileOf(m.tool).useCases,
+    ctaLabel: d.ctaLabel, pricingModel: d.price, pricingVerified: m.pricingVerified, checkedAt: m.checkedAt, sources: m.sources, useCases: profileOf(m.tool).useCases, languages: profileOf(m.tool).languages ?? [],
   };
 }
 
@@ -158,6 +158,7 @@ export function summarizeDe(i: Intent): string[] {
 const Q_TITLE_DE: Record<string, string> = {
   need: "Was möchten Sie erreichen?", useCase: "Wofür werden Sie es hauptsächlich nutzen?", target: "In welchen Markt verkaufen Sie?",
   teamSize: "Wie viele Personen werden es nutzen?", budgetUsd: "Wie hoch ist Ihr monatliches Budget?",
+  residence: "Wo leben Sie als Gründer?", usState: "In welchem Bundesstaat soll die LLC sitzen?", businessType: "Was wird das Unternehmen machen?",
 };
 const CRM_JOBS_DE: Record<string, string> = {
   "find-buyers": "Neue Kunden finden", "sales-crm": "Bestehende Kunden verwalten", "pipeline-automation": "Nachfassen im Vertrieb automatisieren",
@@ -166,6 +167,8 @@ const CRM_JOBS_DE: Record<string, string> = {
 const OPTION_DE: Record<string, string> = {
   "🇺🇸 USA": "🇺🇸 USA", "🇬🇧 UK": "🇬🇧 UK", "🇪🇺 Europe": "🇪🇺 Europa", "🇦🇪 UAE": "🇦🇪 VAE", "🇹🇷 Türkiye": "🇹🇷 Türkei", "🌍 Global": "🌍 Weltweit",
   "Just me": "Nur ich", "Free": "Kostenlos", "Under $50": "Unter 50 $", "$50–150": "50–150 $", "$150–500": "150–500 $", "Flexible": "Flexibel",
+  "🇩🇪 Germany": "🇩🇪 Deutschland", "🇮🇳 India": "🇮🇳 Indien", "🌍 Elsewhere": "🌍 Anderswo", "Not sure yet": "Noch unsicher",
+  "SaaS / software": "SaaS / Software", "E-commerce": "E-Commerce", "Affiliate marketing": "Affiliate-Marketing", "Agency / services": "Agentur / Dienstleistungen",
 };
 
 export function questionsDe(qs: Question[]): Question[] {

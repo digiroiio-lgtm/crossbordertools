@@ -31,6 +31,7 @@ export function MatchCard({ m, rank, source, compared, onCompare, saved, onSave,
           <h3 className="text-2xl font-extrabold">{m.name}</h3>
           <p className="text-xs font-bold uppercase tracking-wider text-brand-700">{headline}</p>
           <p className="mt-1 text-sm text-slate-600">{m.tagline}</p>
+          {m.languages?.includes("tr") && <p className="mt-2 inline-block rounded-full bg-red-50 px-2.5 py-0.5 text-xs font-semibold text-red-700">🇹🇷 {locale === "de" ? "Support auf Türkisch" : "Turkish-language support"}</p>}
         </div>
       </div>
 

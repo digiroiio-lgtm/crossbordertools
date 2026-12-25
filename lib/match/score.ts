@@ -1,3 +1,4 @@
+import { PROVIDER_COSTS, founderEligibility } from "@/data/formation-costs";
 import { ADDED_COUNTRIES, COUNTRY_CHECKS, EU_MEMBERS } from "@/data/country-checks";
 import { profiles } from "@/data/profiles";
 import type { CompanySize, NeedId, Region, Tool, ToolProfile, UseCase, VerifyLevel } from "@/data/types";
@@ -141,6 +142,8 @@ export function isBlockedFor(tool: Tool, intent: Intent): boolean {
 
 /** Blocked AND the country restriction is verified: the company definitely can't sign up, so the tool is not recommended. */
 export function isIneligible(tool: Tool, intent: Intent): boolean {
+  // A US LLC's bank looks at where the founder lives: a verified exclusion removes the bank.
+  if (intent.residence && founderEligibility(tool.slug, intent.residence).status === "blocked") return true;
   if (!intent.origin) return false;
   const c = companyCountry(tool, intent.origin);
   return c.status === "blocked" && c.verified;
@@ -182,6 +185,9 @@ export function fitsNeed(tool: Tool, intent: Intent, need: NeedId): boolean {
 /** True when a tool should not be shown at all for this need. */
 export function isExcluded(tool: Tool, intent: Intent, need: NeedId): boolean {
   if (isIneligible(tool, intent)) return true;
+  // A formation service that doesn't file in the chosen state (e.g. Stripe Atlas outside Delaware).
+  const pc = intent.usState && need === "formation" ? PROVIDER_COSTS.find((p) => p.slug === tool.slug) : undefined;
+  if (pc && pc.states !== "all" && !pc.states.includes(intent.usState!)) return true;
   const p = profileOf(tool);
   if (!requestedFor(need, intent).some((u) => p.useCases.includes(u))) return true;
   const markets = intent.targets.length ? intent.targets : [];

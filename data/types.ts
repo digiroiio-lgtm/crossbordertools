@@ -18,6 +18,7 @@ export type NeedId =
 
 export type BusinessType =
   | "ecommerce"
+  | "affiliate"
   | "saas"
   | "manufacturing"
   | "import-export"
@@ -83,6 +84,8 @@ export type VerifyLevel = "verified" | "partial" | "pending" | "outdated";
 /** Matching data per tool. Ratings are editorial (1–5) until verified. */
 export interface ToolProfile {
   useCases: UseCase[];
+  /** Support languages other than English, as ISO codes, from the official site (e.g. ["tr"]). */
+  languages?: string[];
   companySizes: CompanySize[];
   pricing: { model: "free-plan" | "subscription" | "quote" | "usage" | "no-monthly-fee"; fromMonthlyUsd?: number; /** Human summary, shown only when pricing is verified. */ note?: string };
   ease: number;

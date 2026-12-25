@@ -11,6 +11,8 @@ export interface Intent {
   origin?: Region;
   /** Where the founder lives, when that differs from where the company is (or will be) registered. */
   residence?: Region;
+  /** US state the LLC will be formed in, when the user chose one. */
+  usState?: "DE" | "WY" | "NM" | "FL";
   businessType?: BusinessType;
   /** undefined = not stated, null = flexible. */
   budgetUsd?: number | null;
@@ -26,6 +28,9 @@ export interface Answers {
   target?: Region;
   teamSize?: number;
   budgetUsd?: number | null;
+  residence?: Region;
+  usState?: string;
+  businessType?: BusinessType;
 }
 
 const needOf = (uc: UseCase): NeedId[] =>
@@ -181,11 +186,14 @@ export function applyAnswers(intent: Intent, a: Answers): Intent {
   if (a.target && !next.targets.includes(a.target)) next.targets = [a.target];
   if (a.teamSize !== undefined) next.teamSize = a.teamSize;
   if (a.budgetUsd !== undefined) next.budgetUsd = a.budgetUsd;
+  if (a.residence) next.residence = a.residence;
+  if (a.usState && ["DE", "WY", "NM", "FL"].includes(a.usState)) next.usState = a.usState as Intent["usState"];
+  if (a.businessType) next.businessType = a.businessType;
   return next;
 }
 
 const REGIONS: Region[] = ["TR", "UK", "US", "DE", "EU", "AE", "GLOBAL", "ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"];
-const BTS: BusinessType[] = ["ecommerce", "saas", "manufacturing", "import-export", "agency", "consulting", "freelancing", "wholesale", "dropshipping", "digital-products"];
+const BTS: BusinessType[] = ["ecommerce", "affiliate", "saas", "manufacturing", "import-export", "agency", "consulting", "freelancing", "wholesale", "dropshipping", "digital-products"];
 
 /** Structured input from the step-by-step wizard (validated, unknown values dropped). */
 export function applyPreset(intent: Intent, p: { needs?: unknown; origin?: unknown; target?: unknown; businessType?: unknown }): Intent {

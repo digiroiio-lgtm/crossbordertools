@@ -14,6 +14,8 @@ import { goalPlan } from "@/lib/match/goal";
 import { PLAYBOOKS_DE } from "@/data/de/playbooks";
 import { NEED_LABELS_DE, REGION_AUS_DE } from "@/lib/match/labels-de";
 import { deGuideForEn } from "@/data/de/guides";
+import { formationCosts, founderEligibility, FORMATION_CHECKED } from "@/data/formation-costs";
+import { getTool } from "@/data/tools";
 
 /** Strip anything that looks like personal data before logging a search. */
 const scrub = (s: string) =>
@@ -74,6 +76,15 @@ export async function POST(req: Request) {
     complements: goal ? [] : r.complements.map(out),
     goal: goal ? { href: goalDe ? `/de/plaene/${goalDe.slug}` : `/playbooks/${goal.playbook.slug}`, title: goalDe?.h1 ?? goal.playbook.h1 } : undefined,
     noMatch: r.noMatch,
+    // Forming a US LLC: 3-year cost in the chosen state, and which banks take a founder living where the user lives.
+    formation: intent.needs[0] === "formation" && intent.useCases.includes("us-llc") ? {
+      checked: FORMATION_CHECKED,
+      costs: intent.usState ? formationCosts(intent.usState) : undefined,
+      banks: intent.residence ? {
+        country: de ? REGION_AUS_DE[intent.residence] : REGION_LABELS[intent.residence],
+        rows: ["mercury", "airwallex", "wise-business", "revolut-business", "payoneer"].map((slug) => ({ slug, name: getTool(slug)?.name ?? slug, ...founderEligibility(slug, intent.residence!, de) })),
+      } : undefined,
+    } : undefined,
     unavailable: r.unavailable.length && intent.origin ? { country: de ? REGION_AUS_DE[intent.origin] : REGION_LABELS[intent.origin], tools: r.unavailable } : undefined,
   });
 }
