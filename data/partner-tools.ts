@@ -4205,6 +4205,37 @@ export const partnerTools: Tool[] = [
    "type": "RevShare",
    "offer": "25% lifetime"
   }
+ },
+ {
+  "slug": "context-dev",
+  "name": "Context.dev",
+  "category": "lead-data",
+  "network": "Dub",
+  "tagline": "Web scraping, search and company data API for AI agents",
+  "description": "Context.dev is an API that searches the web, turns pages and PDFs into clean text or structured data, crawls whole sites and looks up company and people data. Its official MCP server gives AI assistants the same web access.",
+  "bestFor": [
+   "Teams building AI agents that need live web data",
+   "Software products that enrich company records",
+   "Tracking competitor prices and page changes"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.context.dev",
+  "affiliateUrl": "",
+  "status": "pending",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": [
+   "saas",
+   "agency",
+   "digital-products",
+   "ecommerce"
+  ],
+  "lastVerified": "2026-12-25",
+  "commission": {
+   "type": "RevShare",
+   "offer": "25% per sale for 3 years"
+  }
  }
 ];
 
@@ -12600,6 +12631,69 @@ export const partnerProfiles: Record<string, ToolProfile> = {
     "https://docs.coupler.io/ai/mcp",
     "https://www.coupler.io/mcp",
     "https://www.coupler.io/terms-of-use"
+   ]
+  }
+ },
+ "context-dev": {
+  "useCases": [
+   "ai-agents",
+   "market-research",
+   "competitor-intel",
+   "contact-data"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 30,
+   "note": "Free plan with 1,000 one-time credits; pay as you go at $2 per 1,000 credits; Starter $30/month with 20,000 credits; Pro $90/month with 100,000 credits"
+  },
+  "ease": 3,
+  "scalability": 5,
+  "support": 3,
+  "integrations": [
+   "zapier",
+   "make",
+   "n8n",
+   "langchain",
+   "claude",
+   "chatgpt",
+   "cursor",
+   "lovable"
+  ],
+  "benefits": [
+   "1,000 free credits with no credit card; a standard page scrape or a search of up to 10 results costs 1 credit.",
+   "Browser rendering, proxies and retries are included in the base scrape price.",
+   "One credit balance covers search, scraping, crawling, page monitoring, and company and people data.",
+   "The official MCP server works with Claude, ChatGPT, Cursor and other AI assistants."
+  ],
+  "limitations": [
+   "Built for developers: without code you need a tool such as Zapier, Make or n8n.",
+   "Free credits are given once, not every month, unless you add a card for pay as you go.",
+   "Some calls cost more: structured extraction takes 5 credits a page, a company brand lookup 10 and a person match 20.",
+   "Single sign-on and zero data retention need the Scale plan ($650/month) or a custom contract."
+  ],
+  "ctaLabel": "Try Context.dev Free",
+  "complements": [
+   "make",
+   "hubspot"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-25",
+   "sources": [
+    "https://www.context.dev/pricing",
+    "https://www.context.dev",
+    "https://docs.context.dev/integrations/overview",
+    "https://docs.context.dev/install-mcp",
+    "https://www.context.dev/term"
    ]
   }
  }
