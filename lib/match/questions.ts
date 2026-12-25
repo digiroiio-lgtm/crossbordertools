@@ -48,6 +48,21 @@ export function questionsFor(intent: Intent): Question[] {
     return qs.slice(0, 3);
   }
 
+  // Accounts & payments for a US company: who owns it, where it operates and what it does decide eligibility.
+  const usCompany = intent.origin === "US" || intent.useCases.includes("us-llc") || intent.targets.includes("US");
+  if ((primary === "banking" || primary === "payments") && usCompany && qs.length === 0) {
+    if (!intent.residence) qs.push({ id: "residence", title: "Where do the owners live?", options: [
+      { label: "🇺🇸 USA", value: "US" }, { label: "🇹🇷 Türkiye", value: "TR" }, { label: "🇬🇧 UK", value: "UK" }, { label: "🇩🇪 Germany", value: "DE" }, { label: "🇦🇪 UAE", value: "AE" }, { label: "🌍 Elsewhere", value: null },
+    ] });
+    if (!intent.usAddress) qs.push({ id: "usAddress", title: "Which business address can you give?", options: [
+      { label: "A real office in the US", value: "us-physical" }, { label: "My home or office outside the US", value: "abroad" }, { label: "Only a registered-agent address", value: "agent" },
+    ] });
+    if (!intent.businessType) qs.push({ id: "businessType", title: "What will the company do?", options: [
+      { label: "SaaS / software", value: "saas" }, { label: "E-commerce", value: "ecommerce" }, { label: "Affiliate marketing", value: "affiliate" }, { label: "Agency / services", value: "agency" },
+    ] });
+    if (qs.length) return qs.slice(0, 3);
+  }
+
   const marketMissing = !intent.targets.length && (!primary || intent.needs.some((n) => MARKET_DEPENDENT.includes(n)));
   if (qs.length === 0 && !marketMissing) return [];
 

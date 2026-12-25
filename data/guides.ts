@@ -127,7 +127,7 @@ export const guides: Guide[] = [
     need: "banking",
     useCases: ["business-account", "multi-currency"],
     tools: ["wise-business", "airwallex", "revolut-business", "payoneer", "mercury"],
-    intro: "For an online business account, what matters most is where your company is registered, not where you live. Mercury opens online without US citizenship or residency, but the company must be registered in the US. Wise and Airwallex accept companies from many countries but not those registered in Türkiye or the UAE; Payoneer is open to companies in Türkiye, the UK, the EU, the US and the UAE.",
+    intro: "For an online business account, eligibility depends on where your company is registered, where its owners live and where your business actually operates. Mercury opens online without US citizenship or residency, but the company must be registered in the US. Wise and Airwallex accept companies from many countries but not those registered in Türkiye or the UAE; Payoneer is open to companies in Türkiye, the UK, the EU, the US and the UAE.",
     query: "Business bank account for a company abroad",
     howToChoose: [
       { title: "Start with your company's country", text: "Each provider decides by the country your company is registered in. Check the 'Not available for' line on each tool below before you apply." },

@@ -1,3 +1,4 @@
+import { bankingIneligible } from "./banking-score";
 import { tools as allTools, getTool } from "@/data/tools";
 import { categories } from "@/data/categories";
 import type { NeedId, Tool } from "@/data/types";
@@ -31,7 +32,8 @@ export interface MatchResult {
   complements: Match[];
   noMatch: NeedId[];
   /** Tools that fit the main need but verifiably don't accept companies from the user's country. */
-  unavailable: { slug: string; name: string }[];
+  /** Tools whose own rules verifiably exclude the user, with the rule that does. */
+  unavailable: { slug: string; name: string; reason: "country" | "residence" | "address" | "model" }[];
 }
 
 /** Close substitutes when every exact fit is closed to the user's country. */
@@ -115,8 +117,10 @@ export function findMatches(intent: Intent, opts: { top?: number; tools?: Tool[]
     if (complements.length === 2) break;
   }
 
-  const unavailable = primary && intent.origin
-    ? pool.filter((t) => isIneligible(t, intent) && fitsNeed(t, intent, primary)).map((t) => ({ slug: t.slug, name: t.name }))
+  const situation = intent.origin || intent.residence || intent.usAddress || intent.businessType;
+  const unavailable = primary && situation
+    ? pool.filter((t) => isIneligible(t, intent) && fitsNeed(t, intent, primary))
+      .map((t) => ({ slug: t.slug, name: t.name, reason: (bankingIneligible(t, intent) ?? "country") as MatchResult["unavailable"][number]["reason"] }))
     : [];
 
   return { primary, results, stack, complements, noMatch, unavailable };

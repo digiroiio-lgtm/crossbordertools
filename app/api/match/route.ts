@@ -85,6 +85,6 @@ export async function POST(req: Request) {
         rows: ["mercury", "airwallex", "wise-business", "revolut-business", "payoneer"].map((slug) => ({ slug, name: getTool(slug)?.name ?? slug, ...founderEligibility(slug, intent.residence!, de) })),
       } : undefined,
     } : undefined,
-    unavailable: r.unavailable.length && intent.origin ? { country: de ? REGION_AUS_DE[intent.origin] : REGION_LABELS[intent.origin], tools: r.unavailable } : undefined,
+    unavailable: r.unavailable.length ? { country: intent.origin ? (de ? REGION_AUS_DE[intent.origin] : REGION_LABELS[intent.origin]) : undefined, tools: r.unavailable } : undefined,
   });
 }

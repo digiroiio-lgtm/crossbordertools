@@ -11,11 +11,13 @@ const T = {
   en: {
     title: "Tool Match Score", yours: "Based on what you typed", commission: "0% Commission Influence",
     rows: { core: "Your core need", budget: "Your budget", market: "Your country & market", features: "Features you need", size: "Your team size", other: "Integrations, setup, scale, support" },
+    bank: { core: "Company & founder eligibility", budget: "Transaction costs", market: "Business address", features: "Business model", size: "Affiliate payouts", other: "Currencies & integrations" },
     full: "Press Find My Tools for your full results.", show: (n: number) => `Show example ${n}`,
   },
   de: {
     title: "Tool Match Score", yours: "Auf Basis Ihrer Eingabe", commission: "0 % Provisionseinfluss",
     rows: { core: "Ihr Kernbedarf", budget: "Ihr Budget", market: "Ihr Land & Markt", features: "Benötigte Funktionen", size: "Ihre Teamgröße", other: "Integrationen, Support u. a." },
+    bank: { core: "Firma & Gründer zugelassen", budget: "Transaktionskosten", market: "Geschäftsadresse", features: "Geschäftsmodell", size: "Affiliate-Auszahlungen", other: "Währungen & Integrationen" },
     full: "Mit „Tools finden“ sehen Sie alle Ergebnisse.", show: (n: number) => `Beispiel ${n} anzeigen`,
   },
 } as const;
@@ -123,10 +125,10 @@ export function MatchScoreCard({ scenarios, locale = "en" }: { scenarios: Scenar
           const [pts, w] = p.rows[k];
           return (
             <li key={k} className="grid grid-cols-[1fr_auto] items-center gap-x-3">
-              <span className="truncate text-slate-600">{t.rows[k]}</span>
+              <span className="truncate text-slate-600">{(p.banking ? t.bank : t.rows)[k]}</span>
               <span className="font-bold tabular-nums">{pts}<span className="font-medium text-slate-400">/{w}</span></span>
               <span className="col-span-2 h-1.5 rounded-full bg-slate-100">
-                <span className={`block h-1.5 rounded-full bg-brand-500 ${anim}`} style={{ width: `${(pts / 30) * 100}%` }} />
+                <span className={`block h-1.5 rounded-full bg-brand-500 ${anim}`} style={{ width: `${(pts / (p.banking ? 40 : 30)) * 100}%` }} />
               </span>
             </li>
           );

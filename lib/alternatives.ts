@@ -38,6 +38,8 @@ export const ALTERNATIVE_BASES: { slug: string; need: NeedId; useCases: UseCase[
 ];
 export const MIN_ALTERNATIVES = 3;
 const MIN_SCORE = 75;
+// Account and payment scores start lower when nothing is known about the user (eligibility criteria are neutral).
+const MIN_SCORE_BANKING = 60;
 const MAX_ALTERNATIVES = 8;
 
 export interface Alternatives { base: Tool; needLabel: string; useCases: UseCase[]; alts: Match[]; reviewedAt?: string }
@@ -49,7 +51,7 @@ export function alternativesFor(slug: string): Alternatives | undefined {
   if (!base || !cfg) return undefined;
   const intent = { ...parseIntent(""), query: `${base.name} alternatives`, needs: [cfg.need], useCases: cfg.useCases, specificNeeds: [cfg.need] };
   const alts = rankForNeed(intent, cfg.need)
-    .filter((m) => m.tool.slug !== slug && !cfg.exclude?.includes(m.tool.slug) && m.score.total >= MIN_SCORE)
+    .filter((m) => m.tool.slug !== slug && !cfg.exclude?.includes(m.tool.slug) && m.score.total >= (m.score.breakdown.some((c) => c.key === "companyCountry") ? MIN_SCORE_BANKING : MIN_SCORE))
     .filter((m) => (cfg.also ?? []).every((u) => profileOf(m.tool).useCases.includes(u)))
     .slice(0, MAX_ALTERNATIVES);
   const reviewedAt = [base, ...alts.map((m) => m.tool)].map((t) => profileOf(t).verification.checkedAt).filter(Boolean).sort().at(-1);

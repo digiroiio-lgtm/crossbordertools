@@ -69,26 +69,5 @@ export function formationCosts(state: UsState): { state: StateFees; rows: CostRo
   return { state: s, rows };
 }
 
-/**
- * Can a founder living in `residence` open a business account for a US LLC? From each bank's own help pages.
- * "blocked" = the bank's published rules exclude that country of residence. Unlisted = not verified.
- */
-export interface FounderCheck { blocked: Region[]; limited?: { regions: Region[]; note: string; noteDe: string }; accepts?: Region[]; source: string }
-export const FOUNDER_CHECKS: Record<string, FounderCheck> = {
-  mercury: { blocked: ["NG", "PK"], accepts: ["TR", "UK", "DE", "AE", "IN", "BR", "ES", "FR", "NL", "PL", "SG", "MX"],
-    source: "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries" },
-  "wise-business": { blocked: [], limited: { regions: ["TR", "AE", "NG", "PK"], note: "No USD account details for founders living there", noteDe: "Keine USD-Kontodaten für Gründer mit Wohnsitz dort" },
-    source: "https://wise.com/help/articles/2810318" },
-  "revolut-business": { blocked: ["TR", "NG", "PK"], accepts: ["UK", "DE", "ES", "FR", "NL", "PL", "AE", "IN", "BR", "SG", "MX"],
-    source: "https://help.revolut.com/en-US/business/help/setting-up-an-account/is-my-business-eligible/what-country-of-residence-is-eligible-to-open-a-revolut-business-account/" },
-};
-
-export type FounderStatus = "accepts" | "blocked" | "limited" | "unknown";
-export function founderEligibility(slug: string, residence: Region, de = false): { status: FounderStatus; note?: string; source?: string } {
-  const c = FOUNDER_CHECKS[slug];
-  if (!c) return { status: "unknown" };
-  if (c.blocked.includes(residence)) return { status: "blocked", source: c.source };
-  if (c.limited?.regions.includes(residence)) return { status: "limited", note: de ? c.limited.noteDe : c.limited.note, source: c.source };
-  if (c.accepts?.includes(residence)) return { status: "accepts", source: c.source };
-  return { status: "unknown", source: c.source };
-}
+// Founder-residence rules live in data/banking-eligibility.ts.
+export { FOUNDER_CHECKS, founderEligibility, type FounderStatus } from "./banking-eligibility";

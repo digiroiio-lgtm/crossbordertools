@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { WEIGHTS } from "@/lib/match/score";
+import { BANKING_WEIGHTS } from "@/lib/match/banking-score";
 import { breadcrumbLd, JsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = seo("de", {
@@ -20,6 +21,17 @@ const CRITERIA: { key: keyof typeof WEIGHTS; name: string; text: string }[] = [
   { key: "ease", name: "Einfache Einrichtung", text: "Redaktionelle Bewertung von 1 bis 5." },
   { key: "scalability", name: "Skalierbarkeit", text: "Redaktionelle Bewertung von 1 bis 5: Passt es auch noch, wenn Sie wachsen?" },
   { key: "reliability", name: "Zuverlässigkeit & Support", text: "Redaktionelle Bewertung von 1 bis 5." },
+];
+
+const BANK_CRITERIA: { key: keyof typeof BANKING_WEIGHTS; name: string; text: string }[] = [
+  { key: "companyCountry", name: "Sitzland des Unternehmens", text: "Nimmt der Anbieter Unternehmen aus dem Land an, in dem Ihres registriert ist?" },
+  { key: "residence", name: "Wohnsitz der Inhaber", text: "Eröffnet er Konten für Inhaber mit Ihrem Wohnsitzland? Banken prüfen den Wohnsitz, nicht die Staatsangehörigkeit." },
+  { key: "address", name: "Geschäftsadresse", text: "Akzeptiert er die Adresse, die Sie angeben können: ein US-Büro, Ihre Adresse im Ausland oder nur eine Registered-Agent-Adresse?" },
+  { key: "model", name: "Geschäftsmodell", text: "Steht Ihr Modell (etwa SaaS, E-Commerce oder Affiliate-Marketing) nicht auf seiner Liste eingeschränkter Branchen?" },
+  { key: "costs", name: "Transaktionskosten", text: "Monatsgebühr und Kosten für eingehende USD laut offizieller Preisseite." },
+  { key: "affiliate", name: "Affiliate-Auszahlungen", text: "Für Affiliate-Geschäfte: Können die großen Affiliate-Netzwerke (PartnerStack, Impact, Reditus, Dub) darauf auszahlen?" },
+  { key: "fx", name: "Währungen & Wechselkurs", text: "Kann er mehrere Währungen halten und tauschen?" },
+  { key: "integrations", name: "Integrationen", text: "Verbindet er sich mit den Tools, die Sie bereits nutzen?" },
 ];
 
 export default function MethodikPage() {
@@ -41,6 +53,23 @@ export default function MethodikPage() {
             {CRITERIA.map((c) => (
               <tr key={c.key} className="border-t border-slate-100 align-top">
                 <td className="p-4 font-semibold">{c.name}</td><td className="p-4">{WEIGHTS[c.key]}</td><td className="p-4 text-slate-600">{c.text}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <h3 className="mt-8 text-xl font-bold">Geschäftskonten und Zahlungen</h3>
+      <p className="mt-3 text-slate-700">
+        Ob Sie ein Konto eröffnen oder Zahlungen annehmen können, hängt davon ab, wo Ihr Unternehmen registriert ist, wo seine Inhaber wohnen und wo Ihr Geschäft tatsächlich tätig ist.
+        Deshalb zählt hier zuerst die Zulassung. <strong>Ein Anbieter, der eines der ersten vier Kriterien nachweislich nicht erfüllt, wird aus der Liste entfernt – egal wie hoch er sonst abschneiden würde</strong>; wir zeigen ihn separat mit dem Grund. Was wir nicht bestätigen konnten, ist mit „prüfen“ markiert und zählt nie als passend.
+      </p>
+      <div className="mt-4 overflow-x-auto rounded-2xl border border-slate-200">
+        <table className="w-full text-left text-sm">
+          <thead className="bg-slate-50 text-slate-500"><tr><th className="p-4">Kriterium</th><th className="p-4">Punkte</th><th className="p-4">Was es misst</th></tr></thead>
+          <tbody>
+            {BANK_CRITERIA.map((c) => (
+              <tr key={c.key} className="border-t border-slate-100 align-top">
+                <td className="p-4 font-semibold">{c.name}</td><td className="p-4">{BANKING_WEIGHTS[c.key]}</td><td className="p-4 text-slate-600">{c.text}</td>
               </tr>
             ))}
           </tbody>

@@ -33,7 +33,8 @@ export function CompareTable({ items, source, locale = "en" }: { items: SlimMatc
               </tr>
             ))}
             <tr className="border-t border-slate-100"><td className="sticky left-0 z-10 bg-white p-3 text-slate-700">{t.budgetFit}</td>{items.map((m) => {
-              const b = m.score.breakdown.find((c) => c.key === "budget")!;
+              const b = m.score.breakdown.find((c) => c.key === "budget") ?? m.score.breakdown.find((c) => c.key === "costs");
+              if (!b) return <td key={m.slug} className="p-3 text-xs">—</td>;
               return <td key={m.slug} className="p-3 text-xs">{b.status === "good" ? t.fits : b.status === "check" ? t.checkB : b.status === "ok" || b.status === "na" ? "—" : "❌"}</td>;
             })}</tr>
             <tr className="border-t border-slate-100"><td className="sticky left-0 z-10 bg-white p-3 text-slate-700">{t.pricingRow}</td>{items.map((m) => <td key={m.slug} className="p-3 text-xs text-slate-600">{m.pricingModel}</td>)}</tr>

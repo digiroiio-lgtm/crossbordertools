@@ -1,4 +1,5 @@
-import { PROVIDER_COSTS, founderEligibility } from "@/data/formation-costs";
+import { PROVIDER_COSTS } from "@/data/formation-costs";
+import { BANKING_CATEGORIES, BANKING_WEIGHTS, bankingCriteria, bankingIneligible, usesBankingScore } from "./banking-score";
 import { ADDED_COUNTRIES, COUNTRY_CHECKS, EU_MEMBERS } from "@/data/country-checks";
 import { profiles } from "@/data/profiles";
 import type { CompanySize, NeedId, Region, Tool, ToolProfile, UseCase, VerifyLevel } from "@/data/types";
@@ -15,7 +16,7 @@ export const WEIGHTS = { core: 30, budget: 15, market: 15, features: 10, size: 1
 
 /** "na": the user didn't give this, so it is neither good nor bad (same points for every tool). */
 export type Status = "good" | "ok" | "check" | "poor" | "na";
-export interface Criterion { key: keyof typeof WEIGHTS; label: string; weight: number; points: number; status: Status; note: string }
+export interface Criterion { key: keyof typeof WEIGHTS | keyof typeof BANKING_WEIGHTS; label: string; weight: number; points: number; status: Status; note: string }
 export interface ScoreResult { total: number; label: MatchLabel; breakdown: Criterion[]; covered: UseCase[]; missing: UseCase[]; conditional: boolean }
 export type MatchLabel = "Exceptional Match" | "Excellent Match" | "Strong Match" | "Good Match" | "Partial Match" | "Low Match";
 
@@ -58,6 +59,23 @@ export function matchScore(tool: Tool, intent: Intent, need: NeedId): ScoreResul
   const btFits = !bt || tool.businessTypes === "all" || tool.businessTypes.includes(bt);
   const out: Criterion[] = [];
   let conditional = false;
+
+  // Accounts & payments: eligibility-first criteria (company country, founder residence, address, model, costs…).
+  if (usesBankingScore(need, req)) {
+    const crit = bankingCriteria(tool, intent, (t, i) => {
+      const region = i.origin ?? (i.useCases.includes("us-llc") || i.usState ? "US" : undefined);
+      return region ? { status: companyCountry(t, region).status } : { status: "na" };
+    });
+    const wanted = intent.integrations;
+    const iRatio = wanted.length ? wanted.filter((i) => p.integrations.includes(i)).length / wanted.length : 1;
+    crit.push({ key: "integrations", label: "Integrations", weight: BANKING_WEIGHTS.integrations, points: BANKING_WEIGHTS.integrations * (wanted.length ? iRatio : 0.7),
+      status: wanted.length ? status(iRatio) : "na", note: wanted.length ? `Connects with ${wanted.filter((i) => p.integrations.includes(i)).length} of ${wanted.length} tools you use` : "No specific integrations requested" });
+    if (coverage < 1) crit.forEach((c) => { c.points *= 0.5 + 0.5 * coverage; });
+    const rounded = crit.map((c) => ({ ...c, points: Math.round(c.points * 10) / 10 }));
+    const blockedB = isBlockedFor(tool, intent);
+    const totalB = Math.max(0, Math.min(blockedB ? BLOCKED_CAP : 100, Math.round(rounded.reduce((a, c) => a + c.points, 0))));
+    return { total: totalB, label: labelFor(totalB), breakdown: rounded, covered, missing, conditional: rounded.some((c) => c.status === "check") };
+  }
 
   // 1. Core need (30)
   // A tool built only for some business types loses a little when we don't know the user's type.
@@ -143,7 +161,7 @@ export function isBlockedFor(tool: Tool, intent: Intent): boolean {
 /** Blocked AND the country restriction is verified: the company definitely can't sign up, so the tool is not recommended. */
 export function isIneligible(tool: Tool, intent: Intent): boolean {
   // A US LLC's bank looks at where the founder lives: a verified exclusion removes the bank.
-  if (intent.residence && founderEligibility(tool.slug, intent.residence).status === "blocked") return true;
+  if (bankingIneligible(tool, intent)) return true;
   if (!intent.origin) return false;
   const c = companyCountry(tool, intent.origin);
   return c.status === "blocked" && c.verified;
@@ -185,6 +203,8 @@ export function fitsNeed(tool: Tool, intent: Intent, need: NeedId): boolean {
 /** True when a tool should not be shown at all for this need. */
 export function isExcluded(tool: Tool, intent: Intent, need: NeedId): boolean {
   if (isIneligible(tool, intent)) return true;
+  // Accounts & payments are ranked among account and payment providers only (not website builders that also take payments).
+  if (usesBankingScore(need, requestedFor(need, intent)) && !BANKING_CATEGORIES.includes(tool.category)) return true;
   // A formation service that doesn't file in the chosen state (e.g. Stripe Atlas outside Delaware).
   const pc = intent.usState && need === "formation" ? PROVIDER_COSTS.find((p) => p.slug === tool.slug) : undefined;
   if (pc && pc.states !== "all" && !pc.states.includes(intent.usState!)) return true;

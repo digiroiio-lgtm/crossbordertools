@@ -16,7 +16,7 @@ import { StackPlan, type StackRow } from "@/components/match/StackPlan";
 import { FormationPanel, type FormationInfo } from "@/components/match/FormationPanel";
 
 type Verdict = { diagnosis: string; pick: { slug: string; name: string; reason: string }; next?: { slug: string; name: string; reason: string }; avoid?: { names: string[]; reason: string } };
-type Results = { summary: string[]; verdict?: Verdict; primaryLabel?: string; guide?: { href: string; h1: string }; results: SlimMatch[]; stack: StackRow[]; complements: SlimMatch[]; goal?: { href: string; title: string }; noMatch: NeedId[]; formation?: FormationInfo; unavailable?: { country: string; tools: { slug: string; name: string }[] } };
+type Results = { summary: string[]; verdict?: Verdict; primaryLabel?: string; guide?: { href: string; h1: string }; results: SlimMatch[]; stack: StackRow[]; complements: SlimMatch[]; goal?: { href: string; title: string }; noMatch: NeedId[]; formation?: FormationInfo; unavailable?: { country?: string; tools: { slug: string; name: string; reason: "country" | "residence" | "address" | "model" }[] } };
 type State =
   | { kind: "loading" }
   | { kind: "error"; message: string }
@@ -180,8 +180,8 @@ export function FindClient({ locale = "en" }: { locale?: Locale }) {
             </div>
             {r.unavailable && (
               <details className="mt-6 rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">
-                <summary className="cursor-pointer font-semibold">{t.notShown(r.unavailable.tools.length, r.unavailable.country)}</summary>
-                <p className="mt-2">{r.unavailable.tools.map((t, i) => (<span key={t.slug}>{i > 0 && ", "}<Link href={toolHref(t.slug, locale)} className="underline">{t.name}</Link></span>))}. {t.notShownWhy}</p>
+                <summary className="cursor-pointer font-semibold">{r.unavailable.country && r.unavailable.tools.every((x) => x.reason === "country") ? t.notShown(r.unavailable.tools.length, r.unavailable.country) : t.notShownRules(r.unavailable.tools.length)}</summary>
+                <p className="mt-2">{r.unavailable.tools.map((x, i) => (<span key={x.slug}>{i > 0 && ", "}<Link href={toolHref(x.slug, locale)} className="underline">{x.name}</Link> ({t.reason[x.reason]})</span>))}. {t.notShownWhy}</p>
               </details>
             )}
             {unmet.length > 0 && <p className="mt-6 rounded-2xl bg-slate-50 p-4 text-sm text-slate-600">{unmetText[0]}<b>{unmetText[1]}</b>{unmetText[2]}</p>}

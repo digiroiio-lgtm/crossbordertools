@@ -13,6 +13,10 @@ export interface Intent {
   residence?: Region;
   /** US state the LLC will be formed in, when the user chose one. */
   usState?: "DE" | "WY" | "NM" | "FL";
+  /** Business address the user can give: a US office, an address abroad, or only a registered-agent address. */
+  usAddress?: "us-physical" | "abroad" | "agent";
+  /** Company formed within the last year (or being formed now). */
+  companyNew?: boolean;
   businessType?: BusinessType;
   /** undefined = not stated, null = flexible. */
   budgetUsd?: number | null;
@@ -30,6 +34,7 @@ export interface Answers {
   budgetUsd?: number | null;
   residence?: Region;
   usState?: string;
+  usAddress?: "us-physical" | "abroad" | "agent";
   businessType?: BusinessType;
 }
 
@@ -189,6 +194,7 @@ export function applyAnswers(intent: Intent, a: Answers): Intent {
   if (a.residence) next.residence = a.residence;
   if (a.usState && ["DE", "WY", "NM", "FL"].includes(a.usState)) next.usState = a.usState as Intent["usState"];
   if (a.businessType) next.businessType = a.businessType;
+  if (a.usAddress === "us-physical" || a.usAddress === "abroad" || a.usAddress === "agent") next.usAddress = a.usAddress;
   return next;
 }
 

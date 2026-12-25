@@ -34,6 +34,8 @@ const BT_FOR_DE: Record<BusinessType, string> = { affiliate: "Affiliate-Geschäf
 const CRITERION_DE: Record<Criterion["key"], string> = {
   core: "Kernbedarf", budget: "Budget", market: "Land & Markt", features: "Pflichtfunktionen", size: "Unternehmensgröße",
   integrations: "Integrationen", ease: "Einfache Einrichtung", scalability: "Skalierbarkeit", reliability: "Zuverlässigkeit & Support",
+  companyCountry: "Sitzland des Unternehmens", residence: "Wohnsitz der Gründer", address: "Geschäftsadresse", model: "Geschäftsmodell",
+  costs: "Transaktionskosten", affiliate: "Affiliate-Auszahlungen", fx: "Währungen & Wechselkurs",
 };
 
 /** Every note score.ts can write, in German. Returns undefined for an unknown note (caught by a test). */
@@ -61,6 +63,24 @@ export function noteDe(note: string, intent: Intent): string | undefined {
     "Usually used by slightly different-sized teams": "Meist von etwas anders großen Teams genutzt",
     "Aimed at a different company size": "Für eine andere Unternehmensgröße gedacht",
     "No specific integrations requested": "Keine bestimmten Integrationen gewünscht",
+    "Company country not given": "Sitzland nicht angegeben",
+    "Where the owners live not given": "Wohnsitz der Inhaber nicht angegeben",
+    "Whether you have a physical US address not given": "Nicht angegeben, ob Sie eine physische US-Adresse haben",
+    "Business model not given": "Geschäftsmodell nicht angegeben",
+    "Fees not verified yet": "Gebühren noch nicht geprüft",
+    "Not an affiliate business": "Kein Affiliate-Geschäft",
+    "No affiliate network confirmed to pay into it": "Kein Affiliate-Netzwerk bestätigt, das darauf auszahlt",
+    "Holds and converts several currencies": "Hält und tauscht mehrere Währungen",
+    "USD account; conversion costs extra": "USD-Konto; Umtausch kostet extra",
+    "Currency support not verified": "Währungsunterstützung nicht geprüft",
+    "Its restricted-business rules exclude this model": "Seine Regeln für eingeschränkte Branchen schließen dieses Modell aus",
+    "Not on its restricted-business list": "Nicht auf seiner Liste eingeschränkter Branchen",
+    "Restricted-business rules not checked for this model": "Branchenregeln für dieses Modell nicht geprüft",
+    "Address rules not confirmed": "Adressregeln nicht bestätigt",
+    "Your address situation meets its rules": "Ihre Adresssituation erfüllt seine Regeln",
+    "Needs a physical US business address": "Braucht eine physische US-Geschäftsadresse",
+    "A registered-agent address is accepted for companies in their first year or e-commerce": "Eine Registered-Agent-Adresse wird im ersten Jahr oder für E-Commerce akzeptiert",
+    "A registered-agent address is accepted only in the company's first year or for e-commerce": "Eine Registered-Agent-Adresse wird nur im ersten Jahr oder für E-Commerce akzeptiert",
   };
   if (fixed[note]) return fixed[note];
   let m: RegExpMatchArray | null;
@@ -70,6 +90,14 @@ export function noteDe(note: string, intent: Intent): string | undefined {
   if ((m = note.match(/^(\d+) of (\d+) must-have features$/))) return `${m[1]} von ${m[2]} Pflichtfunktionen`;
   if ((m = note.match(/^Connects with (\d+) of (\d+) tools you use$/))) return `Verbindet sich mit ${m[1]} von ${m[2]} Ihrer Tools`;
   if ((m = note.match(/^(\d)\/5 editorial rating$/))) return `${m[1]}/5 redaktionelle Bewertung`;
+  const co = intent.origin ?? "US", res = intent.residence;
+  if (/^Accepts companies registered in /.test(note)) return `Nimmt Unternehmen aus ${REGION_AUS_DE[co]} an`;
+  if (/^Doesn't accept companies registered in /.test(note)) return `Nimmt keine Unternehmen aus ${REGION_AUS_DE[co]} an`;
+  if (/^Not confirmed for companies registered in /.test(note)) return `Für Unternehmen aus ${REGION_AUS_DE[co]} nicht bestätigt`;
+  if (res && /^Opens accounts for owners living in /.test(note)) return `Eröffnet Konten für Inhaber mit Wohnsitz in ${REGION_AUS_DE[res]}`;
+  if (res && /^Doesn't accept owners living in /.test(note)) return `Nimmt keine Inhaber mit Wohnsitz in ${REGION_AUS_DE[res]} an`;
+  if (res && /^Not confirmed for owners living in /.test(note)) return `Für Inhaber mit Wohnsitz in ${REGION_AUS_DE[res]} nicht bestätigt – vor dem Antrag fragen`;
+  if ((m = note.match(/^Affiliate networks that can pay into it: (.+)$/))) return `Affiliate-Netzwerke, die darauf auszahlen können: ${m[1]}`;
   return undefined;
 }
 
@@ -158,7 +186,7 @@ export function summarizeDe(i: Intent): string[] {
 const Q_TITLE_DE: Record<string, string> = {
   need: "Was möchten Sie erreichen?", useCase: "Wofür werden Sie es hauptsächlich nutzen?", target: "In welchen Markt verkaufen Sie?",
   teamSize: "Wie viele Personen werden es nutzen?", budgetUsd: "Wie hoch ist Ihr monatliches Budget?",
-  residence: "Wo leben Sie als Gründer?", usState: "In welchem Bundesstaat soll die LLC sitzen?", businessType: "Was wird das Unternehmen machen?",
+  residence: "Wo leben die Inhaber (Sie als Gründer)?", usAddress: "Welche Geschäftsadresse können Sie angeben?", usState: "In welchem Bundesstaat soll die LLC sitzen?", businessType: "Was wird das Unternehmen machen?",
 };
 const CRM_JOBS_DE: Record<string, string> = {
   "find-buyers": "Neue Kunden finden", "sales-crm": "Bestehende Kunden verwalten", "pipeline-automation": "Nachfassen im Vertrieb automatisieren",
@@ -169,6 +197,7 @@ const OPTION_DE: Record<string, string> = {
   "Just me": "Nur ich", "Free": "Kostenlos", "Under $50": "Unter 50 $", "$50–150": "50–150 $", "$150–500": "150–500 $", "Flexible": "Flexibel",
   "🇩🇪 Germany": "🇩🇪 Deutschland", "🇮🇳 India": "🇮🇳 Indien", "🌍 Elsewhere": "🌍 Anderswo", "Not sure yet": "Noch unsicher",
   "SaaS / software": "SaaS / Software", "E-commerce": "E-Commerce", "Affiliate marketing": "Affiliate-Marketing", "Agency / services": "Agentur / Dienstleistungen",
+  "A real office in the US": "Ein echtes Büro in den USA", "My home or office outside the US": "Meine Wohnung oder mein Büro außerhalb der USA", "Only a registered-agent address": "Nur eine Registered-Agent-Adresse",
 };
 
 export function questionsDe(qs: Question[]): Question[] {
@@ -213,6 +242,7 @@ const VERDICT_DE: VerdictText = {
   nextStack: (label) => `Ergänzen Sie es danach für: ${label}.`,
   nextComplement: (label) => `Passt gut dazu, für: ${label}.`,
   avoid: (origin) => `Sie nehmen keine Unternehmen aus ${REGION_AUS_DE[origin]} an und würden Ihre Anmeldung ablehnen.`,
+  avoidRules: () => "Ihre eigenen Regeln schließen Ihre Situation aus (Wohnsitz der Inhaber, Geschäftsadresse oder Geschäftsmodell), daher würden sie ablehnen.",
 };
 
 export const verdictDe = (intent: Intent, r: MatchResult) => buildVerdict(intent, r, VERDICT_DE);

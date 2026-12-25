@@ -41,6 +41,12 @@ export const tools: Tool[] = [
     bestFor: ["Founders in Türkiye who want help in Turkish", "Turkish entrepreneurs forming a US LLC or UK Ltd"],
     officialUrl: "https://mukellef.co", regions: ["TR", "US", "UK"], businessTypes: "all" }),
 
+  t({ slug: "stripe", name: "Stripe", category: "international-payments", network: "Direct",
+    tagline: "Online card payments, subscriptions and invoices for internet businesses.",
+    description: "Stripe lets a business accept cards and other payment methods online, run subscriptions and send invoices. A US Stripe account needs a US-registered business; the owner can live abroad.",
+    bestFor: ["SaaS and online businesses charging cards", "US LLCs owned by founders outside the US"],
+    officialUrl: "https://stripe.com", regions: ["US"], businessTypes: "all" }),
+
   // ── Business Banking ─────────────────────────────────────────────
   t({ slug: "airwallex", name: "Airwallex", category: "business-banking", network: "PartnerStack", commission: { type: "CPA", offer: "Up to $400" },
     tagline: "Global business account with multi-currency wallets and cards.",

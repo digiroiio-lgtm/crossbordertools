@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
 import { WEIGHTS } from "@/lib/match/score";
+import { BANKING_WEIGHTS } from "@/lib/match/banking-score";
 import { breadcrumbLd, JsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = seo("en", {
@@ -20,6 +21,17 @@ const CRITERIA: { key: keyof typeof WEIGHTS; name: string; text: string }[] = [
   { key: "ease", name: "Ease of setup", text: "Editorial rating from 1 to 5." },
   { key: "scalability", name: "Scalability", text: "Editorial rating from 1 to 5: will it still fit as you grow?" },
   { key: "reliability", name: "Reliability & support", text: "Editorial rating from 1 to 5." },
+];
+
+const BANK_CRITERIA: { key: keyof typeof BANKING_WEIGHTS; name: string; text: string }[] = [
+  { key: "companyCountry", name: "Company country", text: "Does it accept companies registered where yours is?" },
+  { key: "residence", name: "Owners' country of residence", text: "Does it open accounts for owners living where you live? Banks check residence, not nationality." },
+  { key: "address", name: "Business address", text: "Does it accept the address you can give: a US office, your address abroad, or only a registered-agent address?" },
+  { key: "model", name: "Business model", text: "Is your model (for example SaaS, e-commerce or affiliate marketing) outside its restricted-business list?" },
+  { key: "costs", name: "Transaction costs", text: "Monthly fee and the cost of receiving USD, from its official pricing page." },
+  { key: "affiliate", name: "Affiliate payouts", text: "For affiliate businesses: can the main affiliate networks (PartnerStack, Impact, Reditus, Dub) pay into it?" },
+  { key: "fx", name: "Currencies & FX", text: "Can it hold and convert several currencies?" },
+  { key: "integrations", name: "Integrations", text: "Does it connect to the tools you already use?" },
 ];
 
 export default function MethodologyPage() {
@@ -41,6 +53,23 @@ export default function MethodologyPage() {
             {CRITERIA.map((c) => (
               <tr key={c.key} className="border-t border-slate-100 align-top">
                 <td className="p-4 font-semibold">{c.name}</td><td className="p-4">{WEIGHTS[c.key]}</td><td className="p-4 text-slate-600">{c.text}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <h3 className="mt-8 text-xl font-bold">Business accounts and payments</h3>
+      <p className="mt-3 text-slate-700">
+        For opening an account or taking payments, eligibility depends on where your company is registered, where its owners live and where your business actually operates.
+        So these are scored on eligibility first. <strong>A provider that verifiably fails any of the first four criteria is removed from the list, however high it would score</strong>, and we show it separately with the reason. Anything we couldn&apos;t confirm is marked &quot;check&quot;, never counted as a fit.
+      </p>
+      <div className="mt-4 overflow-x-auto rounded-2xl border border-slate-200">
+        <table className="w-full text-left text-sm">
+          <thead className="bg-slate-50 text-slate-500"><tr><th className="p-4">Criterion</th><th className="p-4">Points</th><th className="p-4">What it measures</th></tr></thead>
+          <tbody>
+            {BANK_CRITERIA.map((c) => (
+              <tr key={c.key} className="border-t border-slate-100 align-top">
+                <td className="p-4 font-semibold">{c.name}</td><td className="p-4">{BANKING_WEIGHTS[c.key]}</td><td className="p-4 text-slate-600">{c.text}</td>
               </tr>
             ))}
           </tbody>

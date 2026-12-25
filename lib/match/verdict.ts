@@ -25,6 +25,7 @@ export interface VerdictText {
   nextStack: (label: string) => string;
   nextComplement: (label: string) => string;
   avoid: (origin: Region) => string;
+  avoidRules: () => string;
 }
 
 const BT_EN: Record<BusinessType, string> = {
@@ -65,6 +66,7 @@ export const VERDICT_EN: VerdictText = {
   nextStack: (label) => `Then add it for ${lower(label)}.`,
   nextComplement: (label) => `Works well alongside it for ${lower(label)}.`,
   avoid: (origin) => `They don't accept companies registered in ${place(origin)}, so they would turn you down.`,
+  avoidRules: () => "Their own rules exclude your situation (where the owners live, your business address or business model), so they would turn you down.",
 };
 
 export function buildVerdict(intent: Intent, r: MatchResult, t: VerdictText = VERDICT_EN): Verdict | undefined {
@@ -85,6 +87,6 @@ export function buildVerdict(intent: Intent, r: MatchResult, t: VerdictText = VE
     diagnosis,
     pick: { slug: top.tool.slug, name: top.tool.name, reason: t.reason(top) },
     next,
-    avoid: r.unavailable.length && intent.origin ? { names: r.unavailable.map((u) => u.name), reason: t.avoid(intent.origin) } : undefined,
+    avoid: r.unavailable.length ? { names: r.unavailable.map((u) => u.name), reason: r.unavailable.every((u) => u.reason === "country") && intent.origin ? t.avoid(intent.origin) : t.avoidRules() } : undefined,
   };
 }
