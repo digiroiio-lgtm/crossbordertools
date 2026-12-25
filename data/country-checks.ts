@@ -70,6 +70,7 @@ export const COUNTRY_CHECKS: Record<string, CountryCheck> = {
   similarweb: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-22", sources: ["https://www.similarweb.com/corp/legal/terms/"] },
   make: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-22", sources: ["https://cdn.make.com/cms/documents/master-service-agreement.pdf"] },
   apify: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-22", sources: ["https://docs.apify.com/legal/general-terms-and-conditions"] },
+  "context-dev": { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-25", sources: ["https://www.context.dev/term"] },
   coupler: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-22", sources: ["https://www.coupler.io/terms-of-use"] },
   doola: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-19", sources: ["https://www.doola.com/"] },
   firstbase: { accepts: ["ES", "FR", "NL", "PL", "BR", "IN", "SG", "PK", "NG", "MX"], rejects: [], checkedAt: "2026-12-19",

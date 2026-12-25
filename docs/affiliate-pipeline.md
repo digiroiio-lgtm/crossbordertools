@@ -173,3 +173,8 @@ Networks still to open: Impact (Helium 10, Namecheap + Phase 2 list), Partnerize
 - Declined: Webflow (auto: audience < 1,000)
 - Needs the user (account + password): Hostinger, Kinsta (also PayPal email), Cloudways, Zoho (form creates a Zoho account)
 - PartnerStack note: marketplace-locked brand forms (e.g. doola via PartnerStack) open only after the first commission is earned. Applicant name on forms: Oguz Yumuk / DigiROI Digital Operations.
+
+### Context.dev (2026-12-25)
+- Applied via Dub Partners (partners.dub.co/context-dev), status: pending. 25% per sale for 3 years; new users get 25% off for 6 months.
+- Rules: no paid ads on "Context.dev" / "Brand.dev", no coupon or cashback promotion without written approval, disclose the affiliate relationship.
+- When approved: paste the link into `affiliateUrl` of `context-dev` in `data/partner-tools.ts` and set `status` to `approved`.
