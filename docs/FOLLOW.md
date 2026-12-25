@@ -2,6 +2,14 @@
 
 Son güncelleme: 24 Aralık 2026. İç not, sitede gösterilmez. Yapılacak işler: `docs/TODO.md`. Program ayrıntıları: `docs/affiliate-pipeline.md`.
 
+## IndexNow (25 Aralık 2026)
+
+Bing, Yandex, Seznam, Naver ve Yep'e yeni/değişen sayfaları anında bildirir (Bing, ChatGPT arama ve Copilot'u da besler). Google kullanmaz; Google için sitemap yeterli.
+
+- Anahtar dosyası: `public/ff7c75ba7b25e9af8eb105b76f6f307d.txt` (herkese açık olması normal).
+- Her yayından sonra: `node scripts/indexnow.mjs` (son 2 günde değişen sayfalar). Hepsi için `--all`, sadece listelemek için `--dry`.
+- Başarılı yanıt: `HTTP 200` veya `HTTP 202`.
+
 ## Engel: ödeme altyapısı (24 Aralık 2026)
 
 PayPal Türkiye'de çalışmıyor. Bu yüzden sadece PayPal'la ödeyen programlar UK şirketi kurulana kadar bekliyor.
