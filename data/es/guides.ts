@@ -1,3 +1,4 @@
+import type { PriceTable } from "@/components/GuidePriceTable";
 /**
  * Spanish versions of selected "Best X" guides. Each is a translation of the English guide
  * (data/guides.ts, linked by `en`) — same tools, same ranking (lib/guides.ts rankGuide), same
@@ -19,6 +20,8 @@ export interface GuideEs {
   intro: string;
   howToChoose: { title: string; text: string }[];
   faqs: Faq[];
+  /** Pricing table under the intro; amounts from the tools' verified pricing only. */
+  priceTable?: PriceTable;
   /** Link to the account eligibility check (banking/payment guides). */
   eligibilityCta?: boolean;
 }
@@ -36,6 +39,19 @@ export const guidesEs: GuideEs[] = [
       { title: "¿Impuesto sobre ventas de EE. UU. o IVA global?", text: "Los planes por estado publicados de Avalara cubren solo el impuesto sobre ventas de EE. UU.; el IVA y la factura electrónica requieren un presupuesto a medida. Anrok y Fonoa cubren el impuesto sobre ventas de EE. UU. y el IVA en una sola plataforma." },
       { title: "Fíjate en cómo crece el precio", text: "Anrok cobra por mercado y Avalara por estado, así que el coste sube con cada registro. Los planes de Quaderno tienen un límite por número de transacciones." },
     ],
+    priceTable: {
+      title: "Cuánto cuesta el software de impuesto sobre ventas",
+      lead: "Cada herramienta cobra de forma distinta: un plan mensual fijo, una cuota por estado de EE. UU. o por mercado, o un porcentaje de cada venta. Lo más barato para empezar es el plan fijo de Quaderno, o Paddle sin cuota mensual.",
+      cols: ["Herramienta", "Cómo pagas", "Precio inicial", "Prueba gratis"],
+      rows: [
+        { tool: "quaderno", model: "Plan mensual fijo", price: "24 $/mes con facturación anual (29 $ mensual)", trial: "7 días" },
+        { tool: "avalara", model: "Por estado de EE. UU. y mes", price: "69 $ por estado/mes (Core Compliance + SST); 79 $ por estado/mes (Core Compliance, mínimo 3 estados)", trial: "No indicada" },
+        { tool: "anrok", model: "Por mercado y mes", price: "100 $ por mercado/mes (Starter)", trial: "No indicada" },
+        { tool: "fonoa", model: "Presupuesto", price: "Presupuesto según volumen y países", trial: "No indicada" },
+        { tool: "paddle", model: "Porcentaje de cada venta (merchant of record)", price: "5 % + 50 ¢ por transacción, sin cuota mensual", trial: "Sin cuota mensual" },
+      ],
+      note: "Precios de la página oficial de cada proveedor, comprobados en diciembre de 2026. Impuestos y extras pueden cambiar el total; confírmalo antes de comprar.",
+    },
     faqs: [
       { q: "¿Qué herramientas presentan los formularios 1099 y 1042-S?", a: "Avalara, a través de Avalara 1099 & W-9: presenta electrónicamente la serie 1099, el Form 1042 y el 1042-S ante el IRS y los estados, y recopila los formularios W-9 y W-8. Zoho Books presenta electrónicamente solo el 1099-NEC y el 1099-MISC. Quaderno, Anrok y Fonoa cubren el impuesto sobre ventas y el IVA, no la presentación de 1099 o 1042-S, y Paddle solo emite el Form 1099-K a sus propios vendedores (páginas oficiales, diciembre de 2026)." },
       { q: "¿Necesito software de impuesto sobre ventas?", a: "Si vendes a clientes en varios estados de EE. UU. o en países que aplican IVA a tus productos, el software te ahorra calcular tipos y plazos por tu cuenta. Quaderno también te avisa cuando te acercas a un umbral fiscal." },

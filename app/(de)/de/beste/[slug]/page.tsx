@@ -1,4 +1,6 @@
 import { localizedToolUrl } from "@/lib/seo/schema";
+import { GuidePriceTable } from "@/components/GuidePriceTable";
+import { toolHref } from "@/lib/de";
 import type { Metadata } from "next";
 import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
@@ -60,6 +62,8 @@ export default async function GuideDePage({ params }: Props) {
       {d.eligibilityCta && (
         <p className="mt-6 rounded-2xl border border-lime-300 bg-lime-50 p-4 text-sm"><b>Kostenloser Check:</b> <Link href="/de/rechner/geschaeftskonto-pruefen" className="font-semibold text-brand-700 underline">Welche Konten nehmen Unternehmen aus Ihrem Land an? →</Link></p>
       )}
+
+      {d.priceTable && <GuidePriceTable t={d.priceTable} toolHref={(s) => toolHref(s, "de")} />}
 
       <h2 className="mt-10 text-2xl font-bold">Unser Ranking</h2>
       <p className="mt-1 text-sm text-slate-500">Sortiert nach Tool Match Score (0–100). Affiliate-Provisionen beeinflussen die Reihenfolge nie.</p>

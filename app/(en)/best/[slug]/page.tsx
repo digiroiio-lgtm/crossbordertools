@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { GuidePriceTable } from "@/components/GuidePriceTable";
 import { seo } from "@/lib/seo/meta";
 import { NextStep } from "@/components/NextStep";
 import Link from "next/link";
@@ -82,6 +83,8 @@ export default async function GuidePage({ params }: Props) {
           ))}
         </div>
       )}
+
+      {g.priceTable && <GuidePriceTable t={g.priceTable} toolHref={(s) => `/tools/${s}`} />}
 
       <div className="mt-6 rounded-2xl border border-brand-100 bg-brand-50 p-5">
         <p className="font-semibold">Want a ranking for your own business?</p>

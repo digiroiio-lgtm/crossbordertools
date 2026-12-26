@@ -1,3 +1,4 @@
+import type { PriceTable } from "@/components/GuidePriceTable";
 /**
  * German versions of selected "Best X" guides. Each is a translation of the English guide
  * (data/guides.ts, linked by `en`) — same tools, same ranking (lib/guides.ts rankGuide), same
@@ -18,6 +19,8 @@ export interface GuideDe {
   intro: string;
   howToChoose: { title: string; text: string }[];
   faqs: Faq[];
+  /** Pricing table under the intro; amounts from the tools' verified pricing only. */
+  priceTable?: PriceTable;
   /** Link to the account eligibility check (banking/payment guides). */
   eligibilityCta?: boolean;
 }
@@ -457,6 +460,19 @@ export const guidesDe: GuideDe[] = [
       { title: "US-Sales-Tax oder globale Umsatzsteuer?", text: "Die veröffentlichten Tarife von Avalara pro Bundesstaat gelten nur für US-Sales-Tax; Umsatzsteuer und E-Rechnungen brauchen ein individuelles Angebot. Anrok und Fonoa decken US-Sales-Tax und Umsatzsteuer in einer Plattform ab." },
       { title: "Achten Sie darauf, wie die Preise wachsen", text: "Anrok rechnet pro Markt ab und Avalara pro Bundesstaat, die Kosten steigen also mit jeder Registrierung. Die Tarife von Quaderno sind nach Transaktionsanzahl begrenzt." },
     ],
+    priceTable: {
+      title: "Was Umsatzsteuer-Software kostet",
+      lead: "Jedes Tool rechnet anders ab: ein fester Monatstarif, eine Gebühr pro US-Bundesstaat oder pro Markt, oder ein Anteil an jedem Verkauf. Am günstigsten starten Sie mit dem festen Tarif von Quaderno oder mit Paddle ohne Monatsgebühr.",
+      cols: ["Tool", "Abrechnung", "Einstiegspreis", "Kostenloser Test"],
+      rows: [
+        { tool: "quaderno", model: "Fester Monatstarif", price: "24 $/Monat bei jährlicher Abrechnung (29 $ monatlich)", trial: "7 Tage" },
+        { tool: "avalara", model: "Pro US-Bundesstaat und Monat", price: "69 $ pro Bundesstaat/Monat (Core Compliance + SST); 79 $ pro Bundesstaat/Monat (Core Compliance, mindestens 3 Bundesstaaten)", trial: "Nicht angegeben" },
+        { tool: "anrok", model: "Pro Markt und Monat", price: "100 $ pro Markt/Monat (Starter)", trial: "Nicht angegeben" },
+        { tool: "fonoa", model: "Angebot", price: "Individuelles Angebot nach Volumen und Ländern", trial: "Nicht angegeben" },
+        { tool: "paddle", model: "Anteil an jedem Verkauf (Merchant of Record)", price: "5 % + 50 ¢ pro Transaktion, keine Monatsgebühr", trial: "Keine Monatsgebühr" },
+      ],
+      note: "Preise von der offiziellen Preisseite jedes Anbieters, geprüft im Dezember 2026. Steuern und Zusatzleistungen können den Gesamtpreis ändern; vor dem Kauf prüfen.",
+    },
     faqs: [
       { q: "Welche Tools übermitteln die Formulare 1099 und 1042-S?", a: "Avalara, über Avalara 1099 & W-9: Es übermittelt die 1099-Formulare, Form 1042 und 1042-S elektronisch an den IRS und die Bundesstaaten und sammelt W-9- und W-8-Formulare ein. Zoho Books übermittelt nur 1099-NEC und 1099-MISC. Quaderno, Anrok und Fonoa decken Sales Tax und Umsatzsteuer ab, nicht 1099 oder 1042-S, und Paddle stellt Form 1099-K nur für die eigenen Verkäufer aus (offizielle Seiten, Dezember 2026)." },
       { q: "Brauche ich Software für Sales Tax?", a: "Wenn Sie an Kunden in mehreren US-Bundesstaaten oder in Ländern verkaufen, die auf Ihre Produkte Umsatzsteuer erheben, erspart Ihnen Software das eigene Ermitteln von Sätzen und Fristen. Quaderno warnt Sie außerdem, wenn Sie sich einer Steuerschwelle nähern." },

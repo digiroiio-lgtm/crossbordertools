@@ -34,7 +34,7 @@ describe("buyer's guides", () => {
   it("only quote prices and percentages found in the listed tools' verified data", () => {
     for (const g of guides) {
       const facts = g.tools.map((s) => { const p = profileOf(getTool(s)!); return [p.pricing.note ?? "", ...p.benefits, ...p.limitations].join(" "); }).join(" ").replace(/,/g, "");
-      const copy = [g.intro, ...g.howToChoose.map((h) => h.text), ...g.faqs.map((f) => f.a)].join(" ");
+      const copy = [g.intro, ...g.howToChoose.map((h) => h.text), ...g.faqs.map((f) => f.a), g.priceTable?.lead ?? "", ...(g.priceTable?.rows ?? []).map((r) => r.price)].join(" ");
       for (const m of copy.matchAll(/[$€£]\s?[\d,.]+|[\d.]+%/g)) {
         const v = m[0].replace(/,/g, "").replace(/\.$/, "");
         expect(facts.includes(v), `${g.slug}: "${m[0]}" not in verified data`).toBe(true);
@@ -81,6 +81,21 @@ describe("buyer's guides", () => {
       expect(a[0]?.label, g.slug).toBe("Best overall");
       expect(new Set(a.map((x) => x.match.tool.slug)).size, g.slug).toBe(a.length);
       for (const x of a.filter((x) => x.label === "Best value")) expect(x.match.pricingVerified, g.slug).toBe(true);
+    }
+  });
+});
+
+describe("guide price tables", () => {
+  it("keep the same tools and amounts in German and Spanish", async () => {
+    const { guidesDe } = await import("@/data/de/guides");
+    const { guidesEs } = await import("@/data/es/guides");
+    const nums = (s: string) => (s.match(/\d+(?:[.,]\d+)?/g) ?? []).map((n) => n.replace(",", ".")).sort().join("|");
+    for (const g of guides.filter((x) => x.priceTable)) {
+      for (const t of [guidesDe.find((d) => d.en === g.slug)?.priceTable, guidesEs.find((d) => d.en === g.slug)?.priceTable]) {
+        if (!t) continue;
+        expect(t.rows.map((r) => r.tool)).toEqual(g.priceTable!.rows.map((r) => r.tool));
+        t.rows.forEach((r, i) => expect(nums(r.price), `${g.slug} ${r.tool}`).toBe(nums(g.priceTable!.rows[i].price)));
+      }
     }
   });
 });

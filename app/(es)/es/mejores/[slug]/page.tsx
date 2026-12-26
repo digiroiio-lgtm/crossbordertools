@@ -1,4 +1,5 @@
 import { localizedToolUrl } from "@/lib/seo/schema";
+import { GuidePriceTable } from "@/components/GuidePriceTable";
 import type { Metadata } from "next";
 import { seo } from "@/lib/seo/meta";
 import Link from "next/link";
@@ -45,6 +46,8 @@ export default async function GuiaPage({ params }: Props) {
       {d.eligibilityCta && (
         <p className="mt-6 rounded-2xl border border-lime-300 bg-lime-50 p-4 text-sm"><b>Comprobación gratuita:</b> <Link href="/es/cuentas-empresa" className="font-semibold text-brand-700 underline">¿Qué cuentas aceptan empresas de tu país? →</Link></p>
       )}
+
+      {d.priceTable && <GuidePriceTable t={d.priceTable} toolHref={esToolHref} />}
 
       <h2 className="mt-10 text-2xl font-bold">Nuestro ranking</h2>
       <p className="mt-1 text-sm text-slate-500">Ordenado por Tool Match Score (0–100). Las comisiones de afiliado nunca cambian el orden.</p>

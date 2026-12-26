@@ -1,3 +1,4 @@
+import type { PriceTable } from "@/components/GuidePriceTable";
 /**
  * "Best X" buyer's guides: indexable pages for popular searches the matcher handles.
  *
@@ -31,6 +32,8 @@ export interface Guide {
   query: string;
   howToChoose: { title: string; text: string }[];
   faqs: Faq[];
+  /** Pricing table under the intro; amounts from the tools' verified pricing only. */
+  priceTable?: PriceTable;
   /** Category pages this guide sits under (internal links both ways). */
   categories: string[];
   /** Date the list, prices and copy were last reviewed (ISO). Drives the year in the title. */
@@ -606,6 +609,19 @@ export const guides: Guide[] = [
       { title: "US sales tax or global VAT?", text: "Avalara's published per-state plans cover US sales tax only; VAT and e-invoicing need a custom quote. Anrok and Fonoa cover US sales tax and VAT in one platform." },
       { title: "Watch how pricing grows", text: "Anrok charges per market and Avalara per state, so costs rise with each registration. Quaderno's plans are capped by transaction count." },
     ],
+    priceTable: {
+      title: "How much sales tax software costs",
+      lead: "Each tool charges in a different way: a flat monthly plan, a fee per US state or per market, or a share of each sale. The cheapest way to start is Quaderno's flat plan, or Paddle with no monthly fee.",
+      cols: ["Tool", "How you pay", "Starting price", "Free trial"],
+      rows: [
+        { tool: "quaderno", model: "Flat monthly plan", price: "$24/month billed annually ($29 monthly)", trial: "7 days" },
+        { tool: "avalara", model: "Per US state, per month", price: "$69 per state/month (Core Compliance + SST); $79 per state/month (Core Compliance, 3-state minimum)", trial: "Not listed" },
+        { tool: "anrok", model: "Per market, per month", price: "$100 per market/month (Starter)", trial: "Not listed" },
+        { tool: "fonoa", model: "Quote", price: "Custom quote by volume and countries", trial: "Not listed" },
+        { tool: "paddle", model: "Share of each sale (merchant of record)", price: "5% + 50¢ per transaction, no monthly fee", trial: "No monthly fee" },
+      ],
+      note: "Prices from each provider's official pricing page, checked December 2026. Taxes and add-ons can change the total; confirm before you buy.",
+    },
     faqs: [
       { q: "Which tools file 1099 and 1042-S forms?", a: "Avalara does, through Avalara 1099 & W-9: it e-files the 1099 series, Form 1042 and 1042-S with the IRS and states, and collects W-9 and W-8 forms. Zoho Books e-files 1099-NEC and 1099-MISC only. Quaderno, Anrok and Fonoa cover sales tax and VAT, not 1099 or 1042-S filing, and Paddle only issues Form 1099-K to its own sellers (official pages, December 2026)." },
       { q: "Do I need sales tax software?", a: "If you sell to customers in several US states or in countries that charge VAT on your products, software saves you working out rates and deadlines yourself. Quaderno also alerts you when you approach a tax threshold." },
