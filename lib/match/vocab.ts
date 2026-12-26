@@ -31,7 +31,7 @@ export const NEED_USECASES: Record<NeedId, { all: UseCase[]; default: UseCase }>
   ai: { all: ["ai-voice", "ai-dubbing", "ai-presentations", "ai-ads", "ai-general", "ai-agents", "meeting-notes"], default: "ai-general" },
   support: { all: ["live-chat", "helpdesk", "chatbot"], default: "live-chat" },
   ecommerce: { all: ["print-on-demand", "dropshipping-suppliers", "multichannel-inventory", "price-monitoring", "marketplace-selling"], default: "multichannel-inventory" },
-  website: { all: ["website", "landing-pages", "localization", "ab-testing", "web-analytics", "uptime-monitoring", "hosting"], default: "website" },
+  website: { all: ["website", "landing-pages", "localization", "ab-testing", "web-analytics", "uptime-monitoring", "vulnerability-scanning", "hosting"], default: "website" },
   productivity: { all: ["project-management", "scheduling", "e-signature", "password-manager", "travel", "time-tracking", "text-snippets"], default: "project-management" },
 };
 
@@ -50,7 +50,7 @@ export const USECASE_LABELS: Record<UseCase, string> = {
   "live-chat": "Website live chat", helpdesk: "Support helpdesk",
   "print-on-demand": "Print-on-demand", "dropshipping-suppliers": "Dropshipping suppliers", "multichannel-inventory": "Multi-channel inventory", "price-monitoring": "Competitor price monitoring",
   website: "Build a website", "landing-pages": "Landing pages", localization: "Translate your website", scheduling: "Online scheduling", "e-signature": "E-signatures", "project-management": "Project management", "password-manager": "Password management", travel: "Business travel",
-  recruiting: "Recruiting & applicant tracking", abm: "Account-based marketing", "product-demos": "Interactive product demos", "ab-testing": "A/B testing & conversion optimisation", "time-tracking": "Time tracking & workforce analytics", "email-deliverability": "Email deliverability & list cleaning", "lead-quizzes": "Lead quizzes & assessments", "web-analytics": "Website analytics & heatmaps", "email-signatures": "Email signatures", "text-snippets": "Text snippets & templates", reviews: "Customer reviews", webinars: "Webinars", "uptime-monitoring": "Uptime monitoring", "referral-programs": "Affiliate & referral programs", hosting: "Domains & web hosting", "virtual-address": "Virtual address & mailbox", "marketplace-selling": "Selling on Amazon & marketplaces", "virtual-numbers": "Business phone numbers",
+  recruiting: "Recruiting & applicant tracking", abm: "Account-based marketing", "product-demos": "Interactive product demos", "ab-testing": "A/B testing & conversion optimisation", "time-tracking": "Time tracking & workforce analytics", "email-deliverability": "Email deliverability & list cleaning", "lead-quizzes": "Lead quizzes & assessments", "web-analytics": "Website analytics & heatmaps", "email-signatures": "Email signatures", "text-snippets": "Text snippets & templates", reviews: "Customer reviews", webinars: "Webinars", "uptime-monitoring": "Uptime monitoring", "vulnerability-scanning": "Vulnerability scanning", "referral-programs": "Affiliate & referral programs", hosting: "Domains & web hosting", "virtual-address": "Virtual address & mailbox", "marketplace-selling": "Selling on Amazon & marketplaces", "virtual-numbers": "Business phone numbers",
   aso: "App Store Optimization (ASO)", "app-intelligence": "App market & competitor intelligence", "app-analytics": "Mobile app analytics", "mobile-attribution": "Mobile attribution & deep linking", "app-subscriptions": "In-app subscriptions & paywalls", "push-notifications": "Push notifications & in-app messaging", "app-screenshots": "App Store screenshots & creatives",
 };
 
@@ -131,6 +131,7 @@ export const USECASE_PATTERNS: [RegExp, UseCase][] = [
   [/web ?hosting|hosting|domain names?|register a domain|wordpress host|alan adı|barındırma/, "hosting"],
   [/amazon (seller|fba|listing|ppc|product research|keyword)|\bfba\b|seller (tools?|software)|amazon satıcı|helium 10|jungle scout/, "marketplace-selling"],
   [/uptime|downtime|site monitoring|website monitoring|status page|site (is )?down|kesinti izleme/, "uptime-monitoring"],
+  [/vulnerabilit|security scan|website security|güvenlik (açığı|taraması)|zafiyet/, "vulnerability-scanning"],
   [/email signatures?|e-?posta imza/, "email-signatures"],
   [/text expander|snippets?|canned (replies|responses)|hazır yanıt/, "text-snippets"],
   [/google reviews?|customer reviews?|review (management|requests?|collection)|reputation management|müşteri yorum|yorum topla/, "reviews"],
@@ -204,6 +205,7 @@ export const USECASE_PATTERNS: [RegExp, UseCase][] = [
   [/kundenbewertungen|google-bewertungen/, "reviews"],
   [/webinar/, "webinars"],
   [/verfügbarkeitsüberwachung|website-überwachung/, "uptime-monitoring"],
+  [/schwachstellen|sicherheitslücke|sicherheitsscan/, "vulnerability-scanning"],
   [/partnerprogramm|empfehlungsprogramm/, "referral-programs"],
   [/landingpage/, "landing-pages"],
   [/website übersetzen|mehrsprachige (website|webseite|shop)/, "localization"],

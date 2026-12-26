@@ -4484,5 +4484,25 @@ export const toolTextDe: Record<string, ToolTextDe> = {
    "Die offiziellen Seiten widersprechen sich, ob MCP einen bezahlten Tarif braucht; prüfen Sie das, bevor Sie sich auf den Gratis-Tarif verlassen."
   ],
   "ctaLabel": "Coupler.io kostenlos testen"
- }
+ },
+ "bavnscan": {
+ "tagline": "Schwachstellen-Scans für kleine Teams ohne Security-Personal.",
+ "bestFor": [
+  "Kleine Unternehmen ohne eigenes Security-Team",
+  "Agenturen, die Kundenseiten betreuen",
+  "Entwickler, die Code und Container prüfen"
+ ],
+ "benefits": [
+  "Der Gratis-Tarif umfasst 2 Websites, 10 Repositories und 10 Container-Images.",
+  "Websites, Code, Container und Büronetzwerke an einem Ort, mit Open-Source-Engines wie OWASP ZAP und Nuclei.",
+  "In Deutschland gehostet, von einem dänischen Unternehmen."
+ ],
+ "limitations": [
+  "Findet bekannte Schwachstellen, ersetzt aber keinen Penetrationstest und kein Sicherheitsaudit.",
+  "Der Gratis-Tarif führt Schnellscans alle 7 Tage und Tiefenscans alle 30 Tage aus.",
+  "Scans hinter einem Login, Scans auf Abruf und Cloud-Konten erfordern einen bezahlten Tarif.",
+  "Sie dürfen nur Systeme scannen, die Ihnen gehören oder für die Sie eine Erlaubnis haben."
+ ],
+ "ctaLabel": "Bavn kostenlos testen"
+}
 };

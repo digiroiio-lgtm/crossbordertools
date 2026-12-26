@@ -173,4 +173,5 @@ export const toolDescriptionsDe: Record<string, string> = {
   "personio": "HR-Plattform für europäische Unternehmen mit 10 bis 10.000 Mitarbeitern: Personalakten, Zeiterfassung, Abwesenheiten, Recruiting und vorbereitende Lohnabrechnung, mit nativer Lohnabrechnung in Deutschland und einem Personio AI Assistant.",
   "hibob": "Bob ist eine Plattform für HR, Lohnabrechnung und Mitarbeiter für mittelgroße, internationale Unternehmen, mit nativer US- und UK-Lohnabrechnung, einem Payroll Hub für andere Länder und integriertem Bob AI Companion.",
   "melio": "Melio ermöglicht kleinen US-Unternehmen, Lieferanten und Auftragnehmer per ACH, Karte, Überweisung oder Scheck zu bezahlen, auch international in USD oder Landeswährung, und per Rechnung und Zahlungslink bezahlt zu werden. Es gibt einen Gratis-Tarif und kostenpflichtige Tarife mit Buchhaltungs-Sync.",
+  "bavnscan": "Bavn scannt Ihre Websites, Code-Repositories, Container-Images und Ihr Büronetzwerk regelmäßig auf bekannte Schwachstellen und benachrichtigt Sie per E-Mail, wenn ein neues kritisches oder schwerwiegendes Problem gefunden wird.",
 };

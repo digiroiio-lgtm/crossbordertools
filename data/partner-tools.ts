@@ -4236,7 +4236,33 @@ export const partnerTools: Tool[] = [
    "type": "RevShare",
    "offer": "25% per sale for 3 years"
   }
+ },
+{
+ "slug": "bavnscan",
+ "name": "Bavn",
+ "category": "security-compliance",
+ "network": "Reditus",
+ "tagline": "Vulnerability scanning for small teams without security staff.",
+ "description": "Bavn scans your websites, code repositories, container images and office network for known vulnerabilities on a schedule, and emails you when it finds a new critical or high-severity issue.",
+ "bestFor": [
+  "Small companies without a security team",
+  "Agencies looking after client websites",
+  "Developers checking code and containers"
+ ],
+ "pricingNote": "See current plans and pricing on the official website.",
+ "officialUrl": "https://bavnscan.com",
+ "affiliateUrl": "https://bavnscan.com/?red=werris",
+ "status": "approved",
+ "regions": [
+  "GLOBAL"
+ ],
+ "businessTypes": "all",
+ "lastVerified": "2026-12-26",
+ "commission": {
+  "type": "RevShare",
+  "offer": "30% lifetime"
  }
+}
 ];
 
 export const partnerProfiles: Record<string, ToolProfile> = {
@@ -12696,5 +12722,59 @@ export const partnerProfiles: Record<string, ToolProfile> = {
     "https://www.context.dev/term"
    ]
   }
+ },
+"bavnscan": {
+ "useCases": [
+  "vulnerability-scanning"
+ ],
+ "companySizes": [
+  "solo",
+  "small",
+  "mid"
+ ],
+ "pricing": {
+  "model": "free-plan",
+  "note": "Free plan (2 websites, 10 repositories); Starter €19/month or €190/year (10 websites); Pro €49/month or €490/year (40 websites); prices exclude VAT",
+  "fromMonthlyUsd": 0
+ },
+ "ease": 4,
+ "scalability": 3,
+ "support": 3,
+ "integrations": [
+  "aws",
+  "azure",
+  "google-cloud",
+  "mcp",
+  "email"
+ ],
+ "benefits": [
+  "Free plan covers 2 websites, 10 repositories and 10 container images.",
+  "One place for websites, code, containers and office networks, using open-source engines such as OWASP ZAP and Nuclei.",
+  "Hosted in Germany by a Danish company."
+ ],
+ "limitations": [
+  "It finds known weaknesses; it does not replace a penetration test or a security audit.",
+  "The free plan runs quick scans every 7 days and deep scans every 30 days.",
+  "Scans behind a login, on-demand scans and cloud accounts need a paid plan.",
+  "You can only scan systems you own or are authorised to test."
+ ],
+ "ctaLabel": "Try Bavn Free",
+ "complements": [
+  "1password",
+  "uptimerobot"
+ ],
+ "verification": {
+  "features": "verified",
+  "countries": "partial",
+  "pricing": "verified",
+  "integrations": "verified",
+  "checkedAt": "2026-12-26",
+  "sources": [
+   "https://bavnscan.com/",
+   "https://bavnscan.com/pricing",
+   "https://bavnscan.com/partners",
+   "https://rodnet.ai/legal/terms/"
+  ]
  }
+}
 };

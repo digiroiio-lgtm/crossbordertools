@@ -106,6 +106,14 @@ Gönderilemeyenler ve nedeni:
 - Onay gelince: (1) Miro affiliate linkini partner-tools.ts'e bağla, (2) Reditus'ta Google Analytics'i bağla, (3) kampanyaya kaydol ve yazının linkini gönder
 - Ödül: DA 0–10 için $25; Miro "tamamen yapay zekâyla yazılmış içerik" kabul etmiyor → Oğuz yazıyı okuyup kendi deneyimiyle düzenlemeli
 
+## Bavnscan – inceleme kampanyası (bitiş 28 Şubat 2027)
+
+- 26 Aralık: Reditus ortaklığı otomatik onaylandı, link sitede (`bavnscan`); "Review Bavn" kampanyasına kayıt isteği gönderildi
+- Ödül: onaylanan inceleme için €100; en fazla 5 inceleme kabul ediliyor, ortak başına 1 ödül
+- Şart: ürün kendi sistemimizde denenmeli; ne bulduğu ve kullanım deneyimi yazılmalı; ortak olduğumuz belirtilmeli; başkasının sistemi taranmamalı
+- "Güvenli yapar", "denetimin/pentestin yerine geçer" denemez; "Bavn", "bavnscan", "rodnet" kelimelerine reklam verilemez
+- Bekleyen: Oğuz ücretsiz hesap açıp yourgrowthtools.com'u taratacak, sonra inceleme yazılacak
+
 ## Oğuz'dan beklenenler
 
 - [ ] Payoneer hesabı aç
