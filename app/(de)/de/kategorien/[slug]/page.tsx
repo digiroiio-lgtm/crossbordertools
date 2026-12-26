@@ -18,6 +18,7 @@ import { breadcrumbLd, FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd
 import { profileOf } from "@/lib/match/score";
 import { bestForDe, priceDe, taglineDe } from "@/lib/compare-de";
 import { monatLabel } from "@/lib/de";
+import { toolHrefDe } from "@/lib/tool-de";
 import { site } from "@/lib/site";
 import { calculatorsFor } from "@/lib/calculators";
 import { calculatorDeByEn } from "@/lib/calculators-de";
@@ -65,14 +66,14 @@ export default async function KategoriePage({ params }: Props) {
       )}
 
       <h2 className="mt-10 text-2xl font-bold">{c.name}: alle Tools auf einen Blick</h2>
-      <GlanceCards locale="de" source={`de-cat-${c.en}`} items={list.map((t) => ({ tool: t, tagline: taglineDe(t), href: `/de/tools/${t.slug}`, bestFor: bestForDe(t).join(" · "), price: priceDe(t) ?? NOT_CHECKED }))} />
+      <GlanceCards locale="de" source={`de-cat-${c.en}`} items={list.map((t) => ({ tool: t, tagline: taglineDe(t), href: toolHrefDe(t.slug), bestFor: bestForDe(t).join(" · "), price: priceDe(t) ?? NOT_CHECKED }))} />
       <div className="mt-4 hidden overflow-x-auto rounded-2xl border border-slate-200 sm:block">
         <table className="w-full text-left text-sm">
           <thead className="bg-slate-50 text-slate-500"><tr><th className="p-4">Tool</th><th className="p-4">Ideal für</th><th className="p-4">Einstiegspreis</th><th className="p-4"></th></tr></thead>
           <tbody>
             {list.map((t) => (
               <tr key={t.slug} className="border-t border-slate-100 align-top">
-                <td className="p-4"><Link href={`/de/tools/${t.slug}`} className="font-semibold hover:text-brand-700">{t.name}</Link><p className="mt-1 text-slate-500">{taglineDe(t)}</p></td>
+                <td className="p-4"><Link href={toolHrefDe(t.slug)} className="font-semibold hover:text-brand-700">{t.name}</Link><p className="mt-1 text-slate-500">{taglineDe(t)}</p></td>
                 <td className="p-4 text-slate-600">{bestForDe(t).join(" · ")}</td>
                 <td className="p-4 text-slate-600">{priceDe(t) ?? NOT_CHECKED}</td>
                 <td className="p-4 text-right"><AffiliateButton tool={t} source={`de-cat-${c.en}`} label="Zur Website" className="btn-secondary !py-2" /></td>

@@ -24,6 +24,9 @@ const PRICING_DE = { "free-plan": "hat einen Gratis-Tarif und Bezahltarife für 
 
 export const hasDe = (slug: string) => Boolean(toolTextDe[slug]);
 
+/** Link to the German tool page, or to the English one when no German page exists. */
+export const toolHrefDe = (slug: string) => (hasDe(slug) ? `/de/tools/${slug}` : `/tools/${slug}`);
+
 export function blockedDe(tool: Tool): string[] {
   const p = profileOf(tool);
   if (!p.notForCompaniesIn?.length || p.verification.countries !== "verified") return [];
