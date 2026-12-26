@@ -344,6 +344,7 @@ export const guidesDe: GuideDe[] = [
       { title: "Passen Sie das Tool an Ihre Deal-Größe an", text: "N.Rich ist eine ABM-Plattform mit Jahreslizenz für Vertriebsteams im Mittelstand und in Konzernen. Kleinere Teams starten meist mit Apollo, Hunter oder Snov.io." },
       { title: "Multichannel-Akquise", text: "Buzz.ai kombiniert LinkedIn, E-Mail, Anrufe und Voicemail-Drops mit einem einzigen Platz." },
       { title: "Halten Sie Ihr CRM synchron", text: "Snitcher, Apollo und Snov.io synchronisieren mit HubSpot und Pipedrive; prüfen Sie, welcher Tarif die Synchronisierung enthält." },
+      { title: "Verkaufen Sie an lokale Unternehmen?", text: "Grape Leads findet lokale Unternehmen ohne Website – passend für Agenturen, die Websites oder lokales Marketing verkaufen. Es gibt kein Abo: Sie kaufen einmalige Credit-Pakete ab 28 $ für 50 Credits." },
     ],
     faqs: [
       { q: "Was ist das beste B2B-Leadgenerierungs-Tool für kleine Unternehmen?", a: "Apollo ist ein guter Start: Es hat einen kostenlosen Tarif ohne zeitliche Begrenzung und lässt Sie Entscheider nach Branche, Land und Position suchen. Ergänzen Sie Snitcher, wenn Ihre Website bereits B2B-Traffic hat." },
@@ -681,6 +682,42 @@ export const guidesDe: GuideDe[] = [
       { q: "Gibt es ein kostenloses Tool für Mobile Attribution?", a: "Der Base-Tarif von Adjust ist 12 Monate bis 1.500 Attributionen pro Monat kostenlos. Bei AppsFlyer sind die ersten 12.000 Conversions kostenlos, danach je 0,07 $, und organische Installs werden nie berechnet (offizielle Websites, Dezember 2026)." },
       { q: "AppsFlyer oder Adjust?", a: "AppsFlyer veröffentlicht einen Preis pro Conversion und bietet Betrugsschutz und SKAN-Tools. Adjust enthält iOS- und SKAN-Messung ohne Aufpreis, aber Core- und Enterprise-Preise gibt es nur auf Anfrage." },
       { q: "Brauche ich einen MMP für organische Downloads?", a: "Nein. Für organisches Wachstum reichen meist ein ASO-Tool und Produktanalyse wie Amplitude oder Mixpanel." },
+    ],
+  },
+  {
+    slug: "ki-seo-tools",
+    en: "ai-seo-tools",
+    title: "Die besten KI-SEO-Tools für KMU",
+    h1: "Die besten KI-SEO-Tools, die für Sie schreiben, optimieren und veröffentlichen",
+    description: "KI-SEO-Tools im Vergleich: Alli AI, BabyLoveGrowth, RankBolt, Search Atlas und SEOSpace. Automatische Artikel, On-Page-Korrekturen, Testphasen und Preise.",
+    intro: "KI-SEO-Tools übernehmen die wiederkehrende SEO-Arbeit: Artikel schreiben, Seiten korrigieren und veröffentlichen. BabyLoveGrowth schreibt und veröffentlicht Artikel mit Backlinks ab 59 $ pro Monat für 30 Artikel. RankBolt schreibt und veröffentlicht Blogartikel ab 49 CHF pro Monat, mit 3 Tagen kostenlosem Test ohne Karte. Alli AI setzt On-Page- und KI-Such-Korrekturen automatisch um, ab 249 $ pro Monat bei jährlicher Abrechnung für 5 Websites. Search Atlas ergänzt OTTO, einen KI-Agenten, der Korrekturen umsetzt, ab 99 $ pro Monat. SEOSpace ist für Squarespace-Websites gebaut, ab 19 $ pro Website und Monat.",
+    howToChoose: [
+      { title: "Neue Inhalte oder bessere Seiten?", text: "BabyLoveGrowth und RankBolt schreiben und veröffentlichen neue Artikel. Alli AI und Search Atlas verbessern Ihre bestehenden Seiten, indem sie SEO-Korrekturen für Sie umsetzen." },
+      { title: "Prüfen, was der Preis zählt", text: "BabyLoveGrowth zählt Artikel pro Monat (30 bei Grow, 120 bei Scale für 239 $). RankBolt zählt Websites und Artikel und rechnet nur in Schweizer Franken ab. Alli AI zählt Websites: 5 bei Business, 15 bei Agency." },
+      { title: "Vor der Entscheidung testen", text: "Alli AI hat 10 Tage kostenlosen Test und 30 Tage Geld-zurück-Garantie, BabyLoveGrowth 3 Tage Test und 90 Tage Geld-zurück-Garantie, Search Atlas 7 Tage kostenlosen Test und SEOSpace 14 Tage Test in jedem Tarif." },
+    ],
+    faqs: [
+      { q: "Was ist das günstigste KI-SEO-Tool?", a: "SEOSpace startet bei 19 $ pro Website und Monat, funktioniert aber nur mit Squarespace. RankBolt startet bei 49 CHF pro Monat und BabyLoveGrowth bei 59 $ pro Monat (offizielle Websites, Dezember 2026)." },
+      { q: "Brauche ich trotzdem Semrush oder Ahrefs?", a: "Diese Tools automatisieren Schreiben und Korrekturen. Für Keyword-Recherche, Wettbewerbsanalyse und Backlink-Daten ist eine SEO-Suite wie Semrush, Ahrefs oder SE Ranking weiterhin nützlich; vergleichen Sie sie auf unserer Seite zu Semrush-Alternativen." },
+      { q: "Welches KI-SEO-Tool funktioniert mit Squarespace?", a: "SEOSpace ist ein SEO-Plugin mit KI-Agenten für Squarespace-Websites, mit 14 Tagen Test in jedem Tarif." },
+    ],
+  },
+  {
+    slug: "conversion-optimierung-tools",
+    en: "conversion-optimization-tools",
+    title: "Die besten Tools für Conversion-Optimierung",
+    h1: "Die besten CRO-Tools, um mehr Besucher zu Kunden zu machen",
+    description: "CRO-Tools im Vergleich: Convert, Page Pulse, Guideflow und Leadpages. A/B-Tests, Heatmaps, interaktive Demos und Landingpages, mit geprüften Preisen.",
+    intro: "Conversion-Optimierung (CRO) bedeutet, mehr Ihrer vorhandenen Besucher zur Anmeldung oder zum Kauf zu bringen. Page Pulse zeigt Heatmaps und KI-Einblicke für Ihre wichtigsten Seiten, kostenlos für 1 Seite und ab 29 $ pro Monat. Convert führt datenschutzfreundliche A/B-Tests durch, ab 299 $ pro Monat bei jährlicher Abrechnung, mit 15 Tagen kostenlosem Test ohne Karte. Guideflow macht Ihr Produkt zu interaktiven Demos, die Leads gewinnen, mit Gratis-Tarif und Solo ab 35 $ pro Monat bei jährlicher Abrechnung. Leadpages erstellt Landingpages ab 29 $ pro Monat und bietet A/B-Tests im Grow-Tarif.",
+    howToChoose: [
+      { title: "Zuerst das Problem finden", text: "Heatmaps zeigen, wo Besucher aufhören zu lesen oder zu klicken. Page Pulse berechnet nach der Zahl der gemessenen Seiten: 2 bei Starter, 5 bei Growth für 79 $ pro Monat." },
+      { title: "Dann die Lösung testen", text: "Convert führt A/B-Tests auf Ihrer bestehenden Website durch, mit 100.000 getesteten Nutzern pro Monat bei Growth. Für eigene Kampagnenseiten enthält Leadpages A/B-Tests im Grow-Tarif." },
+      { title: "Besucher das Produkt ausprobieren lassen", text: "Bei Software kann eine interaktive Demo ein Verkaufsgespräch ersetzen. Der Gratis-Tarif von Guideflow umfasst 5 Guideflows mit Wasserzeichen und 1 Mitglied." },
+    ],
+    faqs: [
+      { q: "Was ist das günstigste CRO-Tool?", a: "Page Pulse ist für 1 Seite kostenlos, und Guideflow hat einen Gratis-Tarif. Page Pulse Starter und Leadpages starten beide bei 29 $ pro Monat (offizielle Websites, Dezember 2026)." },
+      { q: "Brauche ich A/B-Testing-Software?", a: "A/B-Tests brauchen genug Besucher für ein klares Ergebnis. Mit wenig Traffic beginnen Sie mit Heatmaps und beheben zuerst die offensichtlichen Probleme; getestet wird, wenn der Traffic wächst." },
+      { q: "Gibt es ein datenschutzfreundliches A/B-Testing-Tool?", a: "Convert beschreibt sich als datenschutzorientierte Plattform für A/B-Tests und Experimente und bietet 15 Tage kostenlosen Test ohne Karte." },
     ],
   },
 ];
