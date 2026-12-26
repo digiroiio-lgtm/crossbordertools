@@ -7,6 +7,446 @@ import type { Tool, ToolProfile } from "./types";
  */
 export const competitorTools: Tool[] = [
  {
+  "slug": "storylane",
+  "name": "Storylane",
+  "category": "website-no-code",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Interactive product demos made from your app, screenshots or videos",
+  "description": "Storylane turns your product, screenshots or videos into interactive demos you can embed on your site or send to prospects, with personalisation tokens, lead capture and HubSpot and Salesforce integrations. The free plan keeps 1 demo live.",
+  "bestFor": [
+   "SaaS marketing teams adding demos to their website",
+   "Sales teams sending personalised demos",
+   "Founders who want a free demo to start"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.storylane.io/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "navattic",
+  "name": "Navattic",
+  "category": "website-no-code",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Interactive demo platform with A/B testing and account identification",
+  "description": "Navattic builds interactive HTML and media demos with an AI copilot, A/B testing, account identification and integrations with Salesforce, HubSpot, Marketo, Gong and Outreach. The free Starter plan includes 1 demo; Base costs $500 a month billed annually.",
+  "bestFor": [
+   "B2B SaaS teams running demo-led growth",
+   "Marketing teams testing demo variants",
+   "Sales teams using Gong, Salesloft or Outreach"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.navattic.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "vwo",
+  "name": "VWO (Wingify)",
+  "category": "website-no-code",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "A/B testing, personalisation and behaviour analytics platform, now Wingify",
+  "description": "VWO, now sold under the Wingify name, runs A/B, multivariate and multi-armed bandit tests with a visual editor, plus personalisation, feature experimentation, heatmaps and session recordings. Pricing is by quote, with a 30-day free trial and no card.",
+  "bestFor": [
+   "Mid-size and large companies running many experiments",
+   "Teams that want testing and heatmaps in one platform",
+   "Product teams adding feature experimentation"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://wingify.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "hotjar",
+  "name": "Hotjar",
+  "category": "website-no-code",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Heatmaps, session replays, funnels and surveys, now part of Contentsquare",
+  "description": "Hotjar, now sold as Contentsquare Experience Analytics, records session replays, shows heatmaps and funnels and runs on-site surveys. The free plan covers 200,000 monthly sessions with 1 month of data; Growth starts at $39 a month.",
+  "bestFor": [
+   "Marketers finding where visitors drop off",
+   "Product teams watching session replays",
+   "Small businesses that want a free heatmap tool"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://contentsquare.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "microsoft-clarity",
+  "name": "Microsoft Clarity",
+  "category": "website-no-code",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Free heatmaps and session recordings with no traffic limits",
+  "description": "Microsoft Clarity records sessions and shows heatmaps and AI insights on your website for free, with no traffic limits, no sampling and no limit on the number of sites. It integrates with Google Analytics and consent platforms; recordings are kept for 30 days.",
+  "bestFor": [
+   "Small businesses on no budget",
+   "Sites with high traffic that would outgrow paid limits",
+   "Teams adding heatmaps next to Google Analytics"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://clarity.microsoft.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "outscraper",
+  "name": "Outscraper",
+  "category": "lead-data",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Pay-as-you-go Google Maps business data, reviews and contact scraping",
+  "description": "Outscraper extracts local businesses from Google Maps with phones, websites, addresses and reviews, enriches them with emails and contacts, and exports to CSV, Excel or JSON or sends leads to HubSpot. The first 500 businesses are free, then $3 per 1,000.",
+  "bestFor": [
+   "Agencies building local business lead lists",
+   "Marketers collecting Google Maps reviews",
+   "Developers who want business data by API"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://outscraper.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "fathom",
+  "name": "Fathom",
+  "category": "accounting-tax",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Management reporting, forecasting and consolidation for accountants and businesses",
+  "description": "Fathom, part of The Access Group, builds branded management reports, three-way cash flow forecasts and multi-currency consolidations from Xero, QuickBooks, MYOB and FreeAgent. Pro costs $59 a month per company, with a 14-day free trial and no card.",
+  "bestFor": [
+   "Accountants and advisors reporting for clients",
+   "Groups consolidating several companies and currencies",
+   "Finance teams that need cash flow forecasts"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.fathomhq.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "better-stack",
+  "name": "Better Stack",
+  "category": "website-no-code",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Uptime monitoring, status pages and on-call alerts with a free plan",
+  "description": "Better Stack checks your websites and APIs from many locations, alerts by phone, SMS, Slack and email, runs status pages and on-call schedules, and adds logs and error tracking. The free plan covers 10 monitors and 1 status page.",
+  "bestFor": [
+   "SaaS teams that need on-call alerts",
+   "Developers who want logs and uptime in one tool",
+   "Startups that start on a free plan"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://betterstack.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "pingdom",
+  "name": "Pingdom",
+  "category": "website-no-code",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Website uptime, page speed and real user monitoring by SolarWinds",
+  "description": "Pingdom, part of SolarWinds, monitors website uptime, page speed and multi-step transactions, with real user monitoring and public status pages. Plans start at $16.5 a month billed annually, with a 30-day free trial.",
+  "bestFor": [
+   "Businesses watching website uptime and speed",
+   "Teams that want real user monitoring",
+   "Agencies reporting uptime to clients"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.pingdom.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "statuscake",
+  "name": "StatusCake",
+  "category": "website-no-code",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "UK uptime, page speed, SSL and domain monitoring with a free plan",
+  "description": "StatusCake monitors uptime, page speed, SSL certificates, domains and servers, with alerts on 14 platforms including Slack, Microsoft Teams and PagerDuty. The free plan covers 10 uptime monitors at 5-minute intervals.",
+  "bestFor": [
+   "Small businesses that want free uptime checks",
+   "Agencies watching SSL and domain expiry",
+   "UK and European teams paying in pounds"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.statuscake.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "senja",
+  "name": "Senja",
+  "category": "marketing-automation",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Collect video and text testimonials and show them anywhere",
+  "description": "Senja collects video and text testimonials with forms, imports reviews from 18 platforms such as Google, Capterra and Trustpilot, and shows them in widgets and walls of love on your site. The free plan covers 15 testimonials.",
+  "bestFor": [
+   "SaaS and course creators collecting testimonials",
+   "Freelancers and agencies showing social proof",
+   "Teams importing reviews from many sites"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://senja.io/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "testimonial-to",
+  "name": "Testimonial.to",
+  "category": "marketing-automation",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Video and text testimonials, walls of love and brand monitoring",
+  "description": "Testimonial.to collects video and text testimonials, imports reviews from social media and 10+ review sites, and embeds walls of love on Webflow, WordPress and other sites. Paid plans add automated invitations and brand monitoring.",
+  "bestFor": [
+   "Founders collecting video testimonials",
+   "Marketers embedding social proof on landing pages",
+   "Teams automating review invitations"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://testimonial.to/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "trustpilot",
+  "name": "Trustpilot",
+  "category": "marketing-automation",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Public review platform with review invitations and TrustScore widgets",
+  "description": "Trustpilot Business lets companies invite customers to review them on Trustpilot, reply to reviews and show TrustScore widgets on their site. The free plan includes 50 automated invitations a month; paid plans are priced per domain on 12-month contracts.",
+  "bestFor": [
+   "Online shops building public trust",
+   "Brands that want reviews on an independent platform",
+   "Larger companies managing reviews across domains"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://business.trustpilot.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "rewardful",
+  "name": "Rewardful",
+  "category": "marketing-automation",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Affiliate and referral program software for Stripe and Paddle SaaS",
+  "description": "Rewardful runs affiliate and referral programs for SaaS businesses, with two-way Stripe sync, Paddle support, coupon code tracking, double-sided rewards and PayPal and Wise payouts. Plans start at $49 a month with a 14-day free trial.",
+  "bestFor": [
+   "SaaS companies billing through Stripe",
+   "Founders launching a first affiliate program",
+   "Teams paying affiliates through PayPal or Wise"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.rewardful.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "firstpromoter",
+  "name": "FirstPromoter",
+  "category": "marketing-automation",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Affiliate software with multi-tier commissions and many billing integrations",
+  "description": "FirstPromoter tracks affiliates and referrals for SaaS and creators, with coupon tracking, multi-tier commissions, long cookie windows and integrations with Stripe, Paddle, Chargebee, Recurly, Braintree, Kajabi and more. Plans start at $49 a month.",
+  "bestFor": [
+   "SaaS on Chargebee, Recurly or Braintree",
+   "Creators selling through Kajabi or ThriveCart",
+   "Programs with multi-level commissions"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://firstpromoter.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "tolt",
+  "name": "Tolt",
+  "category": "marketing-automation",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Affiliate software with unlimited affiliates, auto payouts and tax forms",
+  "description": "Tolt runs affiliate programs for SaaS with unlimited affiliates, a branded portal on your own domain, automatic payouts and W-9 and W-8 tax forms with 1099 filing. It integrates with Stripe, Paddle and Chargebee; Growth costs $99 a month.",
+  "bestFor": [
+   "SaaS teams with many affiliates",
+   "US companies that need 1099 tax filing for affiliates",
+   "Teams that want a branded portal on their own domain"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://tolt.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "smith-ai",
+  "name": "Smith.ai",
+  "category": "business-phone",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "AI and human receptionists that answer calls, qualify leads and book appointments",
+  "description": "Smith.ai answers your business calls 24/7 with an AI receptionist, with optional transfer to North America-based human receptionists. It qualifies leads, books appointments and sends call details to HubSpot, Salesforce, Clio and Zapier. AI plans start at $50 a month for 25 calls.",
+  "bestFor": [
+   "US law firms and service businesses",
+   "Small businesses that miss calls",
+   "Teams that want a human backup to an AI receptionist"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://smith.ai/",
+  "affiliateUrl": "",
+  "regions": [
+   "US"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "rosie",
+  "name": "Rosie",
+  "category": "business-phone",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "AI phone answering for small businesses in the US and Canada",
+  "description": "Rosie answers your business phone 24/7 with an AI receptionist in English and Spanish, books appointments, transfers calls warmly and filters spam. It is only available for businesses and callers in the United States and Canada. Plans start at $49 a month with a 7-day free trial.",
+  "bestFor": [
+   "US and Canadian small businesses that miss calls",
+   "Home service and local businesses",
+   "Businesses serving English and Spanish speakers"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://heyrosie.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "US"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "uscreen",
+  "name": "Uscreen",
+  "category": "creator-digital-products",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Video membership platform with a storefront, livestreams and branded apps",
+  "description": "Uscreen lets creators sell video subscriptions and courses through a Netflix-style storefront, with livestreaming, payments and taxes handled for you. Branded iOS, Android and TV apps come on App Essentials. Plans start at $49 a month with a 14-day free trial.",
+  "bestFor": [
+   "Fitness, yoga and education creators selling video",
+   "Creators who want a Netflix-style catalogue",
+   "Businesses moving to branded TV and mobile apps"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.uscreen.tv/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "passion-io",
+  "name": "Passion.io",
+  "category": "creator-digital-products",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Branded coaching apps with an AI coach, challenges and payments",
+  "description": "Passion.io gives coaches and creators their own branded app with an AI coach, interactive programmes, challenges with leaderboards and subscriptions or one-time sales. Your own App Store and Google Play listing comes on Expand. Plans start at $119 a month billed yearly.",
+  "bestFor": [
+   "Coaches and trainers with paid programmes",
+   "Creators building a community in their own app",
+   "Course creators who want an AI coach for members"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://passion.io/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
   "slug": "apptweak",
   "name": "AppTweak",
   "category": "app-growth",
@@ -655,6 +1095,1030 @@ export const competitorTools: Tool[] = [
 ];
 
 export const competitorProfiles: Record<string, ToolProfile> = {
+ "storylane": {
+  "useCases": [
+   "product-demos"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 40,
+   "note": "Free plan (1 creator seat, 1 published demo, unlimited views, lead capture); Starter $40/month billed yearly or $50 monthly (1 seat, extra seats $40); Growth $500/month billed yearly or $625 monthly (5 seats); Premium $1,200/month billed yearly or $1,500 monthly (10 seats); Enterprise custom"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "hubspot",
+   "salesforce",
+   "zapier"
+  ],
+  "benefits": [
+   "Turns product videos or screenshots into interactive demos.",
+   "Personalisation tokens for names, logos and currencies.",
+   "Free plan with 1 published demo, unlimited views and lead capture.",
+   "HubSpot and Zapier from Starter; Salesforce integration on Premium."
+  ],
+  "limitations": [
+   "The free plan allows only 1 published demo at a time.",
+   "Extra seats cost $40 on Starter and $100 on Growth.",
+   "Trials of paid plans are requested through sales."
+  ],
+  "ctaLabel": "Start Storylane free",
+  "complements": [
+   "guideflow"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://www.storylane.io/plans",
+    "https://www.storylane.io/terms-of-service",
+    "https://www.storylane.io/partners"
+   ]
+  }
+ },
+ "navattic": {
+  "useCases": [
+   "product-demos"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 500,
+   "note": "Starter free (1 seat, 1 demo, unlimited views); Base $500/month billed annually or $600 monthly (5 seats, unlimited HTML demos); Growth $1,200/month billed annually or $1,400 monthly (10 seats); Enterprise custom; startup pricing on request"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "salesforce",
+   "hubspot",
+   "marketo",
+   "slack",
+   "gong",
+   "outreach",
+   "webhooks"
+  ],
+  "benefits": [
+   "Interactive HTML and media demos with an AI copilot.",
+   "A/B testing and account identification on paid plans.",
+   "Salesforce, HubSpot and Marketo on Base; Gong, Salesloft and Outreach on Growth.",
+   "Free Starter plan with 1 demo and unlimited views."
+  ],
+  "limitations": [
+   "The free plan has 1 seat and 1 demo.",
+   "Paid plans start at $500 a month billed annually and are bought through sales.",
+   "Custom domains and SSO are Growth and above only."
+  ],
+  "ctaLabel": "Start Navattic free",
+  "complements": [
+   "guideflow"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://www.navattic.com/pricing",
+    "https://www.navattic.com/legal/terms"
+   ]
+  }
+ },
+ "vwo": {
+  "useCases": [
+   "ab-testing",
+   "web-analytics"
+  ],
+  "companySizes": [
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "quote",
+   "note": "All plans (Growth, Pro, Enterprise) by quote; no free plan; 30-day free trial, no card"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "api"
+  ],
+  "benefits": [
+   "Visual (WYSIWYG) and code editor with unlimited experiments, variations and metrics.",
+   "Multi-armed bandit, multivariate and cross-domain testing (Pro).",
+   "Behaviour analytics with heatmaps and session recordings.",
+   "30-day free trial with no credit card."
+  ],
+  "limitations": [
+   "No public prices.",
+   "Behaviour analytics keeps 1 month of data on Growth, 2 on Pro and 3 on Enterprise.",
+   "Growth feature experimentation is limited to 10 feature flags and 3 environments."
+  ],
+  "ctaLabel": "Start a VWO trial",
+  "complements": [
+   "page-pulse"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://wingify.com/pricing/",
+    "https://wingify.com/terms/",
+    "https://wingify.com/partners/affiliate/"
+   ]
+  }
+ },
+ "hotjar": {
+  "useCases": [
+   "web-analytics"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 39,
+   "note": "Experience Analytics Free (200k monthly sessions, 1 month data retention); Growth from $39/month (13 months retention; 20% off with annual payment in-app); Voice of Customer Growth from $79/month; Pro and Enterprise custom; 30-day money-back guarantee on Growth"
+  },
+  "ease": 5,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "google-analytics",
+   "hubspot",
+   "zapier"
+  ],
+  "benefits": [
+   "Session replays, heatmaps, funnels and surveys on every plan.",
+   "Free plan with 200,000 monthly sessions.",
+   "Growth keeps 13 months of data.",
+   "30-day money-back guarantee on Growth plans."
+  ],
+  "limitations": [
+   "The free plan keeps data for only 1 month.",
+   "Growth is billed in euros for European customers and dollars elsewhere.",
+   "The annual discount doesn't apply when paying by invoice."
+  ],
+  "ctaLabel": "Start Hotjar free",
+  "complements": [
+   "page-pulse"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://contentsquare.com/pricing/",
+    "https://contentsquare.com/legal/terms-conditions/"
+   ]
+  }
+ },
+ "microsoft-clarity": {
+  "useCases": [
+   "web-analytics"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 0,
+   "note": "Free forever, with no traffic limits, no sampling and unlimited sites"
+  },
+  "ease": 5,
+  "scalability": 5,
+  "support": 2,
+  "integrations": [
+   "google-analytics"
+  ],
+  "benefits": [
+   "Free forever with no traffic limits and no sampling.",
+   "Session recordings and heatmaps with AI insights.",
+   "No limit on the number of sites per account.",
+   "Integrates with Google Analytics and cookie consent platforms."
+  ],
+  "limitations": [
+   "Recordings are kept for up to 30 days.",
+   "Microsoft provides no support obligation under the terms.",
+   "No A/B testing or surveys."
+  ],
+  "ctaLabel": "Start Clarity free",
+  "complements": [
+   "page-pulse"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://learn.microsoft.com/en-us/clarity/faq",
+    "https://clarity.microsoft.com/terms"
+   ]
+  }
+ },
+ "outscraper": {
+  "useCases": [
+   "find-buyers",
+   "contact-data"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "usage",
+   "note": "Pay as you go, no subscription: first 500 businesses free each month, then $3 per 1,000 businesses up to 100,000 and $1 per 1,000 above; same tiers for reviews and email and contact enrichment; prepaid credits never expire; a payment method is needed before first use"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 3,
+  "integrations": [
+   "hubspot",
+   "zapier",
+   "api"
+  ],
+  "benefits": [
+   "Extracts local businesses with emails, websites, phones and addresses from Google Maps.",
+   "Enriches lists with emails and contact details.",
+   "First 500 businesses free each month, then $3 per 1,000.",
+   "Exports to CSV, Excel or JSON, with API access and a HubSpot integration."
+  ],
+  "limitations": [
+   "A payment method is required before first use.",
+   "Purchases are non-refundable.",
+   "Postpaid invoices are charged to your card after 3 days."
+  ],
+  "ctaLabel": "Start Outscraper free",
+  "complements": [
+   "hunter"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://outscraper.com/pricing/",
+    "https://outscraper.com/terms-of-service/",
+    "https://outscraper.com/google-maps-scraper/"
+   ]
+  }
+ },
+ "fathom": {
+  "useCases": [
+   "consolidation",
+   "bookkeeping"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 59,
+   "note": "Fathom Pro $59/month for 1 company, plus $59 per extra company; Fathom Portfolio $67/month for 100 companies; Enterprise custom (51+ companies); monthly, no contract; 14-day free trial, no card"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "xero",
+   "quickbooks",
+   "myob",
+   "freeagent",
+   "excel"
+  ],
+  "benefits": [
+   "Branded management reports per client.",
+   "Three-way cash flow forecasting.",
+   "Multi-currency consolidations with eliminations, for up to 300 entities.",
+   "14-day free trial with no credit card; monthly, no contract."
+  ],
+  "limitations": [
+   "Fees are billed in advance and non-refundable, with no partial-month credits.",
+   "Cancellation only counts when done in the app.",
+   "No free plan."
+  ],
+  "ctaLabel": "Try Fathom free",
+  "complements": [
+   "xero"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://www.fathomhq.com/pricing",
+    "https://www.fathomhq.com/terms"
+   ]
+  }
+ },
+ "better-stack": {
+  "useCases": [
+   "uptime-monitoring"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "note": "Free plan (10 monitors and heartbeats, 1 status page, Slack and email alerts); extra 50 monitors $25/month ($21/month billed annually); on-call responder $34 per licence/month ($29 billed annually); extra status page $15/month ($12 billed annually); 60-day money-back guarantee"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "slack",
+   "microsoft-teams",
+   "zapier",
+   "webhooks",
+   "api",
+   "terraform"
+  ],
+  "benefits": [
+   "Checks as often as every 30 seconds from multiple locations, with SSL monitoring.",
+   "Unlimited phone call alerts and on-call scheduling.",
+   "Free plan with 10 monitors, 1 status page and Slack and email alerts.",
+   "Zapier, webhooks, REST API and a Terraform provider."
+  ],
+  "limitations": [
+   "Usage-based pricing: extra monitors, responders and status pages are each charged separately.",
+   "The free plan keeps logs for only 3 days.",
+   "White-label status pages cost $250 a month ($208 billed annually)."
+  ],
+  "ctaLabel": "Start Better Stack free",
+  "complements": [
+   "uptimerobot"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://betterstack.com/pricing",
+    "https://betterstack.com/terms"
+   ]
+  }
+ },
+ "pingdom": {
+  "useCases": [
+   "uptime-monitoring",
+   "web-analytics"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 16.5,
+   "note": "Synthetic Monitoring from $16.5/month billed annually ($198/year for 10 uptime checks, 1 advanced check, 50 SMS alerts); Real User Monitoring from $16.5/month billed annually (100,000 page views); no free plan; 30-day free trial"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "slack",
+   "pagerduty",
+   "opsgenie",
+   "webhooks",
+   "api"
+  ],
+  "benefits": [
+   "Uptime, page speed and multi-step transaction monitoring.",
+   "Real user monitoring with 13-month data retention.",
+   "Public status pages and reports, with unlimited users.",
+   "30-day free trial including synthetic and real user monitoring."
+  ],
+  "limitations": [
+   "No free plan.",
+   "The base plan includes only 10 uptime checks and 50 SMS alerts.",
+   "Real user monitoring is priced by page views."
+  ],
+  "ctaLabel": "Try Pingdom free",
+  "complements": [
+   "uptimerobot"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://www.pingdom.com/pricing/",
+    "https://www.pingdom.com/product/alerting/"
+   ]
+  }
+ },
+ "statuscake": {
+  "useCases": [
+   "uptime-monitoring"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "note": "Free plan (10 uptime monitors, 5-minute intervals); Superior £12.49/month billed annually or £14.99 monthly (100 monitors, 1-minute intervals); Business £41.66/month billed annually or £49.99 monthly; Enterprise custom; 7-day free trial, no card"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "slack",
+   "microsoft-teams",
+   "pagerduty",
+   "opsgenie",
+   "datadog",
+   "discord",
+   "telegram",
+   "webhooks"
+  ],
+  "benefits": [
+   "Free plan with 10 uptime monitors plus page speed, domain and SSL monitors.",
+   "Superior covers 100 monitors at 1-minute intervals and 50 SSL monitors.",
+   "Alerts on 14 platforms, including Slack, Microsoft Teams, PagerDuty and phone calls.",
+   "7-day free trial on any plan, no credit card."
+  ],
+  "limitations": [
+   "The free plan checks every 5 minutes and has no server monitors.",
+   "Superior includes 1 team member; Business 9.",
+   "Invoice-paid yearly plans must be cancelled well before renewal."
+  ],
+  "ctaLabel": "Start StatusCake free",
+  "complements": [
+   "uptimerobot"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://www.statuscake.com/pricing/",
+    "https://www.statuscake.com/terms-and-conditions/",
+    "https://www.statuscake.com/integrations/"
+   ]
+  }
+ },
+ "senja": {
+  "useCases": [
+   "reviews"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 29,
+   "note": "Free plan (15 video and text testimonials); Starter $29/month (unlimited testimonials, 3 forms, 1 project); Pro $59/month (unlimited forms, 5 projects); yearly billing gives 2 months free"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "stripe",
+   "zapier",
+   "webhooks",
+   "api"
+  ],
+  "benefits": [
+   "Collects video and text testimonials with branded forms.",
+   "Imports social proof from 18 social media and review sites.",
+   "Unlimited testimonial widgets and walls of love.",
+   "Free plan with 15 testimonials; Starter from $29 a month."
+  ],
+  "limitations": [
+   "On the free plan, testimonials beyond 15 are hidden.",
+   "Rich snippets and translation are Pro-only.",
+   "Zapier and webhooks start on Starter."
+  ],
+  "ctaLabel": "Start Senja free",
+  "complements": [
+   "truereview"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://senja.io/pricing",
+    "https://senja.io/legal/terms-of-service"
+   ]
+  }
+ },
+ "testimonial-to": {
+  "useCases": [
+   "reviews"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 25,
+   "note": "Free plan (2 video and 10 text testimonials in total); Starter $25/month billed annually ($300/year); Ultimate $50/month per space billed annually ($600/year); Ultimate + $95/month per space billed annually; Enterprise custom; 7-day free trial on every paid plan"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "zapier",
+   "make",
+   "webhooks",
+   "api",
+   "webflow",
+   "wordpress"
+  ],
+  "benefits": [
+   "Wall of Love widgets for your website.",
+   "Imports from social media and 10+ review sites.",
+   "Brand Monitor (2,000 mentions) and 1,000 automated invitations on higher plans.",
+   "7-day free trial on every paid plan."
+  ],
+  "limitations": [
+   "Starter keeps only 2 video testimonials in total.",
+   "Videos are limited to 2 minutes on Free and Starter.",
+   "Ultimate is priced per space; extra spaces cost more."
+  ],
+  "ctaLabel": "Try Testimonial.to free",
+  "complements": [
+   "truereview"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://testimonial.to/pricing",
+    "https://testimonial.to/affiliates"
+   ]
+  }
+ },
+ "trustpilot": {
+  "useCases": [
+   "reviews"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 319,
+   "note": "Free plan (50 automated invitations/month, 1 user); Plus from $319/month per domain billed annually; Premium from $799/month per domain billed annually; Enterprise by quote; 12-month prepaid contracts; 14-day free trial of Plus"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "shopify",
+   "salesforce",
+   "api"
+  ],
+  "benefits": [
+   "Reviews on an independent public platform with a TrustScore.",
+   "Review invitations and collection widgets for your site.",
+   "Free plan with 50 automated invitations a month.",
+   "Premium adds AI visibility tracking and analytics."
+  ],
+  "limitations": [
+   "Paid plans are priced per domain on 12-month prepaid contracts.",
+   "API access is an add-on from Premium.",
+   "Final prices depend on a quote based on traffic and revenue."
+  ],
+  "ctaLabel": "Start Trustpilot free",
+  "complements": [
+   "truereview"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://business.trustpilot.com/pricing"
+   ]
+  }
+ },
+ "rewardful": {
+  "useCases": [
+   "referral-programs"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 49,
+   "note": "Starter $49/month or $490/year (up to $7,500/month affiliate revenue); Growth $99/month or $990/year (up to $15,000); Enterprise from $149/month; 0% transaction fee; 14-day free trial"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "stripe",
+   "paddle",
+   "paypal",
+   "wise",
+   "api"
+  ],
+  "benefits": [
+   "Two-way Stripe sync, plus Paddle support.",
+   "Coupon code tracking and double-sided incentives.",
+   "Self-referral fraud detection.",
+   "0% transaction fee on affiliate revenue; 14-day free trial."
+  ],
+  "limitations": [
+   "Plans are capped by affiliate-attributed revenue.",
+   "Starter allows 1 campaign and up to 2 team members.",
+   "A branded portal and custom domain aren't included on Starter."
+  ],
+  "ctaLabel": "Try Rewardful free",
+  "complements": [
+   "reditus"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://www.rewardful.com/pricing",
+    "https://www.rewardful.com/terms"
+   ]
+  }
+ },
+ "firstpromoter": {
+  "useCases": [
+   "referral-programs"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 49,
+   "note": "Starter $49/month or $490/year (up to $5,000/month affiliate revenue, 1,000 affiliates, 3 campaigns); Business $99/month or $990/year (up to $15,000/month); Enterprise custom; 14-day free trial, no card"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "stripe",
+   "paddle",
+   "chargebee",
+   "recurly",
+   "braintree",
+   "kajabi",
+   "zapier",
+   "make",
+   "paypal",
+   "wise"
+  ],
+  "benefits": [
+   "Integrates with Stripe, Paddle, Chargebee, Recurly and Braintree.",
+   "Multi-tier commissions up to 3 levels and cookies up to 9,999 days.",
+   "Payouts by PayPal, Wise, Stripe, crypto and bank transfer.",
+   "14-day free trial with no credit card."
+  ],
+  "limitations": [
+   "Starter is capped at 1,000 affiliates and 3 campaigns.",
+   "A custom dashboard domain starts on Business.",
+   "White-labelling and SSO are Enterprise only."
+  ],
+  "ctaLabel": "Try FirstPromoter free",
+  "complements": [
+   "reditus"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://firstpromoter.com/pricing",
+    "https://firstpromoter.com/affiliate-program"
+   ]
+  }
+ },
+ "tolt": {
+  "useCases": [
+   "referral-programs"
+  ],
+  "companySizes": [
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 99,
+   "note": "Growth $99/month billed monthly (up to $20k/month partner revenue); Pro $199/month (up to $50k); Enterprise custom; yearly billing gives 2 months free; auto payouts 2% of the amount paid; 14-day free trial, no card"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "stripe",
+   "paddle",
+   "chargebee",
+   "paypal",
+   "wise",
+   "webhooks",
+   "api"
+  ],
+  "benefits": [
+   "Unlimited affiliates and referrals.",
+   "Branded portal on your own domain.",
+   "W-9 and W-8 tax forms and 1099 filing.",
+   "14-day free trial with no card, and a 30-day refund."
+  ],
+  "limitations": [
+   "Automatic payouts cost 2% of what's paid out.",
+   "Fraud protection and removing Tolt branding are Pro-only.",
+   "No free plan."
+  ],
+  "ctaLabel": "Try Tolt free",
+  "complements": [
+   "reditus"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://tolt.com/pricing"
+   ]
+  }
+ },
+ "smith-ai": {
+  "useCases": [
+   "calling",
+   "ai-voice",
+   "scheduling"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 50,
+   "note": "AI Receptionist Basic $50/month (25 calls, then $3 per call); Pro from $150/month (75 calls); Custom from $500/month; human receptionists from $300/month (30 calls); month-to-month with 30 days' notice; 30-day money-back guarantee"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "hubspot",
+   "salesforce",
+   "clio",
+   "zapier",
+   "calendly"
+  ],
+  "benefits": [
+   "24/7 AI call handling with lead qualification and intake.",
+   "Appointment booking and custom call routing.",
+   "Transfer to a live North America-based receptionist at any time.",
+   "Call details sent to HubSpot, Salesforce, Clio or Zapier."
+  ],
+  "limitations": [
+   "Billed per call, and answered spam calls count toward the quota.",
+   "AI Basic has no live support and no custom integrations.",
+   "30 days' notice to cancel; human receptionist plans start at $300 a month."
+  ],
+  "ctaLabel": "Start with Smith.ai",
+  "complements": [
+   "aircall"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://smith.ai/pricing/ai-receptionist",
+    "https://smith.ai/pricing/receptionists",
+    "https://smith.ai/partners"
+   ]
+  }
+ },
+ "rosie": {
+  "useCases": [
+   "calling",
+   "ai-voice",
+   "scheduling"
+  ],
+  "companySizes": [
+   "solo",
+   "small"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 49,
+   "note": "Professional $49/month (250 minutes); Scale $149/month (1,000 minutes); Growth $299/month (2,000 minutes); annual billing gives 2 months free; website chat free; 7-day free trial"
+  },
+  "ease": 5,
+  "scalability": 3,
+  "support": 4,
+  "integrations": [
+   "google-calendar",
+   "calendly",
+   "zapier",
+   "shopify"
+  ],
+  "benefits": [
+   "24/7 AI answering in English and Spanish on every call.",
+   "Books appointments on your calendar and warm-transfers calls (Scale and above).",
+   "Pick your area code, with iOS and Android apps and spam detection.",
+   "7-day free trial; Professional from $49 a month."
+  ],
+  "limitations": [
+   "Only for use in the United States and Canada, including callers.",
+   "Plans are capped by minutes; calendar booking needs Scale ($149 a month) or higher.",
+   "English and Spanish only."
+  ],
+  "ctaLabel": "Try Rosie free",
+  "complements": [
+   "aircall"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://heyrosie.com/pricing",
+    "https://heyrosie.com/legal/terms"
+   ]
+  }
+ },
+ "uscreen": {
+  "useCases": [
+   "website",
+   "webinars"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 49,
+   "note": "Starter $49/month (monthly only, up to 100 subscribers, no subscriber fee); Growth $149/month billed annually or $199 monthly plus $1.99 per subscriber; App Essentials $449/month billed annually or $499 monthly plus $0.99 per subscriber; Custom by quote; 14-day free trial"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "stripe",
+   "paypal",
+   "zapier",
+   "mailchimp"
+  ],
+  "benefits": [
+   "Netflix-style catalogue and storefront on every plan.",
+   "Subscriptions, one-off sales, payments, payouts and taxes handled for you.",
+   "Built-in livestreaming with one live hour included.",
+   "14-day free trial; branded apps in the App Store and Google Play on App Essentials."
+  ],
+  "limitations": [
+   "Starter is capped at 100 subscribers and uses a Uscreen domain.",
+   "Growth and App Essentials add a fee per subscriber.",
+   "Branded apps start at $449 a month and need a sales call."
+  ],
+  "ctaLabel": "Try Uscreen free",
+  "complements": [
+   "webinargeek"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://www.uscreen.tv/pricing/",
+    "https://www.uscreen.tv/partners/"
+   ]
+  }
+ },
+ "passion-io": {
+  "useCases": [
+   "website"
+  ],
+  "companySizes": [
+   "solo",
+   "small"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 119,
+   "note": "Launch $119/month billed yearly (250 users, 3.9% payment fee); Scale $279/month billed yearly (1,000 users, 2.7%); Expand $599/month billed yearly (unlimited users, own App Store listing, 2.0%); Plus by quote; monthly billing costs up to 20% more; 30-day money-back guarantee for first-time subscribers"
+  },
+  "ease": 4,
+  "scalability": 3,
+  "support": 4,
+  "integrations": [
+   "stripe",
+   "calendly",
+   "typeform",
+   "zapier",
+   "kajabi"
+  ],
+  "benefits": [
+   "Every plan includes your own branded app and a context-aware AI coach.",
+   "Interactive products, exercises, check-ins and challenges with a leaderboard.",
+   "Subscriptions, memberships, one-time or free products.",
+   "30-day money-back guarantee for first-time subscribers."
+  ],
+  "limitations": [
+   "Launch is capped at 250 users, 25 videos and 3 products.",
+   "Your own App Store listing starts on Expand ($599 a month billed yearly).",
+   "Payment fees of 2.0–3.9% on top of Apple, Google and Stripe fees."
+  ],
+  "ctaLabel": "Start with Passion.io",
+  "complements": [
+   "webinargeek"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://passion.io/pricing",
+    "https://passion.io/terms-of-service",
+    "https://passion.io/partners"
+   ]
+  }
+ },
  "apptweak": {
   "useCases": [
    "aso",

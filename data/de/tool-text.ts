@@ -2065,6 +2065,426 @@ export const toolTextDe: Record<string, ToolTextDe> = {
   "ctaLabel": "Braze testen",
   "price": "Nur auf Anfrage, nach monatlich aktiven Nutzern und Action Credits; kein Gratis-Tarif; 14 Tage kostenlos testen"
  },
+ "better-stack": {
+  "tagline": "Uptime-Monitoring, Statusseiten und Bereitschafts-Alarme mit Gratis-Tarif",
+  "bestFor": [
+   "SaaS-Teams, die Bereitschafts-Alarme brauchen",
+   "Entwickler, die Logs und Uptime in einem Tool wollen",
+   "Startups, die mit einem Gratis-Tarif beginnen"
+  ],
+  "benefits": [
+   "Prüft bis zu alle 30 Sekunden von mehreren Standorten, mit SSL-Überwachung.",
+   "Unbegrenzte Anruf-Alarme und Bereitschaftspläne.",
+   "Gratis-Tarif mit 10 Monitoren, 1 Statusseite sowie Slack- und E-Mail-Alarmen.",
+   "Zapier, Webhooks, REST-API und ein Terraform-Provider."
+  ],
+  "limitations": [
+   "Nutzungsbasierte Preise: zusätzliche Monitore, Responder und Statusseiten werden jeweils extra berechnet.",
+   "Der Gratis-Tarif speichert Logs nur 3 Tage.",
+   "White-Label-Statusseiten kosten 250 $ pro Monat (208 $ bei jährlicher Abrechnung)."
+  ],
+  "ctaLabel": "Better Stack kostenlos starten",
+  "price": "Gratis-Tarif (10 Monitore und Heartbeats, 1 Statusseite, Slack- und E-Mail-Alarme); 50 zusätzliche Monitore 25 $/Monat (21 $/Monat bei jährlicher Abrechnung); Bereitschafts-Responder 34 $ pro Lizenz/Monat (29 $ jährlich); zusätzliche Statusseite 15 $/Monat (12 $ jährlich); 60 Tage Geld-zurück-Garantie"
+ },
+ "pingdom": {
+  "tagline": "Website-Uptime, Ladezeit und Real-User-Monitoring von SolarWinds",
+  "bestFor": [
+   "Unternehmen, die Uptime und Geschwindigkeit ihrer Website überwachen",
+   "Teams, die Real-User-Monitoring wollen",
+   "Agenturen, die Kunden Uptime berichten"
+  ],
+  "benefits": [
+   "Überwachung von Uptime, Ladezeit und mehrstufigen Transaktionen.",
+   "Real-User-Monitoring mit 13 Monaten Datenaufbewahrung.",
+   "Öffentliche Statusseiten und Berichte, mit unbegrenzt Nutzern.",
+   "30 Tage kostenlos testen, inklusive synthetischem und Real-User-Monitoring."
+  ],
+  "limitations": [
+   "Kein Gratis-Tarif.",
+   "Der Basistarif umfasst nur 10 Uptime-Checks und 50 SMS-Alarme.",
+   "Real-User-Monitoring wird nach Seitenaufrufen berechnet."
+  ],
+  "ctaLabel": "Pingdom kostenlos testen",
+  "price": "Synthetic Monitoring ab 16,5 $/Monat bei jährlicher Abrechnung (198 $/Jahr für 10 Uptime-Checks, 1 erweiterten Check, 50 SMS-Alarme); Real User Monitoring ab 16,5 $/Monat jährlich (100.000 Seitenaufrufe); kein Gratis-Tarif; 30 Tage kostenlos testen"
+ },
+ "statuscake": {
+  "tagline": "Uptime-, Ladezeit-, SSL- und Domain-Monitoring aus UK mit Gratis-Tarif",
+  "bestFor": [
+   "Kleine Unternehmen, die kostenlose Uptime-Checks wollen",
+   "Agenturen, die SSL- und Domain-Abläufe überwachen",
+   "Teams in UK und Europa, die in Pfund zahlen"
+  ],
+  "benefits": [
+   "Gratis-Tarif mit 10 Uptime-Monitoren sowie Ladezeit-, Domain- und SSL-Monitoren.",
+   "Superior umfasst 100 Monitore mit 1-Minuten-Intervall und 50 SSL-Monitore.",
+   "Alarme auf 14 Plattformen, darunter Slack, Microsoft Teams, PagerDuty und Anrufe.",
+   "7 Tage kostenlos testen in jedem Tarif, ohne Kreditkarte."
+  ],
+  "limitations": [
+   "Der Gratis-Tarif prüft alle 5 Minuten und hat keine Server-Monitore.",
+   "Superior umfasst 1 Teammitglied, Business 9.",
+   "Per Rechnung bezahlte Jahrestarife müssen lange vor der Verlängerung gekündigt werden."
+  ],
+  "ctaLabel": "StatusCake kostenlos starten",
+  "price": "Gratis-Tarif (10 Uptime-Monitore, 5-Minuten-Intervall); Superior 12,49 £/Monat bei jährlicher Abrechnung oder 14,99 £ monatlich (100 Monitore, 1-Minuten-Intervall); Business 41,66 £/Monat jährlich oder 49,99 £ monatlich; Enterprise individuell; 7 Tage kostenlos testen, ohne Karte"
+ },
+ "senja": {
+  "tagline": "Video- und Text-Testimonials sammeln und überall zeigen",
+  "bestFor": [
+   "SaaS- und Kursanbieter, die Testimonials sammeln",
+   "Freelancer und Agenturen, die Social Proof zeigen",
+   "Teams, die Bewertungen von vielen Seiten importieren"
+  ],
+  "benefits": [
+   "Sammelt Video- und Text-Testimonials mit gebrandeten Formularen.",
+   "Importiert Social Proof von 18 Social-Media- und Bewertungsseiten.",
+   "Unbegrenzt Testimonial-Widgets und Walls of Love.",
+   "Gratis-Tarif mit 15 Testimonials; Starter ab 29 $ pro Monat."
+  ],
+  "limitations": [
+   "Im Gratis-Tarif werden Testimonials über 15 ausgeblendet.",
+   "Rich Snippets und Übersetzung nur im Pro-Tarif.",
+   "Zapier und Webhooks ab Starter."
+  ],
+  "ctaLabel": "Senja kostenlos starten",
+  "price": "Gratis-Tarif (15 Video- und Text-Testimonials); Starter 29 $/Monat (unbegrenzt Testimonials, 3 Formulare, 1 Projekt); Pro 59 $/Monat (unbegrenzt Formulare, 5 Projekte); jährliche Abrechnung bringt 2 Monate gratis"
+ },
+ "testimonial-to": {
+  "tagline": "Video- und Text-Testimonials, Walls of Love und Markenbeobachtung",
+  "bestFor": [
+   "Gründer, die Video-Testimonials sammeln",
+   "Marketer, die Social Proof auf Landingpages einbetten",
+   "Teams, die Bewertungseinladungen automatisieren"
+  ],
+  "benefits": [
+   "Wall-of-Love-Widgets für Ihre Website.",
+   "Import aus Social Media und über 10 Bewertungsseiten.",
+   "Brand Monitor (2.000 Erwähnungen) und 1.000 automatische Einladungen in höheren Tarifen.",
+   "7 Tage kostenlos testen in jedem bezahlten Tarif."
+  ],
+  "limitations": [
+   "Starter speichert insgesamt nur 2 Video-Testimonials.",
+   "Videos sind bei Free und Starter auf 2 Minuten begrenzt.",
+   "Ultimate wird pro Space berechnet; weitere Spaces kosten extra."
+  ],
+  "ctaLabel": "Testimonial.to kostenlos testen",
+  "price": "Gratis-Tarif (insgesamt 2 Video- und 10 Text-Testimonials); Starter 25 $/Monat bei jährlicher Abrechnung (300 $/Jahr); Ultimate 50 $/Monat pro Space jährlich (600 $/Jahr); Ultimate + 95 $/Monat pro Space jährlich; Enterprise individuell; 7 Tage Test in jedem bezahlten Tarif"
+ },
+ "trustpilot": {
+  "tagline": "Öffentliche Bewertungsplattform mit Einladungen und TrustScore-Widgets",
+  "bestFor": [
+   "Onlineshops, die öffentliches Vertrauen aufbauen",
+   "Marken, die Bewertungen auf einer unabhängigen Plattform wollen",
+   "Größere Unternehmen mit Bewertungen über mehrere Domains"
+  ],
+  "benefits": [
+   "Bewertungen auf einer unabhängigen öffentlichen Plattform mit TrustScore.",
+   "Bewertungseinladungen und Widgets für Ihre Website.",
+   "Gratis-Tarif mit 50 automatischen Einladungen pro Monat.",
+   "Premium ergänzt KI-Sichtbarkeits-Tracking und Analysen."
+  ],
+  "limitations": [
+   "Bezahlte Tarife gelten pro Domain mit 12 Monaten Vorauszahlung.",
+   "API-Zugang ist ein Add-on ab Premium.",
+   "Der Endpreis hängt von einem Angebot nach Traffic und Umsatz ab."
+  ],
+  "ctaLabel": "Trustpilot kostenlos starten",
+  "price": "Gratis-Tarif (50 automatische Einladungen/Monat, 1 Nutzer); Plus ab 319 $/Monat pro Domain bei jährlicher Abrechnung; Premium ab 799 $/Monat pro Domain jährlich; Enterprise auf Anfrage; Verträge über 12 Monate im Voraus; 14 Tage Plus kostenlos testen"
+ },
+ "rewardful": {
+  "tagline": "Affiliate- und Empfehlungssoftware für SaaS mit Stripe und Paddle",
+  "bestFor": [
+   "SaaS-Unternehmen mit Abrechnung über Stripe",
+   "Gründer, die ihr erstes Partnerprogramm starten",
+   "Teams, die Partner über PayPal oder Wise auszahlen"
+  ],
+  "benefits": [
+   "Zwei-Wege-Synchronisierung mit Stripe, dazu Paddle-Unterstützung.",
+   "Tracking von Gutscheincodes und beidseitige Prämien.",
+   "Erkennung von Selbstempfehlungs-Betrug.",
+   "0 % Transaktionsgebühr auf Partnerumsatz; 14 Tage kostenlos testen."
+  ],
+  "limitations": [
+   "Die Tarife sind nach Partnerumsatz begrenzt.",
+   "Starter erlaubt 1 Kampagne und bis zu 2 Teammitglieder.",
+   "Gebrandetes Portal und eigene Domain sind nicht in Starter enthalten."
+  ],
+  "ctaLabel": "Rewardful kostenlos testen",
+  "price": "Starter 49 $/Monat oder 490 $/Jahr (bis 7.500 $ Partnerumsatz pro Monat); Growth 99 $/Monat oder 990 $/Jahr (bis 15.000 $); Enterprise ab 149 $/Monat; 0 % Transaktionsgebühr; 14 Tage kostenlos testen"
+ },
+ "firstpromoter": {
+  "tagline": "Affiliate-Software mit mehrstufigen Provisionen und vielen Abrechnungs-Integrationen",
+  "bestFor": [
+   "SaaS mit Chargebee, Recurly oder Braintree",
+   "Creator, die über Kajabi oder ThriveCart verkaufen",
+   "Programme mit mehrstufigen Provisionen"
+  ],
+  "benefits": [
+   "Integration mit Stripe, Paddle, Chargebee, Recurly und Braintree.",
+   "Mehrstufige Provisionen bis 3 Ebenen und Cookies bis 9.999 Tage.",
+   "Auszahlungen per PayPal, Wise, Stripe, Krypto und Banküberweisung.",
+   "14 Tage kostenlos testen, ohne Kreditkarte."
+  ],
+  "limitations": [
+   "Starter ist auf 1.000 Partner und 3 Kampagnen begrenzt.",
+   "Eigene Dashboard-Domain ab Business.",
+   "White-Labeling und SSO nur in Enterprise."
+  ],
+  "ctaLabel": "FirstPromoter kostenlos testen",
+  "price": "Starter 49 $/Monat oder 490 $/Jahr (bis 5.000 $ Partnerumsatz pro Monat, 1.000 Partner, 3 Kampagnen); Business 99 $/Monat oder 990 $/Jahr (bis 15.000 $/Monat); Enterprise individuell; 14 Tage kostenlos testen, ohne Karte"
+ },
+ "tolt": {
+  "tagline": "Affiliate-Software mit unbegrenzt Partnern, automatischen Auszahlungen und Steuerformularen",
+  "bestFor": [
+   "SaaS-Teams mit vielen Partnern",
+   "US-Unternehmen, die 1099-Meldungen für Partner brauchen",
+   "Teams, die ein gebrandetes Portal auf eigener Domain wollen"
+  ],
+  "benefits": [
+   "Unbegrenzt Partner und Empfehlungen.",
+   "Gebrandetes Portal auf Ihrer eigenen Domain.",
+   "W-9- und W-8-Steuerformulare und 1099-Meldungen.",
+   "14 Tage kostenlos testen ohne Karte, und 30 Tage Erstattung."
+  ],
+  "limitations": [
+   "Automatische Auszahlungen kosten 2 % des ausgezahlten Betrags.",
+   "Betrugsschutz und Entfernen des Tolt-Brandings nur in Pro.",
+   "Kein Gratis-Tarif."
+  ],
+  "ctaLabel": "Tolt kostenlos testen",
+  "price": "Growth 99 $/Monat bei monatlicher Abrechnung (bis 20k $ Partnerumsatz pro Monat); Pro 199 $/Monat (bis 50k $); Enterprise individuell; jährliche Abrechnung bringt 2 Monate gratis; automatische Auszahlungen 2 % des ausgezahlten Betrags; 14 Tage kostenlos testen, ohne Karte"
+ },
+ "smith-ai": {
+  "tagline": "KI- und menschliche Rezeptionisten, die Anrufe annehmen, Leads qualifizieren und Termine buchen",
+  "bestFor": [
+   "US-Kanzleien und Dienstleister",
+   "Kleine Unternehmen, die Anrufe verpassen",
+   "Teams, die einen Menschen als Backup für die KI-Rezeption wollen"
+  ],
+  "benefits": [
+   "KI-Anrufannahme rund um die Uhr mit Lead-Qualifizierung und Aufnahme.",
+   "Terminbuchung und individuelle Anrufweiterleitung.",
+   "Weiterleitung an menschliche Rezeptionisten in Nordamerika, jederzeit.",
+   "Anrufdaten gehen an HubSpot, Salesforce, Clio oder Zapier."
+  ],
+  "limitations": [
+   "Abrechnung pro Anruf; beantwortete Spam-Anrufe zählen zum Kontingent.",
+   "AI Basic ohne Live-Support und ohne individuelle Integrationen.",
+   "30 Tage Kündigungsfrist; menschliche Rezeption ab 300 $ pro Monat."
+  ],
+  "ctaLabel": "Mit Smith.ai starten",
+  "price": "AI Receptionist Basic 50 $/Monat (25 Anrufe, danach 3 $ pro Anruf); Pro ab 150 $/Monat (75 Anrufe); Custom ab 500 $/Monat; menschliche Rezeption ab 300 $/Monat (30 Anrufe); monatlich kündbar mit 30 Tagen Frist; 30 Tage Geld-zurück-Garantie"
+ },
+ "rosie": {
+  "tagline": "KI-Telefonannahme für kleine Unternehmen in den USA und Kanada",
+  "bestFor": [
+   "Kleine Unternehmen in den USA und Kanada, die Anrufe verpassen",
+   "Handwerks- und lokale Dienstleister",
+   "Unternehmen mit englisch- und spanischsprachigen Kunden"
+  ],
+  "benefits": [
+   "KI-Anrufannahme rund um die Uhr auf Englisch und Spanisch.",
+   "Bucht Termine im Kalender und leitet Anrufe mit Übergabe weiter (ab Scale).",
+   "Vorwahl frei wählbar, mit iOS- und Android-Apps und Spam-Erkennung.",
+   "7 Tage kostenlos testen; Professional ab 49 $ pro Monat."
+  ],
+  "limitations": [
+   "Nur für die Nutzung in den USA und Kanada, auch für Anrufer.",
+   "Tarife sind nach Minuten begrenzt; Kalenderbuchung ab Scale (149 $ pro Monat).",
+   "Nur Englisch und Spanisch."
+  ],
+  "ctaLabel": "Rosie kostenlos testen",
+  "price": "Professional 49 $/Monat (250 Minuten); Scale 149 $/Monat (1.000 Minuten); Growth 299 $/Monat (2.000 Minuten); jährliche Abrechnung bringt 2 Monate gratis; Website-Chat kostenlos; 7 Tage kostenlos testen"
+ },
+ "uscreen": {
+  "tagline": "Video-Mitgliederplattform mit Storefront, Livestreams und gebrandeten Apps",
+  "bestFor": [
+   "Fitness-, Yoga- und Bildungs-Creator, die Videos verkaufen",
+   "Creator, die einen Katalog im Netflix-Stil wollen",
+   "Unternehmen auf dem Weg zu gebrandeten TV- und Mobile-Apps"
+  ],
+  "benefits": [
+   "Katalog und Storefront im Netflix-Stil in jedem Tarif.",
+   "Abos, Einzelverkäufe, Zahlungen, Auszahlungen und Steuern werden für Sie erledigt.",
+   "Integriertes Livestreaming mit einer Live-Stunde inklusive.",
+   "14 Tage kostenlos testen; gebrandete Apps im App Store und bei Google Play mit App Essentials."
+  ],
+  "limitations": [
+   "Starter ist auf 100 Abonnenten begrenzt und nutzt eine Uscreen-Domain.",
+   "Growth und App Essentials berechnen eine Gebühr pro Abonnent.",
+   "Gebrandete Apps ab 449 $ pro Monat und nur nach Vertriebsgespräch."
+  ],
+  "ctaLabel": "Uscreen kostenlos testen",
+  "price": "Starter 49 $/Monat (nur monatlich, bis 100 Abonnenten, keine Abonnentengebühr); Growth 149 $/Monat bei jährlicher Abrechnung oder 199 $ monatlich plus 1,99 $ pro Abonnent; App Essentials 449 $/Monat jährlich oder 499 $ monatlich plus 0,99 $ pro Abonnent; Custom auf Anfrage; 14 Tage kostenlos testen"
+ },
+ "passion-io": {
+  "tagline": "Gebrandete Coaching-Apps mit KI-Coach, Challenges und Zahlungen",
+  "bestFor": [
+   "Coaches und Trainer mit bezahlten Programmen",
+   "Creator, die eine Community in der eigenen App aufbauen",
+   "Kursanbieter, die einen KI-Coach für Mitglieder wollen"
+  ],
+  "benefits": [
+   "Jeder Tarif enthält Ihre eigene gebrandete App und einen kontextbezogenen KI-Coach.",
+   "Interaktive Produkte, Übungen, Check-ins und Challenges mit Bestenliste.",
+   "Abos, Mitgliedschaften, Einmal- oder kostenlose Produkte.",
+   "30 Tage Geld-zurück-Garantie für Erstabonnenten."
+  ],
+  "limitations": [
+   "Launch ist auf 250 Nutzer, 25 Videos und 3 Produkte begrenzt.",
+   "Eigener App-Store-Eintrag ab Expand (599 $ pro Monat bei jährlicher Abrechnung).",
+   "Zahlungsgebühren von 2,0–3,9 % zusätzlich zu Apple-, Google- und Stripe-Gebühren."
+  ],
+  "ctaLabel": "Mit Passion.io starten",
+  "price": "Launch 119 $/Monat bei jährlicher Abrechnung (250 Nutzer, 3,9 % Zahlungsgebühr); Scale 279 $/Monat jährlich (1.000 Nutzer, 2,7 %); Expand 599 $/Monat jährlich (unbegrenzt Nutzer, eigener App-Store-Eintrag, 2,0 %); Plus auf Anfrage; monatliche Abrechnung bis zu 20 % teurer; 30 Tage Geld-zurück-Garantie für Erstabonnenten"
+ },
+ "storylane": {
+  "tagline": "Interaktive Produktdemos aus Ihrer App, Screenshots oder Videos",
+  "bestFor": [
+   "SaaS-Marketingteams, die Demos auf ihre Website bringen",
+   "Vertriebsteams, die personalisierte Demos verschicken",
+   "Gründer, die mit einer kostenlosen Demo starten"
+  ],
+  "benefits": [
+   "Macht aus Produktvideos oder Screenshots interaktive Demos.",
+   "Personalisierungs-Tokens für Namen, Logos und Währungen.",
+   "Gratis-Tarif mit 1 veröffentlichten Demo, unbegrenzten Aufrufen und Lead-Erfassung.",
+   "HubSpot und Zapier ab Starter; Salesforce-Integration in Premium."
+  ],
+  "limitations": [
+   "Der Gratis-Tarif erlaubt nur 1 veröffentlichte Demo gleichzeitig.",
+   "Zusätzliche Plätze kosten 40 $ bei Starter und 100 $ bei Growth.",
+   "Tests der bezahlten Tarife werden über den Vertrieb angefragt."
+  ],
+  "ctaLabel": "Storylane kostenlos starten",
+  "price": "Gratis-Tarif (1 Creator-Platz, 1 veröffentlichte Demo, unbegrenzte Aufrufe, Lead-Erfassung); Starter 40 $/Monat bei jährlicher Abrechnung oder 50 $ monatlich (1 Platz, weitere Plätze 40 $); Growth 500 $/Monat jährlich oder 625 $ monatlich (5 Plätze); Premium 1.200 $/Monat jährlich oder 1.500 $ monatlich (10 Plätze); Enterprise individuell"
+ },
+ "navattic": {
+  "tagline": "Plattform für interaktive Demos mit A/B-Tests und Account-Erkennung",
+  "bestFor": [
+   "B2B-SaaS-Teams mit demo-getriebenem Wachstum",
+   "Marketingteams, die Demo-Varianten testen",
+   "Vertriebsteams mit Gong, Salesloft oder Outreach"
+  ],
+  "benefits": [
+   "Interaktive HTML- und Mediendemos mit KI-Copilot.",
+   "A/B-Tests und Account-Erkennung in bezahlten Tarifen.",
+   "Salesforce, HubSpot und Marketo ab Base; Gong, Salesloft und Outreach ab Growth.",
+   "Kostenloser Starter-Tarif mit 1 Demo und unbegrenzten Aufrufen."
+  ],
+  "limitations": [
+   "Der Gratis-Tarif hat 1 Platz und 1 Demo.",
+   "Bezahlte Tarife ab 500 $ pro Monat bei jährlicher Abrechnung, Kauf über den Vertrieb.",
+   "Eigene Domains und SSO erst ab Growth."
+  ],
+  "ctaLabel": "Navattic kostenlos starten",
+  "price": "Starter kostenlos (1 Platz, 1 Demo, unbegrenzte Aufrufe); Base 500 $/Monat bei jährlicher Abrechnung oder 600 $ monatlich (5 Plätze, unbegrenzt HTML-Demos); Growth 1.200 $/Monat jährlich oder 1.400 $ monatlich (10 Plätze); Enterprise individuell; Startup-Preise auf Anfrage"
+ },
+ "vwo": {
+  "tagline": "Plattform für A/B-Tests, Personalisierung und Verhaltensanalyse, heute Wingify",
+  "bestFor": [
+   "Mittlere und große Unternehmen mit vielen Experimenten",
+   "Teams, die Tests und Heatmaps in einer Plattform wollen",
+   "Produktteams, die Feature-Experimente ergänzen"
+  ],
+  "benefits": [
+   "Visueller (WYSIWYG-) und Code-Editor mit unbegrenzt Experimenten, Varianten und Metriken.",
+   "Multi-Armed-Bandit-, multivariate und domainübergreifende Tests (Pro).",
+   "Verhaltensanalyse mit Heatmaps und Session-Aufzeichnungen.",
+   "30 Tage kostenlos testen, ohne Kreditkarte."
+  ],
+  "limitations": [
+   "Keine öffentlichen Preise.",
+   "Die Verhaltensanalyse speichert 1 Monat Daten bei Growth, 2 bei Pro und 3 bei Enterprise.",
+   "Feature-Experimente bei Growth sind auf 10 Feature Flags und 3 Umgebungen begrenzt."
+  ],
+  "ctaLabel": "VWO testen",
+  "price": "Alle Tarife (Growth, Pro, Enterprise) auf Anfrage; kein Gratis-Tarif; 30 Tage kostenlos testen, ohne Karte"
+ },
+ "hotjar": {
+  "tagline": "Heatmaps, Session Replays, Funnels und Umfragen, heute Teil von Contentsquare",
+  "bestFor": [
+   "Marketer, die herausfinden, wo Besucher abspringen",
+   "Produktteams, die Session Replays ansehen",
+   "Kleine Unternehmen, die ein kostenloses Heatmap-Tool wollen"
+  ],
+  "benefits": [
+   "Session Replays, Heatmaps, Funnels und Umfragen in jedem Tarif.",
+   "Gratis-Tarif mit 200.000 Sitzungen pro Monat.",
+   "Growth speichert 13 Monate Daten.",
+   "30 Tage Geld-zurück-Garantie bei Growth-Tarifen."
+  ],
+  "limitations": [
+   "Der Gratis-Tarif speichert Daten nur 1 Monat.",
+   "Growth wird für europäische Kunden in Euro, sonst in Dollar abgerechnet.",
+   "Der Jahresrabatt gilt nicht bei Zahlung per Rechnung."
+  ],
+  "ctaLabel": "Hotjar kostenlos starten",
+  "price": "Experience Analytics Free (200k Sitzungen pro Monat, 1 Monat Datenaufbewahrung); Growth ab 39 $/Monat (13 Monate Aufbewahrung; 20 % Rabatt bei jährlicher Zahlung in der App); Voice of Customer Growth ab 79 $/Monat; Pro und Enterprise individuell; 30 Tage Geld-zurück-Garantie bei Growth"
+ },
+ "microsoft-clarity": {
+  "tagline": "Kostenlose Heatmaps und Session-Aufzeichnungen ohne Traffic-Limits",
+  "bestFor": [
+   "Kleine Unternehmen ohne Budget",
+   "Websites mit viel Traffic, die bezahlte Limits sprengen würden",
+   "Teams, die Heatmaps neben Google Analytics ergänzen"
+  ],
+  "benefits": [
+   "Dauerhaft kostenlos, ohne Traffic-Limits und ohne Sampling.",
+   "Session-Aufzeichnungen und Heatmaps mit KI-Einblicken.",
+   "Keine Begrenzung der Websites pro Konto.",
+   "Integration mit Google Analytics und Cookie-Consent-Plattformen."
+  ],
+  "limitations": [
+   "Aufzeichnungen werden bis zu 30 Tage gespeichert.",
+   "Laut Nutzungsbedingungen besteht keine Support-Verpflichtung von Microsoft.",
+   "Keine A/B-Tests oder Umfragen."
+  ],
+  "ctaLabel": "Clarity kostenlos starten",
+  "price": "Dauerhaft kostenlos, ohne Traffic-Limits, ohne Sampling und für unbegrenzt viele Websites"
+ },
+ "outscraper": {
+  "tagline": "Google-Maps-Unternehmensdaten, Bewertungen und Kontakte nach Verbrauch",
+  "bestFor": [
+   "Agenturen, die Lead-Listen lokaler Unternehmen aufbauen",
+   "Marketer, die Google-Maps-Bewertungen sammeln",
+   "Entwickler, die Unternehmensdaten per API wollen"
+  ],
+  "benefits": [
+   "Extrahiert lokale Unternehmen mit E-Mails, Websites, Telefonnummern und Adressen aus Google Maps.",
+   "Ergänzt Listen um E-Mails und Kontaktdaten.",
+   "Die ersten 500 Unternehmen pro Monat kostenlos, danach 3 $ pro 1.000.",
+   "Export als CSV, Excel oder JSON, mit API-Zugang und HubSpot-Integration."
+  ],
+  "limitations": [
+   "Vor der ersten Nutzung ist eine Zahlungsmethode nötig.",
+   "Käufe werden nicht erstattet.",
+   "Nachträgliche Rechnungen werden nach 3 Tagen von Ihrer Karte abgebucht."
+  ],
+  "ctaLabel": "Outscraper kostenlos starten",
+  "price": "Nach Verbrauch, ohne Abo: die ersten 500 Unternehmen pro Monat kostenlos, danach 3 $ pro 1.000 Unternehmen bis 100.000 und 1 $ pro 1.000 darüber; gleiche Stufen für Bewertungen und E-Mail- und Kontaktanreicherung; vorausbezahlte Credits verfallen nie; vor der ersten Nutzung ist eine Zahlungsmethode nötig"
+ },
+ "fathom": {
+  "tagline": "Management-Reporting, Prognosen und Konsolidierung für Steuerberater und Unternehmen",
+  "bestFor": [
+   "Steuerberater und Berater mit Reporting für Mandanten",
+   "Gruppen, die mehrere Firmen und Währungen konsolidieren",
+   "Finanzteams, die Cashflow-Prognosen brauchen"
+  ],
+  "benefits": [
+   "Gebrandete Management-Berichte pro Mandant.",
+   "Dreifache Cashflow-Prognose (GuV, Bilanz, Cashflow).",
+   "Mehrwährungs-Konsolidierung mit Eliminierungen, für bis zu 300 Einheiten.",
+   "14 Tage kostenlos testen ohne Kreditkarte; monatlich, ohne Vertrag."
+  ],
+  "limitations": [
+   "Gebühren werden im Voraus berechnet und nicht erstattet, ohne Gutschrift für Teilmonate.",
+   "Eine Kündigung gilt nur, wenn sie in der App erfolgt.",
+   "Kein Gratis-Tarif."
+  ],
+  "ctaLabel": "Fathom kostenlos testen",
+  "price": "Fathom Pro 59 $/Monat für 1 Firma, plus 59 $ pro weitere Firma; Fathom Portfolio 67 $/Monat für 100 Firmen; Enterprise individuell (ab 51 Firmen); monatlich, ohne Vertrag; 14 Tage kostenlos testen, ohne Karte"
+ },
  "semrush": {
   "tagline": "All-in-one für SEO, Wettbewerbsanalyse und KI-Suchsichtbarkeit",
   "bestFor": [

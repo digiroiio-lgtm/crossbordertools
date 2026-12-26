@@ -8273,12 +8273,13 @@ export const partnerProfiles: Record<string, ToolProfile> = {
   ],
   "verification": {
    "features": "verified",
-   "countries": "partial",
+   "countries": "verified",
    "pricing": "verified",
    "integrations": "partial",
-   "checkedAt": "2026-12-18",
+   "checkedAt": "2026-12-26",
    "sources": [
-    "https://www.convert.com/pricing/"
+    "https://www.convert.com/pricing/",
+    "https://www.convert.com/terms-of-service/"
    ]
   }
  },

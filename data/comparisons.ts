@@ -14,6 +14,83 @@ export interface Comparison {
 
 export const comparisons: Comparison[] = [
   {
+    slug: "uptimerobot-vs-better-stack", a: "uptimerobot", b: "better-stack",
+    reasons: {
+      a: ["you want the most free monitors: 50 at 5-minute checks", "you want simple setup in minutes"],
+      b: ["you need phone alerts and on-call scheduling", "you want logs and error tracking next to uptime"],
+    },
+  },
+  {
+    slug: "uptimerobot-vs-statuscake", a: "uptimerobot", b: "statuscake",
+    reasons: {
+      a: ["you want more free monitors (50)", "you want status pages on an affordable paid plan"],
+      b: ["you want SSL and domain monitoring on the free plan", "you prefer paying in pounds, from £12.49 a month billed annually"],
+    },
+  },
+  {
+    slug: "truereview-vs-senja", a: "truereview", b: "senja",
+    reasons: {
+      a: ["you want more Google reviews for a local or service business", "you want automated review requests after every job"],
+      b: ["you want video and text testimonials on your website", "you want a free plan with 15 testimonials"],
+    },
+  },
+  {
+    slug: "reditus-vs-rewardful", a: "reditus", b: "rewardful",
+    reasons: {
+      a: ["you sell B2B SaaS and want access to a marketplace of B2B affiliates", "you want hands-on support"],
+      b: ["you bill through Stripe and want two-way sync", "you want a lower entry price, from $49 a month"],
+    },
+  },
+  {
+    slug: "guideflow-vs-storylane", a: "guideflow", b: "storylane",
+    reasons: {
+      a: ["you want unlimited viewers on the free plan and video or GIF export", "you want Solo for one person from $35 a month billed yearly"],
+      b: ["you want personalisation tokens for names, logos and currencies", "you want Salesforce integration on a higher plan"],
+    },
+  },
+  {
+    slug: "guideflow-vs-navattic", a: "guideflow", b: "navattic",
+    reasons: {
+      a: ["you want a low-cost paid plan for one person", "you want AI translation of demos"],
+      b: ["you want A/B testing and account identification", "your sales team uses Gong, Salesloft or Outreach"],
+    },
+  },
+  {
+    slug: "convert-vs-vwo", a: "convert", b: "vwo",
+    reasons: {
+      a: ["you want published prices, from $299 a month billed annually", "you want privacy-first A/B testing"],
+      b: ["you want testing, personalisation and heatmaps in one platform", "you want a 30-day free trial"],
+    },
+  },
+  {
+    slug: "page-pulse-vs-hotjar", a: "page-pulse", b: "hotjar",
+    reasons: {
+      a: ["you want simple page analytics with AI insights instead of reports", "you track a few key pages"],
+      b: ["you want session replays, funnels and surveys", "you want a free plan with 200,000 monthly sessions"],
+    },
+  },
+  {
+    slug: "page-pulse-vs-microsoft-clarity", a: "page-pulse", b: "microsoft-clarity",
+    reasons: {
+      a: ["you want AI answers about your key pages and support from the vendor", "you want plans by number of pages"],
+      b: ["you want heatmaps and recordings free, with no traffic limits", "you run many sites"],
+    },
+  },
+  {
+    slug: "orateur-vs-rosie", a: "orateur", b: "rosie",
+    reasons: {
+      a: ["your business is outside the US and Canada", "you want a free phone number and WhatsApp on Pro"],
+      b: ["you're in the US or Canada and want English and Spanish", "you want iOS and Android apps and your own area code"],
+    },
+  },
+  {
+    slug: "audiorista-vs-passion-io", a: "audiorista", b: "passion-io",
+    reasons: {
+      a: ["you publish audio, video or text such as podcasts, audiobooks or courses", "you want a 30-day free trial"],
+      b: ["you run coaching programmes with check-ins and challenges", "you want an AI coach in your app"],
+    },
+  },
+  {
     slug: "revenuecat-vs-adapty", a: "revenuecat", b: "adapty",
     reasons: {
       a: ["you want the most integrations, including AppsFlyer, Adjust, Amplitude and Braze", "you sell on iOS, Android, the web and more from one backend"],

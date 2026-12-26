@@ -1,5 +1,49 @@
 /** German translations of the hand-written comparison reasons in data/comparisons.ts (same order, same facts). */
 export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }> = {
+  "uptimerobot-vs-better-stack": {
+    a: ["Sie die meisten kostenlosen Monitore möchten: 50 mit 5-Minuten-Prüfung", "Sie eine einfache Einrichtung in Minuten möchten"],
+    b: ["Sie Anrufalarme und Bereitschaftspläne brauchen", "Sie Logs und Fehler-Tracking neben der Uptime möchten"],
+  },
+  "uptimerobot-vs-statuscake": {
+    a: ["Sie mehr kostenlose Monitore möchten (50)", "Sie Statusseiten in einem günstigen bezahlten Tarif möchten"],
+    b: ["Sie SSL- und Domain-Monitoring im Gratis-Tarif möchten", "Sie lieber in Pfund zahlen, ab 12,49 £ pro Monat bei jährlicher Abrechnung"],
+  },
+  "truereview-vs-senja": {
+    a: ["Sie mehr Google-Bewertungen für ein lokales Unternehmen oder einen Dienstleister möchten", "Sie automatische Bewertungsanfragen nach jedem Auftrag möchten"],
+    b: ["Sie Video- und Text-Testimonials auf Ihrer Website möchten", "Sie einen Gratis-Tarif mit 15 Testimonials möchten"],
+  },
+  "reditus-vs-rewardful": {
+    a: ["Sie B2B-SaaS verkaufen und Zugang zu einem Marktplatz mit B2B-Affiliates möchten", "Sie persönliche Unterstützung möchten"],
+    b: ["Sie über Stripe abrechnen und Zwei-Wege-Synchronisierung möchten", "Sie einen niedrigeren Einstiegspreis möchten, ab 49 $ pro Monat"],
+  },
+  "guideflow-vs-storylane": {
+    a: ["Sie unbegrenzte Betrachter im Gratis-Tarif und Export als Video oder GIF möchten", "Sie Solo für eine Person ab 35 $ pro Monat bei jährlicher Abrechnung möchten"],
+    b: ["Sie Personalisierungs-Tokens für Namen, Logos und Währungen möchten", "Sie die Salesforce-Integration in einem höheren Tarif möchten"],
+  },
+  "guideflow-vs-navattic": {
+    a: ["Sie einen günstigen bezahlten Tarif für eine Person möchten", "Sie KI-Übersetzung von Demos möchten"],
+    b: ["Sie A/B-Tests und Account-Erkennung möchten", "Ihr Vertrieb Gong, Salesloft oder Outreach nutzt"],
+  },
+  "convert-vs-vwo": {
+    a: ["Sie veröffentlichte Preise möchten, ab 299 $ pro Monat bei jährlicher Abrechnung", "Sie datenschutzorientierte A/B-Tests möchten"],
+    b: ["Sie Tests, Personalisierung und Heatmaps in einer Plattform möchten", "Sie 30 Tage kostenlos testen möchten"],
+  },
+  "page-pulse-vs-hotjar": {
+    a: ["Sie einfache Seitenanalyse mit KI-Einblicken statt Berichten möchten", "Sie wenige wichtige Seiten messen"],
+    b: ["Sie Session Replays, Funnels und Umfragen möchten", "Sie einen Gratis-Tarif mit 200.000 Sitzungen pro Monat möchten"],
+  },
+  "page-pulse-vs-microsoft-clarity": {
+    a: ["Sie KI-Antworten zu Ihren wichtigsten Seiten und Support vom Anbieter möchten", "Sie Tarife nach Anzahl der Seiten möchten"],
+    b: ["Sie Heatmaps und Aufzeichnungen kostenlos und ohne Traffic-Limits möchten", "Sie viele Websites betreiben"],
+  },
+  "orateur-vs-rosie": {
+    a: ["Ihr Unternehmen außerhalb der USA und Kanadas sitzt", "Sie eine kostenlose Telefonnummer und WhatsApp in Pro möchten"],
+    b: ["Sie in den USA oder Kanada sind und Englisch und Spanisch möchten", "Sie iOS- und Android-Apps und eine eigene Vorwahl möchten"],
+  },
+  "audiorista-vs-passion-io": {
+    a: ["Sie Audio, Video oder Text wie Podcasts, Hörbücher oder Kurse veröffentlichen", "Sie 30 Tage kostenlos testen möchten"],
+    b: ["Sie Coaching-Programme mit Check-ins und Challenges betreiben", "Sie einen KI-Coach in Ihrer App möchten"],
+  },
   "revenuecat-vs-adapty": {
     a: ["Sie die meisten Integrationen möchten, darunter AppsFlyer, Adjust, Amplitude und Braze", "Sie auf iOS, Android, im Web und mehr aus einem Backend verkaufen"],
     b: ["Sie länger kostenlos bleiben möchten, unter 5.000 $ Monatsumsatz", "Sie einen Paywall-Builder mit über 50 Vorlagen und KI-Generator möchten"],
