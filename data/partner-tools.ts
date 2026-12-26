@@ -2827,8 +2827,8 @@ export const partnerTools: Tool[] = [
 {
  "pricingNote": "See current plans and pricing on the official website.",
  "affiliateUrl": "",
- "status": "pending",
- "lastVerified": "2026-12-19",
+ "status": "not-applied",
+ "lastVerified": "2026-12-26",
  "network": "Reditus",
  "slug": "authoredup",
  "name": "AuthoredUp",
