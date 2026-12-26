@@ -14,6 +14,41 @@ export interface Comparison {
 
 export const comparisons: Comparison[] = [
   {
+    slug: "revenuecat-vs-adapty", a: "revenuecat", b: "adapty",
+    reasons: {
+      a: ["you want the most integrations, including AppsFlyer, Adjust, Amplitude and Braze", "you sell on iOS, Android, the web and more from one backend"],
+      b: ["you stay free longer, under $5,000 a month in revenue", "you want a paywall builder with 50+ templates and an AI generator"],
+    },
+  },
+  {
+    slug: "appsflyer-vs-adjust", a: "appsflyer", b: "adjust",
+    reasons: {
+      a: ["you want a published price, $0.07 per conversion after 12,000 free", "you need fraud protection and SKAN tools in one place"],
+      b: ["you want iOS and SKAN measurement included at no extra charge", "you want data stored in Germany, the Netherlands or the US"],
+    },
+  },
+  {
+    slug: "amplitude-vs-mixpanel", a: "amplitude", b: "mixpanel",
+    reasons: {
+      a: ["you want a bigger free plan, 2 million events a month", "you're an eligible startup and want a free year of Growth"],
+      b: ["you need warehouse connectors for Snowflake, BigQuery and more", "you want open-source SDKs and published Growth prices"],
+    },
+  },
+  {
+    slug: "apptweak-vs-mobileaction", a: "apptweak", b: "mobileaction",
+    reasons: {
+      a: ["you track keywords in many countries (100+)", "you want App Store Connect and Google Play Console data next to rankings"],
+      b: ["you want the lowest price, from $12.5 a month billed yearly", "you want AI keyword suggestions and a metadata optimisation tool"],
+    },
+  },
+  {
+    slug: "onesignal-vs-braze", a: "onesignal", b: "braze",
+    reasons: {
+      a: ["you want a free plan and self-serve prices, Growth from $19 a month", "you're a small or mid-size app adding push fast"],
+      b: ["you run cross-channel lifecycle marketing with WhatsApp and SMS", "you have a CRM team and can sign an annual contract"],
+    },
+  },
+  {
     slug: "ahrefs-vs-semrush", a: "ahrefs", b: "semrush",
     reasons: {
       a: ["you mainly research backlinks and competitors' content", "you want API and MCP access on every plan"],

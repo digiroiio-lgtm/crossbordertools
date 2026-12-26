@@ -628,6 +628,61 @@ export const guidesDe: GuideDe[] = [
       { q: "Was kostet eine US-Geschäftsnummer?", a: "Quo enthält eine Nummer pro Nutzer ab 15 $ pro Monat bei jährlicher Abrechnung, weitere Nummern kosten 5 $ pro Monat. Aircall kostet 30 $ pro Lizenz und Monat bei mindestens 3 Lizenzen, weitere Nummern 6 $. RingCentral startet bei 20 $ pro Nutzer und Monat bei jährlicher Zahlung." },
     ],
   },
+  {
+    slug: "aso-tools",
+    en: "aso-tools",
+    title: "Die besten ASO-Tools für Apps",
+    h1: "Die besten ASO-Tools für mehr organische App-Downloads",
+    description: "ASO-Tools im Vergleich: AppTweak, MobileAction, Appfigures und AppScreens. Keyword-Recherche, Store-Analyse, Screenshots, Gratis-Tarife und Preise.",
+    intro: "App-Store-Optimierung (ASO) hilft Menschen, Ihre App in der Suche von App Store und Google Play zu finden. MobileAction ist das günstigste vollständige ASO-Tool, ab 12,5 $ pro Monat bei jährlicher Abrechnung für 100 Keywords. AppTweak deckt über 100 Länder mit einer Datenbank von über 30 Millionen Keywords ab, ab 79 $ pro Monat und mit 7 Tagen kostenlosem Test. Appfigures verbindet ASO mit Download- und Umsatzanalyse und hat einen kostenlosen Starter-Tarif. AppScreens erstellt die Store-Screenshots, die aus Suchtreffern Installs machen, kostenlos für die eigene App.",
+    howToChoose: [
+      { title: "Wie viele Keywords und Länder?", text: "MobileAction Lite umfasst 100 Keywords und 5 Apps; AppTweak Essential 500 Keywords und 6 Monate Verlauf. Wenn Sie in vielen Ländern starten, deckt die Keyword-Datenbank von AppTweak über 100 davon ab." },
+      { title: "Nur ASO oder auch Analyse?", text: "Appfigures zeigt Downloads, Umsätze, Abos und Auszahlungen neben Keyword-Rankings und Antworten auf Rezensionen, sodass Solo-Entwickler ein Dashboard für alles nutzen können." },
+      { title: "Die Screenshots nicht vergessen", text: "Rankings bringen Aufrufe; Screenshots gewinnen den Install. AppScreens erstellt Screenshots für alle Gerätegrößen, übersetzt sie in über 80 Sprachen und lädt sie direkt zu App Store Connect und Google Play Console hoch." },
+      { title: "Schalten Sie Apple Ads?", text: "Der Apple Ads Campaign Manager von AppTweak ist bis 25.000 $ Werbebudget pro Monat kostenlos, das Kampagnentool von MobileAction bis 10.000 $ pro Monat." },
+    ],
+    faqs: [
+      { q: "Gibt es ein kostenloses ASO-Tool?", a: "Appfigures hat einen kostenlosen Starter-Tarif und einen Test des Optimize-Tarifs ohne Karte. AppScreens ist für Screenshots der eigenen App kostenlos. AppTweak und MobileAction bieten stattdessen 7 Tage Test (geprüft im Dezember 2026)." },
+      { q: "Was ist das günstigste ASO-Tool?", a: "MobileAction Lite kostet 15 $ pro Monat oder 12,5 $ pro Monat bei jährlicher Abrechnung, für 100 Keywords, 5 Apps und 3 Monate Verlauf. Appfigures Connect startet bei 9,99 $ pro Monat." },
+      { q: "AppTweak oder MobileAction?", a: "AppTweak passt zu Teams, die Keywords in vielen Ländern verfolgen, mit Daten aus App Store Connect und Google Play Console, ab 79 $ pro Monat. MobileAction ist günstiger zum Einstieg und ergänzt KI-Keyword-Vorschläge und ein Tool zur Metadaten-Optimierung." },
+    ],
+  },
+  {
+    slug: "app-abo-plattformen",
+    en: "app-subscription-platforms",
+    title: "Die besten Plattformen für In-App-Abos",
+    h1: "Die besten Plattformen für In-App-Abos und Paywalls",
+    description: "RevenueCat, Adapty und Qonversion im Vergleich: kostenlose Umsatzschwellen, Gebühren, Paywall-Builder, A/B-Tests und SDKs für iOS, Android und Flutter.",
+    intro: "Abo-Plattformen übernehmen Käufe in App Store und Google Play, Paywalls und Umsatzanalyse, damit Sie sie nicht selbst bauen. Alle drei hier sind bis zu einer Umsatzschwelle kostenlos. RevenueCat ist kostenlos bis 2.500 $ monatlich erfasstem Umsatz, danach 1 %. Adapty ist kostenlos, solange Sie unter 5.000 $ pro Monat verdienen, danach 1 %. Qonversion ist kostenlos bis 7.000 $ pro Monat, danach 0,8 % des gesamten erfassten Umsatzes.",
+    howToChoose: [
+      { title: "Die Gratis-Schwelle vergleichen", text: "Qonversion bleibt am längsten kostenlos, bis 7.000 $ pro Monat. Beachten Sie: Darüber berechnet Qonversion den gesamten erfassten Umsatz, und Adapty rechnet weiter ab, auch wenn der Umsatz später unter 5.000 $ fällt." },
+      { title: "Paywall-Builder und Tests", text: "Der Builder von Adapty hat über 50 Vorlagen und einen KI-Generator; RevenueCat hat einen Paywall-Editor mit Vorlagen und A/B-Tests; Qonversion einen No-Code-Paywall-Builder mit Preis- und Onboarding-Experimenten." },
+      { title: "Plattformen und Tools prüfen", text: "Alle drei unterstützen iOS, Android, Flutter, React Native und Unity sowie Stripe und Paddle für Web-Zahlungen. RevenueCat listet die meisten Integrationen, darunter AppsFlyer, Adjust, Amplitude, Mixpanel und Braze." },
+    ],
+    faqs: [
+      { q: "Ist RevenueCat kostenlos?", a: "Ja, bis 2.500 $ monatlich erfasstem Umsatz. Darüber berechnet es 1 % des erfassten Umsatzes, gemessen vor dem Anteil von Apple oder Google (revenuecat.com, Dezember 2026)." },
+      { q: "Welche Abo-Plattform ist am günstigsten?", a: "Die Gebühr von Qonversion ist mit 0,8 % die niedrigste, und bis 7.000 $ pro Monat ist es kostenlos. RevenueCat und Adapty berechnen beide 1 % über ihren Schwellen von 2.500 $ und 5.000 $." },
+      { q: "Brauche ich überhaupt eine Abo-Plattform?", a: "Nicht unbedingt: Sie können StoreKit und Google Play Billing direkt nutzen. Diese Plattformen ersparen Ihnen Belegprüfung, plattformübergreifenden Zugang, Paywall-Tests und Umsatz-Dashboards." },
+    ],
+  },
+  {
+    slug: "mobile-attribution-tools",
+    en: "mobile-attribution-tools",
+    title: "Die besten Tools für Mobile Attribution",
+    h1: "Die besten Tools für Mobile Attribution bei App-Kampagnen",
+    description: "AppsFlyer, Adjust und Branch im Vergleich: Install-Attribution, SKAdNetwork, Deep Linking, Gratis-Tarife und Preise für App-Marketer.",
+    intro: "Ein Mobile Measurement Partner (MMP) zeigt, welche Anzeigen, Netzwerke und Links App-Installs bringen, auch unter iOS mit SKAdNetwork. AppsFlyer gibt im ersten Jahr 12.000 kostenlose Conversions und berechnet danach 0,07 $ pro Conversion; organische Installs sind kostenlos. Der Base-Tarif von Adjust ist im ersten Jahr bis 1.500 Conversions pro Monat kostenlos, mit iOS und SKAN inklusive. Branch ist am stärksten beim Deep Linking und verkauft seine Tarife nach einer kostenlosen Testphase auf Anfrage.",
+    howToChoose: [
+      { title: "Schalten Sie bezahlte Kampagnen?", text: "Attribution wird wichtig, sobald Sie für Installs bezahlen. Der kostenlose Zero-Tarif von AppsFlyer gilt nur für eigene Kanäle; bezahlte Kampagnen brauchen den nutzungsbasierten Growth-Tarif." },
+      { title: "Deep Linking", text: "Branch ist um Deferred Deep Linking und gebrandete Links über Web, E-Mail und Social aufgebaut. AppsFlyer und Adjust bieten ebenfalls Deep Linking." },
+      { title: "Wo Ihre Daten liegen", text: "Adjust speichert Daten in Deutschland, den Niederlanden und den USA. AppsFlyer exportiert Rohdaten per Data Locker nach BigQuery und Snowflake, ein kostenpflichtiges Add-on nach 30 Tagen Test." },
+    ],
+    faqs: [
+      { q: "Gibt es ein kostenloses Tool für Mobile Attribution?", a: "Der Base-Tarif von Adjust ist 12 Monate bis 1.500 Attributionen pro Monat kostenlos. Bei AppsFlyer sind die ersten 12.000 Conversions kostenlos, danach je 0,07 $, und organische Installs werden nie berechnet (offizielle Websites, Dezember 2026)." },
+      { q: "AppsFlyer oder Adjust?", a: "AppsFlyer veröffentlicht einen Preis pro Conversion und bietet Betrugsschutz und SKAN-Tools. Adjust enthält iOS- und SKAN-Messung ohne Aufpreis, aber Core- und Enterprise-Preise gibt es nur auf Anfrage." },
+      { q: "Brauche ich einen MMP für organische Downloads?", a: "Nein. Für organisches Wachstum reichen meist ein ASO-Tool und Produktanalyse wie Amplitude oder Mixpanel." },
+    ],
+  },
 ];
 
 export const getGuideDe = (slug: string) => guidesDe.find((g) => g.slug === slug);

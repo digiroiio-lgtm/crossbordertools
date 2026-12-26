@@ -1,5 +1,25 @@
 /** German translations of the hand-written comparison reasons in data/comparisons.ts (same order, same facts). */
 export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }> = {
+  "revenuecat-vs-adapty": {
+    a: ["Sie die meisten Integrationen möchten, darunter AppsFlyer, Adjust, Amplitude und Braze", "Sie auf iOS, Android, im Web und mehr aus einem Backend verkaufen"],
+    b: ["Sie länger kostenlos bleiben möchten, unter 5.000 $ Monatsumsatz", "Sie einen Paywall-Builder mit über 50 Vorlagen und KI-Generator möchten"],
+  },
+  "appsflyer-vs-adjust": {
+    a: ["Sie einen veröffentlichten Preis möchten, 0,07 $ pro Conversion nach 12.000 kostenlosen", "Sie Betrugsschutz und SKAN-Tools an einem Ort brauchen"],
+    b: ["Sie iOS- und SKAN-Messung ohne Aufpreis möchten", "Sie Daten in Deutschland, den Niederlanden oder den USA speichern möchten"],
+  },
+  "amplitude-vs-mixpanel": {
+    a: ["Sie einen größeren Gratis-Tarif möchten, 2 Millionen Events pro Monat", "Sie ein berechtigtes Startup sind und ein Jahr Growth kostenlos möchten"],
+    b: ["Sie Warehouse-Konnektoren für Snowflake, BigQuery und mehr brauchen", "Sie Open-Source-SDKs und veröffentlichte Growth-Preise möchten"],
+  },
+  "apptweak-vs-mobileaction": {
+    a: ["Sie Keywords in vielen Ländern verfolgen (über 100)", "Sie Daten aus App Store Connect und Google Play Console neben den Rankings möchten"],
+    b: ["Sie den niedrigsten Preis möchten, ab 12,5 $ pro Monat bei jährlicher Abrechnung", "Sie KI-Keyword-Vorschläge und ein Tool zur Metadaten-Optimierung möchten"],
+  },
+  "onesignal-vs-braze": {
+    a: ["Sie einen Gratis-Tarif und Self-Service-Preise möchten, Growth ab 19 $ pro Monat", "Sie als kleine oder mittlere App schnell Push einführen möchten"],
+    b: ["Sie kanalübergreifendes Lifecycle-Marketing mit WhatsApp und SMS betreiben", "Sie ein CRM-Team haben und einen Jahresvertrag abschließen können"],
+  },
   "ahrefs-vs-semrush": {
     a: ["Sie vor allem Backlinks und Inhalte der Konkurrenz analysieren", "Sie API- und MCP-Zugang in jedem Tarif möchten"],
     b: ["Sie mit einem Gratis-Tarif mit 10 Berichten pro Tag starten möchten", "Sie auch Social Media und Marktforschung in einem Tool brauchen"],

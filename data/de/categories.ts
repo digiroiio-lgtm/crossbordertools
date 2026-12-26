@@ -281,6 +281,20 @@ export const categoriesDe: CategoryDe[] = [
     ],
   },
   {
+    slug: "app-growth-marketing",
+    en: "app-growth",
+    name: "App-Growth & Marketing",
+    title: "App-Growth & Marketing: die besten Tools",
+    h1: "Die besten Tools für Wachstum und Marketing mobiler Apps",
+    description: "AppTweak, MobileAction, Appfigures, Amplitude, AppsFlyer, RevenueCat und OneSignal im Vergleich: ASO, Analyse, Attribution, Abos und Push.",
+    intro: "Mobile Apps wachsen mit einem kleinen Stack: ein ASO-Tool für organische Downloads (MobileAction ab 12,5 $ pro Monat bei jährlicher Abrechnung, AppTweak ab 79 $ pro Monat, Appfigures mit Gratis-Tarif), Produktanalyse (Amplitude kostenlos bis 2 Millionen Events pro Monat, Mixpanel kostenlos bis 1 Million), Attribution für bezahlte Kampagnen (AppsFlyer berechnet 0,07 $ pro Conversion nach 12.000 kostenlosen), eine Abo-Plattform (RevenueCat ist kostenlos bis 2.500 $ monatlich erfasstem Umsatz, danach 1 %) und Push-Benachrichtigungen (OneSignal hat einen Gratis-Tarif; Growth ab 19 $ pro Monat). Preise geprüft im Dezember 2026 auf den offiziellen Websites.",
+    faqs: [
+      { q: "Was ist das günstigste ASO-Tool?", a: "Appfigures hat einen kostenlosen Starter-Tarif, und der Lite-Tarif von MobileAction kostet 15 $ pro Monat oder 12,5 $ pro Monat bei jährlicher Abrechnung (100 Keywords, 5 Apps). AppTweak startet bei 79 $ pro Monat mit 7 Tagen kostenlosem Test (offizielle Websites, Dezember 2026)." },
+      { q: "RevenueCat, Adapty oder Qonversion?", a: "Alle drei verwalten In-App-Abos und Paywalls und sind bis zu einer Umsatzschwelle kostenlos: RevenueCat bis 2.500 $ monatlich erfasstem Umsatz (danach 1 %), Adapty unter 5.000 $ (danach 1 %) und Qonversion bis 7.000 $ (danach 0,8 % des gesamten erfassten Umsatzes)." },
+      { q: "Brauche ich ein Tool für mobile Attribution?", a: "Nur wenn Sie bezahlte Kampagnen schalten und wissen müssen, welche Anzeigen Installs bringen. Bei AppsFlyer sind die ersten 12.000 Conversions kostenlos, danach je 0,07 $; der Base-Tarif von Adjust ist im ersten Jahr bis 1.500 Conversions pro Monat kostenlos. Organische Installs berechnet AppsFlyer nicht." },
+    ],
+  },
+  {
     slug: "ki-sichtbarkeit",
     en: "ai-search-visibility",
     name: "KI-Sichtbarkeit (GEO & AEO)",

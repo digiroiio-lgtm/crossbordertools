@@ -231,6 +231,17 @@ export const categorySeo: Record<string, CategorySeo> = {
       { q: "How do I show up in AI search like ChatGPT?", a: "Clear pages that answer real questions, with structured data and mentions on trusted sites, help. Semrush and Search Atlas both track how your brand appears in AI-generated answers." },
     ],
   },
+  "app-growth": {
+    title: "Best App Growth & Marketing Tools (ASO, Analytics)",
+    h1: "Best app growth and marketing tools for mobile apps",
+    description: "Compare AppTweak, MobileAction, Appfigures, Amplitude, AppsFlyer, RevenueCat and OneSignal: ASO, analytics, attribution, subscriptions and push.",
+    intro: "Mobile apps grow with a small stack: an ASO tool for organic downloads (MobileAction from $12.5 a month billed yearly, AppTweak from $79 a month, Appfigures with a free plan), product analytics (Amplitude free up to 2 million events a month, Mixpanel free up to 1 million), attribution for paid campaigns (AppsFlyer charges $0.07 per conversion after 12,000 free ones), a subscription platform (RevenueCat is free up to $2,500 in monthly tracked revenue, then 1%) and push notifications (OneSignal has a free plan; Growth from $19 a month). Prices checked December 2026 on the official sites.",
+    faqs: [
+      { q: "What is the cheapest ASO tool?", a: "Appfigures has a free Starter plan, and MobileAction's Lite plan costs $15 a month or $12.5 a month billed yearly (100 keywords, 5 apps). AppTweak starts at $79 a month with a 7-day free trial (official sites, December 2026)." },
+      { q: "RevenueCat, Adapty or Qonversion?", a: "All three manage in-app subscriptions and paywalls and are free up to a revenue threshold: RevenueCat up to $2,500 in monthly tracked revenue (then 1%), Adapty under $5,000 (then 1%) and Qonversion up to $7,000 (then 0.8% of all tracked revenue)." },
+      { q: "Do I need a mobile attribution tool?", a: "Only if you run paid campaigns and need to know which ads bring installs. AppsFlyer's first 12,000 conversions are free, then $0.07 each; Adjust's Base plan is free for the first year up to 1,500 conversions a month. Organic installs aren't charged by AppsFlyer." },
+    ],
+  },
   "ai-tools": {
     title: "Best AI Tools for Small Business: Agents & Voice",
     h1: "Best AI tools and AI agents for small businesses",

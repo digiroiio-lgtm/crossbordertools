@@ -7,6 +7,370 @@ import type { Tool, ToolProfile } from "./types";
  */
 export const competitorTools: Tool[] = [
  {
+  "slug": "apptweak",
+  "name": "AppTweak",
+  "category": "app-growth",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "ASO and app market intelligence for the App Store and Google Play",
+  "description": "AppTweak is an App Store Optimization platform with keyword research across 100+ countries, competitor tracking, store data from App Store Connect and Google Play Console, and an Apple Ads campaign manager.",
+  "bestFor": [
+   "App teams growing organic downloads",
+   "Apps tracking keywords in many countries",
+   "Marketers running Apple Ads"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.apptweak.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "mobileaction",
+  "name": "MobileAction",
+  "category": "app-growth",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Low-cost ASO and Apple Ads tools for app marketers",
+  "description": "MobileAction offers App Store Optimization with keyword research, AI keyword suggestions and metadata optimisation, plus an Apple Ads campaign tool. It was acquired by InMobi in May 2026 and still runs as its own platform.",
+  "bestFor": [
+   "Indie developers starting with ASO on a small budget",
+   "Teams optimising App Store metadata",
+   "Advertisers managing Apple Ads"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.mobileaction.co/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "sensor-tower",
+  "name": "Sensor Tower",
+  "category": "app-growth",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Market intelligence on app downloads, revenue, ads and games",
+  "description": "Sensor Tower estimates app downloads, revenue, active users and retention, ad spend and game sales. It acquired data.ai (formerly App Annie) in March 2024 and AppMagic in May 2026.",
+  "bestFor": [
+   "Publishers sizing markets and competitors",
+   "Investors and strategy teams tracking app trends",
+   "Game studios benchmarking titles"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://sensortower.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "appfigures",
+  "name": "Appfigures",
+  "category": "app-growth",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "App analytics, ASO and download and revenue estimates in one place",
+  "description": "Appfigures brings downloads, revenue, subscriptions and payouts for your apps into one dashboard, tracks keyword rankings, reveals competitors' Apple Ads keywords and lets you reply to reviews. It has a free Starter plan.",
+  "bestFor": [
+   "Indie developers tracking several apps",
+   "Teams that want ASO and store analytics together",
+   "Studios replying to reviews in one place"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://appfigures.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "localazy",
+  "name": "Localazy",
+  "category": "app-growth",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "App and product localization with AI translations and developer tools",
+  "description": "Localazy manages translation keys for apps and websites, with in-context AI translations, Android, iOS, Flutter and React Native support, Figma and GitHub integrations, and App Store and Google Play description translation.",
+  "bestFor": [
+   "App teams launching in new languages",
+   "Developers who want translations in their CI pipeline",
+   "Small apps that fit the free plan"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://localazy.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26",
+  "commission": {
+   "type": "RevShare",
+   "offer": "20% of the first purchase for 12 months"
+  }
+ },
+ {
+  "slug": "appscreens",
+  "name": "AppScreens",
+  "category": "app-growth",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "App Store and Google Play screenshot maker with translation and direct upload",
+  "description": "AppScreens creates App Store and Google Play screenshots for every device size, translates them into 80+ languages, adds AI captions and uploads straight to App Store Connect and Google Play Console. It is free for your own app.",
+  "bestFor": [
+   "Indie developers making store screenshots fast",
+   "Apps localising screenshots for many countries",
+   "Agencies producing screenshots for clients (Scale plan)"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://appscreens.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26",
+  "commission": {
+   "type": "RevShare",
+   "offer": "50% of the first eligible sale (60-day cookie)"
+  }
+ },
+ {
+  "slug": "amplitude",
+  "name": "Amplitude",
+  "category": "app-growth",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Product analytics for mobile and web apps, with a free plan",
+  "description": "Amplitude tracks how people use your app with product and web analytics, session replay, feature flags and experiments. The free plan covers 2 million events a month, and SDKs exist for iOS, Android, React Native, Flutter and Unity.",
+  "bestFor": [
+   "Product teams measuring activation and retention",
+   "Startups that want a generous free plan",
+   "Teams combining analytics with experiments"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://amplitude.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26",
+  "commission": {
+   "type": "CPA",
+   "offer": "Commission per new account that completes data setup (PartnerStack)"
+  }
+ },
+ {
+  "slug": "mixpanel",
+  "name": "Mixpanel",
+  "category": "app-growth",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Event-based product analytics for apps, with a free plan",
+  "description": "Mixpanel shows funnels, retention and user behaviour in mobile and web apps, with session replay, experiments and feature flags, warehouse connectors and open-source SDKs. The free plan covers 1 million events a month.",
+  "bestFor": [
+   "Product teams analysing funnels and retention",
+   "Apps with event data in a warehouse",
+   "Startups on a free or low-cost plan"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://mixpanel.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "appsflyer",
+  "name": "AppsFlyer",
+  "category": "app-growth",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Mobile attribution, deep linking and fraud protection for app marketers",
+  "description": "AppsFlyer measures which ads and channels bring app installs, with multi-touch attribution, SKAdNetwork tools, deferred deep linking and fraud protection. Organic installs are free, and paid conversions are priced per conversion.",
+  "bestFor": [
+   "Apps running paid user acquisition",
+   "Teams needing SKAdNetwork measurement on iOS",
+   "Marketers fighting install fraud"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.appsflyer.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "adjust",
+  "name": "Adjust",
+  "category": "app-growth",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Mobile measurement and attribution with a free first year",
+  "description": "Adjust attributes installs to clicks and impressions, measures iOS with SKAdNetwork at no extra cost, offers deep linking and raw data exports, and keeps data in Germany, the Netherlands and the US. The Base plan is free for the first year.",
+  "bestFor": [
+   "Apps starting attribution on a free plan",
+   "Teams that want iOS SKAN measurement included",
+   "European teams that care where data is stored"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.adjust.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "branch",
+  "name": "Branch",
+  "category": "app-growth",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Deep linking and mobile attribution for app growth teams",
+  "description": "Branch combines deferred deep linking, branded links and dynamic routing with mobile measurement, multi-touch attribution and SKAdNetwork tools. Its Basics plan starts with a free trial; other plans are sold by quote.",
+  "bestFor": [
+   "Apps that rely on deep links from web, email and social",
+   "Teams combining deep linking and attribution",
+   "Marketers who want branded short links"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.branch.io/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "revenuecat",
+  "name": "RevenueCat",
+  "category": "app-growth",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "In-app subscription backend, paywalls and analytics, free to start",
+  "description": "RevenueCat handles in-app subscriptions across iOS, Android and the web, with a paywall editor, A/B tests, subscription analytics and integrations with attribution and analytics tools. It's free until $2,500 in monthly tracked revenue.",
+  "bestFor": [
+   "Indie developers adding subscriptions",
+   "Apps selling on iOS, Android and the web",
+   "Teams testing paywalls and prices"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.revenuecat.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "adapty",
+  "name": "Adapty",
+  "category": "app-growth",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Subscriptions, paywall builder and A/B tests for mobile apps",
+  "description": "Adapty provides purchase infrastructure for iOS, Android, Flutter, React Native and Unity, a paywall and onboarding builder with templates and AI, A/B tests on prices and paywalls, and revenue analytics. It's free under $5,000 in monthly revenue.",
+  "bestFor": [
+   "Apps optimising paywalls and pricing",
+   "Teams that want a no-code paywall builder",
+   "Apps under $5,000 a month that want to start free"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://adapty.io/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "qonversion",
+  "name": "Qonversion",
+  "category": "app-growth",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Subscription management and paywall testing with the highest free threshold",
+  "description": "Qonversion manages in-app subscriptions with cross-platform SDKs, a no-code paywall builder, price and paywall experiments and a refund tool. It's free up to $7,000 in monthly tracked revenue, then 0.8% of tracked revenue.",
+  "bestFor": [
+   "Apps that want to stay free for longer",
+   "Teams testing paywalls and prices",
+   "Apps with many team members (unlimited seats)"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://qonversion.io/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "onesignal",
+  "name": "OneSignal",
+  "category": "app-growth",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Push notifications, in-app messages and email with a free plan",
+  "description": "OneSignal sends mobile and web push notifications, in-app messages, email and SMS, with visual journeys and A/B tests. The free plan covers mobile push for up to 1,000 monthly active users, and Growth starts at $19 a month plus usage.",
+  "bestFor": [
+   "Apps adding push notifications quickly",
+   "Teams combining push, in-app and email",
+   "Startups that want a free plan"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://onesignal.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "braze",
+  "name": "Braze",
+  "category": "app-growth",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Enterprise customer engagement: push, in-app, email, SMS and WhatsApp",
+  "description": "Braze runs cross-channel customer engagement with push notifications, in-app messages, content cards, email, SMS and WhatsApp, journeys (Canvases) and experiments. Pricing is by quote based on monthly active users, with a 14-day free trial.",
+  "bestFor": [
+   "Larger apps running cross-channel lifecycle marketing",
+   "Teams that need WhatsApp and SMS next to push",
+   "Brands with dedicated CRM teams"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.braze.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
   "slug": "ahrefs",
   "name": "Ahrefs",
   "category": "seo-social",
@@ -291,6 +655,899 @@ export const competitorTools: Tool[] = [
 ];
 
 export const competitorProfiles: Record<string, ToolProfile> = {
+ "apptweak": {
+  "useCases": [
+   "aso",
+   "app-intelligence"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 79,
+   "note": "Essential from $79/month billed monthly ($949/year billed annually); Grow from $299/month ($3,590/year); Expand from $549/month ($6,590/year); Enterprise by quote; 7-day free trial; Apple Ads Campaign Manager free up to $25,000/month ad spend"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "app-store-connect",
+   "google-play-console",
+   "slack",
+   "appsflyer",
+   "adjust",
+   "branch"
+  ],
+  "benefits": [
+   "12+ keyword research tools on a database of over 30 million keywords in 100+ countries.",
+   "Connects App Store Connect and Google Play Console to show real store data next to keyword rankings.",
+   "Slack and email alerts, plus AppsFlyer, Adjust, Branch and Singular integrations.",
+   "7-day free trial; the Apple Ads Campaign Manager is free up to $25,000 a month in ad spend."
+  ],
+  "limitations": [
+   "Keyword limits and history grow by plan (500 keywords and 6 months of history on Essential).",
+   "All ranked keywords analysis, Apple Ads keyword intelligence and SSO are Enterprise-only.",
+   "Business plans are paid by card or PayPal; wire transfer is for Enterprise only."
+  ],
+  "ctaLabel": "Try AppTweak free",
+  "complements": [
+   "appscreens",
+   "appsflyer"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://www.apptweak.com/en/pricing",
+    "https://www.apptweak.com/en/legal/terms-of-services",
+    "https://www.apptweak.com/en/about/partners"
+   ]
+  }
+ },
+ "mobileaction": {
+  "useCases": [
+   "aso",
+   "app-intelligence"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 12.5,
+   "note": "Lite $15/month ($12.5/month billed yearly); Basic $69/month ($59/month billed yearly); Pro $239/month ($199/month billed yearly); Enterprise by quote; 7-day trial on Basic and Pro (card required); Apple Ads campaign tool free up to $10,000/month ad spend"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "app-store-connect",
+   "google-play-console",
+   "slack"
+  ],
+  "benefits": [
+   "Keyword research with AI-powered suggestions, volume and difficulty scores.",
+   "Metadata optimisation tool and a localization performance report.",
+   "Lite plan from $12.5 a month billed yearly.",
+   "Apple Ads campaign tool free up to $10,000 a month in ad spend."
+  ],
+  "limitations": [
+   "Lite covers 100 keywords, 5 apps, 3 months of history and 1 seat.",
+   "Ad creative insights, paid keyword insights and SSO are Enterprise-only.",
+   "The 7-day trial needs billing details and is one per user per product."
+  ],
+  "ctaLabel": "Try MobileAction",
+  "complements": [
+   "appscreens",
+   "adjust"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://www.mobileaction.co/pricing/",
+    "https://www.mobileaction.co/terms-of-service/",
+    "https://helpcenter.mobileaction.co/en/integrations",
+    "https://advertising.inmobi.com/company/press/inmobi-acquires-mobileaction-leading-ai-platform-for-ios-growth"
+   ]
+  }
+ },
+ "sensor-tower": {
+  "useCases": [
+   "app-intelligence",
+   "market-research",
+   "competitor-intel"
+  ],
+  "companySizes": [
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "quote",
+   "note": "Custom pricing by quote on an annual subscription; free account for tracking your own apps"
+  },
+  "ease": 3,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "api",
+   "snowflake",
+   "slack",
+   "salesforce"
+  ],
+  "benefits": [
+   "Estimates of app downloads, revenue, active users, retention, ratings and reviews.",
+   "Ad intelligence with ad spend, impressions and share of voice, plus web and video game insights.",
+   "Data by API, scheduled feed, Snowflake or alerts, with Slack and Salesforce integrations.",
+   "Owns data.ai (formerly App Annie) since 2024 and AppMagic since 2026."
+  ],
+  "limitations": [
+   "No public prices; sold on annual subscriptions through sales.",
+   "Built for larger teams; small apps may find it more than they need.",
+   "The Salesforce app is only for customers with certain data products."
+  ],
+  "ctaLabel": "Request a Sensor Tower demo",
+  "complements": [
+   "apptweak",
+   "amplitude"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://sensortower.com/demo",
+    "https://sensortower.com/product/connect",
+    "https://sensortower.com/tos",
+    "https://sensortower.com/press/press-release-sensor-tower-acquires-market-intelligence-platform-data-ai"
+   ]
+  }
+ },
+ "appfigures": {
+  "useCases": [
+   "aso",
+   "app-intelligence",
+   "reviews"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 7.99,
+   "note": "Free Starter plan; Connect $9.99/month ($7.99/month billed annually), Monitor $44.99/month, Optimize $149.99/month, Boost $399.99/month; Market Intelligence from $599.99/month; free trial of Optimize, no card"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "app-store-connect",
+   "google-play-console",
+   "slack",
+   "dropbox",
+   "api"
+  ],
+  "benefits": [
+   "Consolidates downloads, revenue, subscriptions, spend and payouts for all your apps.",
+   "Tracks keyword rankings and reveals competitors' Apple Ads keywords.",
+   "Reply to reviews from the same dashboard.",
+   "Free Starter plan, and a no-card free trial of the Optimize plan."
+  ],
+  "limitations": [
+   "Keyword and competitor limits depend on the plan (Monitor: 100 keywords, no competitors).",
+   "5 connected apps included, then $1.99 each.",
+   "Charges are not refundable; rankings update hourly only on higher plans."
+  ],
+  "ctaLabel": "Try Appfigures free",
+  "complements": [
+   "appscreens",
+   "revenuecat"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://appfigures.com/platform/pricing",
+    "https://appfigures.com/terms",
+    "https://appfigures.com/analytics/integrations"
+   ]
+  }
+ },
+ "localazy": {
+  "useCases": [
+   "localization"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 34,
+   "note": "Free up to 200 source keys; Professional $34/month billed annually ($41 monthly); Autopilot $78/month billed annually ($94 monthly); Business $175/month billed annually ($210 monthly); 14-day trial of Business, no card"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "figma",
+   "github",
+   "gitlab",
+   "android",
+   "ios",
+   "flutter",
+   "react-native",
+   "wordpress",
+   "shopify",
+   "zapier"
+  ],
+  "benefits": [
+   "Free plan up to 200 source keys, with unlimited seats, projects and languages.",
+   "In-context AI translations with DeepL, Google Translate, Amazon Translate and Azure.",
+   "Integrations for Figma, GitHub Actions, GitLab, Android, iOS, Flutter, React Native and Unity.",
+   "Translates App Store and Google Play descriptions too."
+  ],
+  "limitations": [
+   "Professional excludes webhooks, automations and third-party integrations such as Figma.",
+   "Branching and CSV import and export are Business and Enterprise only.",
+   "SSO and audit logs are Enterprise only."
+  ],
+  "ctaLabel": "Try Localazy free",
+  "complements": [
+   "appscreens",
+   "apptweak"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://localazy.com/pricing",
+    "https://localazy.com/compare-plans",
+    "https://localazy.com/integrations",
+    "https://localazy.com/terms-and-conditions"
+   ]
+  }
+ },
+ "appscreens": {
+  "useCases": [
+   "app-screenshots",
+   "aso"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 8.25,
+   "note": "Free for your own app; Pro $8.25/month billed annually ($99/year); Scale $15/month billed annually ($180/year)"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "app-store-connect",
+   "google-play-console",
+   "api"
+  ],
+  "benefits": [
+   "Screenshots for every iOS and Android device size.",
+   "Translates and localises into 80+ languages.",
+   "Direct upload to App Store Connect and Google Play Console on paid plans.",
+   "Free for your own app, with no card required."
+  ],
+  "limitations": [
+   "The free plan has 1 saved project, up to 5 screens and no localizations.",
+   "Client work needs the Scale plan's extended licence.",
+   "Monthly-billing prices aren't shown on the pricing page."
+  ],
+  "ctaLabel": "Try AppScreens free",
+  "complements": [
+   "apptweak",
+   "localazy"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://appscreens.com/pricing",
+    "https://appscreens.com/terms",
+    "https://appscreens.com/licence",
+    "https://appscreens.com/blog/appscreens-affiliate"
+   ]
+  }
+ },
+ "amplitude": {
+  "useCases": [
+   "app-analytics",
+   "web-analytics"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "note": "Free up to 2M events/month; Plus starts at $0 for the first 2M events/month (card required); Growth and Enterprise by quote; eligible startups get a free year of Growth"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "ios",
+   "android",
+   "react-native",
+   "flutter",
+   "unity",
+   "snowflake",
+   "bigquery",
+   "segment"
+  ],
+  "benefits": [
+   "Free plan with 2 million events a month, no credit card.",
+   "Product and web analytics, session replay for web and mobile, and unlimited feature flags.",
+   "SDKs for iOS, Android, React Native, Flutter and Unity; Snowflake and BigQuery integrations.",
+   "Startups with under $10M in funding and fewer than 20 employees get a free year of Growth."
+  ],
+  "limitations": [
+   "The free plan has 10 saved charts, 1 year of data and no behavioural cohorts or support.",
+   "A/B testing, SSO and project-level permissions need Growth or Enterprise.",
+   "Growth and Enterprise are priced by quote."
+  ],
+  "ctaLabel": "Try Amplitude free",
+  "complements": [
+   "appsflyer",
+   "revenuecat"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://amplitude.com/pricing",
+    "https://amplitude.com/docs/sdks",
+    "https://amplitude.com/terms",
+    "https://amplitude.com/affiliates"
+   ]
+  }
+ },
+ "mixpanel": {
+  "useCases": [
+   "app-analytics",
+   "web-analytics"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 50,
+   "note": "Free up to 1M events/month; Growth from $0 for 2M events/month, for example $50/month for 2.5M events billed monthly or $75/month for 3M events billed annually; Enterprise by quote"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "ios",
+   "android",
+   "react-native",
+   "flutter",
+   "unity",
+   "snowflake",
+   "bigquery",
+   "segment"
+  ],
+  "benefits": [
+   "Free plan with 1 million events a month, unlimited seats and 10,000 session replays.",
+   "Funnels and retention analysis, session replay, experiments and feature flags.",
+   "Warehouse connectors for Snowflake, BigQuery, Databricks, Redshift and Postgres.",
+   "Open-source SDKs for iOS, Android, React Native, Flutter and Unity."
+  ],
+  "limitations": [
+   "The free plan is capped at 1 million events and 10 active feature flags a month.",
+   "Warehouse connectors need a paid plan.",
+   "SCIM, anomaly detection and unlimited alerts are Enterprise only."
+  ],
+  "ctaLabel": "Try Mixpanel free",
+  "complements": [
+   "appsflyer",
+   "revenuecat"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://mixpanel.com/pricing/",
+    "https://docs.mixpanel.com/docs/tracking-methods/warehouse-connectors",
+    "https://mixpanel.com/legal/terms-of-use/",
+    "https://mixpanel.com/partners/"
+   ]
+  }
+ },
+ "appsflyer": {
+  "useCases": [
+   "mobile-attribution"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "usage",
+   "note": "Zero plan free (owned media only); Growth pay-as-you-go at $0.07 per conversion after 12,000 free conversions in the first year; Enterprise by quote; organic installs are free"
+  },
+  "ease": 3,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "ios",
+   "android",
+   "react-native",
+   "flutter",
+   "unity",
+   "bigquery",
+   "snowflake",
+   "segment"
+  ],
+  "benefits": [
+   "Mobile and multi-touch attribution with SKAN Conversion Studio for iOS.",
+   "Deferred deep linking, smart banners and fraud protection (Protect360).",
+   "First 12,000 conversions free, then $0.07 per conversion; organic installs are never charged.",
+   "SDKs for Android, iOS, React Native, Unity and Flutter; Data Locker to BigQuery and Snowflake."
+  ],
+  "limitations": [
+   "The free Zero plan isn't suitable for apps with paid campaigns.",
+   "Premium add-ons such as API access, Protect360 and Data Locker cost extra after a 30-day trial.",
+   "Enterprise pricing is by quote."
+  ],
+  "ctaLabel": "Start with AppsFlyer",
+  "complements": [
+   "amplitude",
+   "revenuecat"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://www.appsflyer.com/pricing/",
+    "https://dev.appsflyer.com/hc/docs/getting-started",
+    "https://www.appsflyer.com/legal/msa/"
+   ]
+  }
+ },
+ "adjust": {
+  "useCases": [
+   "mobile-attribution"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "note": "Base free for the first year (up to 1,500 monthly conversions); Core and Enterprise by quote; iOS and SKAN measurement included"
+  },
+  "ease": 3,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "ios",
+   "android",
+   "react-native",
+   "flutter",
+   "unity",
+   "segment"
+  ],
+  "benefits": [
+   "Click and impression attribution with unlimited organic installs, impressions and clicks.",
+   "iOS and SKAdNetwork measurement included at no extra charge.",
+   "Direct and deferred deep linking, with unlimited raw data access.",
+   "Data centres in Germany, the Netherlands and the US."
+  ],
+  "limitations": [
+   "Base is free for 12 months, up to 1,500 attributions a month, with English email support only.",
+   "Fraud prevention, TrueLink and other growth tools are paid add-ons on Core and Enterprise.",
+   "Core and Enterprise pricing is by quote; SSO and 2FA are add-ons."
+  ],
+  "ctaLabel": "Sign up for Adjust free",
+  "complements": [
+   "amplitude",
+   "revenuecat"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://www.adjust.com/pricing/",
+    "https://dev.adjust.com/en/sdk",
+    "https://www.adjust.com/terms/general-terms-and-conditions/"
+   ]
+  }
+ },
+ "branch": {
+  "useCases": [
+   "mobile-attribution"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "quote",
+   "note": "Basics starts with a free trial; Essentials and Enterprise by quote (no public prices)"
+  },
+  "ease": 3,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "ios",
+   "android",
+   "react-native",
+   "flutter",
+   "unity",
+   "segment"
+  ],
+  "benefits": [
+   "Deferred deep linking keeps the context of a user's tap through the app install.",
+   "Branded links and dynamic routing across web, email and social.",
+   "Real-time measurement, multi-touch attribution and SKAN tools.",
+   "Meta, Google, Apple Search Ads and TikTok measurement partner badges."
+  ],
+  "limitations": [
+   "No public prices.",
+   "Basics allows only 3 ad partners, 3 data webhooks and 3 postbacks.",
+   "CTV and OTT attribution is Enterprise-only."
+  ],
+  "ctaLabel": "Try Branch",
+  "complements": [
+   "amplitude",
+   "revenuecat"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://www.branch.io/pricing/",
+    "https://www.branch.io/products/deep-linking/",
+    "https://legal.branch.io/saas/branch-saas-main-services-agreement/"
+   ]
+  }
+ },
+ "revenuecat": {
+  "useCases": [
+   "app-subscriptions"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "note": "Free up to $2,500 monthly tracked revenue, then 1% of tracked revenue; Enterprise custom"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "ios",
+   "android",
+   "react-native",
+   "flutter",
+   "unity",
+   "stripe",
+   "paddle",
+   "appsflyer",
+   "adjust",
+   "amplitude",
+   "mixpanel"
+  ],
+  "benefits": [
+   "Free until $2,500 in monthly tracked revenue, then 1% of what you track.",
+   "Unified subscription backend for iOS, Android, web and more.",
+   "Paywall editor with templates, A/B tests and full-funnel analytics.",
+   "Integrates with Stripe, Paddle, AppsFlyer, Adjust, Amplitude, Mixpanel and Braze."
+  ],
+  "limitations": [
+   "The 1% fee is on gross revenue, before the Apple or Google cut.",
+   "Without a card on file, parts of the product stop working above $2,500 a month.",
+   "The Growth Tools-only option goes through sales."
+  ],
+  "ctaLabel": "Start RevenueCat free",
+  "complements": [
+   "amplitude",
+   "appsflyer"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://www.revenuecat.com/pricing",
+    "https://www.revenuecat.com/docs/getting-started/installation",
+    "https://www.revenuecat.com/terms",
+    "https://www.revenuecat.com/partners/services-partner-program"
+   ]
+  }
+ },
+ "adapty": {
+  "useCases": [
+   "app-subscriptions"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "note": "Free under $5,000 monthly revenue, then 1% of monthly tracked revenue; Enterprise custom"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "ios",
+   "android",
+   "flutter",
+   "react-native",
+   "unity",
+   "stripe",
+   "paddle",
+   "appsflyer",
+   "amplitude",
+   "firebase"
+  ],
+  "benefits": [
+   "Free while you earn under $5,000 a month; then 1% of monthly tracked revenue.",
+   "Flow and paywall builder with 50+ templates and an AI generator.",
+   "A/B tests on prices, paywalls and onboarding flows.",
+   "Live revenue, MRR, churn, ARPU and conversion metrics."
+  ],
+  "limitations": [
+   "Once billing starts it continues even if revenue later falls below $5,000.",
+   "If a payment fails, dashboard access is restricted until it's fixed.",
+   "Live chat support is only for paying customers."
+  ],
+  "ctaLabel": "Start Adapty free",
+  "complements": [
+   "amplitude",
+   "appsflyer"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://adapty.io/pricing/",
+    "https://adapty.io/terms/",
+    "https://adapty.io/partnerships/"
+   ]
+  }
+ },
+ "qonversion": {
+  "useCases": [
+   "app-subscriptions"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "note": "Free up to $7,000 monthly tracked revenue, then 0.8% of all tracked revenue; Enterprise custom"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "ios",
+   "android",
+   "flutter",
+   "react-native",
+   "unity",
+   "stripe",
+   "paddle",
+   "appsflyer",
+   "adjust",
+   "amplitude",
+   "mixpanel"
+  ],
+  "benefits": [
+   "Free up to $7,000 in monthly tracked revenue, with every feature included.",
+   "After that, 0.8% of tracked revenue (for example $64 a month at $8,000).",
+   "No-code paywall builder and experiments on paywalls, prices and onboarding.",
+   "Unlimited apps and seats."
+  ],
+  "limitations": [
+   "Above $7,000 the fee applies to all tracked revenue, not just the part above it.",
+   "Its terms allow suspension with 10 business days' notice and cap liability at $100.",
+   "Enterprise is priced by quote."
+  ],
+  "ctaLabel": "Start Qonversion free",
+  "complements": [
+   "amplitude",
+   "appsflyer"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://qonversion.io/pricing",
+    "https://qonversion.io/terms-of-service",
+    "https://qonversion.io/partners"
+   ]
+  }
+ },
+ "onesignal": {
+  "useCases": [
+   "push-notifications"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 19,
+   "note": "Free plan (mobile push for up to 1,000 monthly active users, 10,000 emails/month); Growth from $19/month plus usage ($0.012 per mobile monthly active user); Professional and Enterprise by quote"
+  },
+  "ease": 5,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "ios",
+   "android",
+   "react-native",
+   "flutter",
+   "unity",
+   "amplitude",
+   "mixpanel",
+   "segment",
+   "revenuecat"
+  ],
+  "benefits": [
+   "Mobile and web push, in-app messages, email and SMS from one place.",
+   "Visual journey builder for cross-channel flows and A/B tests.",
+   "Free plan for up to 1,000 monthly active users on mobile push.",
+   "SDKs for native, React Native, Flutter, Unity and more; integrates with Amplitude, Mixpanel and RevenueCat."
+  ],
+  "limitations": [
+   "Free keeps 30 days of reporting and Growth 90 days.",
+   "Frequency capping is Enterprise only; webhook steps need an annual plan.",
+   "Professional and Enterprise are annual contracts priced by quote."
+  ],
+  "ctaLabel": "Start OneSignal free",
+  "complements": [
+   "revenuecat",
+   "amplitude"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://onesignal.com/pricing",
+    "https://documentation.onesignal.com/docs/en/mobile-sdk-setup",
+    "https://onesignal.com/tos",
+    "https://onesignal.com/partners"
+   ]
+  }
+ },
+ "braze": {
+  "useCases": [
+   "push-notifications"
+  ],
+  "companySizes": [
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "quote",
+   "note": "Quote only, based on monthly active users and action credits; no free plan; 14-day free trial"
+  },
+  "ease": 3,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "ios",
+   "android",
+   "react-native",
+   "flutter",
+   "unity",
+   "revenuecat"
+  ],
+  "benefits": [
+   "Push, in-app messages, banners, content cards, email, SMS and WhatsApp in every tier.",
+   "Campaigns and Canvases for cross-channel journeys, with experimentation.",
+   "SDKs for Web, Android, Swift, React Native, Flutter, Unity and more.",
+   "14-day free trial."
+  ],
+  "limitations": [
+   "No free plan and no public prices.",
+   "Sold on contracts with a pool of action credits.",
+   "Built for larger teams; small apps may find it more than they need."
+  ],
+  "ctaLabel": "Start a Braze trial",
+  "complements": [
+   "revenuecat",
+   "amplitude"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://www.braze.com/pricing",
+    "https://www.braze.com/docs/developer_guide/sdk_integration",
+    "https://www.braze.com/company/legal/terms"
+   ]
+  }
+ },
  "ahrefs": {
   "useCases": [
    "seo",

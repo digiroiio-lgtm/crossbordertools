@@ -13,6 +13,7 @@ import { NEED_LABELS, REGION_LABELS } from "@/lib/match/vocab";
 export const ALTERNATIVE_BASES: { slug: string; need: NeedId; useCases: UseCase[]; also?: UseCase[]; exclude?: string[] }[] = [
   { slug: "shopify", need: "website", useCases: ["website", "receive-payments"], also: ["receive-payments"] },
   { slug: "hubspot", need: "crm", useCases: ["sales-crm"] },
+  { slug: "sensor-tower", need: "marketing", useCases: ["app-intelligence"] },
   { slug: "quickbooks", need: "accounting", useCases: ["bookkeeping", "invoicing"], exclude: ["revolut-business"] },
   { slug: "xero", need: "accounting", useCases: ["bookkeeping", "invoicing"], exclude: ["revolut-business"] },
   { slug: "deel", need: "hiring", useCases: ["eor", "contractors"] },

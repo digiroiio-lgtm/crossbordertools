@@ -1729,6 +1729,342 @@ export const toolTextDe: Record<string, ToolTextDe> = {
   "ctaLabel": "Moz Pro ansehen",
   "price": "Starter 49 $/Monat; Standard 99 $/Monat (79 $/Monat bei jährlicher Abrechnung); Medium 179 $/Monat (143 $/Monat jährlich); Large 299 $/Monat (239 $/Monat jährlich); kostenloser Test für Medium monatlich (Karte nötig)"
  },
+ "apptweak": {
+  "tagline": "ASO und App-Marktanalyse für App Store und Google Play",
+  "bestFor": [
+   "App-Teams, die organische Downloads steigern",
+   "Apps, die Keywords in vielen Ländern verfolgen",
+   "Marketer mit Apple-Ads-Kampagnen"
+  ],
+  "benefits": [
+   "Über 12 Keyword-Recherche-Tools mit einer Datenbank von über 30 Millionen Keywords in über 100 Ländern.",
+   "Verbindet App Store Connect und Google Play Console und zeigt echte Store-Daten neben Keyword-Rankings.",
+   "Slack- und E-Mail-Benachrichtigungen sowie Integrationen mit AppsFlyer, Adjust, Branch und Singular.",
+   "7 Tage kostenlos testen; der Apple Ads Campaign Manager ist bis 25.000 $ Werbebudget pro Monat kostenlos."
+  ],
+  "limitations": [
+   "Keyword-Limits und Verlauf wachsen mit dem Tarif (500 Keywords und 6 Monate Verlauf bei Essential).",
+   "Analyse aller rankenden Keywords, Apple-Ads-Keyword-Daten und SSO nur im Enterprise-Tarif.",
+   "Business-Tarife werden per Karte oder PayPal bezahlt; Überweisung nur bei Enterprise."
+  ],
+  "ctaLabel": "AppTweak kostenlos testen",
+  "price": "Essential ab 79 $/Monat bei monatlicher Abrechnung (949 $/Jahr bei jährlicher Abrechnung); Grow ab 299 $/Monat (3.590 $/Jahr); Expand ab 549 $/Monat (6.590 $/Jahr); Enterprise auf Anfrage; 7 Tage kostenlos testen; Apple Ads Campaign Manager kostenlos bis 25.000 $/Monat Werbebudget"
+ },
+ "mobileaction": {
+  "tagline": "Günstige ASO- und Apple-Ads-Tools für App-Marketer",
+  "bestFor": [
+   "Indie-Entwickler, die mit kleinem Budget mit ASO starten",
+   "Teams, die App-Store-Metadaten optimieren",
+   "Werbetreibende mit Apple-Ads-Kampagnen"
+  ],
+  "benefits": [
+   "Keyword-Recherche mit KI-Vorschlägen, Suchvolumen und Schwierigkeitswert.",
+   "Tool zur Metadaten-Optimierung und Bericht zur Lokalisierungs-Performance.",
+   "Lite-Tarif ab 12,5 $ pro Monat bei jährlicher Abrechnung.",
+   "Apple-Ads-Kampagnentool kostenlos bis 10.000 $ Werbebudget pro Monat."
+  ],
+  "limitations": [
+   "Lite umfasst 100 Keywords, 5 Apps, 3 Monate Verlauf und 1 Platz.",
+   "Ad-Creative-Insights, Paid-Keyword-Insights und SSO nur im Enterprise-Tarif.",
+   "Die 7-tägige Testphase braucht Zahlungsdaten und gilt einmal pro Nutzer und Produkt."
+  ],
+  "ctaLabel": "MobileAction testen",
+  "price": "Lite 15 $/Monat (12,5 $/Monat bei jährlicher Abrechnung); Basic 69 $/Monat (59 $/Monat jährlich); Pro 239 $/Monat (199 $/Monat jährlich); Enterprise auf Anfrage; 7 Tage Test für Basic und Pro (Karte nötig); Apple-Ads-Kampagnentool kostenlos bis 10.000 $/Monat Werbebudget"
+ },
+ "sensor-tower": {
+  "tagline": "Marktdaten zu App-Downloads, Umsätzen, Werbung und Games",
+  "bestFor": [
+   "Publisher, die Märkte und Wettbewerber einschätzen",
+   "Investoren und Strategie-Teams mit Blick auf App-Trends",
+   "Game-Studios, die Titel vergleichen"
+  ],
+  "benefits": [
+   "Schätzungen zu App-Downloads, Umsätzen, aktiven Nutzern, Retention, Bewertungen und Rezensionen.",
+   "Werbedaten mit Werbeausgaben, Impressionen und Share of Voice sowie Web- und Videospiel-Insights.",
+   "Daten per API, geplantem Feed, Snowflake oder Alerts, mit Slack- und Salesforce-Anbindung.",
+   "Gehört seit 2024 data.ai (früher App Annie) und seit 2026 AppMagic."
+  ],
+  "limitations": [
+   "Keine öffentlichen Preise; Verkauf als Jahresabo über den Vertrieb.",
+   "Für größere Teams gebaut; für kleine Apps oft mehr als nötig.",
+   "Die Salesforce-App gibt es nur für Kunden bestimmter Datenprodukte."
+  ],
+  "ctaLabel": "Sensor-Tower-Demo anfragen",
+  "price": "Individueller Preis auf Anfrage im Jahresabo; kostenloses Konto zum Verfolgen eigener Apps"
+ },
+ "appfigures": {
+  "tagline": "App-Analyse, ASO sowie Download- und Umsatzschätzungen an einem Ort",
+  "bestFor": [
+   "Indie-Entwickler mit mehreren Apps",
+   "Teams, die ASO und Store-Analyse zusammen wollen",
+   "Studios, die Rezensionen an einem Ort beantworten"
+  ],
+  "benefits": [
+   "Bündelt Downloads, Umsätze, Abos, Ausgaben und Auszahlungen aller Ihrer Apps.",
+   "Verfolgt Keyword-Rankings und zeigt die Apple-Ads-Keywords der Konkurrenz.",
+   "Rezensionen direkt im selben Dashboard beantworten.",
+   "Kostenloser Starter-Tarif und kostenloser Test des Optimize-Tarifs ohne Karte."
+  ],
+  "limitations": [
+   "Keyword- und Wettbewerber-Limits hängen vom Tarif ab (Monitor: 100 Keywords, keine Wettbewerber).",
+   "5 verbundene Apps inklusive, danach je 1,99 $.",
+   "Zahlungen werden nicht erstattet; stündliche Ranking-Updates nur in höheren Tarifen."
+  ],
+  "ctaLabel": "Appfigures kostenlos testen",
+  "price": "Kostenloser Starter-Tarif; Connect 9,99 $/Monat (7,99 $/Monat bei jährlicher Abrechnung), Monitor 44,99 $/Monat, Optimize 149,99 $/Monat, Boost 399,99 $/Monat; Market Intelligence ab 599,99 $/Monat; kostenloser Test von Optimize, ohne Karte"
+ },
+ "localazy": {
+  "tagline": "Lokalisierung von Apps und Produkten mit KI-Übersetzungen und Entwickler-Tools",
+  "bestFor": [
+   "App-Teams, die in neuen Sprachen starten",
+   "Entwickler, die Übersetzungen in ihre CI-Pipeline holen",
+   "Kleine Apps, die in den Gratis-Tarif passen"
+  ],
+  "benefits": [
+   "Gratis-Tarif bis 200 Quell-Keys, mit unbegrenzt Plätzen, Projekten und Sprachen.",
+   "KI-Übersetzungen im Kontext mit DeepL, Google Translate, Amazon Translate und Azure.",
+   "Integrationen für Figma, GitHub Actions, GitLab, Android, iOS, Flutter, React Native und Unity.",
+   "Übersetzt auch App-Store- und Google-Play-Beschreibungen."
+  ],
+  "limitations": [
+   "Professional ohne Webhooks, Automationen und Drittanbieter-Integrationen wie Figma.",
+   "Branching sowie CSV-Import und -Export nur in Business und Enterprise.",
+   "SSO und Audit-Logs nur in Enterprise."
+  ],
+  "ctaLabel": "Localazy kostenlos testen",
+  "price": "Kostenlos bis 200 Quell-Keys; Professional 34 $/Monat bei jährlicher Abrechnung (41 $ monatlich); Autopilot 78 $/Monat jährlich (94 $ monatlich); Business 175 $/Monat jährlich (210 $ monatlich); 14 Tage Business testen, ohne Karte"
+ },
+ "appscreens": {
+  "tagline": "Screenshot-Generator für App Store und Google Play mit Übersetzung und Direkt-Upload",
+  "bestFor": [
+   "Indie-Entwickler, die schnell Store-Screenshots erstellen",
+   "Apps, die Screenshots für viele Länder lokalisieren",
+   "Agenturen, die Screenshots für Kunden erstellen (Scale-Tarif)"
+  ],
+  "benefits": [
+   "Screenshots für alle iOS- und Android-Gerätegrößen.",
+   "Übersetzt und lokalisiert in über 80 Sprachen.",
+   "Direkter Upload zu App Store Connect und Google Play Console in den bezahlten Tarifen.",
+   "Kostenlos für die eigene App, ohne Karte."
+  ],
+  "limitations": [
+   "Der Gratis-Tarif hat 1 gespeichertes Projekt, bis zu 5 Screens und keine Lokalisierungen.",
+   "Kundenarbeit braucht die erweiterte Lizenz des Scale-Tarifs.",
+   "Preise bei monatlicher Abrechnung stehen nicht auf der Preisseite."
+  ],
+  "ctaLabel": "AppScreens kostenlos testen",
+  "price": "Kostenlos für die eigene App; Pro 8,25 $/Monat bei jährlicher Abrechnung (99 $/Jahr); Scale 15 $/Monat bei jährlicher Abrechnung (180 $/Jahr)"
+ },
+ "amplitude": {
+  "tagline": "Produktanalyse für Mobile- und Web-Apps, mit Gratis-Tarif",
+  "bestFor": [
+   "Produktteams, die Aktivierung und Retention messen",
+   "Startups, die einen großzügigen Gratis-Tarif wollen",
+   "Teams, die Analyse mit Experimenten verbinden"
+  ],
+  "benefits": [
+   "Gratis-Tarif mit 2 Millionen Events pro Monat, ohne Kreditkarte.",
+   "Produkt- und Webanalyse, Session Replay für Web und Mobile und unbegrenzt Feature Flags.",
+   "SDKs für iOS, Android, React Native, Flutter und Unity; Snowflake- und BigQuery-Integration.",
+   "Startups mit unter 10 Mio. $ Finanzierung und weniger als 20 Mitarbeitenden erhalten ein Jahr Growth kostenlos."
+  ],
+  "limitations": [
+   "Der Gratis-Tarif hat 10 gespeicherte Charts, 1 Jahr Daten und keine Verhaltenskohorten oder Support.",
+   "A/B-Tests, SSO und Berechtigungen auf Projektebene erst ab Growth oder Enterprise.",
+   "Growth und Enterprise auf Anfrage."
+  ],
+  "ctaLabel": "Amplitude kostenlos testen",
+  "price": "Kostenlos bis 2 Mio. Events/Monat; Plus startet bei 0 $ für die ersten 2 Mio. Events/Monat (Karte nötig); Growth und Enterprise auf Anfrage; berechtigte Startups erhalten ein Jahr Growth kostenlos"
+ },
+ "mixpanel": {
+  "tagline": "Eventbasierte Produktanalyse für Apps, mit Gratis-Tarif",
+  "bestFor": [
+   "Produktteams, die Funnels und Retention analysieren",
+   "Apps mit Eventdaten im Data Warehouse",
+   "Startups mit Gratis- oder günstigem Tarif"
+  ],
+  "benefits": [
+   "Gratis-Tarif mit 1 Million Events pro Monat, unbegrenzt Plätzen und 10.000 Session Replays.",
+   "Funnel- und Retention-Analyse, Session Replay, Experimente und Feature Flags.",
+   "Warehouse-Konnektoren für Snowflake, BigQuery, Databricks, Redshift und Postgres.",
+   "Open-Source-SDKs für iOS, Android, React Native, Flutter und Unity."
+  ],
+  "limitations": [
+   "Der Gratis-Tarif ist auf 1 Million Events und 10 aktive Feature Flags pro Monat begrenzt.",
+   "Warehouse-Konnektoren brauchen einen bezahlten Tarif.",
+   "SCIM, Anomalie-Erkennung und unbegrenzte Alerts nur in Enterprise."
+  ],
+  "ctaLabel": "Mixpanel kostenlos testen",
+  "price": "Kostenlos bis 1 Mio. Events/Monat; Growth ab 0 $ für 2 Mio. Events/Monat, zum Beispiel 50 $/Monat für 2,5 Mio. Events bei monatlicher Abrechnung oder 75 $/Monat für 3 Mio. Events bei jährlicher Abrechnung; Enterprise auf Anfrage"
+ },
+ "appsflyer": {
+  "tagline": "Mobile Attribution, Deep Linking und Betrugsschutz für App-Marketer",
+  "bestFor": [
+   "Apps mit bezahlter Nutzergewinnung",
+   "Teams, die SKAdNetwork-Messung unter iOS brauchen",
+   "Marketer, die Install-Betrug bekämpfen"
+  ],
+  "benefits": [
+   "Mobile und Multi-Touch-Attribution mit SKAN Conversion Studio für iOS.",
+   "Deferred Deep Linking, Smart Banner und Betrugsschutz (Protect360).",
+   "Die ersten 12.000 Conversions kostenlos, danach 0,07 $ pro Conversion; organische Installs werden nie berechnet.",
+   "SDKs für Android, iOS, React Native, Unity und Flutter; Data Locker nach BigQuery und Snowflake."
+  ],
+  "limitations": [
+   "Der kostenlose Zero-Tarif passt nicht zu Apps mit bezahlten Kampagnen.",
+   "Premium-Add-ons wie API-Zugang, Protect360 und Data Locker kosten nach 30 Tagen Test extra.",
+   "Enterprise-Preise auf Anfrage."
+  ],
+  "ctaLabel": "Mit AppsFlyer starten",
+  "price": "Zero-Tarif kostenlos (nur eigene Kanäle); Growth nutzungsbasiert mit 0,07 $ pro Conversion nach 12.000 kostenlosen Conversions im ersten Jahr; Enterprise auf Anfrage; organische Installs kostenlos"
+ },
+ "adjust": {
+  "tagline": "Mobile Measurement und Attribution mit kostenlosem erstem Jahr",
+  "bestFor": [
+   "Apps, die mit einem Gratis-Tarif in die Attribution starten",
+   "Teams, die iOS-SKAN-Messung inklusive wollen",
+   "Europäische Teams, denen der Speicherort der Daten wichtig ist"
+  ],
+  "benefits": [
+   "Klick- und Impressions-Attribution mit unbegrenzt organischen Installs, Impressionen und Klicks.",
+   "iOS- und SKAdNetwork-Messung ohne Aufpreis enthalten.",
+   "Direktes und Deferred Deep Linking mit unbegrenztem Rohdatenzugang.",
+   "Rechenzentren in Deutschland, den Niederlanden und den USA."
+  ],
+  "limitations": [
+   "Base ist 12 Monate kostenlos, bis 1.500 Attributionen pro Monat, nur mit englischem E-Mail-Support.",
+   "Betrugsschutz, TrueLink und weitere Growth-Tools sind kostenpflichtige Add-ons für Core und Enterprise.",
+   "Core- und Enterprise-Preise auf Anfrage; SSO und 2FA sind Add-ons."
+  ],
+  "ctaLabel": "Adjust kostenlos starten",
+  "price": "Base im ersten Jahr kostenlos (bis 1.500 Conversions pro Monat); Core und Enterprise auf Anfrage; iOS- und SKAN-Messung inklusive"
+ },
+ "branch": {
+  "tagline": "Deep Linking und mobile Attribution für App-Growth-Teams",
+  "bestFor": [
+   "Apps, die auf Deep Links aus Web, E-Mail und Social setzen",
+   "Teams, die Deep Linking und Attribution verbinden",
+   "Marketer, die gebrandete Kurzlinks wollen"
+  ],
+  "benefits": [
+   "Deferred Deep Linking erhält den Kontext eines Klicks über die App-Installation hinweg.",
+   "Gebrandete Links und dynamisches Routing über Web, E-Mail und Social.",
+   "Echtzeit-Messung, Multi-Touch-Attribution und SKAN-Tools.",
+   "Partner-Siegel für Meta, Google, Apple Search Ads und TikTok."
+  ],
+  "limitations": [
+   "Keine öffentlichen Preise.",
+   "Basics erlaubt nur 3 Werbepartner, 3 Daten-Webhooks und 3 Postbacks.",
+   "CTV- und OTT-Attribution nur in Enterprise."
+  ],
+  "ctaLabel": "Branch testen",
+  "price": "Basics startet mit kostenloser Testphase; Essentials und Enterprise auf Anfrage (keine öffentlichen Preise)"
+ },
+ "revenuecat": {
+  "tagline": "Backend für In-App-Abos, Paywalls und Analyse, kostenlos zum Start",
+  "bestFor": [
+   "Indie-Entwickler, die Abos einführen",
+   "Apps mit Verkäufen auf iOS, Android und im Web",
+   "Teams, die Paywalls und Preise testen"
+  ],
+  "benefits": [
+   "Kostenlos bis 2.500 $ monatlich erfasstem Umsatz, danach 1 % des erfassten Umsatzes.",
+   "Einheitliches Abo-Backend für iOS, Android, Web und mehr.",
+   "Paywall-Editor mit Vorlagen, A/B-Tests und Funnel-Analyse.",
+   "Integration mit Stripe, Paddle, AppsFlyer, Adjust, Amplitude, Mixpanel und Braze."
+  ],
+  "limitations": [
+   "Die 1 % fallen auf den Bruttoumsatz an, vor dem Anteil von Apple oder Google.",
+   "Ohne hinterlegte Karte funktionieren Teile des Produkts über 2.500 $ pro Monat nicht.",
+   "Die Variante nur mit Growth Tools läuft über den Vertrieb."
+  ],
+  "ctaLabel": "RevenueCat kostenlos starten",
+  "price": "Kostenlos bis 2.500 $ monatlich erfasstem Umsatz, danach 1 % des erfassten Umsatzes; Enterprise individuell"
+ },
+ "adapty": {
+  "tagline": "Abos, Paywall-Builder und A/B-Tests für mobile Apps",
+  "bestFor": [
+   "Apps, die Paywalls und Preise optimieren",
+   "Teams, die einen No-Code-Paywall-Builder wollen",
+   "Apps unter 5.000 $ pro Monat, die kostenlos starten wollen"
+  ],
+  "benefits": [
+   "Kostenlos, solange Sie unter 5.000 $ pro Monat verdienen; danach 1 % des monatlich erfassten Umsatzes.",
+   "Flow- und Paywall-Builder mit über 50 Vorlagen und KI-Generator.",
+   "A/B-Tests für Preise, Paywalls und Onboarding.",
+   "Live-Kennzahlen zu Umsatz, MRR, Churn, ARPU und Conversion."
+  ],
+  "limitations": [
+   "Hat die Abrechnung begonnen, läuft sie weiter, auch wenn der Umsatz später unter 5.000 $ fällt.",
+   "Schlägt eine Zahlung fehl, wird der Dashboard-Zugang bis zur Klärung eingeschränkt.",
+   "Live-Chat-Support nur für zahlende Kunden."
+  ],
+  "ctaLabel": "Adapty kostenlos starten",
+  "price": "Kostenlos unter 5.000 $ Monatsumsatz, danach 1 % des monatlich erfassten Umsatzes; Enterprise individuell"
+ },
+ "qonversion": {
+  "tagline": "Abo-Verwaltung und Paywall-Tests mit der höchsten Gratis-Schwelle",
+  "bestFor": [
+   "Apps, die länger kostenlos bleiben wollen",
+   "Teams, die Paywalls und Preise testen",
+   "Apps mit vielen Teammitgliedern (unbegrenzt Plätze)"
+  ],
+  "benefits": [
+   "Kostenlos bis 7.000 $ monatlich erfasstem Umsatz, mit allen Funktionen.",
+   "Danach 0,8 % des erfassten Umsatzes (zum Beispiel 64 $ pro Monat bei 8.000 $).",
+   "No-Code-Paywall-Builder und Experimente mit Paywalls, Preisen und Onboarding.",
+   "Unbegrenzt Apps und Plätze."
+  ],
+  "limitations": [
+   "Über 7.000 $ gilt die Gebühr für den gesamten erfassten Umsatz, nicht nur für den Teil darüber.",
+   "Die AGB erlauben eine Sperrung mit 10 Werktagen Vorlauf und begrenzen die Haftung auf 100 $.",
+   "Enterprise auf Anfrage."
+  ],
+  "ctaLabel": "Qonversion kostenlos starten",
+  "price": "Kostenlos bis 7.000 $ monatlich erfasstem Umsatz, danach 0,8 % des gesamten erfassten Umsatzes; Enterprise individuell"
+ },
+ "onesignal": {
+  "tagline": "Push-Benachrichtigungen, In-App-Nachrichten und E-Mail mit Gratis-Tarif",
+  "bestFor": [
+   "Apps, die schnell Push-Benachrichtigungen einführen",
+   "Teams, die Push, In-App und E-Mail verbinden",
+   "Startups, die einen Gratis-Tarif wollen"
+  ],
+  "benefits": [
+   "Mobile- und Web-Push, In-App-Nachrichten, E-Mail und SMS an einem Ort.",
+   "Visueller Journey-Builder für kanalübergreifende Abläufe und A/B-Tests.",
+   "Gratis-Tarif für bis zu 1.000 monatlich aktive Nutzer bei Mobile Push.",
+   "SDKs für Native, React Native, Flutter, Unity und mehr; Integration mit Amplitude, Mixpanel und RevenueCat."
+  ],
+  "limitations": [
+   "Free speichert 30 Tage Berichte, Growth 90 Tage.",
+   "Frequency Capping nur in Enterprise; Webhook-Schritte brauchen einen Jahrestarif.",
+   "Professional und Enterprise sind Jahresverträge auf Anfrage."
+  ],
+  "ctaLabel": "OneSignal kostenlos starten",
+  "price": "Gratis-Tarif (Mobile Push für bis zu 1.000 monatlich aktive Nutzer, 10.000 E-Mails/Monat); Growth ab 19 $/Monat plus Nutzung (0,012 $ pro monatlich aktivem Mobile-Nutzer); Professional und Enterprise auf Anfrage"
+ },
+ "braze": {
+  "tagline": "Kundenbindung für Unternehmen: Push, In-App, E-Mail, SMS und WhatsApp",
+  "bestFor": [
+   "Größere Apps mit kanalübergreifendem Lifecycle-Marketing",
+   "Teams, die WhatsApp und SMS neben Push brauchen",
+   "Marken mit eigenem CRM-Team"
+  ],
+  "benefits": [
+   "Push, In-App-Nachrichten, Banner, Content Cards, E-Mail, SMS und WhatsApp in jedem Tarif.",
+   "Kampagnen und Canvases für kanalübergreifende Journeys, mit Experimenten.",
+   "SDKs für Web, Android, Swift, React Native, Flutter, Unity und mehr.",
+   "14 Tage kostenlos testen."
+  ],
+  "limitations": [
+   "Kein Gratis-Tarif und keine öffentlichen Preise.",
+   "Verkauf per Vertrag mit einem Kontingent an Action Credits.",
+   "Für größere Teams gebaut; für kleine Apps oft mehr als nötig."
+  ],
+  "ctaLabel": "Braze testen",
+  "price": "Nur auf Anfrage, nach monatlich aktiven Nutzern und Action Credits; kein Gratis-Tarif; 14 Tage kostenlos testen"
+ },
  "semrush": {
   "tagline": "All-in-one für SEO, Wettbewerbsanalyse und KI-Suchsichtbarkeit",
   "bestFor": [

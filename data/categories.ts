@@ -19,6 +19,7 @@ export const categories: Category[] = [
   { slug: "marketplace-seller-tools", name: "Amazon & Marketplace Seller Tools", priority: "P1", need: "ecommerce", description: "Research, listings, ads and profit analytics for Amazon and marketplace sellers." },
   { slug: "marketing-automation", name: "Marketing Automation", priority: "P1", need: "marketing", description: "Email, SMS, WhatsApp and chat automation." },
   { slug: "seo-social", name: "SEO & Social Media", priority: "P1", description: "Rank on Google and AI search, and schedule social posts." },
+  { slug: "app-growth", name: "App Growth & Marketing", priority: "P1", need: "marketing", description: "Optimise, measure, monetise and grow mobile apps: ASO, app intelligence, analytics, attribution, subscriptions and push." },
   { slug: "ai-search-visibility", name: "AI Search Visibility (GEO & AEO)", priority: "P1", need: "marketing", description: "Get your brand cited in ChatGPT, Perplexity and Google AI Overviews, not just ranked." },
   { slug: "ai-tools", name: "AI Business Tools", priority: "P1", need: "ai", description: "AI for voice, presentations, ad creatives and content." },
   { slug: "creator-digital-products", name: "Creator & Digital Products", priority: "P1", description: "Branded apps, courses, webinars and content tools for creators and people selling digital products." },

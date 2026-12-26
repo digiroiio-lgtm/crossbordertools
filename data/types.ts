@@ -76,7 +76,8 @@ export type UseCase =
   | "live-chat" | "helpdesk"
   | "print-on-demand" | "dropshipping-suppliers" | "multichannel-inventory" | "price-monitoring"
   | "website" | "landing-pages" | "localization" | "project-management" | "scheduling" | "e-signature" | "password-manager" | "travel"
-  | "recruiting" | "abm" | "product-demos" | "ab-testing" | "time-tracking" | "email-deliverability" | "lead-quizzes" | "web-analytics" | "email-signatures" | "text-snippets" | "reviews" | "webinars" | "uptime-monitoring" | "referral-programs" | "hosting" | "marketplace-selling" | "virtual-numbers" | "virtual-address";
+  | "recruiting" | "abm" | "product-demos" | "ab-testing" | "time-tracking" | "email-deliverability" | "lead-quizzes" | "web-analytics" | "email-signatures" | "text-snippets" | "reviews" | "webinars" | "uptime-monitoring" | "referral-programs" | "hosting" | "marketplace-selling" | "virtual-numbers" | "virtual-address"
+  | "aso" | "app-intelligence" | "app-analytics" | "mobile-attribution" | "app-subscriptions" | "push-notifications" | "app-screenshots";
 
 export type CompanySize = "solo" | "small" | "mid" | "large";
 export type VerifyLevel = "verified" | "partial" | "pending" | "outdated";

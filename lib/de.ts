@@ -16,7 +16,7 @@ export const CATEGORY_DE: Record<string, string> = {
   "company-formation": "Firmengründung", "business-banking": "Geschäftskonten", "international-payments": "Internationale Zahlungen",
   "global-hiring": "Einstellen im Ausland & EOR", "accounting-tax": "Buchhaltung & Steuern", "logistics-fulfilment": "Logistik & Fulfillment",
   "trade-intelligence": "Export- & Handelsdaten", "crm-sales": "CRM & Vertrieb", ecommerce: "E-Commerce", "marketing-automation": "Marketing-Automatisierung",
-  "seo-social": "SEO & Social Media", "ai-tools": "KI-Tools für Unternehmen", "website-no-code": "Website & No-Code", "customer-support": "Kundenservice",
+  "seo-social": "SEO & Social Media", "app-growth": "App-Growth & Marketing", "ai-tools": "KI-Tools für Unternehmen", "website-no-code": "Website & No-Code", "customer-support": "Kundenservice",
   productivity: "Produktivität", "security-compliance": "Sicherheit & Compliance", "business-travel": "Geschäftsreisen", "creator-digital-products": "Creator & digitale Produkte", "domains-hosting": "Domains & Hosting", "marketplace-seller-tools": "Amazon- & Marktplatz-Tools", "business-phone": "Business-Telefonie & virtuelle Nummern",
   "lead-data": "Lead-Daten & Anreicherung", "cold-email-deliverability": "Cold E-Mail & Zustellbarkeit", "linkedin-automation": "LinkedIn-Automatisierung & Social Selling", "ai-search-visibility": "KI-Sichtbarkeit (GEO & AEO)", "website-translation": "Website-Übersetzung & Lokalisierung", "employee-monitoring": "Mitarbeiter-Monitoring & Workforce Analytics", "spend-management": "Ausgabenmanagement & Firmenkarten", "sales-tax-vat": "Umsatzsteuer & Merchant of Record", "payroll-hr": "Lohnabrechnung & HR-Software",
 };

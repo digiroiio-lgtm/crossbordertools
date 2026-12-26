@@ -27,7 +27,7 @@ export const NEED_USECASES: Record<NeedId, { all: UseCase[]; default: UseCase }>
   logistics: { all: ["warehousing", "fulfilment", "b2b-pallets", "shipping-labels", "returns"], default: "warehousing" },
   leads: { all: ["find-buyers", "trade-data", "contact-data", "email-outreach", "market-research", "competitor-intel", "visitor-id", "abm", "email-deliverability"], default: "find-buyers" },
   crm: { all: ["sales-crm", "pipeline-automation", "calling", "whatsapp", "virtual-numbers"], default: "sales-crm" },
-  marketing: { all: ["email-marketing", "sms", "whatsapp", "social-dm", "chatbot", "seo", "social-media", "lead-quizzes", "product-demos", "email-signatures", "reviews", "webinars", "referral-programs"], default: "email-marketing" },
+  marketing: { all: ["email-marketing", "sms", "whatsapp", "social-dm", "chatbot", "seo", "social-media", "lead-quizzes", "product-demos", "email-signatures", "reviews", "webinars", "referral-programs", "aso", "app-intelligence", "app-analytics", "mobile-attribution", "app-subscriptions", "push-notifications", "app-screenshots"], default: "email-marketing" },
   ai: { all: ["ai-voice", "ai-dubbing", "ai-presentations", "ai-ads", "ai-general", "ai-agents", "meeting-notes"], default: "ai-general" },
   support: { all: ["live-chat", "helpdesk", "chatbot"], default: "live-chat" },
   ecommerce: { all: ["print-on-demand", "dropshipping-suppliers", "multichannel-inventory", "price-monitoring", "marketplace-selling"], default: "multichannel-inventory" },
@@ -51,12 +51,20 @@ export const USECASE_LABELS: Record<UseCase, string> = {
   "print-on-demand": "Print-on-demand", "dropshipping-suppliers": "Dropshipping suppliers", "multichannel-inventory": "Multi-channel inventory", "price-monitoring": "Competitor price monitoring",
   website: "Build a website", "landing-pages": "Landing pages", localization: "Translate your website", scheduling: "Online scheduling", "e-signature": "E-signatures", "project-management": "Project management", "password-manager": "Password management", travel: "Business travel",
   recruiting: "Recruiting & applicant tracking", abm: "Account-based marketing", "product-demos": "Interactive product demos", "ab-testing": "A/B testing & conversion optimisation", "time-tracking": "Time tracking & workforce analytics", "email-deliverability": "Email deliverability & list cleaning", "lead-quizzes": "Lead quizzes & assessments", "web-analytics": "Website analytics & heatmaps", "email-signatures": "Email signatures", "text-snippets": "Text snippets & templates", reviews: "Customer reviews", webinars: "Webinars", "uptime-monitoring": "Uptime monitoring", "referral-programs": "Affiliate & referral programs", hosting: "Domains & web hosting", "virtual-address": "Virtual address & mailbox", "marketplace-selling": "Selling on Amazon & marketplaces", "virtual-numbers": "Business phone numbers",
+  aso: "App Store Optimization (ASO)", "app-intelligence": "App market & competitor intelligence", "app-analytics": "Mobile app analytics", "mobile-attribution": "Mobile attribution & deep linking", "app-subscriptions": "In-app subscriptions & paywalls", "push-notifications": "Push notifications & in-app messaging", "app-screenshots": "App Store screenshots & creatives",
 };
 
 /** Keyword rules (EN + TR). Order inside a need matters only for readability. */
 export const USECASE_PATTERNS: [RegExp, UseCase][] = [
   [/\b(us|usa|american|delaware|wyoming|abd)\b[^.]{0,30}\b(company|llc|corp|şirket)|\bllc\b|stripe atlas|incorporat/, "us-llc"],
   [/\b(uk|british|ingiltere|i̇ngiltere)\b[^.]{0,30}\b(company|ltd|limited|şirket)|\b(company|ltd|business)\b[^.]{0,12}\bin (the )?(uk|england|britain)\b|(ingiltere|i̇ngiltere)'de şirket|\bltd\b|companies house/, "uk-ltd"],
+  [/\baso\b|app store optimi[sz]ation|app store (seo|ranking|keywords?)|play store (seo|optimi[sz]ation)|uygulama mağazası optimizasyon/, "aso"],
+  [/app (market|intelligence|downloads? (data|estimates?)|revenue estimates?)|competitor apps?|sensor tower|appfigures|data\.ai/, "app-intelligence"],
+  [/(mobile|app|product) analytics|in-app analytics|user behaviou?r analytics|amplitude|mixpanel/, "app-analytics"],
+  [/mobile attribution|\bmmp\b|install attribution|deep link|skadnetwork|appsflyer|adjust\b/, "mobile-attribution"],
+  [/in-app (subscriptions?|purchases?)|app subscriptions?|paywall|revenuecat|adapty|qonversion/, "app-subscriptions"],
+  [/push notifications?|in-app messag|onesignal|braze/, "push-notifications"],
+  [/app store screenshots?|app (preview|store) (images?|creatives?|graphics)|screenshot generator/, "app-screenshots"],
   [/virtual (office|address|mailbox)|mail ?(forwarding|scanning)|registered office address|business address|mailing address|sanal ofis|sanal adres/, "virtual-address"],
   [/start (a |my )?(company|business)|company formation|form (a |an )?(company|business)|şirket kur|registered agent/, "registered-agent"],
   [/bank account|business account|banka|hesap aç|open an account/, "business-account"],
