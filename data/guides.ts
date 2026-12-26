@@ -471,7 +471,7 @@ export const guides: Guide[] = [
     slug: "website-translation-tools",
     title: "Best Website Translation Tools",
     h1: "Best website translation and localization tools",
-    description: "Translate and localise your site for new markets: Clonable, Geo Targetly, Framer and Durable compared. Languages, international SEO and prices.",
+    description: "Website translation tools compared: Weglot, WPML, Clonable, Localize and Geo Targetly. Languages, multilingual SEO and verified prices.",
     need: "website",
     useCases: ["localization"],
     tools: ["clonable", "geo-targetly", "framer", "durable", "weglot", "wpml", "localize"],

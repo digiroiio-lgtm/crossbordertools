@@ -377,7 +377,7 @@ export const guidesDe: GuideDe[] = [
     en: "website-translation-tools",
     title: "Website übersetzen: die besten Tools",
     h1: "Die besten Tools zum Übersetzen und Lokalisieren von Websites",
-    description: "Website für neue Märkte übersetzen und lokalisieren: Clonable, Geo Targetly, Framer und Durable im Vergleich. Sprachen, internationales SEO und Preise.",
+    description: "Website übersetzen lassen per Tool: Weglot, WPML, Clonable, Localize und Geo Targetly im Vergleich. Sprachen, internationales SEO, geprüfte Preise.",
     intro: "Der Verkauf in einem neuen Land beginnt mit einer Website in der Landessprache und der richtigen lokalen Version für jeden Besucher. Clonable übersetzt Ihre Website in 142+ Sprachen und kümmert sich um hreflang und übersetzte URLs für internationales SEO; Geo Targetly leitet jeden Besucher zur richtigen Länderseite und kann Preise und Sprache nach Standort anpassen; Framer und Durable übersetzen Websites, die auf ihren eigenen Plattformen gebaut sind. Weglot funktioniert auf über 70 Plattformen ab 15 € pro Monat, und WPML übersetzt WordPress- und WooCommerce-Websites ab 39 € pro Jahr.",
     howToChoose: [
       { title: "Ist Ihre Website mit Framer oder Durable gebaut?", text: "Dann nutzen Sie die integrierte Übersetzung: Die Lokalisierungs-Zusatzoption von Framer umfasst bis zu 20 Sprachversionen, und der Grow-Tarif von Durable übersetzt die ganze Website samt SEO-Metadaten." },

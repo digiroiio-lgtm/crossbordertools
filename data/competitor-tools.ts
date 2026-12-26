@@ -237,7 +237,8 @@ export const competitorProfiles: Record<string, ToolProfile> = {
   ],
   "pricing": {
    "model": "free-plan",
-   "note": "Free $0 (always free); Standard $10/seat/mo (yearly toggle 'Save 17%'); Teams $16/seat/mo (yearly toggle 'Save 20%'); Enterprise starts at $15k/yr"
+   "fromMonthlyUsd": 10,
+   "note": "Free $0 (1 event type, 1 calendar); Standard $10/seat/month and Teams $16/seat/month, billed yearly (monthly billing costs more); Enterprise from $15k/year (from 50 seats)"
   },
   "ease": 5,
   "scalability": 5,
@@ -276,9 +277,9 @@ export const competitorProfiles: Record<string, ToolProfile> = {
   "verification": {
    "features": "verified",
    "countries": "verified",
-   "pricing": "partial",
+   "pricing": "verified",
    "integrations": "verified",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-26",
    "sources": [
     "https://calendly.com/pricing",
     "https://calendly.com/legal/acceptable-use-policy"
