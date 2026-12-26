@@ -4024,6 +4024,28 @@ export const toolTextDe: Record<string, ToolTextDe> = {
   ],
   "ctaLabel": "Make kostenlos testen"
  },
+ "context-dev": {
+  "tagline": "API für Web-Scraping, Suche und Firmendaten für KI-Agenten",
+  "bestFor": [
+   "Teams, die KI-Agenten mit aktuellen Webdaten bauen",
+   "Softwareprodukte, die Firmendaten anreichern",
+   "Preise und Seitenänderungen von Wettbewerbern verfolgen"
+  ],
+  "benefits": [
+   "1.000 Gratis-Credits ohne Kreditkarte; ein normaler Seitenabruf oder eine Suche mit bis zu 10 Treffern kostet 1 Credit.",
+   "Browser-Rendering, Proxys und Wiederholungsversuche sind im Grundpreis des Seitenabrufs enthalten.",
+   "Ein Credit-Guthaben gilt für Suche, Scraping, Crawling, Seitenüberwachung sowie Firmen- und Personendaten.",
+   "Der offizielle MCP-Server funktioniert mit Claude, ChatGPT, Cursor und anderen KI-Assistenten."
+  ],
+  "limitations": [
+   "Für Entwickler gebaut: Ohne Code brauchen Sie ein Tool wie Zapier, Make oder n8n.",
+   "Die Gratis-Credits gibt es einmalig, nicht jeden Monat, außer Sie hinterlegen eine Karte für die Abrechnung nach Verbrauch.",
+   "Manche Abrufe kosten mehr: strukturierte Extraktion 5 Credits pro Seite, eine Firmen-Markenabfrage 10 und ein Personentreffer 20.",
+   "Single Sign-on und Zero Data Retention gibt es nur im Scale-Tarif (650 $/Monat) oder mit individuellem Vertrag."
+  ],
+  "ctaLabel": "Context.dev kostenlos testen",
+  "price": "Gratis-Tarif mit einmalig 1.000 Credits; nach Verbrauch 2 $ pro 1.000 Credits; Starter 30 $/Monat mit 20.000 Credits; Pro 90 $/Monat mit 100.000 Credits"
+ },
  "apify": {
   "tagline": "Web-Scraping- und Automatisierungstools, die Ihre KI-Agenten ausführen",
   "bestFor": [
