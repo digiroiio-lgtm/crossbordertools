@@ -7,6 +7,7 @@ import { tools, toolsInCategory } from "@/data/tools";
 import { categoryDeByEn } from "@/data/de/categories";
 import { taglineDe } from "@/lib/compare-de";
 import { CATEGORY_DE } from "@/lib/de";
+import { toolHrefDe } from "@/lib/tool-de";
 
 export const metadata: Metadata = seo("de", {
   title: `Business-Software: ${tools.length} Tools im Vergleich`,
@@ -36,7 +37,7 @@ export default function ToolsDePage() {
             </div>
             <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {toolsInCategory(c.slug).map((t) => (
-                <Link key={t.slug} href={`/de/tools/${t.slug}`} className="card flex h-full flex-col gap-2">
+                <Link key={t.slug} href={toolHrefDe(t.slug)} className="card flex h-full flex-col gap-2">
                   <p className="font-bold">{t.name}</p>
                   <p className="text-sm text-slate-600">{taglineDe(t)}</p>
                 </Link>

@@ -1,0 +1,25 @@
+name: IndexNow
+
+# Tells Bing and the other IndexNow engines which pages changed (lastmod in the last 2 days).
+on:
+  schedule:
+    - cron: "43 18 * * *" # daily 21:43 Istanbul
+  workflow_dispatch:
+    inputs:
+      all:
+        description: "Submit every URL in the sitemaps"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/indexnow.mjs ${{ inputs.all && '--all' || '' }}
