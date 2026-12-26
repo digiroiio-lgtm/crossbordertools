@@ -154,6 +154,7 @@ Bu hafta siteye eklenen araçlardan affiliate programı olanlar. Komisyonlar res
 - Şart: ürün kendi sistemimizde denenmeli; ne bulduğu ve kullanım deneyimi yazılmalı; ortak olduğumuz belirtilmeli; başkasının sistemi taranmamalı
 - "Güvenli yapar", "denetimin/pentestin yerine geçer" denemez; "Bavn", "bavnscan", "rodnet" kelimelerine reklam verilemez
 - Bekleyen: Oğuz ücretsiz hesap açıp yourgrowthtools.com'u taratacak, sonra inceleme yazılacak
+- 26 Aralık 18:13: Bavnscan "Review Bavn" gönderimi için **değişiklik istedi**; gerekçe yalnızca Reditus panelinde (Campaigns → Review Bavn → Revise submission). Oğuz gerekçeyi iletince inceleme düzeltilip yeniden gönderilecek
 
 ## Oğuz'dan beklenenler
 
