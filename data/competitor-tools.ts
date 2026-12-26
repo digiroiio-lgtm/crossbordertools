@@ -7,6 +7,72 @@ import type { Tool, ToolProfile } from "./types";
  */
 export const competitorTools: Tool[] = [
  {
+  "slug": "ahrefs",
+  "name": "Ahrefs",
+  "category": "seo-social",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "SEO toolset for keywords, backlinks, site audits and AI search visibility",
+  "description": "Ahrefs is an SEO platform with Site Explorer, Keywords Explorer, Site Audit, Rank Tracker and Brand Radar for tracking how brands appear in AI answers. Plans are billed per month with add-ons for content, reporting and more prompts.",
+  "bestFor": [
+   "SEO teams researching competitors' backlinks",
+   "Agencies running audits and rank tracking",
+   "Brands tracking visibility in ChatGPT, Gemini and Google AI"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://ahrefs.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "se-ranking",
+  "name": "SE Ranking",
+  "category": "seo-social",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Lower-cost SEO platform with daily rank tracking and AI visibility",
+  "description": "SE Ranking covers daily rank tracking, keyword, competitor and backlink research, website audits, local SEO and AI visibility tracking, with GA4, Search Console and Looker Studio integrations and a 14-day free trial.",
+  "bestFor": [
+   "Small businesses and freelancers who want daily rank tracking",
+   "Agencies managing many client projects",
+   "Local businesses tracking map rankings"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://seranking.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "moz-pro",
+  "name": "Moz Pro",
+  "category": "seo-social",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "SEO suite for keyword research, link research, rank tracking and site crawls",
+  "description": "Moz Pro offers Keyword Explorer, Link Explorer with Domain Authority, rank tracking across 170+ search engines, site crawls and AI visibility tracking, with yearly billing about 20% cheaper.",
+  "bestFor": [
+   "Marketers who use Domain Authority to judge links",
+   "Small teams tracking a few sites",
+   "Consultants who want simple SEO reports"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://moz.com/products/pro",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
   "slug": "calendly",
   "name": "Calendly",
   "category": "productivity",
@@ -225,6 +291,165 @@ export const competitorTools: Tool[] = [
 ];
 
 export const competitorProfiles: Record<string, ToolProfile> = {
+ "ahrefs": {
+  "useCases": [
+   "seo",
+   "competitor-intel"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 29,
+   "note": "Starter $29/month; Lite $129/month; Standard $249/month; Advanced $449/month (monthly prices; up to 17% off when paid annually); Enterprise by quote; Ahrefs Free for website owners"
+  },
+  "ease": 3,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "google-search-console",
+   "looker-studio"
+  ],
+  "benefits": [
+   "Site Explorer, Keywords Explorer, Site Audit and Rank Tracker are included from the Lite plan.",
+   "Brand Radar tracks how brands appear in AI answers from Google, ChatGPT, Gemini, Perplexity and Claude.",
+   "API and MCP access on every plan.",
+   "Ahrefs Free gives website owners limited access to Site Explorer and Site Audit."
+  ],
+  "limitations": [
+   "No free trial and no refunds in general.",
+   "Lite has a 1,000-credit cap per user; Looker Studio connectors need Advanced ($449/month).",
+   "Rank Tracker updates weekly on all plans; extra users cost extra each month."
+  ],
+  "ctaLabel": "Visit Ahrefs",
+  "complements": [
+   "semrush",
+   "search-atlas"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://ahrefs.com/pricing",
+    "https://ahrefs.com/legal/terms",
+    "https://ahrefs.com/google-data-studio-connectors",
+    "https://ahrefs.com/gsc-insights"
+   ]
+  }
+ },
+ "se-ranking": {
+  "useCases": [
+   "seo",
+   "competitor-intel"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 103.2,
+   "note": "Core $103.20–$129/month (lower price with annual billing; 10 projects, 2,000 keywords tracked daily); Growth $223.20–$279/month; Enterprise custom; 14-day free trial, no card"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "google-analytics",
+   "google-search-console",
+   "looker-studio",
+   "wordpress",
+   "wix",
+   "zapier",
+   "make"
+  ],
+  "benefits": [
+   "Rank tracking runs daily, not weekly.",
+   "Keyword, competitor and backlink research, website audits and local SEO in one plan.",
+   "AI visibility tracking across AI Overviews, AI Mode, Gemini, ChatGPT and Copilot.",
+   "14-day free trial with no credit card."
+  ],
+  "limitations": [
+   "Core keeps 6 months of history and 1 manager seat; Growth keeps all history.",
+   "Features are tied to each plan tier; you upgrade to unlock more.",
+   "The included AI visibility tracking is capped at 25 prompts a day."
+  ],
+  "ctaLabel": "Try SE Ranking free",
+  "complements": [
+   "semrush",
+   "buffer"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://seranking.com/subscription.html",
+    "https://seranking.com/integrations.html",
+    "https://seranking.com/legal/terms-of-service.html"
+   ]
+  }
+ },
+ "moz-pro": {
+  "useCases": [
+   "seo",
+   "competitor-intel"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 49,
+   "note": "Starter $49/month; Standard $99/month ($79/month billed yearly); Medium $179/month ($143/month billed yearly); Large $299/month ($239/month billed yearly); free trial on Medium monthly (card required)"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "google-analytics"
+  ],
+  "benefits": [
+   "Keyword Explorer, Link Explorer with Domain Authority, rank tracking and site crawls in one suite.",
+   "Tracks keywords across 170+ search engines.",
+   "AI visibility tracking with prompts across GPT, Gemini and Google AI Mode.",
+   "Yearly billing saves about 20%."
+  ],
+  "limitations": [
+   "The free trial covers Medium monthly only, needs a card and renews automatically.",
+   "Standard lacks site re-crawls, branded reports and report templates.",
+   "Local SEO needs the separate Moz Local subscription; extra users cost $49/month each."
+  ],
+  "ctaLabel": "Visit Moz Pro",
+  "complements": [
+   "semrush",
+   "search-atlas"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "partial",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://moz.com/products/pro/pricing",
+    "https://moz.com/pro-general-conditions",
+    "https://moz.com/terms-of-use",
+    "https://moz.com/help/your-account/getting-started/free-trial"
+   ]
+  }
+ },
  "calendly": {
   "useCases": [
    "scheduling"

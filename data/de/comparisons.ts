@@ -1,5 +1,13 @@
 /** German translations of the hand-written comparison reasons in data/comparisons.ts (same order, same facts). */
 export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }> = {
+  "ahrefs-vs-semrush": {
+    a: ["Sie vor allem Backlinks und Inhalte der Konkurrenz analysieren", "Sie API- und MCP-Zugang in jedem Tarif möchten"],
+    b: ["Sie mit einem Gratis-Tarif mit 10 Berichten pro Tag starten möchten", "Sie auch Social Media und Marktforschung in einem Tool brauchen"],
+  },
+  "semrush-vs-se-ranking": {
+    a: ["Sie die umfassendste All-in-one-Lösung für SEO und Wettbewerbsanalyse brauchen", "Sie vor dem Bezahlen einen Gratis-Tarif möchten"],
+    b: ["Sie tägliches Rank-Tracking zu einem niedrigeren Preis möchten (Core ab 103,20 $/Monat)", "Sie 14 Tage ohne Karte kostenlos testen möchten"],
+  },
   "edesk-vs-gorgias": {
     a: ["Sie auf Marktplätzen wie Amazon, Kaufland, Bol oder Otto verkaufen und alles in einem Posteingang möchten", "Antworten für Käufer in vielen Ländern automatisch übersetzt werden sollen"],
     b: ["Sie hauptsächlich über Ihren eigenen Shopify-, BigCommerce-, Magento- oder WooCommerce-Shop verkaufen", "Sie lieber nach Ticketvolumen statt pro Platz zahlen (ab 10 $/Monat)"],

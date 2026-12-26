@@ -1666,6 +1666,69 @@ export const toolTextDe: Record<string, ToolTextDe> = {
   "ctaLabel": "Kostenlos testen",
   "price": "Ab 99 $/Monat (Starter, monatliche Abrechnung; 20 % Rabatt bei jährlicher Zahlung); 7 Tage kostenlos testen"
  },
+ "ahrefs": {
+  "tagline": "SEO-Toolset für Keywords, Backlinks, Website-Audits und KI-Suchsichtbarkeit",
+  "bestFor": [
+   "SEO-Teams, die Backlinks der Konkurrenz analysieren",
+   "Agenturen mit Audits und Rank-Tracking",
+   "Marken, die ihre Sichtbarkeit in ChatGPT, Gemini und Google AI verfolgen"
+  ],
+  "benefits": [
+   "Site Explorer, Keywords Explorer, Site Audit und Rank Tracker sind ab dem Lite-Tarif enthalten.",
+   "Brand Radar verfolgt, wie Marken in KI-Antworten von Google, ChatGPT, Gemini, Perplexity und Claude erscheinen.",
+   "API- und MCP-Zugang in jedem Tarif.",
+   "Ahrefs Free bietet Website-Betreibern eingeschränkten Zugang zu Site Explorer und Site Audit."
+  ],
+  "limitations": [
+   "Keine kostenlose Testphase und grundsätzlich keine Erstattungen.",
+   "Lite hat ein Limit von 1.000 Credits pro Nutzer; Looker-Studio-Konnektoren erst ab Advanced (449 $/Monat).",
+   "Rank Tracker aktualisiert in allen Tarifen wöchentlich; weitere Nutzer kosten monatlich extra."
+  ],
+  "ctaLabel": "Ahrefs ansehen",
+  "price": "Starter 29 $/Monat; Lite 129 $/Monat; Standard 249 $/Monat; Advanced 449 $/Monat (Monatspreise; bis zu 17 % günstiger bei jährlicher Zahlung); Enterprise auf Anfrage; Ahrefs Free für Website-Betreiber"
+ },
+ "se-ranking": {
+  "tagline": "Günstigere SEO-Plattform mit täglichem Rank-Tracking und KI-Sichtbarkeit",
+  "bestFor": [
+   "Kleine Unternehmen und Freelancer, die täglich Rankings verfolgen",
+   "Agenturen mit vielen Kundenprojekten",
+   "Lokale Unternehmen, die Karten-Rankings verfolgen"
+  ],
+  "benefits": [
+   "Rank-Tracking läuft täglich statt wöchentlich.",
+   "Keyword-, Wettbewerbs- und Backlink-Recherche, Website-Audits und lokales SEO in einem Tarif.",
+   "KI-Sichtbarkeit in AI Overviews, AI Mode, Gemini, ChatGPT und Copilot.",
+   "14 Tage kostenlos testen, ohne Kreditkarte."
+  ],
+  "limitations": [
+   "Core speichert 6 Monate Verlauf und hat 1 Manager-Platz; Growth speichert den gesamten Verlauf.",
+   "Funktionen hängen am Tarif; für mehr Funktionen ist ein Upgrade nötig.",
+   "Das enthaltene KI-Sichtbarkeits-Tracking ist auf 25 Prompts pro Tag begrenzt."
+  ],
+  "ctaLabel": "SE Ranking kostenlos testen",
+  "price": "Core 103,20–129 $/Monat (günstiger bei jährlicher Abrechnung; 10 Projekte, 2.000 täglich verfolgte Keywords); Growth 223,20–279 $/Monat; Enterprise individuell; 14 Tage kostenlos testen, ohne Karte"
+ },
+ "moz-pro": {
+  "tagline": "SEO-Suite für Keyword-Recherche, Linkanalyse, Rank-Tracking und Website-Crawls",
+  "bestFor": [
+   "Marketer, die Links nach Domain Authority bewerten",
+   "Kleine Teams mit wenigen Websites",
+   "Berater, die einfache SEO-Berichte wollen"
+  ],
+  "benefits": [
+   "Keyword Explorer, Link Explorer mit Domain Authority, Rank-Tracking und Website-Crawls in einer Suite.",
+   "Verfolgt Keywords in über 170 Suchmaschinen.",
+   "KI-Sichtbarkeits-Tracking mit Prompts in GPT, Gemini und Google AI Mode.",
+   "Jährliche Abrechnung spart etwa 20 %."
+  ],
+  "limitations": [
+   "Die kostenlose Testphase gilt nur für Medium monatlich, braucht eine Karte und verlängert sich automatisch.",
+   "Standard ohne erneute Website-Crawls, Branding-Berichte und Berichtsvorlagen.",
+   "Lokales SEO braucht das separate Moz Local; weitere Nutzer kosten je 49 $/Monat."
+  ],
+  "ctaLabel": "Moz Pro ansehen",
+  "price": "Starter 49 $/Monat; Standard 99 $/Monat (79 $/Monat bei jährlicher Abrechnung); Medium 179 $/Monat (143 $/Monat jährlich); Large 299 $/Monat (239 $/Monat jährlich); kostenloser Test für Medium monatlich (Karte nötig)"
+ },
  "semrush": {
   "tagline": "All-in-one für SEO, Wettbewerbsanalyse und KI-Suchsichtbarkeit",
   "bestFor": [

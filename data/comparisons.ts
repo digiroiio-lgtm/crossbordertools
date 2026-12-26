@@ -14,6 +14,20 @@ export interface Comparison {
 
 export const comparisons: Comparison[] = [
   {
+    slug: "ahrefs-vs-semrush", a: "ahrefs", b: "semrush",
+    reasons: {
+      a: ["you mainly research backlinks and competitors' content", "you want API and MCP access on every plan"],
+      b: ["you want a free plan to start, with 10 reports a day", "you also need social media and market research in one tool"],
+    },
+  },
+  {
+    slug: "semrush-vs-se-ranking", a: "semrush", b: "se-ranking",
+    reasons: {
+      a: ["you need the broadest all-in-one SEO and competitor research", "you want a free plan before paying"],
+      b: ["you want daily rank tracking at a lower price (Core from $103.20/month)", "you want a 14-day free trial without a card"],
+    },
+  },
+  {
     slug: "edesk-vs-gorgias", a: "edesk", b: "gorgias",
     reasons: {
       a: ["you sell on marketplaces such as Amazon, Kaufland, Bol or Otto and want them in one inbox", "you want replies translated automatically for buyers in many countries"],
