@@ -22,7 +22,14 @@ export function verifiedPrice(tool: Tool): { text: string; checked: string } | n
 
 export const alternativesOf = (tool: Tool) => toolsInCategory(tool.category).filter((t) => t.slug !== tool.slug);
 
+/** Titles that match how people search for a tool (Search Console, Dec 2026). */
+const TITLE_OVERRIDES: Record<string, string> = {
+  monday: "monday CRM Pricing, Plans & Alternatives",
+  lovable: "Lovable AI Pricing, Features & Alternatives",
+};
+
 export function toolTitle(tool: Tool): string {
+  if (TITLE_OVERRIDES[tool.slug]) return TITLE_OVERRIDES[tool.slug];
   if (feeTableFor(tool.slug)?.kind === "fees") return `${tool.name} Fees, Pricing & Alternatives`;
   // Long names drop "Features" so the title stays within 70 characters with the site suffix.
   const full = `${tool.name} Pricing, Features & Alternatives`;

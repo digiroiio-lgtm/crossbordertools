@@ -2,6 +2,13 @@
 
 Son güncelleme: 24 Aralık 2026. İç not, sitede gösterilmez. Yapılacak işler: `docs/TODO.md`. Program ayrıntıları: `docs/affiliate-pipeline.md`.
 
+## 3 Ocak 2027'de GSC'de ölçülecek (26 Aralık başlık değişiklikleri)
+- /tools/monday → "monday CRM Pricing, Plans & Alternatives" (sorgu "monday crm pricing", sıra ~23)
+- /tools/lovable → "Lovable AI Pricing, Features & Alternatives" (sorgu "lovable ai pricing", sıra ~25)
+- /questions/how-much-does-an-employer-of-record-cost → "How Much Does an EOR Cost per Employee per Month?" (sıra 10–14)
+- /de/beste/zeiterfassung-software → açıklamada "Microsoft Teams" (sorgu "zeiterfassung mit microsoft teams", sıra 7,4)
+- App Growth kategorisi (26 Aralık): ilk gösterimler
+
 ## IndexNow (25 Aralık 2026)
 
 Bing, Yandex, Seznam, Naver ve Yep'e yeni/değişen sayfaları anında bildirir (Bing, ChatGPT arama ve Copilot'u da besler). Google kullanmaz; Google için sitemap yeterli.

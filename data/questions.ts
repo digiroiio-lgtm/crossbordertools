@@ -79,7 +79,7 @@ export const questions: Question[] = [
   {
     slug: "how-much-does-an-employer-of-record-cost",
     question: "How much does an employer of record cost?",
-    title: "How Much Does an Employer of Record Cost?",
+    title: "How Much Does an EOR Cost per Employee per Month?",
     description: "EOR prices compared: Deel, Remote and Oyster from $599, Papaya Global from $499 and RemotePeople from $199 per employee a month.",
     answer: "Most employer of record services start at $499–$599 per employee per month. Deel, Remote and Oyster start at $599, Papaya Global at $499 and RemotePeople at $199 (EOR Select, conditions apply). The final price depends on the country and benefits.",
     sections: [

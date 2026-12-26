@@ -434,7 +434,7 @@ export const guidesDe: GuideDe[] = [
     en: "time-tracking-software",
     title: "Zeiterfassungssoftware für Remote-Teams",
     h1: "Die beste Zeiterfassungssoftware für Remote-Teams",
-    description: "Hubstaff, Time Doctor, DeskTime, Insightful, Mera Work und ActivTrak im Vergleich: automatische Zeiterfassung, Stundenzettel und Aktivitätsberichte.",
+    description: "Zeiterfassung im Vergleich: Hubstaff, Time Doctor, DeskTime, Insightful, Mera Work und ActivTrak – Stundenzettel, Aktivitätsberichte und Microsoft Teams.",
     intro: "Zeiterfassungssoftware zeichnet auf, wer woran wie lange gearbeitet hat, damit Sie Kunden abrechnen, Löhne zahlen und Überlastung im Remote-Team erkennen. Mera Work startet bei 3 $ pro Nutzer und Monat bei jährlicher Abrechnung, Hubstaff bei 4,99 $ pro Lizenz bei jährlicher Abrechnung und DeskTime bei 6,42 $ pro Nutzer bei jährlicher Abrechnung. Time Doctor bündelt alle Funktionen in einem Tarif für 12 $ pro Nutzer bei jährlicher Abrechnung, und ActivTrak ist für bis zu 3 Mitarbeiter kostenlos.",
     howToChoose: [
       { title: "Stunden abrechnen oder Auslastung verstehen?", text: "Hubstaff, DeskTime und Time Doctor konzentrieren sich auf Stunden, Stundenzettel und Lohn. ActivTrak und Insightful konzentrieren sich auf Analysen im ganzen Team wie Arbeitslast und Kapazität." },
