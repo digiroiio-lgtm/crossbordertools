@@ -59,6 +59,13 @@ describe("German pages", () => {
     expect(new Set(guidesDe.map((g) => g.slug)).size).toBe(guidesDe.length);
   });
 
+  it("never links a German reader to a tool page that doesn't exist", async () => {
+    const { toolHref } = await import("@/lib/de");
+    for (const t of tools) expect(toolHref(t.slug, "de"), t.slug).toBe(toolTextDe[t.slug] ? `/de/tools/${t.slug}` : `/tools/${t.slug}`);
+    expect(toolHref("stripe", "de")).toBe("/de/tools/stripe");
+    expect(toolHref("mukellef", "de")).toBe("/de/tools/mukellef");
+  });
+
   it("every amount in the German tool texts exists in the English tool data", () => {
     // Missing German text never blocks a release: the German pages hide those fields instead.
     // Run `npm run de:missing` to export them for the monthly translation batch.

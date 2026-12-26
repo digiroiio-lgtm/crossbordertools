@@ -1,4 +1,5 @@
 import type { Region } from "@/data/types";
+import { toolTextDe } from "@/data/de/tool-text";
 
 const MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
 export const monatLabel = (iso: string) => `${MONATE[Number(iso.slice(5, 7)) - 1]} ${iso.slice(0, 4)}`;
@@ -25,4 +26,5 @@ export const CATEGORY_DE: Record<string, string> = {
 export const datumDe = (iso: string) => `${Number(iso.slice(8, 10))}. ${MONATE[Number(iso.slice(5, 7)) - 1]} ${iso.slice(0, 4)}`;
 
 /** Link to a tool's page in the reader's language. */
-export const toolHref = (slug: string, locale: "en" | "de" = "en") => (locale === "de" ? `/de/tools/${slug}` : `/tools/${slug}`);
+/** Falls back to the English page when a tool has no German page yet, so a link never 404s. */
+export const toolHref = (slug: string, locale: "en" | "de" = "en") => (locale === "de" && toolTextDe[slug] ? `/de/tools/${slug}` : `/tools/${slug}`);

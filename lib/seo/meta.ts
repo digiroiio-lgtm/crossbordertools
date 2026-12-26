@@ -34,7 +34,11 @@ export function languagesFor(path: string): Record<string, string> | undefined {
   return alternatesFor(path);
 }
 
-export const fullTitle = (title: string) => (title.endsWith(`| ${site.name}`) ? title : `${title} | ${site.name}`);
+/** Longest title search results show in full (Bing and Google cut around 60–65 characters, so stay under 65). */
+export const TITLE_MAX = 64;
+/** Adds " | YourGrowthTools" unless the title already has it or the result would be cut in search results. */
+export const fullTitle = (title: string) =>
+  title.endsWith(`| ${site.name}`) || `${title} | ${site.name}`.length > TITLE_MAX ? title : `${title} | ${site.name}`;
 export const absUrl = (path: string) => `${site.url}${path}`;
 
 export function ogImageUrl(title: string, path: string, locale: Locale): string {

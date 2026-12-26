@@ -12,7 +12,7 @@ import { getComparison } from "@/data/comparisons";
 import { toolTextEs } from "@/data/es/tool-text";
 
 export const metadata: Metadata = seo("es", {
-  title: { absolute: "Software para empresas comparado y elegido para ti | YourGrowthTools" },
+  title: { absolute: "Software para empresas, comparado para ti | YourGrowthTools" },
   description: "Comparativas independientes de cuentas de empresa, pagos internacionales, facturación, contabilidad e impuestos, con precios verificados. Gratis.",
   alternates: { canonical: "/es" },
 });

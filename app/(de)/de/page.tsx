@@ -18,7 +18,7 @@ import { comparisons } from "@/data/comparisons";
 import { profileOf } from "@/lib/match/score";
 
 export const metadata: Metadata = seo("de", {
-  title: { absolute: "Business-Software im Vergleich, passend für Sie | YourGrowthTools" },
+  title: { absolute: "Business-Software im Vergleich, für Sie | YourGrowthTools" },
   description: "Unabhängige Vergleiche von Geschäftskonten, Zahlungsplattformen, Rechnungsprogrammen, E-Mail-Marketing und E-Signaturen, mit geprüften Preisen. Kostenlos.",
   alternates: { canonical: "/de", languages: { en: "/", de: "/de", "x-default": "/" } },
 });

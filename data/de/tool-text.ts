@@ -2485,6 +2485,43 @@ export const toolTextDe: Record<string, ToolTextDe> = {
   "ctaLabel": "Fathom kostenlos testen",
   "price": "Fathom Pro 59 $/Monat für 1 Firma, plus 59 $ pro weitere Firma; Fathom Portfolio 67 $/Monat für 100 Firmen; Enterprise individuell (ab 51 Firmen); monatlich, ohne Vertrag; 14 Tage kostenlos testen, ohne Karte"
  },
+ "stripe": {
+  "tagline": "Online-Kartenzahlungen, Abos und Rechnungen für Internetunternehmen.",
+  "bestFor": [
+   "SaaS- und Onlineunternehmen, die Karten belasten",
+   "US-LLCs von Gründern außerhalb der USA"
+  ],
+  "benefits": [
+   "Eine US-Firma kann ein US-Stripe-Konto eröffnen, auch wenn der Inhaber im Ausland lebt (statt einer SSN werden Reisepass und lokale Steuernummer verwendet)",
+   "Karten, Abos und Rechnungen in einem Konto",
+   "Bezahlung nach Nutzung pro Transaktion"
+  ],
+  "limitations": [
+   "Für ein US-Konto muss das Unternehmen in den USA registriert sein",
+   "Benötigt die Adresse des physischen Standorts, an dem der Großteil der Geschäftstätigkeit stattfindet; Postfächer werden nicht akzeptiert",
+   "Nicht für eingeschränkte Geschäftsmodelle wie Multi-Level-Marketing oder den Verkauf von Online-Traffic"
+  ],
+  "ctaLabel": "Stripe besuchen",
+  "price": "2,9 % + 0,30 $ pro erfolgreicher inländischer Kartentransaktion; +1,5 % für internationale Karten, +1 % bei Währungsumrechnung, +0,5 % für manuell eingegebene Karten"
+ },
+ "mukellef": {
+  "tagline": "Gründung von US-LLCs, UK Ltds und türkischen Firmen mit Unterstützung auf Türkisch.",
+  "bestFor": [
+   "Gründer in der Türkei, die Hilfe auf Türkisch wollen",
+   "Türkische Unternehmer, die eine US-LLC oder UK Ltd gründen"
+  ],
+  "benefits": [
+   "Unterstützung auf Türkisch, einschließlich einer Telefonhotline in der Türkei",
+   "Gründet US-LLCs und C-Corps (Wyoming und Delaware empfohlen) und UK Ltds als autorisierter Agent von Companies House",
+   "Das Steuerpaket umfasst Form 5472/1120, 1040NR und den BOI-Bericht; ein Buchhaltungspaket ergänzt die Buchführung"
+  ],
+  "limitations": [
+   "Paketpreise waren bei unserer Prüfung auf der offiziellen Preisseite nicht lesbar – vor dem Kauf bestätigen",
+   "Tarife verlängern sich jedes Jahr automatisch",
+   "Staatliche Gebühren kommen hinzu"
+  ],
+  "ctaLabel": "Mükellef besuchen"
+ },
  "semrush": {
   "tagline": "All-in-one für SEO, Wettbewerbsanalyse und KI-Suchsichtbarkeit",
   "bestFor": [

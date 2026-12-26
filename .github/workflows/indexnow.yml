@@ -1,0 +1,25 @@
+name: IndexNow
+
+# After every push to the production branch, wait for Vercel to deploy, then tell Bing,
+# Yandex, Seznam, Naver and Yep which pages changed (sitemap lastmod in the last 2 days).
+on:
+  push:
+    branches: [claude/admiring-keller-gf2j9j]
+  workflow_dispatch:
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: true
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Wait for the Vercel deploy
+        run: sleep 300
+      - name: Submit changed URLs
+        run: node scripts/indexnow.mjs
