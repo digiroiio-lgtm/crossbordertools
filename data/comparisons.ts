@@ -14,6 +14,34 @@ export interface Comparison {
 
 export const comparisons: Comparison[] = [
   {
+    slug: "otter-vs-fireflies", a: "otter", b: "fireflies",
+    reasons: {
+      a: ["you want live transcription with speaker names and AI chat across meetings", "you want Pro from $8.33 a month billed annually"],
+      b: ["you want unlimited transcription on the free plan", "you need 100+ languages"],
+    },
+  },
+  {
+    slug: "granola-vs-otter", a: "granola", b: "otter",
+    reasons: {
+      a: ["you want notes without a bot joining the call", "you also take notes in person"],
+      b: ["you want a bot that joins Zoom, Teams and Google Meet automatically", "you want 300 free transcription minutes a month"],
+    },
+  },
+  {
+    slug: "later-vs-sprout-social", a: "later", b: "sprout-social",
+    reasons: {
+      a: ["you plan visual content for Instagram and TikTok", "you want a lower price, from $18.75 a month billed yearly"],
+      b: ["your team needs reporting, listening and approvals", "you want a 30-day free trial with no card"],
+    },
+  },
+  {
+    slug: "later-vs-metricool", a: "later", b: "metricool",
+    reasons: {
+      a: ["you want a visual calendar built for Instagram, TikTok and Pinterest", "you want a 14-day free trial"],
+      b: ["you want a free plan", "you manage several brands and want ads analytics too"],
+    },
+  },
+  {
     slug: "uptimerobot-vs-better-stack", a: "uptimerobot", b: "better-stack",
     reasons: {
       a: ["you want the most free monitors: 50 at 5-minute checks", "you want simple setup in minutes"],

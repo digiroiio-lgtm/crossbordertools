@@ -1,5 +1,22 @@
 /** German translations of the hand-written comparison reasons in data/comparisons.ts (same order, same facts). */
 export const comparisonReasonsDe: Record<string, { a?: string[]; b?: string[] }> = {
+  "otter-vs-fireflies": {
+    a: ["Sie Live-Transkription mit Sprechernamen und KI-Chat über Meetings möchten", "Sie Pro ab 8,33 $ pro Monat bei jährlicher Abrechnung möchten"],
+    b: ["Sie unbegrenzte Transkription im Gratis-Tarif möchten", "Sie über 100 Sprachen brauchen"],
+  },
+  "granola-vs-otter": {
+    a: ["Sie Notizen ohne Bot im Gespräch möchten", "Sie auch vor Ort Notizen machen"],
+    b: ["Sie einen Bot möchten, der Zoom, Teams und Google Meet automatisch beitritt", "Sie 300 kostenlose Transkriptionsminuten pro Monat möchten"],
+  },
+  "later-vs-sprout-social": {
+    a: ["Sie visuelle Inhalte für Instagram und TikTok planen", "Sie einen niedrigeren Preis möchten, ab 18,75 $ pro Monat bei jährlicher Abrechnung"],
+    b: ["Ihr Team Berichte, Listening und Freigaben braucht", "Sie 30 Tage kostenlos ohne Karte testen möchten"],
+  },
+  "later-vs-metricool": {
+    a: ["Sie einen visuellen Kalender für Instagram, TikTok und Pinterest möchten", "Sie 14 Tage kostenlos testen möchten"],
+    b: ["Sie einen Gratis-Tarif möchten", "Sie mehrere Marken verwalten und auch Werbeanalysen möchten"],
+  },
+
   "uptimerobot-vs-better-stack": {
     a: ["Sie die meisten kostenlosen Monitore möchten: 50 mit 5-Minuten-Prüfung", "Sie eine einfache Einrichtung in Minuten möchten"],
     b: ["Sie Anrufalarme und Bereitschaftspläne brauchen", "Sie Logs und Fehler-Tracking neben der Uptime möchten"],

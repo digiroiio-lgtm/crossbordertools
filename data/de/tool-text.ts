@@ -2522,6 +2522,152 @@ export const toolTextDe: Record<string, ToolTextDe> = {
   ],
   "ctaLabel": "Mükellef besuchen"
  },
+ "later": {
+  "tagline": "Visuelle Social-Media-Planung für Instagram, TikTok, Pinterest und mehr",
+  "bestFor": [
+   "Marken mit Fokus auf Instagram und TikTok",
+   "Creator und kleine Teams, die visuelle Inhalte planen",
+   "Shops, die Produkte in sozialen Medien bewerben"
+  ],
+  "benefits": [
+   "Automatisches Veröffentlichen auf Instagram, TikTok, Facebook, Threads, Pinterest und LinkedIn.",
+   "Visueller Content-Kalender zur Planung von Beiträgen.",
+   "KI-Texte und Ideen mit monatlichen KI-Credits.",
+   "14 Tage kostenlos testen; Starter ab 18,75 $ pro Monat bei jährlicher Abrechnung."
+  ],
+  "limitations": [
+   "Starter erlaubt 30 Beiträge pro Profil und 1 Nutzer.",
+   "Der Social-Posteingang für Kommentare und DMs braucht Growth oder Scale.",
+   "Kein Gratis-Tarif."
+  ],
+  "ctaLabel": "Later kostenlos testen",
+  "price": "Starter 18,75 $/Monat bei jährlicher Abrechnung (1 Social Set mit 8 Profilen, 1 Nutzer, 30 Beiträge pro Profil); Growth 37,50 $/Monat jährlich (2 Social Sets, 2 Nutzer, 180 Beiträge pro Profil); Scale 82,50 $/Monat jährlich (6 Social Sets, 4 Nutzer, unbegrenzt Beiträge); 14 Tage kostenlos testen"
+ },
+ "sprout-social": {
+  "tagline": "Social-Media-Management für Teams: Veröffentlichen, Posteingang, Listening und Berichte",
+  "bestFor": [
+   "Marketingteams mit vielen Marken",
+   "Agenturen mit Kundenberichten",
+   "Unternehmen, die Social Listening und Freigaben brauchen"
+  ],
+  "benefits": [
+   "Veröffentlichen zu optimalen Zeiten in allen großen Netzwerken.",
+   "Berichte auf Profil- und Beitragsebene.",
+   "KI-Assistent Trellis für alle Kunden enthalten.",
+   "30 Tage kostenlos testen, ohne Kreditkarte."
+  ],
+  "limitations": [
+   "Preis pro Platz, die Kosten steigen mit der Teamgröße.",
+   "Essentials und Standard sind auf 5 Social-Profile begrenzt.",
+   "Marken-Keyword-Listening ist in Essentials nicht enthalten."
+  ],
+  "ctaLabel": "Sprout Social kostenlos testen",
+  "price": "Essentials 79 $ pro Platz/Monat bei jährlicher Abrechnung oder 99 $ monatlich (5 Social-Profile); Standard, Professional und Advanced von 199 $ bis 399 $ pro Platz/Monat; Enterprise individuell; 30 Tage kostenlos testen, ohne Kreditkarte"
+ },
+ "metricool": {
+  "tagline": "Social-Media-Planung und Analyse mit Gratis-Tarif, abgerechnet nach Marken",
+  "bestFor": [
+   "Freelancer und Agenturen mit mehreren Marken",
+   "Kleine Unternehmen, die mit einem Gratis-Tarif starten",
+   "Teams, die Social- und Werbeanalyse zusammen wollen"
+  ],
+  "benefits": [
+   "Gratis-Tarif mit 1 Marke, 20 geplanten Beiträgen pro Monat und Wettbewerbsanalyse.",
+   "Unbegrenztes Veröffentlichen und unbegrenzter Analyseverlauf ab Starter.",
+   "Analyse von Facebook Ads, Google Ads und TikTok Ads.",
+   "Canva- und Google-Drive-Integration; Zapier und Make über die API in Advanced."
+  ],
+  "limitations": [
+   "Der Gratis-Tarif schließt LinkedIn und X aus und speichert 30 Tage Analysen.",
+   "X (Twitter) ist ein kostenpflichtiges Add-on.",
+   "Keine Erstattung für den laufenden Abrechnungszeitraum."
+  ],
+  "ctaLabel": "Metricool kostenlos starten",
+  "price": "Gratis-Tarif (1 Marke, 20 geplante Beiträge/Monat, 30 Tage Analysen, ohne LinkedIn und X); Starter ab 20 $/Monat bei jährlicher Abrechnung oder 25 $ monatlich (16 € / 20 €; bis 5 Marken); Advanced ab 53 $/Monat jährlich oder 67 $ monatlich (43 € / 54 €; bis 15 Marken, Freigaben und API); Custom auf Anfrage"
+ },
+ "otter": {
+  "tagline": "KI-Meetingnotizen für Zoom, Teams und Google Meet mit Gratis-Tarif",
+  "bestFor": [
+   "Einzelpersonen, die kostenlose Meeting-Transkripte wollen",
+   "Kleine Teams, die Meetingnotizen teilen",
+   "Vertriebsteams, die Gespräche in Salesforce oder HubSpot speichern"
+  ],
+  "benefits": [
+   "Tritt Zoom, Microsoft Teams und Google Meet bei und schreibt und teilt Notizen automatisch.",
+   "Live-Transkription mit Sprechererkennung in 17 Sprachen.",
+   "KI-Chat innerhalb und über mehrere Meetings.",
+   "Gratis-Tarif mit 300 Transkriptionsminuten pro Monat."
+  ],
+  "limitations": [
+   "Der Gratis-Tarif endet nach 30 Minuten pro Gespräch und behält die 25 neuesten Gespräche.",
+   "Gebühren in US-Dollar, ohne Erstattung.",
+   "Salesforce- und HubSpot-Integration ab Pro, mit Nutzerlimits."
+  ],
+  "ctaLabel": "Otter kostenlos starten",
+  "price": "Basic kostenlos (300 Transkriptionsminuten/Monat, 30 Minuten pro Gespräch, 3 Datei-Importe insgesamt); Pro 8,33 $/Nutzer/Monat bei jährlicher Abrechnung oder 16,99 $ monatlich (1.200 Minuten, 90 Minuten pro Meeting); Business 19,99 $/Nutzer/Monat jährlich oder 30 $ monatlich (unbegrenzt Meetings); Enterprise individuell"
+ },
+ "fireflies": {
+  "tagline": "KI-Notizassistent mit unbegrenzter Transkription, Zusammenfassungen und Meetingsuche",
+  "bestFor": [
+   "Teams, die unbegrenzte Transkription wollen",
+   "Mehrsprachige Teams (über 100 Sprachen)",
+   "Vertriebs- und Kundenteams, die Themen über Gespräche verfolgen"
+  ],
+  "benefits": [
+   "Transkription in über 100 Sprachen mit Echtzeit-Notizen.",
+   "Gratis-Tarif mit unbegrenzter Transkription und API-Zugang.",
+   "Unbegrenzt KI-Zusammenfassungen, Videoaufzeichnung und unbegrenzt Integrationen ab Pro.",
+   "Gesprächsanalyse und Team-Auswertungen in Business."
+  ],
+  "limitations": [
+   "Der Gratis-Tarif hat begrenzte KI-Zusammenfassungen und 400 Minuten Speicher pro Team.",
+   "Preis pro Platz; Enterprise nur jährlich.",
+   "Ungenutzte Credits werden weder erstattet noch übertragen."
+  ],
+  "ctaLabel": "Fireflies kostenlos starten",
+  "price": "Kostenlos (unbegrenzte Transkription, begrenzte KI-Zusammenfassungen, 400 Minuten Speicher pro Team); Pro 10 $ pro Platz/Monat bei jährlicher Abrechnung oder 18 $ monatlich; Business 19 $ pro Platz/Monat jährlich oder 29 $ monatlich; Enterprise 39 $ pro Platz/Monat, nur jährlich"
+ },
+ "a2x": {
+  "tagline": "E-Commerce-Buchhaltung für Amazon, Shopify, eBay, Etsy und mehr in Xero oder QuickBooks",
+  "bestFor": [
+   "Amazon- und Shopify-Händler mit Xero oder QuickBooks",
+   "Steuerberater und Buchhalter mit E-Commerce-Mandanten",
+   "Multichannel-Händler, die saubere Auszahlungsabgleiche brauchen"
+  ],
+  "benefits": [
+   "Automatisch kategorisierte Zusammenfassungen von Umsätzen, Gebühren und Steuern, abgeglichen mit Eingängen in QuickBooks Online, Xero, Sage oder NetSuite.",
+   "Steuerregeln nach Transaktionsart, Steuerpflicht und Land.",
+   "Verbindet Amazon, Shopify, eBay, Etsy, Walmart, TikTok Shop und PayPal.",
+   "Kostenloser Test ohne Kreditkarte; die meisten Kanäle ab 29 $ pro Monat."
+  ],
+  "limitations": [
+   "Im Test können Sie nur die ersten drei Buchungen ins Hauptbuch übertragen.",
+   "Einstiegstarife sind auf 200 Bestellungen pro Monat begrenzt; Walmart startet bei 85 $ pro Monat.",
+   "Der Multichannel-Tarif funktioniert nur mit QuickBooks Online oder Xero."
+  ],
+  "ctaLabel": "A2X kostenlos testen",
+  "price": "Preis pro Verkaufskanal und monatlichen Bestellungen: die meisten Kanäle (Amazon, Shopify, eBay, Etsy, TikTok Shop, PayPal) ab 29 $/Monat für bis zu 200 Bestellungen; Walmart ab 85 $/Monat; A2X Multi für mehrere Kanäle ab 95 $/Monat; kostenloser Test ohne Karte"
+ },
+ "link-my-books": {
+  "tagline": "E-Commerce-Buchhaltung aus UK für Amazon, eBay, Shopify und Etsy in Xero oder QuickBooks",
+  "bestFor": [
+   "UK-Händler, die korrekte Umsatzsteuer auf Marktplatzverkäufe brauchen",
+   "Amazon-Händler auf mehreren Marktplätzen",
+   "Händler mit Xero oder QuickBooks Online"
+  ],
+  "benefits": [
+   "Bucht Abrechnungen automatisch in Xero oder QuickBooks Online.",
+   "HMRC-Umsatzsteuerdateien an jeder Buchung in Ihrer Buchhaltungssoftware.",
+   "Erfassung der Wareneinsatzkosten und Gewinn und Verlust nach Kanal.",
+   "Unbegrenzt Amazon-Marktplätze und Nutzer; 14 Tage kostenlos testen, ohne Karte."
+  ],
+  "limitations": [
+   "Funktioniert nur mit Xero (nicht Cashbook) und QuickBooks Online; kein Sage oder NetSuite.",
+   "Preise ergeben sich aus einem Rechner nach Bestellungen und Kanälen; wir konnten sie nicht lesen – vor dem Kauf bestätigen.",
+   "Tarife werden automatisch hochgestuft, wenn der gleitende Bestelldurchschnitt das Limit überschreitet."
+  ],
+  "ctaLabel": "Link My Books kostenlos testen"
+ },
  "semrush": {
   "tagline": "All-in-one für SEO, Wettbewerbsanalyse und KI-Suchsichtbarkeit",
   "bestFor": [

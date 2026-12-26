@@ -7,6 +7,160 @@ import type { Tool, ToolProfile } from "./types";
  */
 export const competitorTools: Tool[] = [
  {
+  "slug": "a2x",
+  "name": "A2X",
+  "category": "accounting-tax",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Ecommerce accounting for Amazon, Shopify, eBay, Etsy and more in Xero or QuickBooks",
+  "description": "A2X turns Amazon, Shopify, eBay, Etsy, Walmart, TikTok Shop and PayPal payouts into categorised summaries of sales, fees and taxes matched to deposits in QuickBooks Online, Xero, Sage or NetSuite. Most channels start at $29 a month for up to 200 orders, with a free trial and no card.",
+  "bestFor": [
+   "Amazon and Shopify sellers using Xero or QuickBooks",
+   "Accountants and bookkeepers with ecommerce clients",
+   "Multichannel sellers that need clean payout reconciliation"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.a2xaccounting.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "link-my-books",
+  "name": "Link My Books",
+  "category": "accounting-tax",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "UK-built ecommerce bookkeeping for Amazon, eBay, Shopify and Etsy into Xero or QuickBooks",
+  "description": "Link My Books auto-posts Amazon, eBay, Shopify, Etsy, Walmart, TikTok Shop, WooCommerce and Square settlements to Xero or QuickBooks Online, with HMRC VAT files attached to each entry, COGS tracking and profit by channel. It has a 14-day free trial with no card; prices depend on orders and channels.",
+  "bestFor": [
+   "UK sellers who need accurate VAT on marketplace sales",
+   "Amazon sellers selling in several marketplaces",
+   "Sellers using Xero or QuickBooks Online"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://linkmybooks.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "later",
+  "name": "Later",
+  "category": "seo-social",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Visual social media scheduling for Instagram, TikTok, Pinterest and more",
+  "description": "Later schedules and auto-publishes posts to Instagram, TikTok, Facebook, Threads, YouTube, Pinterest, LinkedIn and Snapchat from a visual content calendar, with AI captions and a social inbox on higher plans. Starter costs $18.75 a month billed yearly, with a 14-day free trial.",
+  "bestFor": [
+   "Instagram and TikTok-first brands",
+   "Creators and small teams planning visual content",
+   "Shops promoting products on social media"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://later.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "sprout-social",
+  "name": "Sprout Social",
+  "category": "seo-social",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Social media management for teams: publishing, inbox, listening and reports",
+  "description": "Sprout Social is a social media management platform for teams, with publishing at optimal send times, a shared inbox, profile and post-level reporting, listening and an AI assistant. It is priced per seat, from $79 a month billed annually, with a 30-day free trial and no card.",
+  "bestFor": [
+   "Marketing teams managing many brands",
+   "Agencies reporting to clients",
+   "Companies that need social listening and approvals"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://sproutsocial.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "metricool",
+  "name": "Metricool",
+  "category": "seo-social",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Social media scheduling and analytics with a free plan, priced by brand",
+  "description": "Metricool schedules posts and analyses social networks, ads and competitors from one dashboard, with link-in-bio, reports and Canva and Google Drive integrations. The free plan covers 1 brand and 20 scheduled posts a month; Starter costs €16 or $20 a month billed annually.",
+  "bestFor": [
+   "Freelancers and agencies managing several brands",
+   "Small businesses that start on a free plan",
+   "Teams that want social and ads analytics together"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://metricool.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "otter",
+  "name": "Otter.ai",
+  "category": "ai-tools",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "AI meeting notes for Zoom, Teams and Google Meet with a free plan",
+  "description": "Otter.ai joins Zoom, Microsoft Teams and Google Meet to transcribe live, identify speakers and write summaries with action items, with AI chat across your meetings. The free plan covers 300 transcription minutes a month; Pro costs $8.33 a month billed annually.",
+  "bestFor": [
+   "Individuals who want free meeting transcripts",
+   "Small teams sharing meeting notes",
+   "Sales teams logging calls to Salesforce or HubSpot"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://otter.ai/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "fireflies",
+  "name": "Fireflies.ai",
+  "category": "ai-tools",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "AI notetaker with unlimited transcription, summaries and meeting search",
+  "description": "Fireflies.ai records and transcribes meetings on Zoom, Google Meet, Teams and more in 100+ languages, writes AI summaries and action items and lets you search every meeting. The free plan includes unlimited transcription; Pro costs $10 per seat a month billed annually.",
+  "bestFor": [
+   "Teams that want unlimited transcription",
+   "Multilingual teams (100+ languages)",
+   "Sales and customer teams tracking topics across calls"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://fireflies.ai/",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
   "slug": "storylane",
   "name": "Storylane",
   "category": "website-no-code",
@@ -1095,6 +1249,392 @@ export const competitorTools: Tool[] = [
 ];
 
 export const competitorProfiles: Record<string, ToolProfile> = {
+ "a2x": {
+  "useCases": [
+   "ecommerce-sync",
+   "bookkeeping"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 29,
+   "note": "Priced per sales channel and monthly orders: most channels (Amazon, Shopify, eBay, Etsy, TikTok Shop, PayPal) from $29/month for up to 200 orders; Walmart from $85/month; A2X Multi for several channels from $95/month; free trial with no card"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "amazon",
+   "shopify",
+   "ebay",
+   "etsy",
+   "walmart",
+   "tiktok-shop",
+   "paypal",
+   "xero",
+   "quickbooks",
+   "sage",
+   "netsuite"
+  ],
+  "benefits": [
+   "Auto-categorised summaries of sales, fees and taxes matched to deposits in QuickBooks Online, Xero, Sage or NetSuite.",
+   "Tax rules by transaction type, taxable status and country.",
+   "Connects Amazon, Shopify, eBay, Etsy, Walmart, TikTok Shop and PayPal.",
+   "Free trial with no credit card; most channels from $29 a month."
+  ],
+  "limitations": [
+   "The trial lets you post only your first three entries to your ledger.",
+   "Entry plans cap at 200 orders a month; Walmart starts at $85 a month.",
+   "The multichannel plan works only with QuickBooks Online or Xero."
+  ],
+  "ctaLabel": "Try A2X free",
+  "complements": [
+   "xero"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://www.a2xaccounting.com/pricing",
+    "https://www.a2xaccounting.com/terms"
+   ]
+  }
+ },
+ "link-my-books": {
+  "useCases": [
+   "ecommerce-sync",
+   "bookkeeping"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "amazon",
+   "ebay",
+   "shopify",
+   "etsy",
+   "walmart",
+   "tiktok-shop",
+   "woocommerce",
+   "square",
+   "xero",
+   "quickbooks"
+  ],
+  "benefits": [
+   "Auto-posts settlements to Xero or QuickBooks Online.",
+   "HMRC VAT files attached to each entry in your accounting software.",
+   "COGS tracking and profit and loss by channel.",
+   "Unlimited Amazon marketplaces and unlimited users; 14-day free trial with no card."
+  ],
+  "limitations": [
+   "Works only with Xero (not Cashbook) and QuickBooks Online; no Sage or NetSuite.",
+   "Prices come from an order and channel calculator; we couldn't read them, so confirm before buying.",
+   "Plans upgrade automatically when your rolling average order count goes over the limit."
+  ],
+  "ctaLabel": "Try Link My Books free",
+  "complements": [
+   "xero"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "pending",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://linkmybooks.com/pricing",
+    "https://linkmybooks.com/terms-of-service",
+    "https://linkmybooks.com/referral-program-link-my-books"
+   ]
+  }
+ },
+ "later": {
+  "useCases": [
+   "social-media"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 18.75,
+   "note": "Starter $18.75/month billed yearly (1 social set of 8 profiles, 1 user, 30 posts per profile); Growth $37.50/month billed yearly (2 social sets, 2 users, 180 posts per profile); Scale $82.50/month billed yearly (6 social sets, 4 users, unlimited posts); 14-day free trial"
+  },
+  "ease": 5,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "instagram",
+   "tiktok",
+   "facebook",
+   "threads",
+   "youtube",
+   "pinterest",
+   "linkedin",
+   "snapchat"
+  ],
+  "benefits": [
+   "Auto-publishing to Instagram, TikTok, Facebook, Threads, Pinterest and LinkedIn.",
+   "Visual content calendar for planning posts.",
+   "AI caption and idea generation with monthly AI credits.",
+   "14-day free trial; Starter from $18.75 a month billed yearly."
+  ],
+  "limitations": [
+   "Starter allows 30 posts per profile and 1 user.",
+   "The social inbox for comments and DMs needs Growth or Scale.",
+   "No free plan."
+  ],
+  "ctaLabel": "Try Later free",
+  "complements": [
+   "buffer"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://later.com/pricing/",
+    "https://later.com/terms/",
+    "https://later.com/affiliate-program/"
+   ]
+  }
+ },
+ "sprout-social": {
+  "useCases": [
+   "social-media"
+  ],
+  "companySizes": [
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 79,
+   "note": "Essentials $79 per seat/month billed annually or $99 billed monthly (5 social profiles); Standard, Professional and Advanced from $199 to $399 per seat/month; Enterprise custom; 30-day free trial, no credit card"
+  },
+  "ease": 4,
+  "scalability": 5,
+  "support": 5,
+  "integrations": [
+   "facebook",
+   "instagram",
+   "linkedin",
+   "tiktok",
+   "pinterest",
+   "threads",
+   "x",
+   "salesforce"
+  ],
+  "benefits": [
+   "Publishing with optimal send times across major networks.",
+   "Profile and post-level reporting.",
+   "Trellis AI assistant included for every customer.",
+   "30-day free trial with no credit card."
+  ],
+  "limitations": [
+   "Priced per seat, so costs grow with team size.",
+   "Essentials and Standard are limited to 5 social profiles.",
+   "Brand keyword listening isn't included on Essentials."
+  ],
+  "ctaLabel": "Try Sprout Social free",
+  "complements": [
+   "buffer"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://sproutsocial.com/pricing/",
+    "https://sproutsocial.com/terms/"
+   ]
+  }
+ },
+ "metricool": {
+  "useCases": [
+   "social-media"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 20,
+   "note": "Free plan (1 brand, 20 scheduled posts/month, 30 days of analytics, no LinkedIn or X); Starter from $20/month billed annually or $25 monthly (€16 / €20; up to 5 brands); Advanced from $53/month billed annually or $67 monthly (€43 / €54; up to 15 brands, approvals and API); Custom on request"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "instagram",
+   "facebook",
+   "tiktok",
+   "linkedin",
+   "pinterest",
+   "youtube",
+   "google-business-profile",
+   "canva",
+   "zapier",
+   "make"
+  ],
+  "benefits": [
+   "Free plan with 1 brand, 20 scheduled posts a month and competitor analysis.",
+   "Unlimited publishing and unlimited analytics history from Starter.",
+   "Analytics for Facebook Ads, Google Ads and TikTok Ads.",
+   "Canva and Google Drive integration; Zapier and Make via the API on Advanced."
+  ],
+  "limitations": [
+   "The free plan excludes LinkedIn and X and keeps 30 days of analytics.",
+   "X (Twitter) is a paid add-on.",
+   "No refunds for the current billing cycle."
+  ],
+  "ctaLabel": "Start Metricool free",
+  "complements": [
+   "buffer"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://metricool.com/pricing/",
+    "https://metricool.com/legal-terms/",
+    "https://metricool.com/affiliate-program/"
+   ]
+  }
+ },
+ "otter": {
+  "useCases": [
+   "meeting-notes"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 8.33,
+   "note": "Basic free (300 transcription minutes/month, 30 minutes per conversation, 3 lifetime file imports); Pro $8.33/user/month billed annually or $16.99 monthly (1,200 minutes, 90 minutes per meeting); Business $19.99/user/month billed annually or $30 monthly (unlimited meetings); Enterprise custom"
+  },
+  "ease": 5,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "zoom",
+   "microsoft-teams",
+   "google-meet",
+   "salesforce",
+   "hubspot",
+   "zapier"
+  ],
+  "benefits": [
+   "Joins Zoom, Microsoft Teams and Google Meet to write and share notes automatically.",
+   "Live transcription with speaker identification in 17 languages.",
+   "AI chat within and across meetings.",
+   "Free plan with 300 transcription minutes a month."
+  ],
+  "limitations": [
+   "The free plan stops at 30 minutes per conversation and keeps the 25 most recent conversations.",
+   "Fees are in US dollars and non-refundable.",
+   "Salesforce and HubSpot integrations start on Pro, subject to user limits."
+  ],
+  "ctaLabel": "Start Otter free",
+  "complements": [
+   "granola"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://otter.ai/pricing",
+    "https://otter.ai/terms-of-service"
+   ]
+  }
+ },
+ "fireflies": {
+  "useCases": [
+   "meeting-notes"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "free-plan",
+   "fromMonthlyUsd": 10,
+   "note": "Free (unlimited transcription, limited AI summaries, 400 minutes of storage per team); Pro $10 per seat/month billed annually or $18 monthly; Business $19 per seat/month billed annually or $29 monthly; Enterprise $39 per seat/month, annual only"
+  },
+  "ease": 5,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "zoom",
+   "google-meet",
+   "microsoft-teams",
+   "zapier",
+   "api"
+  ],
+  "benefits": [
+   "Transcription in 100+ languages with real-time notes.",
+   "Free plan with unlimited transcription and API access.",
+   "Unlimited AI summaries, video recording and unlimited integrations from Pro.",
+   "Conversation intelligence and team analytics on Business."
+  ],
+  "limitations": [
+   "The free plan has limited AI summaries and 400 minutes of storage per team.",
+   "Priced per seat; Enterprise is annual only.",
+   "Unused credits aren't refunded or rolled over."
+  ],
+  "ctaLabel": "Start Fireflies free",
+  "complements": [
+   "granola"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://fireflies.ai/pricing",
+    "https://fireflies.ai/terms-of-service",
+    "https://fireflies.ai/affiliate"
+   ]
+  }
+ },
  "storylane": {
   "useCases": [
    "product-demos"
