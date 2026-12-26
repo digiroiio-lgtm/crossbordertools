@@ -93,6 +93,46 @@ Gönderilemeyenler ve nedeni:
 | CloudTalk | Ömür boyu MRR'ın %25'ine kadar | İş telefonu | Kendi formu |
 | Eliminate Wasted Spend | 12 ay %10 | Pazarlama | Reditus |
 
+## Yeni başvuru adayları (26 Aralık 2026)
+
+Bu hafta siteye eklenen araçlardan affiliate programı olanlar. Komisyonlar resmi sayfalardan 26 Aralık'ta doğrulandı; "yayınlanmamış" yazanlar başvuruda öğrenilecek. Onay gelince linki bana gönder, araca bağlarım.
+
+**A. Hemen başvurulabilir (engel yok)**
+
+| Sıra | Program | Komisyon | Nereden başvurulur | Not |
+|---|---|---|---|---|
+| 1 | AppScreens | İlk satışın %50'si, 60 gün çerez | tally.so/r/nPG0KB | Ödeme AUD, Wise ile, min. 100 AUD |
+| 2 | Rosie | Tekrarlayan %20 | affiliates.heyrosie.com | Ürün yalnızca ABD/Kanada için; ortak her yerden olabilir |
+| 3 | Tolt | Her ödemeli referans için %20 | affiliates.tolt.io | |
+| 4 | Better Stack | 1 yıl %25 | betterstack.com hesabından affiliate linki | PayPal, min. $100 |
+| 5 | Localazy | 12 ay %20 | Localazy hesabı aç → affiliate formu (localazy.com/community/b2b-partnerships/join-our-affiliate-program) | PayPal, min. $10 |
+| 6 | Qonversion | Tekrarlayan (oran yayınlanmamış) | qonversion.io/partners#apply | 2 iş günü içinde dönüş |
+| 7 | Smith.ai | Tekrarlayan %10–20 | smith.ai/partners sayfasındaki Calendly görüşmesi | Silver ve üstü sertifika istiyor |
+| 8 | FirstPromoter (kendi programı) | 1 yıl %35'e kadar tekrarlayan | firstpromoter.com/affiliate-program | |
+
+**B. FirstPromoter / Rewardful / Dub hesabı gerekiyor (şifreyi Oğuz girer)**
+
+| Program | Komisyon | Platform |
+|---|---|---|
+| Senja | Ömür boyu %30 | FirstPromoter (senja.io/affiliates) |
+| Passion.io | 12 ay %20, 30 gün çerez | FirstPromoter (partners.passion.io) |
+| Rewardful | Yayınlanmamış | friends.rewardful.com |
+| Testimonial.to | 12 ay %30 (yardım sayfası "abone kaldıkça" diyor) | Dub (partners.dub.co/testimonial/apply), Dub ağ onayından sonra |
+
+**C. PartnerStack (hesap ilk komisyona kadar kilitli)**
+
+| Program | Komisyon |
+|---|---|
+| Amplitude | Veri kurulumunu tamamlayan hesap başına (oran yayınlanmamış) |
+| RevenueCat | Services Partner Program gelir payı; içerik programı davetle |
+| Mixpanel | Ajans/danışman referans programı (oran yayınlanmamış) |
+| Storylane | %20'ye kadar |
+| VWO (Wingify) | İlk yıl sözleşmesinin %10'u |
+
+**D. Programı yok veya değmez:** Adapty, OneSignal, Braze, AppTweak, MobileAction, AppsFlyer, Adjust, Branch, Sensor Tower, Appfigures, Navattic, Hotjar (yalnızca teknoloji ortaklığı), Microsoft Clarity, Pingdom, Trustpilot, Fathom, Outscraper (yalnızca hesap bakiyesi), Uscreen (yalnızca müşterilere), Magical.
+
+**Takip:** Compass (icompass.io) sitesinde SSL sertifika hatası var; link duruyor (Oğuz'un kararı, 26 Ara). 3 Ocak'ta tekrar kontrol.
+
 ## Reditus kampanyaları (24 Aralık 2026)
 
 - Kayıt isteği gönderildi: Mera Work Demo Drive ($25 / tamamlanan demo; 10+ çalışan, kurumsal e-posta; bitiş 15 Oca 2027) ve Audiorista 3 ödeme yapan müşteri ($100; bitiş 31 Oca 2027)
