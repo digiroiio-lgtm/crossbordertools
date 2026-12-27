@@ -50,6 +50,7 @@ export const categoriesDe: CategoryDe[] = [
       { q: "Kann ein türkisches Unternehmen ein Konto bei Airwallex oder Wise Business eröffnen?", a: "Nein. Stand Dezember 2026 führt keiner der beiden die Türkei als zulässiges Land für Unternehmensanmeldungen. Payoneer nimmt in der Türkei registrierte Unternehmen an. Der andere Weg: eine UK Ltd gründen und sich mit diesem Unternehmen bewerben." },
       { q: "Kann ein Unternehmen aus den VAE ein Airwallex-Konto eröffnen?", a: "Nein. Stand Dezember 2026 stehen die VAE nicht auf der Länderliste von Airwallex für Unternehmensanmeldungen. Payoneer nimmt in den VAE registrierte Unternehmen an, und ein Unternehmen mit Sitz in einem unterstützten Land, etwa eine UK Ltd, kann sich bei Airwallex bewerben." },
       { q: "Ist Wise Business kostenlos?", a: "Es gibt keine Monatsgebühr, aber eine einmalige Einrichtungsgebühr für Kontodaten (31 $ in den USA, 50 £ im Vereinigten Königreich). Währungsumrechnungen kosten ab 0,23 % (wise.com, Dezember 2026)." },
+      { q: "Was ist das beste Mehrwährungs-Geschäftskonto?", a: "Wise Business führt über 40 Währungen ohne Monatsgebühr, und Airwallex nimmt im kostenlosen Explore-Tarif Zahlungen in über 20 Währungen an. Revolut Business ergänzt Karten, die in über 150 Währungen bezahlen, ab 10 £ pro Monat in UK. Welches Konto Sie eröffnen können, hängt davon ab, wo Ihr Unternehmen registriert ist (offizielle Websites, Dezember 2026)." },
     ],
   },
   {

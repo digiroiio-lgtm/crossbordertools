@@ -41,6 +41,7 @@ export const categorySeo: Record<string, CategorySeo> = {
       { q: "Can a Turkish company open an Airwallex or Wise Business account?", a: "No. As of December 2026 neither lists Türkiye as an eligible country for company sign-ups. Payoneer accepts Türkiye-registered companies. The other route is to set up a UK Ltd and apply with that company." },
       { q: "Can a UAE company open an Airwallex account?", a: "No. As of December 2026 the UAE isn't on Airwallex's list of eligible countries for company sign-ups. Payoneer accepts UAE-registered companies, and a company registered in a supported country, such as a UK Ltd, can apply to Airwallex." },
       { q: "Is Wise Business free?", a: "There's no monthly fee, but there's a one-time set-up fee for account details ($31 in the US, £50 in the UK). Currency conversions cost from 0.23% (wise.com, December 2026)." },
+      { q: "What is the best multi-currency business bank account?", a: "Wise Business holds 40+ currencies with no monthly fee, and Airwallex collects money in 20+ currencies on its free Explore plan. Revolut Business adds cards that spend in 150+ currencies, from £10 a month in the UK. Which one you can open depends on where your company is registered (official sites, December 2026)." },
     ],
     keyword: { primary: "multi currency business account", volume: 260, kd: 30 },
   },
