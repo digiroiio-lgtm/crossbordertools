@@ -46,7 +46,7 @@ Ara çözüm: Payoneer hesabı (Türkiye'de çalışıyor, USD/GBP/EUR alım hes
 | Firstbase | PartnerStack | ✅ Onaylı, sitede canlı |
 | Deel | PartnerStack | Bekliyor |
 | Quo | PartnerStack | Bekliyor |
-| doola | Kendi formu | Teklif geldi (28 Ara): ilk satın almanın %30'u, kitleye %10 indirim. Oğuz link ve kupon için "growth-tools-20" istedi; link bekleniyor |
+| doola | Kendi formu | ✅ Onaylı (29 Ara), sitede canlı: partnersps.doola.com/growth-tools-20, kupon GROWTHTOOLS10 (%10). Komisyon ilk satın almanın %30'u. Oğuz PartnerStack davetini ("[doola] Invitation to doola's partner program") kabul edecek; sonra kilitli PartnerStack formları açıldı mı kontrol |
 | Mercury | Formstack | Bekliyor |
 | Payoneer | Partner formu | Bekliyor |
 | Northwest Registered Agent | Kendi formu | Bekliyor |

@@ -8,6 +8,7 @@ import { notFound } from "next/navigation";
 import { getTool, tools } from "@/data/tools";
 import { toolTextDe } from "@/data/de/tool-text";
 import { AffiliateButton } from "@/components/AffiliateButton";
+import { CouponNote } from "@/components/CouponNote";
 import { breadcrumbLd, FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd";
 import { alternativesOf } from "@/lib/tool-seo";
 import { hasDe, toolDescriptionDe, toolFaqsDe, toolPageDe, toolTitleDe } from "@/lib/tool-de";
@@ -162,6 +163,7 @@ export default async function ToolDePage({ params }: Props) {
           <p className="text-sm text-slate-500">Kategorie</p>
           <p className="font-semibold">{cat}</p>
           <AffiliateButton tool={tool} source={`de-tool-${tool.slug}`} label={`${d.ctaLabel} ↗`} className="btn-primary mt-6 w-full" />
+          <CouponNote tool={tool} locale="de" />
           <Link href="/de/finder" className="btn-secondary mt-3 w-full">Meinen ganzen Plan erstellen</Link>
           <p className="mt-4 text-xs text-slate-400">Wir erhalten eventuell eine Provision, wenn Sie sich über unsere Links anmelden. <Link href="/de/affiliate-hinweis" className="underline">Mehr erfahren</Link>.</p>
         </aside>

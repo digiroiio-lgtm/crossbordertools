@@ -8,6 +8,7 @@ import { notFound } from "next/navigation";
 import { getTool, tools, toolsInCategory } from "@/data/tools";
 import { getCategory } from "@/data/categories";
 import { AffiliateButton } from "@/components/AffiliateButton";
+import { CouponNote } from "@/components/CouponNote";
 import { ToolCard } from "@/components/ToolCard";
 import { profileOf } from "@/lib/match/score";
 import { breadcrumbLd, FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd";
@@ -158,6 +159,7 @@ export default async function ToolPage({ params }: Props) {
           <p className="text-sm text-slate-500">Category</p>
           <p className="font-semibold">{category.name}</p>
           <AffiliateButton tool={tool} source={`tool-${tool.slug}`} className="btn-primary mt-6 w-full" />
+          <CouponNote tool={tool} locale="en" />
           <Link href="/stack" className="btn-secondary mt-3 w-full">Build my full stack</Link>
           <p className="mt-4 text-xs text-slate-400">We may earn a commission if you sign up via our links. <Link href="/disclosure" className="underline">Learn more</Link>.</p>
         </aside>

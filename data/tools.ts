@@ -19,7 +19,7 @@ const t = (x: T): Tool => ({ pricingNote: PRICING, affiliateUrl: "", status: "no
 
 export const tools: Tool[] = [
   // ── Company Formation ────────────────────────────────────────────
-  t({ status: "pending", slug: "doola", name: "doola", category: "company-formation", network: "Direct", commission: { type: "Custom", offer: "Private deal" },
+  t({ status: "approved", slug: "doola", name: "doola", category: "company-formation", network: "PartnerStack", affiliateUrl: "https://partnersps.doola.com/growth-tools-20", commission: { type: "RevShare", offer: "30% of each referral's first purchase" }, coupon: { code: "GROWTHTOOLS10", percentOff: 10 }, lastVerified: "2026-12-29",
     tagline: "US LLC formation and compliance for non-US founders.",
     description: "doola helps founders anywhere in the world form a US LLC or C-Corp with an EIN and registered agent, and offers bookkeeping and tax compliance plans on top.",
     bestFor: ["Non-US founders opening a US company", "E-commerce sellers needing a US entity", "SaaS founders"],

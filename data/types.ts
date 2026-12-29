@@ -60,6 +60,8 @@ export interface Tool {
   businessTypes: BusinessType[] | "all";
   featured?: boolean;
   lastVerified?: string;
+  /** Discount code the partner gave us for readers; shown only while the affiliate link is live. */
+  coupon?: { code: string; percentOff: number };
 }
 
 export type UseCase =

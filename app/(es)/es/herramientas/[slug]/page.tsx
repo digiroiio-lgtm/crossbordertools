@@ -8,6 +8,7 @@ import { feeTablesEs } from "@/data/es/fee-tables";
 import { feeTableFor } from "@/data/fee-tables";
 import { comparisons } from "@/data/comparisons";
 import { AffiliateButton } from "@/components/AffiliateButton";
+import { CouponNote } from "@/components/CouponNote";
 import { breadcrumbLd, FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd";
 import { companyCountry, profileOf } from "@/lib/match/score";
 import { prettyIntegration } from "@/lib/tool-seo";
@@ -111,6 +112,7 @@ export default async function HerramientaPage({ params }: Props) {
         <aside className="space-y-6">
           <div className="card">
             <AffiliateButton tool={t} source="es-tool" label={`${x.ctaLabel} ↗`} className="btn-primary w-full" />
+          <CouponNote tool={t} locale="es" />
             <p className="mt-3 text-xs text-slate-500">Te lleva a la web oficial de {t.name}.</p>
           </div>
           {comps.length > 0 && <div className="card"><p className="font-semibold">Comparar {t.name}</p><ul className="mt-3 space-y-2 text-sm">{comps.map((c) => <li key={c.slug}><Link href={`/es/comparar/${c.slug}`} className="text-brand-700 underline">{getTool(c.a)!.name} vs {getTool(c.b)!.name}</Link></li>)}</ul></div>}
