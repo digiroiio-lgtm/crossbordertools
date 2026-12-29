@@ -2293,9 +2293,9 @@ export const partnerTools: Tool[] = [
 },
 {
  "pricingNote": "See current plans and pricing on the official website.",
- "affiliateUrl": "",
- "status": "pending",
- "lastVerified": "2026-12-19",
+ "affiliateUrl": "https://salestarget.ai/?red=werris",
+ "status": "approved",
+ "lastVerified": "2026-12-29",
  "network": "Reditus",
  "slug": "salestarget",
  "name": "SalesTarget.ai",
@@ -4058,7 +4058,7 @@ export const partnerTools: Tool[] = [
   "officialUrl": "https://www.bamboohr.com",
   "affiliateUrl": "",
   "network": "Direct",
-  "status": "pending",
+  "status": "not-applied",
   "regions": [
    "US",
    "UK",

@@ -46,7 +46,7 @@ Ara çözüm: Payoneer hesabı (Türkiye'de çalışıyor, USD/GBP/EUR alım hes
 | Firstbase | PartnerStack | ✅ Onaylı, sitede canlı |
 | Deel | PartnerStack | Bekliyor |
 | Quo | PartnerStack | Bekliyor |
-| doola | Kendi formu | Bekliyor |
+| doola | Kendi formu | Teklif geldi (28 Ara): ilk satın almanın %30'u, kitleye %10 indirim. Oğuz link ve kupon için "growth-tools-20" istedi; link bekleniyor |
 | Mercury | Formstack | Bekliyor |
 | Payoneer | Partner formu | Bekliyor |
 | Northwest Registered Agent | Kendi formu | Bekliyor |
@@ -67,7 +67,7 @@ Gönderilenler (e-posta: digiroiio@gmail.com):
 | Program | Nereden | Durum |
 |---|---|---|
 | Hunter | Kendi formu (Typeform) | Bekliyor, 7 gün içinde dönüş |
-| BambooHR | Referral partner formu | Bekliyor |
+| BambooHR | Referral partner formu | ❌ Ret (28 Ara; "stratejik kriterler") |
 | Weglot | Influencer/medya formu (Tally) | Bekliyor |
 
 Gönderilemeyenler ve nedeni:
