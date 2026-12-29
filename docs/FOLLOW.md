@@ -137,6 +137,7 @@ Bu hafta siteye eklenen araçlardan affiliate programı olanlar. Komisyonlar res
 ## Reditus kampanyaları (24 Aralık 2026)
 
 - Kayıt isteği gönderildi: Mera Work Demo Drive ($25 / tamamlanan demo; 10+ çalışan, kurumsal e-posta; bitiş 15 Oca 2027) ve Audiorista 3 ödeme yapan müşteri ($100; bitiş 31 Oca 2027)
+- 28 Aralık 11:11: Mera Work "Demo Drive Bounty" gönderimi için **değişiklik istedi**; gerekçe yalnızca Reditus panelinde (Campaigns → Demo Drive Bounty → Revise submission). Oğuz gerekçeyi iletecek
 - Çalışan takibi kategorisinde öne çıkan kart 15 Ocak'a kadar Insightful yerine Mera Work; sonra geri değerlendir
 - Atlandı: Mera Work içerik kampanyaları ($20, $15) DA/DR 65+ istiyor; Expandi içerikleri ürünü bizzat kullanmayı ve karşılaştırma yapmamayı istiyor; Miro ve Clonable ortağı değiliz; diğer performans kampanyaları 30–1.000 ödeme yapan müşteri istiyor
 
