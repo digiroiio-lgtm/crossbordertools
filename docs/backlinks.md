@@ -29,6 +29,10 @@ Ekran görüntüleri: `docs/press/` (1280×800, 6 adet). Kare logo: `public/icon
 | Indie Hackers ürün sayfası | nofollow | ☐ |
 | Product Hunt hesabı (lansman 4–6. haftada) | nofollow | ☐ |
 
+## 2b. MCP dizinleri (24 Aralık 2026'da kontrol edildi)
+
+Resmî MCP Registry ve Glama otomatik (link gücü yok: biri bağlantı vermeyen veri servisi, diğeri nofollow). mcp.so ücretli ($69), **alınmaz**. Ayrıntı: `docs/mcp-dizinleri.md`.
+
 ## 3. Ödül ve yorum platformları (rozet için; link değeri düşük)
 
 | Site | Link türü | Ücret | Karar |

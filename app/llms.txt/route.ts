@@ -34,6 +34,7 @@ export function GET() {
     `- [Find tools for your business](${u}/find): describe your situation in your own words and get scored matches.`,
     `- [How we rank tools](${u}/methodology): the Tool Match Score, how prices and country rules are verified, and why commissions never affect rankings.`,
     `- [Build my growth stack](${u}/stack): a 4-step wizard that builds a tool stack for a business type and route.`,
+    `- [MCP servers for business tools](${u}/mcp): tools with an official MCP server, plus our own free, read-only MCP server (Streamable HTTP, no sign-in): ${u}/api/mcp`,
     `- [About](${u}/about)`,
     "",
     "## Best-tool guides (ranked picks for one job)",

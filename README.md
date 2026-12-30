@@ -27,6 +27,10 @@ Searches are logged as `search` and unmet demand as `no_match` in Vercel logs (e
 
 Matching data per tool lives in `data/profiles.ts`. After checking a provider's site, change its `verification` fields to `"verified"` — confidence and budget scoring improve automatically.
 
+## MCP server (`/api/mcp`)
+
+Read-only MCP server so Claude, ChatGPT and other assistants can use our matcher and verified data. Tools: `lib/mcp/server.ts`; public listing: `server.json`. To publish a change to the directories, raise `version` in `server.json`; `.github/workflows/mcp-registry.yml` does the rest. Guide in Turkish: `docs/mcp-dizinleri.md`.
+
 ## Everyday edits (no coding knowledge needed)
 
 - **Add or edit a tool:** `data/tools.ts` — copy an existing block and change the text.

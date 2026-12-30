@@ -5,6 +5,7 @@ import { breadcrumbLd, FaqSection, faqLd, JsonLd } from "@/components/seo/JsonLd
 import { MCP_JOBS, mcpServers } from "@/data/mcp";
 import { getTool } from "@/data/tools";
 import { McpExplorer } from "@/components/McpExplorer";
+import { OwnMcpServer } from "@/components/OwnMcpServer";
 
 const title = "MCP Servers for Business Tools: Claude & ChatGPT";
 export const metadata: Metadata = seo("en", {
@@ -32,6 +33,7 @@ export default function McpPage() {
       <h1 className="text-3xl font-extrabold">MCP servers for business tools</h1>
       <p className="mt-3 max-w-3xl text-slate-700">These business tools have an official MCP server, so Claude, ChatGPT, Cursor and other AI assistants can work with your data and apps: pull a report, run an automation, verify an email list or check your spend. Every entry links to the vendor&apos;s own setup guide, checked on its website ({mcpServers.length} tools, December 2026).</p>
       <div className="mt-10 max-w-4xl"><McpExplorer locale="en" items={items} jobs={MCP_JOBS.map((j) => ({ id: j.id, label: j.en, keywords: j.keywords }))} /></div>
+      <OwnMcpServer locale="en" />
       <section className="mt-14 max-w-3xl">
         <h2 className="text-xl font-bold">Not sure which tool you need?</h2>
         <p className="mt-2 text-slate-700">Describe your business in your own words and the <Link href="/find" className="font-semibold text-brand-700 underline">tool finder</Link> scores every tool for your need, budget and country. Or browse <Link href="/categories/ai-tools" className="font-semibold text-brand-700 underline">AI tools for businesses</Link>.</p>
