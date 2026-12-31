@@ -11,6 +11,18 @@ Son güncelleme: 24 Aralık 2026. İç not, sitede gösterilmez. Yapılacak işl
 - 31 Aralık "en hızlı tıklama" turu (6 Ocak'ta ölç): satış vergisi rehberi (TaxJar + Stripe Tax, yeni başlık ve 2 SSS; önce sıra 9–11), Kinsta ve DE Printify başlıkları, DE harcama rehberi başlığı ("Ausgabenmanagement"), e-ticaret e-posta başlığı, randevu ve DE İK açıklamaları
 - 26 Aralık pazar liderleri eklendi: /best/social-media-scheduling-tools (Later, Sprout Social, Metricool; önce sıra ~85), /best/ai-meeting-note-takers (Otter, Fireflies; önce ~80), /best/ecommerce-accounting-software (A2X, Link My Books; önce ~90). Link My Books fiyatı hesaplayıcıda, doğrulanmadı
 
+## GA4 olayları (31 Aralık 2026)
+Site artık dataLayer'a şu olayları gönderiyor (onay modu geçerli; e-posta veya arama metni gönderilmez):
+- `affiliate_click` (tool, placement, page_type, page_path): her /go/ linki tıklaması
+- `finder_submit` (locale, results, answered, preset): araç bulucu sonuç verdiğinde
+- `lead_submit` (locale, tools): e-posta plan formu gönderildiğinde
+- `coupon_view` (tool): indirim kodu satırı göründüğünde (doola)
+
+Oğuz'un yapacakları:
+1. GA4 → Yönetici → YourGrowthTools mülkü → Mülk erişim yönetimi → diğer mülklerin sahibi olan Google hesabını "Görüntüleyici" olarak ekle (raporları çekebilmem için)
+2. GTM (GTM-T5JG37MT): Değişkenler → Veri Katmanı Değişkeni olarak `tool`, `placement`, `page_type`, `locale` oluştur → Etiketler → Yeni → "Google Analytics: GA4 Etkinliği", Ölçüm Kimliği G-NT0SNKLGL6, Etkinlik adı `{{Event}}`, parametreler: tool/placement/page_type/locale → Tetikleyici: Özel Etkinlik, normal ifade `affiliate_click|finder_submit|lead_submit|coupon_view` → Gönder/Yayınla
+3. GA4 → Yönetici → Etkinlikler: `affiliate_click`, `finder_submit`, `lead_submit` için "Temel etkinlik olarak işaretle"
+
 ## IndexNow (25 Aralık 2026)
 
 Bing, Yandex, Seznam, Naver ve Yep'e yeni/değişen sayfaları anında bildirir (Bing, ChatGPT arama ve Copilot'u da besler). Google kullanmaz; Google için sitemap yeterli.

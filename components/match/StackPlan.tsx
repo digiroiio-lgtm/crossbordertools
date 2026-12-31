@@ -1,5 +1,6 @@
 "use client";
 
+import { pushEvent } from "@/lib/datalayer";
 import { useState } from "react";
 import Link from "next/link";
 import type { SlimMatch } from "@/lib/match/slim";
@@ -24,6 +25,7 @@ export function StackPlan({ rows, complements, title, source, summary, goal, loc
       body: JSON.stringify({ email, locale, stack: { summary, tools: rows.map((r) => r.match.slug), extras: complements.map((c) => c.slug) } }) });
     const data = await res.json().catch(() => ({}));
     setSent(!!data?.sent);
+    if (res.ok) pushEvent("lead_submit", { locale, tools: rows.length });
     setState(res.ok ? "done" : "error");
   }
 

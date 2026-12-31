@@ -5,6 +5,7 @@ import { Manrope } from "next/font/google";
 import "../globals.css";
 import { site } from "@/lib/site";
 import { Consent } from "@/components/Consent";
+import { TrackClicks } from "@/components/TrackClicks";
 import { GOOGLE_TAG_HEAD, GTM_ID } from "@/lib/google-tag";
 
 const manrope = Manrope({ subsets: ["latin", "latin-ext"], variable: "--font-manrope", display: "swap" });
@@ -23,6 +24,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main>{children}</main>
         <SiteFooter locale="en" />
         <Consent locale="en" />
+        <TrackClicks />
       </body>
     </html>
   );

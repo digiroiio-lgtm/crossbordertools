@@ -4,6 +4,7 @@ import { Manrope } from "next/font/google";
 import "../../globals.css";
 import { site } from "@/lib/site";
 import { Consent } from "@/components/Consent";
+import { TrackClicks } from "@/components/TrackClicks";
 import { GOOGLE_TAG_HEAD, GTM_ID } from "@/lib/google-tag";
 import { SiteFooter, SiteHeader } from "@/components/SiteChrome";
 
@@ -23,6 +24,7 @@ export default function GermanLayout({ children }: { children: React.ReactNode }
         <main>{children}</main>
         <SiteFooter locale="de" />
         <Consent locale="de" />
+        <TrackClicks />
       </body>
     </html>
   );

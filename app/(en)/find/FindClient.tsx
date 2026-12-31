@@ -1,5 +1,6 @@
 "use client";
 
+import { pushEvent } from "@/lib/datalayer";
 import { useCallback, useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { Helpful } from "@/components/Helpful";
@@ -58,6 +59,7 @@ export function FindClient({ locale = "en" }: { locale?: Locale }) {
       if (!res.ok) return setState({ kind: "error", message: data.error ?? t.errGeneric });
       if (data.questions) { setAnswers({}); return setState({ kind: "questions", summary: data.summary, questions: data.questions }); }
       setCompare(data.results.slice(0, 3).map((m: SlimMatch) => m.slug));
+      pushEvent("finder_submit", { locale, results: data.results.length, answered: !!extra, preset: !!presetKey });
       setState({ kind: "results", ...data });
     } catch {
       setState({ kind: "error", message: t.errNetwork });
