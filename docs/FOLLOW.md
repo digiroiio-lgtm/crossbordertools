@@ -8,6 +8,7 @@ Son güncelleme: 24 Aralık 2026. İç not, sitede gösterilmez. Yapılacak işl
 - /questions/how-much-does-an-employer-of-record-cost → "How Much Does an EOR Cost per Employee per Month?" (sıra 10–14)
 - /de/beste/zeiterfassung-software → açıklamada "Microsoft Teams" (sorgu "zeiterfassung mit microsoft teams", sıra 7,4)
 - App Growth kategorisi (26 Aralık): ilk gösterimler
+- 31 Aralık "en hızlı tıklama" turu (6 Ocak'ta ölç): satış vergisi rehberi (TaxJar + Stripe Tax, yeni başlık ve 2 SSS; önce sıra 9–11), Kinsta ve DE Printify başlıkları, DE harcama rehberi başlığı ("Ausgabenmanagement"), e-ticaret e-posta başlığı, randevu ve DE İK açıklamaları
 - 26 Aralık pazar liderleri eklendi: /best/social-media-scheduling-tools (Later, Sprout Social, Metricool; önce sıra ~85), /best/ai-meeting-note-takers (Otter, Fireflies; önce ~80), /best/ecommerce-accounting-software (A2X, Link My Books; önce ~90). Link My Books fiyatı hesaplayıcıda, doğrulanmadı
 
 ## IndexNow (25 Aralık 2026)

@@ -2668,6 +2668,48 @@ export const toolTextDe: Record<string, ToolTextDe> = {
   ],
   "ctaLabel": "Link My Books kostenlos testen"
  },
+ "taxjar": {
+  "tagline": "US-Sales-Tax-Berechnung, Nexus-Überwachung und AutoFile, von Stripe",
+  "bestFor": [
+   "US-Onlinehändler mit Shopify, Amazon oder WooCommerce",
+   "Händler, die Erklärungen automatisch einreichen lassen wollen",
+   "Kleine Unternehmen, die den wirtschaftlichen Nexus überwachen"
+  ],
+  "benefits": [
+   "Echtzeit-Berechnung der US-Sales-Tax in 11.000 Steuergebieten.",
+   "Prüfung, Dashboard und Warnungen zum wirtschaftlichen Nexus.",
+   "AutoFile reicht Ihre Sales-Tax-Erklärungen ein.",
+   "30 Tage kostenlos testen, ohne Kreditkarte."
+  ],
+  "limitations": [
+   "Nur 2 (Starter) oder 4 (Professional) AutoFile-Credits pro Jahr inklusive; weitere Erklärungen kosten 50 $ bzw. 55 $.",
+   "Starter erlaubt bis zu 3 Datenintegrationen, Professional bis zu 10.",
+   "Für US-Sales-Tax gebaut; keine Xero-Integration angegeben."
+  ],
+  "ctaLabel": "TaxJar kostenlos testen",
+  "price": "Starter 39 $/Monat und Professional 99 $/Monat (monatliche Abrechnung, für 200 Bestellungen/Monat; Preis steigt mit dem Bestellvolumen); mindestens 10 % Ersparnis bei jährlicher Zahlung; AutoFile: 2 Credits pro Jahr bei Starter (weitere je 50 $), 4 bei Professional (weitere je 55 $); 30 Tage kostenlos testen, ohne Kreditkarte"
+ },
+ "stripe-tax": {
+  "tagline": "Sales Tax, Umsatzsteuer und GST auf Stripe-Zahlungen in über 100 Ländern",
+  "bestFor": [
+   "Unternehmen, die bereits mit Stripe Zahlungen annehmen",
+   "SaaS- und Digitalanbieter mit Kunden weltweit",
+   "Teams, die Steuern ohne zusätzliche Software erheben wollen"
+  ],
+  "benefits": [
+   "Berechnet und erhebt Steuern in Stripe Billing, Checkout, Invoicing und Payment Links.",
+   "Überwacht Ihre Stripe-Transaktionen mit Warnungen gegen lokale Steuerschwellen.",
+   "Unterstützt über 100 Länder und alle US-Bundesstaaten.",
+   "Nutzungsbasiert mit Tax Basic; keine Monatsgebühr."
+  ],
+  "limitations": [
+   "Funktioniert für Stripe-Transaktionen; Verkäufe außerhalb von Stripe sind nicht abgedeckt.",
+   "Erklärungen außerhalb der USA laufen über Partner, zu Partnerpreisen.",
+   "Tax Complete braucht einen Jahresvertrag, und in manchen Ländern, darunter der Türkei, kann das Unternehmen nicht ansässig sein."
+  ],
+  "ctaLabel": "Mehr über Stripe Tax",
+  "price": "Tax Basic: 0,5 % pro Transaktion dort, wo Sie registriert sind (No-Code-Integration), oder 50 ¢ pro Transaktion mit der API (10 Berechnungsaufrufe inklusive, danach je 5 ¢); Tax Complete ab 90 $/Monat mit Jahresvertrag; für Registrierungen und Erklärungen außerhalb der USA können Zusatzgebühren anfallen"
+ },
  "semrush": {
   "tagline": "All-in-one für SEO, Wettbewerbsanalyse und KI-Suchsichtbarkeit",
   "bestFor": [

@@ -26,6 +26,7 @@ export const alternativesOf = (tool: Tool) => toolsInCategory(tool.category).fil
 const TITLE_OVERRIDES: Record<string, string> = {
   monday: "monday CRM Pricing, Plans & Alternatives",
   lovable: "Lovable AI Pricing, Features & Alternatives",
+  kinsta: "Kinsta Pricing & Plans: Costs and Alternatives",
 };
 
 export function toolTitle(tool: Tool): string {

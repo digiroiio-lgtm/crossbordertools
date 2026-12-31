@@ -43,4 +43,4 @@ export function GuidePriceTable({ t, toolHref }: { t: PriceTable; toolHref: (slu
     </section>
   );
 }
-const NAMES: Record<string, string> = { quaderno: "Quaderno", avalara: "Avalara", anrok: "Anrok", fonoa: "Fonoa", paddle: "Paddle" };
+const NAMES: Record<string, string> = { quaderno: "Quaderno", avalara: "Avalara", anrok: "Anrok", fonoa: "Fonoa", paddle: "Paddle", taxjar: "TaxJar", "stripe-tax": "Stripe Tax" };

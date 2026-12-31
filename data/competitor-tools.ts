@@ -7,6 +7,50 @@ import type { Tool, ToolProfile } from "./types";
  */
 export const competitorTools: Tool[] = [
  {
+  "slug": "taxjar",
+  "name": "TaxJar",
+  "category": "sales-tax-vat",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "US sales tax calculation, nexus tracking and AutoFile, from Stripe",
+  "description": "TaxJar, a Stripe company, calculates US sales tax in real time across 11,000 jurisdictions, tracks economic nexus with alerts and files returns with AutoFile. It connects to Shopify, Amazon, WooCommerce, BigCommerce, eBay, Etsy, Walmart, QuickBooks and NetSuite.",
+  "bestFor": [
+   "US online sellers on Shopify, Amazon or WooCommerce",
+   "Sellers who want returns filed automatically",
+   "Small businesses tracking economic nexus"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://www.taxjar.com/",
+  "affiliateUrl": "",
+  "regions": [
+   "US"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
+  "slug": "stripe-tax",
+  "name": "Stripe Tax",
+  "category": "sales-tax-vat",
+  "network": "Other",
+  "status": "not-applied",
+  "tagline": "Sales tax, VAT and GST on Stripe payments in 100+ countries",
+  "description": "Stripe Tax calculates and collects sales tax, VAT and GST on Stripe Billing, Checkout, Invoicing and Payment Links, monitors registration thresholds and can register and file for you, directly or through partners. It supports over 100 countries and all US states.",
+  "bestFor": [
+   "Businesses already taking payments with Stripe",
+   "SaaS and digital sellers with customers worldwide",
+   "Teams that want tax collected without extra software"
+  ],
+  "pricingNote": "See current plans and pricing on the official website.",
+  "officialUrl": "https://stripe.com/tax",
+  "affiliateUrl": "",
+  "regions": [
+   "GLOBAL"
+  ],
+  "businessTypes": "all",
+  "lastVerified": "2026-12-26"
+ },
+ {
   "slug": "a2x",
   "name": "A2X",
   "category": "accounting-tax",
@@ -1249,6 +1293,114 @@ export const competitorTools: Tool[] = [
 ];
 
 export const competitorProfiles: Record<string, ToolProfile> = {
+ "taxjar": {
+  "useCases": [
+   "vat-tax"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid"
+  ],
+  "pricing": {
+   "model": "subscription",
+   "fromMonthlyUsd": 39,
+   "note": "Starter $39/month and Professional $99/month (billed monthly, for 200 orders/month; price rises with order volume); save 10% or more with annual pricing; AutoFile: 2 credits a year on Starter (extra $50 each), 4 on Professional (extra $55); 30-day free trial, no credit card"
+  },
+  "ease": 4,
+  "scalability": 4,
+  "support": 4,
+  "integrations": [
+   "shopify",
+   "amazon",
+   "woocommerce",
+   "bigcommerce",
+   "ebay",
+   "etsy",
+   "walmart",
+   "quickbooks",
+   "netsuite",
+   "square"
+  ],
+  "benefits": [
+   "Real-time US sales tax calculation across 11,000 jurisdictions.",
+   "Economic nexus checker, dashboard and alerts.",
+   "AutoFile submits your sales tax returns.",
+   "30-day free trial with no credit card."
+  ],
+  "limitations": [
+   "Only 2 (Starter) or 4 (Professional) AutoFile credits a year are included; extra filings cost $50 or $55 each.",
+   "Starter allows up to 3 data integrations and Professional up to 10.",
+   "Built for US sales tax; no Xero integration is listed."
+  ],
+  "ctaLabel": "Try TaxJar free",
+  "complements": [
+   "quickbooks"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "verified",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://www.taxjar.com/pricing",
+    "https://www.taxjar.com/product/integration",
+    "https://www.taxjar.com/terms-of-service"
+   ]
+  }
+ },
+ "stripe-tax": {
+  "useCases": [
+   "vat-tax"
+  ],
+  "companySizes": [
+   "solo",
+   "small",
+   "mid",
+   "large"
+  ],
+  "pricing": {
+   "model": "usage",
+   "note": "Tax Basic: 0.5% per transaction where you're registered (no-code integration) or 50¢ per transaction with the API (10 calculation calls included, then 5¢ each); Tax Complete from $90/month on a 1-year contract; extra fees may apply for registrations and filings outside the US"
+  },
+  "ease": 5,
+  "scalability": 5,
+  "support": 4,
+  "integrations": [
+   "stripe",
+   "woocommerce",
+   "netsuite",
+   "taxjar"
+  ],
+  "benefits": [
+   "Calculates and collects tax on Stripe Billing, Checkout, Invoicing and Payment Links.",
+   "Monitors your Stripe transactions against local tax thresholds, with alerts.",
+   "Supports over 100 countries and all US states.",
+   "Pay as you go with Tax Basic; no monthly fee."
+  ],
+  "limitations": [
+   "Works on Stripe transactions; sales outside Stripe aren't covered.",
+   "Filing outside the US goes through partners, with partner pricing.",
+   "Tax Complete needs a 1-year contract, and businesses can't be based in some countries, including Türkiye."
+  ],
+  "ctaLabel": "Learn about Stripe Tax",
+  "complements": [
+   "stripe"
+  ],
+  "verification": {
+   "features": "verified",
+   "countries": "partial",
+   "pricing": "verified",
+   "integrations": "verified",
+   "checkedAt": "2026-12-26",
+   "sources": [
+    "https://stripe.com/tax/pricing",
+    "https://stripe.com/tax",
+    "https://docs.stripe.com/tax/supported-countries"
+   ]
+  }
+ },
  "a2x": {
   "useCases": [
    "ecommerce-sync",
