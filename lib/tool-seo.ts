@@ -27,6 +27,7 @@ const TITLE_OVERRIDES: Record<string, string> = {
   monday: "monday CRM Pricing, Plans & Alternatives",
   lovable: "Lovable AI Pricing, Features & Alternatives",
   kinsta: "Kinsta Pricing & Plans: Costs and Alternatives",
+  "zoho-books": "Zoho Books Pricing & Plans: Costs and Alternatives",
 };
 
 export function toolTitle(tool: Tool): string {

@@ -97,6 +97,7 @@ export const feeTables: Record<string, FeeTable> = {
       { item: "Free trial", fee: "14 days on paid plans" },
     ],
     faqs: [
+      { q: "How much does Zoho Books cost?", a: "Zoho Books has a free plan; paid plans in the US cost $15 (Standard, 3 users), $40 (Professional, 5 users) and $60 (Premium, 10 users) per organization a month billed annually, or $20 a month for Standard billed monthly. Extra users cost $2.50 a month billed annually, and paid plans have a 14-day free trial (zoho.com, December 2026)." },
       { q: "Is Zoho Books free?", a: "Yes. Zoho Books has a free plan for 1 user plus 1 accountant, with invoices, quotes, expenses, bank reconciliation, 1099 tracking and 50+ reports. Paid plans start at $15 per organization a month billed annually, with a 14-day free trial (zoho.com, December 2026)." },
       { q: "Which Zoho Books plan includes multi-currency?", a: "Multi-currency transactions and inventory tracking start on Professional, at $40 per organization a month billed annually in the US, which includes 5 users (zoho.com, December 2026). Prices exclude local taxes." },
     ],

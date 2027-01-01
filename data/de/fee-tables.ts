@@ -62,6 +62,7 @@ export const feeTablesDe: Record<string, NonNullable<FeeTable["de"]>> = {
       { item: "Kostenloser Test", fee: "14 Tage für bezahlte Tarife" },
     ],
     faqs: [
+      { q: "Was kostet Zoho Books?", a: "Zoho Books hat einen Gratis-Tarif; die kostenpflichtigen Tarife kosten in den USA 15 $ (Standard, 3 Nutzer), 40 $ (Professional, 5 Nutzer) und 60 $ (Premium, 10 Nutzer) pro Organisation und Monat bei jährlicher Abrechnung, oder 20 $ pro Monat für Standard bei monatlicher Abrechnung. Weitere Nutzer kosten 2,50 $ pro Monat bei jährlicher Abrechnung, und die kostenpflichtigen Tarife haben 14 Tage kostenlosen Test (zoho.com, Dezember 2026)." },
       { q: "Ist Zoho Books kostenlos?", a: "Ja. Zoho Books hat einen Gratis-Tarif für 1 Nutzer plus 1 Steuerberater, mit Rechnungen, Angeboten, Ausgaben, Bankabgleich, 1099-Verwaltung und 50+ Berichten. Bezahlte Tarife beginnen bei 15 $ pro Organisation und Monat bei jährlicher Abrechnung und lassen sich 14 Tage kostenlos testen (zoho.com, Dezember 2026)." },
       { q: "Welcher Zoho-Books-Tarif unterstützt mehrere Währungen?", a: "Buchungen in mehreren Währungen und Lagerverwaltung gibt es ab Professional, für 40 $ pro Organisation und Monat bei jährlicher Abrechnung in den USA, mit 5 Nutzern (zoho.com, Dezember 2026). Preise ohne lokale Steuern." },
     ],

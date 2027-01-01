@@ -499,7 +499,7 @@ export const guidesDe: GuideDe[] = [
   {
     slug: "hr-software",
     en: "hr-software",
-    title: "Die beste HR-Software für kleine Unternehmen",
+    title: "HR-Software im Vergleich: Die besten Tools für KMU",
     h1: "Die beste HR-Software für kleine und wachsende Teams",
     description: "HR-Software im Vergleich: BambooHR, Personio, HiBob, Rippling und Gusto. Personalakten, Onboarding, Abwesenheiten, Lohnabrechnung und geprüfte Preise.",
     intro: "HR-Software ersetzt Tabellen für Personalakten, Onboarding und Abwesenheiten, und die besten verbinden sich mit der Lohnabrechnung. BambooHR startet bei 10 $ pro Mitarbeiter und Monat und Rippling bei 8 $ pro Mitarbeiter und Monat plus Grundgebühr; Gusto startet bei 49 $ pro Monat + 6 $ pro Person, inklusive US-Lohnabrechnung. Personio und HiBob nennen Preise auf Angebot und passen zu europäischen und internationalen Teams.",

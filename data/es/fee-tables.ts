@@ -75,6 +75,7 @@ export const feeTablesEs: Record<string, NonNullable<FeeTable["de"]>> = {
       { item: "Prueba gratuita", fee: "14 días en los planes de pago" },
     ],
     faqs: [
+      { q: "¿Cuánto cuesta Zoho Books?", a: "Zoho Books tiene un plan gratuito; los planes de pago en EE. UU. cuestan 15 $ (Standard, 3 usuarios), 40 $ (Professional, 5 usuarios) y 60 $ (Premium, 10 usuarios) por organización al mes con facturación anual, o 20 $ al mes para Standard con facturación mensual. Los usuarios adicionales cuestan 2,50 $ al mes con facturación anual, y los planes de pago tienen una prueba gratuita de 14 días (zoho.com, diciembre de 2026)." },
       { q: "¿Zoho Books es gratis?", a: "Sí. Zoho Books tiene un plan gratuito para 1 usuario más 1 contable, con facturas, presupuestos, gastos, conciliación bancaria, seguimiento de formularios 1099 y más de 50 informes. Los planes de pago empiezan en 15 $ por organización al mes con facturación anual, con una prueba gratuita de 14 días (zoho.com, diciembre de 2026)." },
       { q: "¿Qué plan de Zoho Books incluye multidivisa?", a: "Las transacciones multidivisa y el seguimiento de inventario empiezan en Professional, por 40 $ por organización al mes con facturación anual en EE. UU., que incluye 5 usuarios (zoho.com, diciembre de 2026). Los precios no incluyen los impuestos locales." },
     ],

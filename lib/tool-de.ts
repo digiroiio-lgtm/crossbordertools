@@ -70,6 +70,7 @@ export function toolPageDe(tool: Tool) {
 const TITLE_DE: Record<string, string> = {
   "revolut-business": "Revolut Business: Geschäftskonto, Kosten & Tarife",
   printify: "Printify Preise: Tarife, Kosten & Alternativen",
+  personio: "Personio: Preise, Lohnabrechnung & Alternativen",
 };
 export function toolTitleDe(tool: Tool) {
   if (TITLE_DE[tool.slug]) return TITLE_DE[tool.slug];
