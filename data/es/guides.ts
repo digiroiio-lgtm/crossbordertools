@@ -123,6 +123,7 @@ export const guidesEs: GuideEs[] = [
       { title: "Dónde se guardan tus datos", text: "Si vendes en Europa, Brevo (Francia) aloja los datos en la UE y rapidmail tiene sus servidores solo en Alemania." },
     ],
     faqs: [
+      { q: "¿Qué herramientas de email marketing funcionan con WooCommerce?", a: "MailerLite y ActiveCampaign desarrollan sus propias integraciones con WooCommerce, así que pedidos y clientes se sincronizan con tus listas sin un conector de terceros. MailerLite es la opción más barata para empezar, desde 10,80 $ al mes con facturación anual (12 $ mensual), con un plan gratuito para 250 suscriptores (webs oficiales, enero de 2027)." },
       { q: "¿Cuál es el mejor software de email marketing para tiendas Shopify?", a: "Omnisend está hecho para tiendas online y se conecta con Shopify en un clic, con automatizaciones de e-commerce predefinidas incluso en el plan gratuito. MailerLite y Brevo son opciones generalistas más baratas; Privy combina pop-ups, email y SMS." },
       { q: "¿Hay software de email marketing gratuito para e-commerce?", a: "Sí. El plan gratuito de Omnisend cubre 250 contactos y 500 emails al mes, el de MailerLite cubre 250 suscriptores y 2.500 emails al mes, y el de Brevo envía hasta 300 emails al día (comprobado en diciembre de 2026)." },
       { q: "¿Qué herramientas envían email y SMS?", a: "Omnisend, Brevo y Privy. Omnisend cobra los SMS por mensaje según el país; Privy incluye 250 créditos de SMS al mes, pero por ahora solo envía SMS en EE. UU. y Canadá." },

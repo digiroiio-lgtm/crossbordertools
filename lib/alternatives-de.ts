@@ -21,6 +21,10 @@ export function altDescriptionDe(a: Alternatives): string {
   return `Alternativen zu ${X} im Vergleich, mit geprüften Preisen und Länderbeschränkungen.`;
 }
 
+const EXTRA_FAQS_DE: Record<string, Faq[]> = {
+  avalara: [{ q: "Welche Alternativen zu Avalara gibt es für 1099- und 1042-S-Meldungen?", a: "Tax1099 und TaxBandits übermitteln die Formulare 1099-NEC, 1099-MISC und 1042-S elektronisch an den IRS. Beide veröffentlichen Preise pro Formular, und bei TaxBandits ist die kombinierte Bundes- und Bundesstaatsmeldung kostenlos. Track1099 gehört inzwischen zu Avalara 1099 & W-9 (offizielle Websites, Januar 2027). Das sind Meldedienste, keine Sales-Tax-Software." }],
+};
+
 /** FAQs only from verified fields, like altFaqs. */
 export function altFaqsDe(a: Alternatives): Faq[] {
   const X = a.base.name;
@@ -39,7 +43,7 @@ export function altFaqsDe(a: Alternatives): Faq[] {
     const where = REGION_IN_DE[r];
     faqs.push({ q: `Gibt es eine Alternative zu ${X} für Firmen mit Sitz ${where}?`, a: ok.length ? `${X} nimmt keine Firmen mit Sitz ${where} an. ${und(ok)} ${ok.length > 1 ? "nehmen" : "nimmt"} sie an – laut den Länderregeln auf den offiziellen Websites.` : `${X} nimmt keine Firmen mit Sitz ${where} an, und keine der hier gelisteten Alternativen hat bestätigt, dass sie es tut. Prüfen Sie die Bedingungen der Anbieter.` });
   }
-  return faqs;
+  return [...faqs, ...(EXTRA_FAQS_DE[a.base.slug] ?? [])];
 }
 
 export const limitationsDe = (slug: string) => toolTextDe[slug]?.limitations ?? [];

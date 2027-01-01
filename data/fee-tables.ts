@@ -80,6 +80,7 @@ export const feeTables: Record<string, FeeTable> = {
     ],
     faqs: [
       { q: "How much is 1Password Business per user?", a: "1Password Business costs $8.99 per user per month with annual billing, or $107.88 per user per year (€7.99 per user per month in euros). Small teams can choose the Teams Starter Pack at $24.95 a month for up to 10 users (1password.com, December 2026)." },
+      { q: "How much does 1Password SaaS Manager cost?", a: "1Password doesn't publish a price for SaaS Manager: it is sold by quote through its sales team, on the enterprise pricing page (1password.com, January 2027)." },
       { q: "Does 1Password offer nonprofit discounts?", a: "Yes. 1Password says it offers discounts for eligible organizations, including nonprofits and journalists, plus custom volume pricing; you request them from its sales team (1password.com, December 2026)." },
     ],
   },

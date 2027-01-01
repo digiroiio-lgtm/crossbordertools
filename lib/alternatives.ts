@@ -75,6 +75,11 @@ export function altDescription(a: Alternatives): string {
   return `${X} alternatives compared, with verified prices and country limits.`;
 }
 
+/** Hand-written FAQs for queries a base page gets, verified on the vendors' official sites. */
+const EXTRA_FAQS: Record<string, { q: string; a: string }[]> = {
+  avalara: [{ q: "What are the best Avalara alternatives for 1099 and 1042-S reporting?", a: "Tax1099 and TaxBandits both e-file Forms 1099-NEC, 1099-MISC and 1042-S with the IRS. Both publish per-form pricing, and TaxBandits includes combined federal/state filing for free. Track1099 is now part of Avalara 1099 & W-9 (official sites, January 2027). These are filing services, not sales tax software." }],
+};
+
 /** FAQs written only from verified fields (prices, country rules, free plans). */
 export function altFaqs(a: Alternatives) {
   const X = a.base.name;
@@ -92,5 +97,5 @@ export function altFaqs(a: Alternatives) {
     const where = REGION_LABELS[r];
     faqs.push({ q: `Is there ${/^[aeiou]/i.test(X) ? "an" : "a"} ${X} alternative for companies registered in ${where}?`, a: ok.length ? `${X} doesn't accept companies registered in ${where}. ${names(ok)} ${ok.length > 1 ? "do" : "does"}, based on the country rules on their official sites.` : `${X} doesn't accept companies registered in ${where}, and none of the alternatives listed here has verified that it does. Check each provider's terms.` });
   }
-  return faqs;
+  return [...faqs, ...(EXTRA_FAQS[a.base.slug] ?? [])];
 }
