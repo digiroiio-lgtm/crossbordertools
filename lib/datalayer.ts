@@ -1,15 +1,17 @@
+import { GA_ID } from "./google-tag";
+
 /**
- * Push a GA4 event to the GTM dataLayer. Consent Mode decides what GA4 may store; no personal data
- * (no email, no free-text search) is ever sent here.
+ * Send a GA4 event straight to the GA4 stream through the Google tag that the GTM container loads, so no
+ * event tag is needed in GTM (adding one for these names would count them twice). Consent Mode decides
+ * what GA4 may store; no personal data (no email, no free-text search) is ever sent here.
  */
-declare global { interface Window { dataLayer?: Record<string, unknown>[] } }
+declare global { interface Window { gtag?: (...args: unknown[]) => void } }
 
 export type GaEvent = "affiliate_click" | "finder_submit" | "lead_submit" | "coupon_view";
 
 export function pushEvent(event: GaEvent, params: Record<string, string | number | boolean | undefined> = {}) {
-  if (typeof window === "undefined") return;
-  window.dataLayer = window.dataLayer || [];
-  window.dataLayer.push({ event, ...params });
+  if (typeof window === "undefined" || typeof window.gtag !== "function") return;
+  window.gtag("event", event, { ...params, send_to: GA_ID });
 }
 
 /** "tool", "guide", "compare", "alternatives", … from a site path (all languages). */
