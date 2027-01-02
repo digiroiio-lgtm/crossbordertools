@@ -32,7 +32,7 @@ export const categorySeo: Record<string, CategorySeo> = {
     keyword: { primary: "llc for non us residents", volume: 70, kd: 26, supporting: ["us llc for non residents"] },
   },
   "business-banking": {
-    title: "Best Multi-Currency Business Accounts (2026)",
+    title: "Best Multi-Currency Business Accounts ({year})",
     h1: "Best multi-currency business accounts",
     description: "Compare Airwallex, Wise Business, Revolut Business, Mercury and Paysera: currencies, fees and which countries can open an account. Checked on official sites.",
     intro: "A multi-currency business account lets you hold, receive and convert several currencies with local account details. Airwallex (free Explore plan, 20+ collection currencies) and Wise Business (no monthly fee, 40+ currencies) are the main options. Neither accepts companies registered in Türkiye or the UAE. Revolut Business starts at £10 a month in the UK but doesn't support companies registered in Türkiye or the UAE either. Mercury is US banking only: it needs a US-registered company. Paysera accepts companies registered in Türkiye, with a €10 opening fee and €5 a month for companies outside SEPA (all checked December 2026).",
@@ -70,7 +70,7 @@ export const categorySeo: Record<string, CategorySeo> = {
     keyword: { primary: "best employer of record", volume: 720, kd: 28, supporting: ["employer of record", "employer of record cost"] },
   },
   "accounting-tax": {
-    title: "Best Accounting Software for Small Business (2026)",
+    title: "Best Accounting Software for Small Business ({year})",
     h1: "Best accounting software for small businesses",
     description: "Compare Xero, QuickBooks, Zoho Books, Sage and Kick: verified starting prices, free plans, VAT and sales-tax features for UK and US companies.",
     intro: "For most small businesses the choice is Xero or QuickBooks Online. Xero starts at $27 a month in the US and £18 a month + VAT in the UK. QuickBooks Simple Start is $38 a month in the US, with a 30-day free trial (both checked December 2026). Zoho Books has a free plan and paid plans from $15 a month, and Sage starts at £20 a month excl. VAT in the UK. Add Dext for receipts, Synder to sync e-commerce sales, or Joiin to consolidate several companies.",
@@ -141,7 +141,7 @@ export const categorySeo: Record<string, CategorySeo> = {
     ],
   },
   "website-no-code": {
-    title: "Best Website Builders for Small Business (2026)",
+    title: "Best Website Builders for Small Business ({year})",
     h1: "Best website builders for small businesses",
     description: "Compare Webflow, Wix, Squarespace, Framer, Durable and Lovable: AI website builders, free plans and verified starting prices.",
     intro: "Wix and Framer have free plans; paid plans start at about $17 a month at Wix (Light, billed yearly), $19 at Squarespace (Basic, billed annually) and $22 at Durable (Launch, billed yearly). Durable and Lovable build a first version from a text prompt with AI. To sell to several countries, add Clonable to translate your site or Geo Targetly to show each country its own content (checked December 2026).",
@@ -366,7 +366,10 @@ const fallback = (name: string, description: string, toolNames: string[]): Categ
 });
 
 export function seoForCategory(slug: string, name: string, description: string, toolNames: string[]): CategorySeo {
-  return categorySeo[slug] ?? fallback(name, description, toolNames);
+  const s = categorySeo[slug];
+  // "{year}" in a title becomes the current year at build time, so it never shows a past year.
+  if (s) return { ...s, title: s.title.replace("{year}", String(new Date().getUTCFullYear())) };
+  return fallback(name, description, toolNames);
 }
 
 /** A category needs at least this many tools to be indexed (avoid thin "best of" pages). */
