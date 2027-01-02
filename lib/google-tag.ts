@@ -1,5 +1,7 @@
 /** Google tag container (GA4 stream G-NT0SNKLGL6 is connected to it). */
 export const GTM_ID = "GTM-T5JG37MT";
+/** GA4 stream that `pushEvent` sends to. */
+export const GA_ID = "G-NT0SNKLGL6";
 
 /**
  * Inline head script: Consent Mode v2 defaults, then the Google tag.
